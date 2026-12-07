@@ -61,3 +61,8 @@ An operation is idempotent when repeating it produces the same intended state. P
 ## References
 
 Bash manual: <https://www.gnu.org/software/bash/manual/> · Python tutorial: <https://docs.python.org/3/tutorial/> · Python subprocess: <https://docs.python.org/3/library/subprocess.html> · Boto3 guide: <https://boto3.amazonaws.com/v1/documentation/api/latest/guide/quickstart.html> · YAML 1.2.2: <https://yaml.org/spec/1.2.2/>
+
+
+## Scenario practice
+
+Complete the five cases in [scenario practice](scenarios/README.md); compare your evidence and repair plan with the independent [solutions](scenarios/SOLUTIONS.md).

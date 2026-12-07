@@ -48,3 +48,4 @@ This is an evolving handbook. Phase 1 has dedicated learning guides for Linux, n
 - [Skill matrix](SKILL-MATRIX.md) · [Progress tracker](PROGRESS-TRACKER.md)
 - [Glossary](GLOSSARY.md) · [References](RESOURCES.md) · [Contributing](CONTRIBUTING.md)
 - [Phase 1: Engineering foundations](01-engineering-foundations/README.md)
+- [Phase 2: Application and system fundamentals](02-application-fundamentals/README.md)

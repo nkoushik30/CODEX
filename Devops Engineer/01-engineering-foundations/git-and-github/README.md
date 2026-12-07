@@ -54,3 +54,8 @@ Create a local repository, commit a file, make an intentional bad change and com
 ## References
 
 Git Book: <https://git-scm.com/book/en/v2> · Git reference: <https://git-scm.com/docs> · GitHub pull requests: <https://docs.github.com/pull-requests> · GitHub Actions security: <https://docs.github.com/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions>
+
+
+## Scenario practice
+
+Complete the five cases in [scenario practice](scenarios/README.md); compare your evidence and repair plan with the independent [solutions](scenarios/SOLUTIONS.md).

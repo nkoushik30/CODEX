@@ -80,3 +80,8 @@ Linux man-pages: <https://man7.org/linux/man-pages/> · systemd manuals: <https:
 ## Limits
 
 Commands and service names vary across distributions and versions. Examples are illustrative and have not been executed on a target host. Never run destructive filesystem or account commands on production without a reviewed change plan.
+
+
+## Scenario practice
+
+Complete the five cases in [scenario practice](scenarios/README.md); compare your evidence and repair plan with the independent [solutions](scenarios/SOLUTIONS.md).

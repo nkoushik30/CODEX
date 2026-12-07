@@ -58,3 +58,8 @@ For `10.20.0.0/24`, the prefix has 24 network bits and 8 host bits, so the block
 RFC 9293 (TCP): <https://www.rfc-editor.org/rfc/rfc9293> · RFC 9110 (HTTP semantics): <https://www.rfc-editor.org/rfc/rfc9110> · RFC 1034/1035 (DNS): <https://www.rfc-editor.org/rfc/rfc1034> · AWS VPC docs: <https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html>
 
 Examples are conceptual; verify provider-specific reserved addresses, limits and pricing before implementation.
+
+
+## Scenario practice
+
+Complete the five cases in [scenario practice](scenarios/README.md); compare your evidence and repair plan with the independent [solutions](scenarios/SOLUTIONS.md).
