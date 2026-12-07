@@ -49,3 +49,5 @@ This is an evolving handbook. Phase 1 has dedicated learning guides for Linux, n
 - [Glossary](GLOSSARY.md) · [References](RESOURCES.md) · [Contributing](CONTRIBUTING.md)
 - [Phase 1: Engineering foundations](01-engineering-foundations/README.md)
 - [Phase 2: Application and system fundamentals](02-application-fundamentals/README.md)
+- [Phase 3: AWS cloud engineering](03-aws-cloud-engineering/README.md)
+- [Phase 4: Containerization](04-containerization/README.md)
