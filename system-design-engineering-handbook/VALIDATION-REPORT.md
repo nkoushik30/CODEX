@@ -1,3 +1,7 @@
+## Dedicated topic verification · AWS Architecture Case Studies
+
+Repository link audit covered 935 Markdown files and 1402 relative links with zero errors. Three tests passed for design review field completeness. No AWS services, prices, quotas or deployments were validated.
+
 ## Dedicated topic verification · AWS Observability and Security
 
 Repository link audit covered 925 Markdown files and 1390 relative links with zero errors. Three tests passed for simplified finding metadata/routing. No AWS telemetry, security service or incident workflow was configured.

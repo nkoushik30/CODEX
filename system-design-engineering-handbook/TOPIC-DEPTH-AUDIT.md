@@ -94,7 +94,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 17 | Storage and Database Architecture | [Storage and Database Architecture](17-storage-database-architecture/theory.md). Access patterns, transactions, partitioning, migration, cache, recovery and privacy; three sizing arithmetic tests pass with separate practice and solutions. No DB was deployed. |
 | 17 | Networking and Edge Delivery | [Networking and Edge Delivery](17-networking-edge-delivery/theory.md). VPC/routes, load balancers, CDN/cache, DNS, WAF/TLS and failure tests; three cache policy tests pass with separate practice and solutions. No network was configured. |
 | 17 | AWS observability and security | [AWS Observability and Security](17-aws-observability-security/theory.md). CloudWatch/CloudTrail/Config/GuardDuty/Security Hub, audit, incident and cost; three simplified finding routing tests pass with separate tasks and answers. No AWS services were configured. |
-| 17 | AWS architecture case studies | Phase coverage. Dedicated package pending. |
+| 17 | AWS architecture case studies | [AWS Architecture Case Studies](17-aws-architecture-case-studies/theory.md). Static web, commerce, ML, data lake, streaming and DR; three design template tests pass with separate tasks/scenarios/interviews/assessment key. No AWS architecture was deployed. |
 | 18 | Observability | Phase coverage. Dedicated package pending. |
 | 18 | Metrics and monitoring | Phase coverage. Dedicated package pending. |
 | 18 | Performance engineering | Phase coverage. Dedicated package pending. |

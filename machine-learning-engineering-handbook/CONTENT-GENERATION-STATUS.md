@@ -1,3 +1,7 @@
+## Dedicated topic update · Pipeline Orchestration
+
+[Pipeline Orchestration](18-pipeline-orchestration/README.md): DAG execution, retries, backfills, approvals and security with structural validator and separate solutions. No orchestrator ran.
+
 ## Dedicated topic update · Data and Model Versioning
 
 [Data and Model Versioning](18-data-model-versioning/README.md): Snapshot, feature, model and lineage controls with metadata fixture and separate solutions. No dataset store was versioned.

@@ -1,3 +1,7 @@
+## Dedicated topic update · AWS Architecture Case Studies
+
+[AWS Architecture Case Studies](17-aws-architecture-case-studies/README.md): Applied AWS patterns for web, commerce, ML, data, streaming and recovery with design checklist fixture and separate solutions. No resources were deployed.
+
 ## Dedicated topic update · AWS Observability and Security
 
 [AWS Observability and Security](17-aws-observability-security/README.md): Audit, telemetry, findings and response with routing fixture and separate solutions. No AWS services were configured.
