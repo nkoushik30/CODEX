@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · API Architecture
+
+[API Architecture](09-api-architecture/README.md): The package compares REST, GraphQL, gRPC and messaging with contract evolution, authorization, retries, deadlines, rate/cost bounds and operations, plus separate tasks/scenarios/interview/assessment answers.
+
+
 ## Dedicated topic update · Load Balancing
 
 [Load Balancing](09-load-balancing/README.md): The package covers L4/L7, balancing algorithms, health, draining, stickiness, retry budgets, overload and forwarding trust, with 12 tasks and separate scenario/interview/assessment answers.

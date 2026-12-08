@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Web Application Security Markdown link validation covered 395 Markdown files and 763 relative links with zero errors.
+
+[Web Application Security](10-web-application-security/README.md): Java 21 compilation with -Xlint:all -Werror passed and four return-URL allowlist checks passed. This is a narrow control test, not a security audit.
+
+
 ## Dedicated topic verification · OAuth 2.0 and OpenID Connect Markdown link validation covered 386 Markdown files and 751 relative links with zero errors.
 
 [OAuth 2.0 and OpenID Connect](10-oauth-openid-connect/README.md): Java 21 compile/run checks passed with -Xlint:all -Werror and four redirect/state assertions. It does not implement a full OAuth client or JWT/OIDC verifier.

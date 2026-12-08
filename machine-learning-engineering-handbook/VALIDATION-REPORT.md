@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Association Rule Learning Markdown link validation covered 399 Markdown files and 729 relative links with zero errors.
+
+[Association Rule Learning](09-association-rule-learning/README.md): Two tests passed for known support/confidence/lift arithmetic and invalid itemset inputs. It does not mine frequent itemsets or establish statistical significance.
+
+
 ## Dedicated topic verification · Anomaly Detection Markdown link validation covered 390 Markdown files and 717 relative links with zero errors.
 
 [Anomaly Detection](09-anomaly-detection/README.md): Two sklearn tests passed for ranking one synthetic outlier and invalid contamination. No precision/recall on a real workload is claimed.

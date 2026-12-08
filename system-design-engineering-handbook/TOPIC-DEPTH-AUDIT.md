@@ -41,7 +41,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 8 | Cache eviction algorithms | [Cache Eviction Algorithms](08-cache-eviction-algorithms/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 8 | Distributed caching | [Distributed Caching](08-distributed-caching/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 9 | Load balancing | [Load Balancing](09-load-balancing/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
-| 9 | API architecture | Phase coverage. Dedicated package pending. |
+| 9 | API architecture | [API Architecture](09-api-architecture/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 9 | Rate limiting | Phase coverage. Dedicated package pending. |
 | 9 | Content delivery networks | Phase coverage. Dedicated package pending. |
 | 10 | Distributed systems foundations | Phase coverage. Dedicated package pending. |

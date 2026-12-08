@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · API Architecture Markdown link validation covered 406 Markdown files and 772 relative links with zero errors.
+
+[API Architecture](09-api-architecture/README.md): Three tests passed for method/path/page-size contracts. No network transport, authentication or consumer compatibility integration was run.
+
+
 ## Dedicated topic verification · Load Balancing Markdown link validation covered 397 Markdown files and 760 relative links with zero errors.
 
 [Load Balancing](09-load-balancing/README.md): Three tests passed for deterministic round-robin choice, unhealthy-backend skipping and no-healthy behavior. No network proxy or load test ran.

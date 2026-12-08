@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Web Application Security
+
+[Web Application Security](10-web-application-security/README.md): The web-security package covers trust boundaries, validation/encoding, access control, CSRF, sessions, SSRF, headers, secrets and testing, with separate tasks, scenarios, interviews and assessment answers.
+
+
 ## Dedicated topic update · OAuth 2.0 and OpenID Connect
 
 [OAuth 2.0 and OpenID Connect](10-oauth-openid-connect/README.md): The package covers authorization-code/PKCE and service flows, redirect/state/nonce validation, token purpose, refresh rotation, key trust and threats, with 12 tasks, five solved scenarios, 25 interviews and a separate assessment key.

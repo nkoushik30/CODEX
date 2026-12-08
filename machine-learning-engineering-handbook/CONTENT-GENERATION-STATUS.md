@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Association Rule Learning
+
+[Association Rule Learning](09-association-rule-learning/README.md): The package covers support, confidence, lift, Apriori/FP-growth, thresholds, stability, privacy and non-causal interpretation, with a tested metric helper and separate learning materials.
+
+
 ## Dedicated topic update · Anomaly Detection
 
 [Anomaly Detection](09-anomaly-detection/README.md): The package compares robust thresholds, Isolation Forest, LOF and one-class SVM, covering thresholds, rare-label evaluation, drift and review costs, with separate practice/scenario/interview/assessment materials.
