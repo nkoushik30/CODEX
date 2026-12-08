@@ -69,7 +69,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 13 | Probabilistic data structures | [Probabilistic Data Structures](13-probabilistic-data-structures/theory.md). Dedicated Bloom/HLL/Count-Min/Cuckoo design and error tradeoffs; three Bloom membership/parameter tests pass, with separate practice, scenarios, interviews and assessment solutions. No statistical FPR benchmark was run. |
 | 13 | Data processing | [Data Processing](14-data-processing/theory.md). Dedicated batch/stream, event-time, delivery semantics, lake/warehouse, quality and recovery lesson; two synthetic window/late-event tests pass with separate tasks, scenarios, interviews and assessments. No distributed processor ran. |
 | 14 | Step 1 — Clarify the problem | [Clarify the Problem](14-clarify-the-problem/theory.md). Dedicated scope, actors, quality attributes, constraints, assumptions and interview communication lesson; three requirement contract checks pass with separate scenarios, interview bank and assessment key. |
-| 14 | Step 2 — Estimate scale | Phase coverage. Dedicated package pending. |
+| 14 | Step 2 — Estimate scale | [Estimate Scale](14-estimate-scale/theory.md). Dedicated traffic/concurrency/storage/bandwidth/compute and uncertainty formulas; three arithmetic/validation tests pass with separate exercises, scenarios, interview bank and assessment key. |
 | 14 | Step 3 — Design APIs | Phase coverage. Dedicated package pending. |
 | 14 | Step 4 — Design data models | Phase coverage. Dedicated package pending. |
 | 14 | Step 5 — Create the baseline architecture | Phase coverage. Dedicated package pending. |

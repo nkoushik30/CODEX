@@ -1,3 +1,7 @@
+## Dedicated topic verification · Estimate Scale
+
+Markdown link validation covered 685 files and 1109 relative links with zero errors. Three tests passed for requests/day conversion, Little’s Law concurrency, replicated storage arithmetic and invalid input. These calculations do not validate workload assumptions.
+
 ## Dedicated topic verification · Clarify the Problem
 
 Markdown link validation covered 675 files and 1098 relative links with zero errors. Three tests passed for required fields, numeric objective bounds and valid requirements. The fixture cannot establish requirements without stakeholder input.

@@ -1,3 +1,7 @@
+## Dedicated topic verification · Time Series Fundamentals
+
+Markdown link validation covered 676 files and 1064 relative links with zero errors. Three tests passed for chronological split, MAE arithmetic and invalid cutoff. No statistical diagnostic or forecasting fit was executed.
+
 ## Dedicated topic verification · NLP Engineering Projects
 
 Markdown link validation covered 666 files and 1053 relative links with zero errors. Two tests passed for threshold confusion counts and cost arithmetic. No real ticket dataset, trained model, deployment or privacy review was performed.

@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Clarify the Problem](14-clarify-the-problem/theory.md) now provides a requirements discovery framework and interview workflow, with a passing requirement contract fixture and separate practice answers.
+[Estimate Scale](14-estimate-scale/theory.md) now covers traffic, concurrency, storage, bandwidth, uncertainty and headroom with tested unit-aware helpers and separate practice solutions.
 
 ## Opening package snapshot
 

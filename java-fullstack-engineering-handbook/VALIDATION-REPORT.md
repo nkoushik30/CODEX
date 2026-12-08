@@ -1,3 +1,7 @@
+## Dedicated topic verification · Software Architecture
+
+Markdown link validation covered 672 files and 1098 relative links with zero errors. Two tests passed for acyclic and cyclic declared module graphs. This does not analyze Java bytecode or runtime dependency behavior.
+
 ## Dedicated topic verification · Design Patterns
 
 Markdown link validation covered 662 files and 1087 relative links with zero errors. Two tests passed for Strategy output and invalid input rejection. The fixture is pedagogical and does not test Java classes or framework integration.

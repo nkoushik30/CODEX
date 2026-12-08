@@ -65,7 +65,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 16 | Infrastructure and observability | [Infrastructure and Observability](16-infrastructure-observability/theory.md). Dedicated IaC, telemetry, SLI/SLO, alerting and Java signals lesson; three SLO budget tests pass with separate practice, scenarios, interview and assessment solutions. No Terraform or telemetry backend was exercised. |
 | 17 | Low-level design | [Low-Level Design](17-low-level-design/theory.md). Dedicated requirements, SOLID, object/state, patterns, concurrency and test process; two state-transition checks pass, with separate practice, scenario, interview and assessment solutions. |
 | 17 | Design patterns | [Design Patterns](17-design-patterns/theory.md). Dedicated creational/structural/behavioral patterns, Java implementation guidance and selection tradeoffs; two local Strategy checks pass with separate practice, scenarios, interviews and assessment solutions. |
-| 17 | Software architecture | Phase coverage. Dedicated package pending. |
+| 17 | Software architecture | [Software Architecture](17-software-architecture/theory.md). Dedicated structures, quality attributes, Java boundaries, evolution and review lesson; two module-cycle fixture tests pass, with separate tasks, scenarios, interviews and assessment answers. The fixture does not inspect Java source. |
 | 17 | High-level system design | Phase coverage. Dedicated package pending. |
 | 17 | System design case studies | Phase coverage. Dedicated package pending. |
 | 18 | Capstone Projects and Interview Preparation | Phase coverage. Dedicated package pending. |

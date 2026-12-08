@@ -229,7 +229,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated batch
 
-[Design Patterns](17-design-patterns/theory.md) now covers creational, structural and behavioral choices with Java-specific tradeoffs and a passing Strategy fixture; exercises and separate solutions are included.
+[Software Architecture](17-software-architecture/theory.md) now covers structures, quality attributes, Java dependency boundaries and architecture fitness, with tested cycle detection and separate practice answers.
 
 ## Opening package snapshot
 

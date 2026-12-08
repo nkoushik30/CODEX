@@ -65,7 +65,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 13 | Attention and Transformers | [Attention and Transformers](13-attention-transformers/theory.md). Dedicated scaled attention, masks, Transformer blocks, complexity and evaluation lesson; three numerical masked-attention tests pass, with separate practice and assessment materials. No model training/GPU was run. |
 | 13 | Transformer-based NLP models | [Transformer-Based NLP Models](13-transformer-based-nlp-models/theory.md). Dedicated model families, fine-tuning, token/QA alignment, PEFT, evaluation, serving and safety lesson; three label/mask contract tests pass with separate practice and assessments. No Transformer runtime/training was executed. |
 | 13 | NLP projects | [NLP Engineering Projects](13-nlp-projects/theory.md). End-to-end support-ticket triage project spans data, baselines, transformers, cost-sensitive evaluation, deployment, monitoring and governance; two cost fixture tests pass with separate practice and assessment solutions. No real corpus/model was used. |
-| 14 | Time series fundamentals | Phase coverage. Dedicated package pending. |
+| 14 | Time series fundamentals | [Time Series Fundamentals](14-time-series-fundamentals/theory.md). Dedicated trend/seasonality/stationarity, features, temporal validation and metrics; three chronological split/MAE checks pass with separate practice and answer files. No forecast model was fit. |
 | 14 | Classical forecasting | Phase coverage. Dedicated package pending. |
 | 14 | Machine learning forecasting | Phase coverage. Dedicated package pending. |
 | 14 | Deep learning forecasting | Phase coverage. Dedicated package pending. |

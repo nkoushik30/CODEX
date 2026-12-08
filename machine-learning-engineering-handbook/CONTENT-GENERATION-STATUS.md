@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[NLP Engineering Projects](13-nlp-projects/theory.md) now gives an end-to-end ticket triage project plan, split/evaluation/safety/deployment criteria and tested cost arithmetic with separate practice solutions.
+[Time Series Fundamentals](14-time-series-fundamentals/theory.md) now covers decomposition, leakage-safe features, rolling validation and metrics; chronological split/MAE fixtures pass and answer files are separate.
 
 ## Opening package snapshot
 
