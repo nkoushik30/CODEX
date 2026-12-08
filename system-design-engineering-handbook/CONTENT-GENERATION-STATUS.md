@@ -1,3 +1,7 @@
+## Dedicated topic update · Apache Kafka
+
+[Apache Kafka](11-apache-kafka/README.md): Dedicated Kafka partition/producer/consumer/retention lesson, local offset and stable partition helper with three tests, plus separate exercises/scenarios/interviews/assessment key. No broker/client integration or durability behavior is claimed.
+
 ## Dedicated topic update · Messaging Patterns
 
 [Messaging Patterns](11-messaging-patterns/README.md): Dedicated outbox/inbox, request/reply, retry/dead-letter and operational pattern lesson; deterministic capped retry-delay helper with three tests; separate task/scenario/interview/assessment materials. No broker or DLQ service is implemented.

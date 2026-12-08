@@ -1,3 +1,7 @@
+## Dedicated topic update · Image Processing Fundamentals
+
+[Image Processing Fundamentals](12-image-processing-fundamentals/README.md): Dedicated layout/color/range/augmentation/leakage lesson, NumPy RGB crop/scale helper with three tests and separate practical/scenario/interview/assessment answers. No file decoding or interpolation is performed.
+
 ## Dedicated topic update · Advanced Deep Learning
 
 [Advanced Deep Learning](11-advanced-deep-learning/README.md): Dedicated residual/normalization/transfer/attention/scale lesson and PyTorch residual block with separate tests. Python syntax compilation passed; PyTorch is absent, so tensor, gradient and dropout evaluation behavior did not run.

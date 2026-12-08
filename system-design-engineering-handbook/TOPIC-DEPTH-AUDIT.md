@@ -55,7 +55,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 10 | Distributed transactions | [Distributed Transactions](10-distributed-transactions/theory.md). Dedicated 2PC/saga/outbox/inbox lesson; in-memory saga with reverse compensation and three tests; separate practice/scenario/interview/assessment materials and references are present. Durable journal, crash recovery and distributed atomicity are not implemented. |
 | 11 | Messaging fundamentals | [Messaging Fundamentals](11-messaging-fundamentals/theory.md). Dedicated delivery/ack, ordering, retention, retry and schema lesson; in-memory redelivery/ack fixture with three tests; separate practice/scenario/interview/assessment package and broker references are present. No broker durability, replication or distributed behavior is tested. |
 | 11 | Messaging patterns | [Messaging Patterns](11-messaging-patterns/theory.md). Dedicated outbox/inbox, request-reply, retry/DLQ and operations lesson; bounded exponential retry-delay helper with three tests; separate practical/scenario/interview/assessment package and sources are present. No broker scheduler, redrive or DLQ persistence is implemented. |
-| 11 | Apache Kafka | Phase coverage. Dedicated package pending. |
+| 11 | Apache Kafka | [Apache Kafka](11-apache-kafka/theory.md). Dedicated topics/partitions, producer durability, consumer groups/offsets and retention lesson; local partition/offset helper with three tests; separate practical/scenario/interview/assessment materials and Kafka references are present. No broker or client is used. |
 | 11 | RabbitMQ | Phase coverage. Dedicated package pending. |
 | 11 | AWS messaging | Phase coverage. Dedicated package pending. |
 | 12 | Architecture styles | Phase coverage. Dedicated package pending. |

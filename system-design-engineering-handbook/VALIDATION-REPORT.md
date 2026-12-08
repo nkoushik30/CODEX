@@ -1,3 +1,7 @@
+## Dedicated topic verification · Apache Kafka Markdown link validation covered 543 Markdown files and 951 relative links with zero errors.
+
+[Apache Kafka](11-apache-kafka/README.md): Three tests passed for commit-after-processing offset arithmetic, stable local key assignment and invalid inputs. No Kafka broker, replication, consumer group or transaction was exercised.
+
 ## Dedicated topic verification · Messaging Patterns Markdown link validation covered 533 Markdown files and 938 relative links with zero errors.
 
 [Messaging Patterns](11-messaging-patterns/README.md): Three tests passed for exponential growth/cap, jitter bounds and invalid configuration. The helper schedules no retry and persists no dead-letter state.

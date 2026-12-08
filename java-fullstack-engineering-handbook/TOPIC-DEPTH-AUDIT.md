@@ -51,7 +51,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 14 | Java and Spring Boot testing | [Java and Spring Boot Testing](14-java-and-spring-boot-testing/theory.md). Dedicated JUnit/slice-test/transaction/security lesson; a fake-repository JUnit 5 service fixture ran two tests. No Spring context, MVC, JPA or Testcontainers integration is exercised. |
 | 14 | Frontend testing | [Frontend Testing](14-frontend-testing/theory.md). Dedicated unit/component/browser test strategy, a form validation contract and three Node tests. Playwright is available but Chromium is not, so browser, rendered accessibility, keyboard and viewport behavior remain untested. |
 | 14 | Quality and performance | [Software Quality and Performance](14-quality-and-performance/theory.md). Dedicated measurable objectives, tail latency, JVM profiling and reliability lesson; Java percentile helper compiles/runs under JDK 21. It computes sample percentiles only and does not benchmark service performance. |
-| 15 | Distributed systems foundations | Phase coverage. Dedicated package pending. |
+| 15 | Distributed systems foundations | [Distributed Systems Foundations for Java Engineers](15-distributed-systems-foundations/theory.md). Dedicated resilience, consistency, tracing and recovery lesson; capped retry helper compiles/runs under JDK 21. It validates retry arithmetic only and makes no service resilience claim. |
 | 15 | Spring Cloud | Phase coverage. Dedicated package pending. |
 | 15 | Resilience patterns | Phase coverage. Dedicated package pending. |
 | 15 | Apache Kafka | Phase coverage. Dedicated package pending. |

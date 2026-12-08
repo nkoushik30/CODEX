@@ -1,3 +1,7 @@
+## Dedicated topic verification · Image Processing Fundamentals Markdown link validation covered 536 Markdown files and 908 relative links with zero errors.
+
+[Image Processing Fundamentals](12-image-processing-fundamentals/README.md): Three tests passed for shape/dtype validation, crop bounds and normalized RGB output. No image decoder, resize interpolation or model preprocessing integration was exercised.
+
 ## Dedicated topic verification · Advanced Deep Learning Markdown link validation covered 526 Markdown files and 895 relative links with zero errors.
 
 [Advanced Deep Learning](11-advanced-deep-learning/README.md): `py_compile` passed for residual block and test source. PyTorch is unavailable, so no tensor shapes, gradients, dropout behavior or training quality were executed.

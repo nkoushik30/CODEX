@@ -1,3 +1,7 @@
+## Dedicated topic verification · Distributed Systems Foundations for Java Engineers Markdown link validation covered 532 Markdown files and 942 relative links with zero errors.
+
+[Distributed Systems Foundations](15-distributed-systems-foundations/README.md): JDK 21 compile/run assertions passed for capped delay, jitter and invalid attempts. No service, network, circuit-breaker or resilience behavior was exercised.
+
 ## Dedicated topic verification · Software Quality and Performance Markdown link validation covered 522 Markdown files and 929 relative links with zero errors.
 
 [Software Quality and Performance](14-quality-and-performance/README.md): JDK 21 compilation and percentile assertions passed. This verifies nearest-rank arithmetic only; no JMH benchmark, load test or production profile was run.

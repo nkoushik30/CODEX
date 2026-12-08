@@ -1,3 +1,7 @@
+## Dedicated topic update · Distributed Systems Foundations for Java Engineers
+
+[Distributed Systems Foundations](15-distributed-systems-foundations/README.md): Dedicated timeout/retry/circuit/bulkhead/data-consistency lesson, Java retry policy with JDK 21 compile/run assertions, and separate practical/scenario/interview/assessment materials. The helper does not call or test distributed services.
+
 ## Dedicated topic update · Software Quality and Performance
 
 [Software Quality and Performance](14-quality-and-performance/README.md): Dedicated quality/performance measurement lesson and JDK 21 percentile helper with compile/run assertion check, plus separate tasks/scenarios/interview/assessment materials. The fixture does not measure JVM/service performance.
