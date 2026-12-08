@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Anomaly Detection Markdown link validation covered 390 Markdown files and 717 relative links with zero errors.
+
+[Anomaly Detection](09-anomaly-detection/README.md): Two sklearn tests passed for ranking one synthetic outlier and invalid contamination. No precision/recall on a real workload is claimed.
+
+
 ## Dedicated topic verification · Dimensionality Reduction Markdown link validation covered 381 Markdown files and 705 relative links with zero errors.
 
 [Dimensionality Reduction](09-dimensionality-reduction/README.md): Two sklearn tests passed for PCA transform shape/finiteness and invalid component count. No visualization interpretation or predictive benefit is inferred.

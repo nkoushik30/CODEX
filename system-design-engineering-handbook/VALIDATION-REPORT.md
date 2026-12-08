@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Load Balancing Markdown link validation covered 397 Markdown files and 760 relative links with zero errors.
+
+[Load Balancing](09-load-balancing/README.md): Three tests passed for deterministic round-robin choice, unhealthy-backend skipping and no-healthy behavior. No network proxy or load test ran.
+
+
 ## Dedicated topic verification · Distributed Caching Markdown link validation covered 388 Markdown files and 748 relative links with zero errors.
 
 [Distributed Caching](08-distributed-caching/README.md): Three local tests passed for deterministic routing, input validation and partial remapping after node addition. No cluster, replication or failover was exercised.

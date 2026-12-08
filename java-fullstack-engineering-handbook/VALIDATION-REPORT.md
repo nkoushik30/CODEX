@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · OAuth 2.0 and OpenID Connect Markdown link validation covered 386 Markdown files and 751 relative links with zero errors.
+
+[OAuth 2.0 and OpenID Connect](10-oauth-openid-connect/README.md): Java 21 compile/run checks passed with -Xlint:all -Werror and four redirect/state assertions. It does not implement a full OAuth client or JWT/OIDC verifier.
+
+
 ## Dedicated topic verification · JWT and Token Security Markdown link validation covered 377 Markdown files and 739 relative links with zero errors.
 
 [JWT and Token Security](10-jwt-token-security/README.md): Java 21 compiled with -Xlint:all -Werror and four claim checks passed. JWT parsing/signature verification was deliberately not implemented or claimed.

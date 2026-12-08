@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · OAuth 2.0 and OpenID Connect
+
+[OAuth 2.0 and OpenID Connect](10-oauth-openid-connect/README.md): The package covers authorization-code/PKCE and service flows, redirect/state/nonce validation, token purpose, refresh rotation, key trust and threats, with 12 tasks, five solved scenarios, 25 interviews and a separate assessment key.
+
+
 ## Dedicated topic update · JWT and Token Security
 
 [JWT and Token Security](10-jwt-token-security/README.md): The package covers signature/claim validation, key rotation, expiry, revocation, replay, browser storage and authorization with 12 tasks, five scenarios, interviews and separate assessment answers.

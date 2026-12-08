@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Anomaly Detection
+
+[Anomaly Detection](09-anomaly-detection/README.md): The package compares robust thresholds, Isolation Forest, LOF and one-class SVM, covering thresholds, rare-label evaluation, drift and review costs, with separate practice/scenario/interview/assessment materials.
+
+
 ## Dedicated topic update · Dimensionality Reduction
 
 [Dimensionality Reduction](09-dimensionality-reduction/README.md): The package compares PCA/SVD and nonlinear embeddings, covering fit boundaries, variance, visualization distortions and stability, with separate tasks, scenarios, interviews and assessment solutions.

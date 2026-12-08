@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Load Balancing
+
+[Load Balancing](09-load-balancing/README.md): The package covers L4/L7, balancing algorithms, health, draining, stickiness, retry budgets, overload and forwarding trust, with 12 tasks and separate scenario/interview/assessment answers.
+
+
 ## Dedicated topic update · Distributed Caching
 
 [Distributed Caching](08-distributed-caching/README.md): The distributed cache package covers consistent hashing, replication, lag, failover, hot keys, client retry/fallback, security and per-node operations, with a tested hash-ring fixture and separate practice materials.
