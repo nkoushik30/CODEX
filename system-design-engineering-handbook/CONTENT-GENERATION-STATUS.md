@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Database Scaling
+
+[Database Scaling](07-database-engineering/scaling/README.md): The database-scaling package covers replicas, partitioning, shard-key choices, hot spots, rebalancing, cross-shard consistency and per-shard operations, with 12 solved tasks and five scenarios.
+
+
 ## Dedicated topic update · Database Transactions and Concurrency
 
 [Database Transactions and Concurrency](07-database-engineering/transactions-and-concurrency/README.md): The package covers isolation anomalies, optimistic/pessimistic locking, deadlocks, retries, idempotency and timeout ambiguity, with dedicated tasks, five solved scenarios, interviews and a separate assessment key.

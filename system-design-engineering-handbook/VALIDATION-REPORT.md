@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Database Scaling Markdown link validation covered 343 Markdown files and 690 relative links with zero errors.
+
+[Database Scaling](07-database-engineering/scaling/README.md): Three local tests passed for deterministic shard mapping, invalid-input rejection and distribution over a small synthetic key set. No distributed database or load test was run.
+
+
 ## Dedicated topic verification · Database Transactions and Concurrency Markdown link validation covered 334 Markdown files and 678 relative links with zero errors.
 
 [Database Transactions and Concurrency](07-database-engineering/transactions-and-concurrency/README.md): Four SQLite tests passed for transfer commit, explicit rollback, stale-version rejection and constraint behavior. No target-engine concurrent schedule was tested.

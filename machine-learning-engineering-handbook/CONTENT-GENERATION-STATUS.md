@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Ensemble Learning
+
+[Ensemble Learning](08-ensemble-learning/README.md): The package compares bagging, forests, boosting and stacking, including leakage, calibration, importance and serving cost; it includes task/scenario/interview/assessment solution files.
+
+
 ## Dedicated topic update · Classification Algorithms
 
 [Classification Algorithms](08-classification-algorithms/README.md): The classification package compares logistic regression, Naive Bayes, trees, ensembles and SVM, with threshold, calibration, imbalance and validation guidance plus separate practice and assessment answers.

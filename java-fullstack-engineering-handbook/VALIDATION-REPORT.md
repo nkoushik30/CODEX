@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Enterprise Application Development Markdown link validation covered 332 Markdown files and 681 relative links with zero errors.
+
+[Enterprise Application Development](08-enterprise-application-development/README.md): Java 21 compile/run checks passed with -Xlint:all -Werror and three assertions for checkout commit/idempotency. No real database transaction or external adapter ran.
+
+
 ## Dedicated topic verification · REST API Development Markdown link validation covered 323 Markdown files and 669 relative links with zero errors.
 
 [REST API Development](08-rest-api-development/README.md): Java 21 compilation with -Xlint:all -Werror passed; four assertions passed for ID/key/pagination boundaries. No HTTP server or persistence was exercised.

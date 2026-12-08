@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Enterprise Application Development
+
+[Enterprise Application Development](08-enterprise-application-development/README.md): The package covers layered architecture, application services, transaction scope, outbox/idempotency, configuration, migrations and operations, with a Java port-based fixture plus 12 tasks, five solved scenarios, 25 interviews and assessment answers.
+
+
 ## Dedicated topic update · REST API Development
 
 [REST API Development](08-rest-api-development/README.md): The API package covers HTTP semantics, idempotency, pagination, conditional updates, stable errors, authorization, versioning and OpenAPI, with 12 task solutions, five scenarios, 25 interview Q&A and 30 assessment answers.

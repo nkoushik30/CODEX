@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Ensemble Learning Markdown link validation covered 336 Markdown files and 647 relative links with zero errors.
+
+[Ensemble Learning](08-ensemble-learning/README.md): Two tests passed for stable candidate names and fitting/predicting on synthetic classification data. No comparative quality claim is made.
+
+
 ## Dedicated topic verification · Classification Algorithms Markdown link validation covered 327 Markdown files and 635 relative links with zero errors.
 
 [Classification Algorithms](08-classification-algorithms/README.md): Three tests passed for confusion counts, a separable synthetic baseline and input rejection. No real population, subgroup or calibration performance is claimed.

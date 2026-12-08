@@ -30,7 +30,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 7 | Machine Learning Fundamentals | [Machine Learning Fundamentals](07-machine-learning-fundamentals/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 8 | Regression algorithms | [Regression Algorithms](08-regression-algorithms/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 8 | Classification algorithms | [Classification Algorithms](08-classification-algorithms/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
-| 8 | Ensemble learning | Phase coverage. Dedicated package pending. |
+| 8 | Ensemble learning | [Ensemble Learning](08-ensemble-learning/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 8 | Decision tree internals | Phase coverage. Dedicated package pending. |
 | 8 | Gradient boosting internals | Phase coverage. Dedicated package pending. |
 | 8 | Algorithm comparison | Phase coverage. Dedicated package pending. |
