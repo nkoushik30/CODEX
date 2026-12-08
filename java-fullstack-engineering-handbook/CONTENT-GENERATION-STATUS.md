@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · SQL
+
+[SQL](05-databases/sql/README.md) covers joins, aggregation, windows, NULL semantics, parameterization and plans, with 12 tasks, five scenarios, 25 interviews and 30 assessments plus solutions. Three SQLite tests verify query examples, not target-engine performance.
+
 ## Dedicated topic update · Relational database fundamentals
 
 [Relational database fundamentals](05-databases/relational-database-fundamentals/README.md) covers keys, normalization, constraints, transactions, isolation and indexing, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. SQLite tests validate local fixture constraints and rollback only.

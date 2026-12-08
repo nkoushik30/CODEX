@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · NumPy fundamentals
+
+[NumPy fundamentals](04-numpy/numpy-fundamentals/README.md) passed three tests for feature-axis broadcasting, view versus advanced-index copy, and shape/nonfinite validation on small arrays. No large workload benchmark was run. Link validation covered 229 Markdown files and 514 relative links, with zero errors.
+
 ## Dedicated topic verification · Data Structures and Algorithms
 
 [Data Structures and Algorithms](03-data-structures-algorithms/README.md) passed three CPython tests, including 100 seeded merge-sort comparisons, duplicate lower-bound behavior and BFS boundaries. No large-array performance test was run. Link validation covered 220 Markdown files and 505 relative links, with zero errors.

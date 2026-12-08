@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · SQL
+
+[SQL](05-databases/sql/README.md) passed three CPython sqlite3 tests for parameterized left-join aggregation, window ranking and NULL predicates. No production database plan or dialect behavior was validated. Link validation covered 224 Markdown files and 544 relative links, with zero errors.
+
 ## Dedicated topic verification · Relational database fundamentals
 
 [Relational database fundamentals](05-databases/relational-database-fundamentals/README.md) passed three sqlite3 tests for primary/foreign/unique/CHECK enforcement, composite lookup and rollback on invalid transaction. The tests use SQLite, not target deployment engines. Link validation covered 215 Markdown files and 535 relative links, with zero errors.

@@ -32,4 +32,10 @@ Recorded on 2026-12-08. Current course is System Design Fundamentals, Phase 1. T
 
 **Exact next pending file:** `01-system-design-fundamentals/requirements-engineering/theory.md`.
 
+## Current dedicated topic queue
+
+**Exact next dedicated chapter:** `04-additional-software-design-principles/theory.md`.
+
+Most recent dedicated batch adds [object-oriented design](04-object-oriented-design/theory.md), [SOLID principles](04-solid-principles/theory.md), concurrency engineering and communication topics. Each has separate practical, scenario, interview and assessment materials. The [topic audit](TOPIC-DEPTH-AUDIT.md) remains the authoritative coverage ledger; all remaining syllabus modules still require review.
+
 Remaining Phase 1 topics and Phases 2–20 are listed in the [content status](CONTENT-GENERATION-STATUS.md) and [syllabus](ROADMAP.md). Topic directories are created as substantive material is written.

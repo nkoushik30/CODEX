@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · NumPy fundamentals
+
+[NumPy fundamentals](04-numpy/numpy-fundamentals/README.md) covers shape, broadcasting, views/copies, dtype, reductions and seeded generators, with 12 tasks, five scenarios, 25 interviews and 30 assessments plus solutions. Three small-array tests passed.
+
 ## Dedicated topic update · Data Structures and Algorithms
 
 [Data Structures and Algorithms](03-data-structures-algorithms/README.md) covers core Python structures, complexity, search/sort, graph traversal and dynamic programming, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Three test methods include 100 seeded sort/reference cases.

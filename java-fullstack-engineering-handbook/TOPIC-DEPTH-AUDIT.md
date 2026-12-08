@@ -18,7 +18,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 3 | JVM and performance engineering | [JVM performance engineering](03-advanced-java/jvm-performance-engineering/theory.md). Dedicated profiling and runtime lesson, percentile fixture, 12 tasks, five scenarios, 25 interviews and 30 assessment items with separate solutions. JFR profiling and representative benchmarks remain to be run for production claims. |
 | 4 | Data Structures and Algorithms Using Java | [Data Structures and Algorithms Using Java](04-data-structures-algorithms/theory.md). Dedicated complexity and core algorithm lesson, merge sort/lower-bound/BFS lab with 100 seeded differential cases, 12 tasks, five scenarios, 25 interviews and 30 assessment items with solutions. Wider algorithm syllabus and benchmarks remain pending. |
 | 5 | Relational database fundamentals | [Relational database fundamentals](05-databases/relational-database-fundamentals/theory.md). Dedicated schema, keys, normalization, transaction and index lesson; SQLite fixture checks constraints, rollback and lookup, with 12 tasks, five scenarios, 25 interviews and 30 assessment items plus solutions. PostgreSQL/MySQL behavior remains to validate. |
-| 5 | SQL | Phase coverage. Dedicated package pending. |
+| 5 | SQL | [SQL](05-databases/sql/theory.md). Dedicated query semantics, joins, aggregates, windows, parameters and plans; SQLite query tests, 12 tasks, five scenarios, 25 interviews and 30 assessments with solutions. Target-dialect plans and load remain pending. |
 | 5 | Database internals and optimization | Phase coverage. Dedicated package pending. |
 | 5 | PostgreSQL and MySQL | Phase coverage. Dedicated package pending. |
 | 5 | MongoDB | Phase coverage. Dedicated package pending. |

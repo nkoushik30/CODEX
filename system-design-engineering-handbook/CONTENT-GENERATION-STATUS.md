@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · SOLID principles
+
+[SOLID principles](04-solid-principles/README.md) covers the five principles and their tradeoffs, with a composable Java discount policy, 12 tasks, five scenarios, 25 interviews and 30 assessments plus solutions. The fixture does not prove long-term maintainability.
+
 ## Dedicated topic update · Object-oriented design
 
 [Object-oriented design foundations](04-object-oriented-design/README.md) covers encapsulation, abstraction, composition, identity and invariants, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. The Java fixture is in-memory and single-threaded.
