@@ -9,7 +9,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 1 | Introduction to System Design | Existing opening package. See course index for its actual scope. |
 | 1 | Requirements engineering | [Requirements engineering](01-system-design-fundamentals/requirements-engineering/theory.md). Dedicated package available with 14 exercises, scenarios, assessment and verified traceability fixtures. |
 | 1 | Scalability | [System Design scalability](01-system-design-fundamentals/scalability/theory.md). Dedicated package available for scale-up, scale-out, state, stage limits, partition skew, elasticity and fixed-job speedup. Capacity results are a local model. |
-| 1 | Performance | Phase coverage. Dedicated package pending. |
+| 1 | Performance | [System Design performance](01-system-design-fundamentals/performance/theory.md). Dedicated package available for response and service timing, network and disk boundaries, tail latency, rates, saturation, queueing and Little’s Law. The trace is modeled. |
 | 1 | Reliability and availability | Phase coverage. Dedicated package pending. |
 | 1 | Capacity estimation | Phase coverage. Dedicated package pending. |
 | 2 | Networking foundations | Phase coverage. Dedicated package pending. |

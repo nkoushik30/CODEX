@@ -1,0 +1,7 @@
+# Java text and I/O reference outcomes
+
+1. Version or configure the producer encoding explicitly. Do not guess based on display, filename or operating system. Use a reporting UTF-8 decoder or an approved legacy decoder for the old feed, and verify known byte fixtures. Record whether errors are at byte decode or record validation.
+2. `A🚀` is 3 UTF-16 units, 2 code points and 5 UTF-8 bytes. A combining sequence may use multiple code points for a displayed character. Keep storage byte limits and visible display policy independent. Reject or truncate under an explicit safe segmentation and normalization contract.
+3. Use negative split limit to retain all empty fields, require exactly three and separately reject empty quantity. Preserve the logical row index. Leading empty SKU and embedded extra tab tests cover different problems. Success always depends on all input being valid.
+4. Use `pipefail` where supported or record pipeline component statuses immediately. Run a fixture containing a valid row followed by an invalid one; expect nonzero importer status and empty successful stdout. Empty stdout alone doesn't prove success. Use stdout only for accepted summary, stderr for error categories.
+5. Read with a maximal decoded line cap, total byte counter above decoder and optional overall deadline/records as separate budgets. Stop at the first excess, close owned file via try-with-resources, and do not close borrowed stdin inside helper. An outer service must manage request lifetime and memory separately. Add boundary and just-over tests with actual encoding.

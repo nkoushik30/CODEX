@@ -16,11 +16,17 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 The dedicated batch link check covered 100 authored Markdown files and 282 relative links in this handbook, with zero errors.
 
-## Current dedicated batch verification
+## Earlier dedicated batch verification
 
 [System Design scalability](01-system-design-fundamentals/scalability/theory.md). The Python 3.12 scalability lab passed eight checks on Amdahl limits, pipeline and skew constraints, startup delay, bounded queue, integer validation and conservation. Demonstration yielded a 120/s bottleneck and 80/s modeled skew limit, plus 80 rejected requests during the fixture. These are assumptions and computations, not measured throughput.
 
 The current batch link checker covered 109 authored Markdown files and 312 relative links with zero errors.
+
+## Current dedicated batch verification
+
+[System Design performance](01-system-design-fundamentals/performance/theory.md). The Python 3.12 lab passed eight checks on FIFO decomposition, percentiles, window clipping, rates, timeouts, validation and exact occupancy arithmetic. The fixture produces 400 completed/s and 1.8 mean in-flight requests, with no deployed measurement.
+
+The current dedicated batch link checker covered 118 authored Markdown files and 340 relative links with zero errors.
 
 ## Opening package snapshot
 

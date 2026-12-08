@@ -1,0 +1,7 @@
+# Python collection scenario outcomes
+
+1. Build ordered labels from training only, for example sorting a unique ASCII domain with a declared ordering policy, and persist ordered sequence with model version. At inference use stored map and clear unknown/reject outcome. Compare reordered training fixtures and verify serving calls never extend the map.
+2. Use `zip(...,strict=True)` or a fully known length check and reject duplicate names separately. Construed mapping remains local until exhausted. Assert output exact shape and ordering, and ensure error status cannot be confused with an empty successful mapping.
+3. Shallow copying protects outer structure only. Freeze validated nested rows as immutable values or deep copy only the configuration branch needed. Test after mutating a formerly shared nested object. Include memory/storage budget and ownership roles.
+4. Normalize under a fixed rule, use dictionary insertion order for first occurrence, compare repeats for exact domain equality, record or raise conflicts. If later revisions intentionally replace data, add event version and policy rather than rely on last-write-wins without validation.
+5. Check code point boundaries when returning a text prefix selected to fit UTF-8 byte count. Do not send incomplete byte ranges to a strict decoder. Decide normalization at ingestion and apply consistently; NFC does not unify arbitrary lookalikes or decide whether characters are permitted.

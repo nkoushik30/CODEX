@@ -4,9 +4,9 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `01-core-java/java-programming-fundamentals/chapters/03-strings-command-line-and-io.md`.
+**Exact next dedicated chapter:** `02-object-oriented-programming/classes-and-objects/theory.md`.
 
-Most recent dedicated package: [Java control flow, methods and arrays](01-core-java/java-programming-fundamentals/chapters/02-control-flow-methods-and-arrays.md). Two dedicated chapters cover program structure, types, operators, control flow, methods, overloads and arrays. Strings and I/O depth remain pending.
+Most recent dedicated package: [Java strings, command line and I/O](01-core-java/java-programming-fundamentals/chapters/03-strings-command-line-and-io.md). Three dedicated chapters now cover program structure, types, operators, control flow, methods, arrays, strings, command-line arguments, Scanner and BufferedReader. OOP is the next dedicated phase.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

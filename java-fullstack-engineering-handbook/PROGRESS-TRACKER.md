@@ -1681,3 +1681,11 @@ Use these boxes to record your own work. Availability lives in [content status](
 - [ ] [Workplace scenarios](01-core-java/java-programming-fundamentals/flow-scenarios.md)
 - [ ] [Interview questions](01-core-java/java-programming-fundamentals/flow-interview-questions.md)
 - [ ] [Assessment](01-core-java/java-programming-fundamentals/flow-assessment.md)
+
+## Dedicated study: Java strings, command line and I/O
+
+- [ ] [Java strings, command line and I/O](01-core-java/java-programming-fundamentals/chapters/03-strings-command-line-and-io.md)
+- [ ] [Guided and independent practice](01-core-java/java-programming-fundamentals/io-practical-tasks.md)
+- [ ] [Workplace scenarios](01-core-java/java-programming-fundamentals/io-scenarios.md)
+- [ ] [Interview questions](01-core-java/java-programming-fundamentals/io-interview-questions.md)
+- [ ] [Assessment](01-core-java/java-programming-fundamentals/io-assessment.md)

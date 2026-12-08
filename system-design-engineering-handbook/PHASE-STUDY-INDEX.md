@@ -31,3 +31,4 @@ Hands-on companion: [Runnable Java design labs](labs/README.md).
 
 - [Requirements engineering](01-system-design-fundamentals/requirements-engineering/theory.md), with [practice](01-system-design-fundamentals/requirements-engineering/practical-tasks.md) and [assessment](01-system-design-fundamentals/requirements-engineering/assessment.md).
 - [System Design scalability](01-system-design-fundamentals/scalability/theory.md) with [practice](01-system-design-fundamentals/scalability/practical-tasks.md) and [assessment](01-system-design-fundamentals/scalability/assessment.md).
+- [System Design performance](01-system-design-fundamentals/performance/theory.md) with [practice](01-system-design-fundamentals/performance/practical-tasks.md) and [assessment](01-system-design-fundamentals/performance/assessment.md).

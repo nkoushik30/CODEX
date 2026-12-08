@@ -4,9 +4,9 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `01-python-programming/python-fundamentals/chapters/05-collections-slicing-and-copying.md`.
+**Exact next dedicated chapter:** `01-python-programming/python-fundamentals/chapters/06-exceptions-files-modules-and-packages.md`.
 
-Most recent dedicated package: [Python functions, arguments and scope](01-python-programming/python-fundamentals/chapters/04-functions-arguments-and-scope.md). Dedicated chapters cover the runtime, data boundaries, numeric control flow and function signatures, defaults and scope. Collection operations, copying and module/I/O depth remain pending.
+Most recent dedicated package: [Python collections, slicing and copying](01-python-programming/python-fundamentals/chapters/05-collections-slicing-and-copying.md). Dedicated chapters cover the runtime, data boundaries, numeric control flow, functions and scope, and collections, slicing, comprehensions and copying. Exceptions, file I/O and package depth remain pending.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

@@ -1979,3 +1979,11 @@ Use these checkboxes to record your own evidence. Material availability is in [c
 - [ ] [Workplace scenarios](01-system-design-fundamentals/scalability/scenarios.md)
 - [ ] [Interview questions](01-system-design-fundamentals/scalability/interview-questions.md)
 - [ ] [Assessment](01-system-design-fundamentals/scalability/assessment.md)
+
+## Dedicated study: System Design performance
+
+- [ ] [System Design performance](01-system-design-fundamentals/performance/theory.md)
+- [ ] [Guided and independent practice](01-system-design-fundamentals/performance/practical-tasks.md)
+- [ ] [Workplace scenarios](01-system-design-fundamentals/performance/scenarios.md)
+- [ ] [Interview questions](01-system-design-fundamentals/performance/interview-questions.md)
+- [ ] [Assessment](01-system-design-fundamentals/performance/assessment.md)

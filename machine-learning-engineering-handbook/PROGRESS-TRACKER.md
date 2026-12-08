@@ -2131,3 +2131,11 @@ Use these boxes to record your own evidence. Published content availability is i
 - [ ] [Workplace scenarios](01-python-programming/python-fundamentals/function-scenarios.md)
 - [ ] [Interview questions](01-python-programming/python-fundamentals/function-interview-questions.md)
 - [ ] [Assessment](01-python-programming/python-fundamentals/function-assessment.md)
+
+## Dedicated study: Python collections, slicing and copying
+
+- [ ] [Python collections, slicing and copying](01-python-programming/python-fundamentals/chapters/05-collections-slicing-and-copying.md)
+- [ ] [Guided and independent practice](01-python-programming/python-fundamentals/practical-tasks/collections-and-copying.md)
+- [ ] [Workplace scenarios](01-python-programming/python-fundamentals/collection-scenarios.md)
+- [ ] [Interview questions](01-python-programming/python-fundamentals/collection-interview-questions.md)
+- [ ] [Assessment](01-python-programming/python-fundamentals/collection-assessment.md)
