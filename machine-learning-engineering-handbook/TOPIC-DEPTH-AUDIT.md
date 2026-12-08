@@ -98,7 +98,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 18 | Amazon Bedrock | [Amazon Bedrock](18-amazon-bedrock/theory.md). Model access, guardrails, knowledge bases, agents, IAM, cost and rollout; three token arithmetic tests pass with separate practice/scenario/interview/assessment materials. No AWS API was called. |
 | 18 | Production MLOps projects | [Production MLOps Projects](18-production-mlops-projects/theory.md). Five end-to-end project patterns plus required evidence, governance and limits; three readiness fixture tests pass with separate tasks/scenarios/interviews/assessment. No production outcome is claimed. |
 | 19 | ML system design fundamentals | [ML System Design Fundamentals](19-ml-system-design-fundamentals/theory.md). Product-to-model lifecycle, recommender/fraud/search, online evaluation, feedback, serving and governance; three design completeness tests pass with separate exercises and answers. No model was deployed. |
-| 19 | Scalable ML architecture | Phase coverage. Dedicated package pending. |
+| 19 | Scalable ML architecture | [Scalable ML Architecture](19-scalable-ml-architecture/theory.md). Data/training/serving/tenant/global scaling, cost and SLO; three arithmetic helper tests pass with separate practice/scenario/interview/assessment content. No scaling benchmark was run. |
 | 19 | System design case studies | Phase coverage. Dedicated package pending. |
 | 19 | Responsible AI | Phase coverage. Dedicated package pending. |
 | 20 | Beginner projects | Phase coverage. Dedicated package pending. |

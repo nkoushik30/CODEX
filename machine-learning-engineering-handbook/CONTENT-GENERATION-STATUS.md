@@ -1,3 +1,7 @@
+## Dedicated topic update · Scalable ML Architecture
+
+[Scalable ML Architecture](19-scalable-ml-architecture/README.md): Scaling data, training, serving and multi-tenant systems with arithmetic fixture and separate solutions. No benchmark ran.
+
 ## Dedicated topic update · ML System Design Fundamentals
 
 [ML System Design Fundamentals](19-ml-system-design-fundamentals/README.md): Product-to-model architecture, feedback and governance with design readiness fixture and separate solutions. No model was deployed.

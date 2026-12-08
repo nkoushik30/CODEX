@@ -1,3 +1,7 @@
+## Dedicated topic verification · Scalable ML Architecture
+
+Repository link audit covered 1015 Markdown files and 1462 relative links with zero errors. Three tests passed for toy scaling efficiency/cost arithmetic. No distributed training or serving benchmark was run.
+
 ## Dedicated topic verification · ML System Design Fundamentals
 
 Repository link audit covered 1005 Markdown files and 1450 relative links with zero errors. Three tests passed for design readiness field checks. No architecture was deployed or model performance measured.

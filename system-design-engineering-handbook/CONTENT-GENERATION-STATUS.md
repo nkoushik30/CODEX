@@ -1,3 +1,7 @@
+## Dedicated topic update · Advanced-Level Systems
+
+[Advanced-Level Systems](19-advanced-systems/README.md): Global and partition-tolerant HLD patterns with advanced review checklist and separate solutions. No systems were implemented.
+
 ## Dedicated topic update · Intermediate-Level Systems
 
 [Intermediate-Level Systems](19-intermediate-systems/README.md): Five multi-component HLD patterns with fanout/storage arithmetic and separate solutions. Designs are instructional only.
