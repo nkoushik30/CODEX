@@ -250,3 +250,7 @@ Expanded exception resource-cleanup coverage to include primary and suppressed c
 ## Phase 3 · Java compiler fallback
 
 Updated the Exception Handling and Collections verification scripts to use `javac` when available or the JDK compiler module otherwise. Four exception checks and three collection checks now compile with warning-as-error settings and pass on this OpenJDK 21 runtime despite no `javac` executable in PATH.
+
+## Phase 3 · Java depth validation
+
+Four Java topic verify scripts now compile via JDK compiler-module fallback and pass with `-Xlint:all -Werror`: Generics (6), Functional Programming (5), Multithreading/Concurrency (3), and Java I/O (7). Exception Handling (4) and Collections (3) were also compiled and passed. I/O adds temporary-file, no-follow symlink, atomic replacement and file-sync behavior with explicit crash-durability limits.

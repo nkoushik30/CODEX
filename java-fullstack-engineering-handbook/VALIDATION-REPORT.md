@@ -354,3 +354,17 @@ The Java exception fixture now checks that a row parsing failure remains primary
 ## Java Phase 3 compiler fallback update · 2026-12-08
 
 The initial compiler check used `--release 21`, which the stripped JDK image does not support because its release signature archive is absent. Both labs now fall back to `java -m jdk.compiler/com.sun.tools.javac.Main` without the `--release` flag, using the JDK 21 default language/API level. `bash 03-advanced-java/exception-handling/verify.sh` passed 4 checks; `bash 03-advanced-java/java-collections-framework/verify.sh` passed 3 checks under `-Xlint:all -Werror`.
+
+## Java Phase 3 verification update · 2026-12-08
+
+| Package | Java checks |
+|---|---:|
+| Exception handling | 4 passed |
+| Collections | 3 passed |
+| Generics | 6 passed |
+| Functional programming | 5 passed |
+| Multithreading/concurrency | 3 passed |
+| Java I/O / filesystem | 7 passed |
+| Compiler settings | JDK 21 compiler module, `-Xlint:all -Werror`; the runtime image lacks the `--release` signature archive |
+
+The I/O lab atomically replaces a file and forces file content, but does not sync the parent directory. No complete crash-durability or cross-platform filesystem guarantee is claimed.
