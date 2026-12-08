@@ -31,4 +31,4 @@ Status is file-based for 2026-12-08. `Partial` means material exists but does no
 
 Network requests to systemd and Linux manual pages returned HTTP tunnel 403 in this batch. Source URLs are present in the chapter but have not been fetched or cross-checked for current version-specific behavior. No AWS resources were provisioned.
 
-## Next file: `02-application-fundamentals/apis-configuration-and-health/chapters/01-http-api-contracts.md`. Continue with application fundamentals; do not mark a phase complete based on its overview.
+## Next file: `02-application-fundamentals/apis-configuration-and-health/chapters/02-health-checks-and-runtime-configuration.md`. Continue with application fundamentals; do not mark a phase complete based on its overview.

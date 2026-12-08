@@ -22,3 +22,5 @@ Run a small, licensed adaptation experiment and compare quality, latency, memory
 ## Completion evidence
 
 Submit source and setup instructions, a test or evaluation report, error analysis, known limitations, and a short explanation of trade-offs. Reading alone does not complete this phase.
+
+See [fine-tuning and PEFT](chapters/01-fine-tuning-and-peft.md) for adaptation decisions and safeguards.

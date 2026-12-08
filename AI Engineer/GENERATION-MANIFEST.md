@@ -2,10 +2,10 @@
 
 Snapshot: 2026-12-08.
 
-- Evaluation material now includes dataset/metric design and experiment/human-review methodology.
+- AI chapters now include fine-tuning/PEFT decisions and safeguards.
 - Status ledger: [CONTENT-GENERATION-STATUS.md](CONTENT-GENERATION-STATUS.md).
-- Next file: `10-model-training-and-adaptation/chapters/01-fine-tuning-and-peft.md`.
-- Research: sources remain unverified due HTTP tunnel 403.
-- Validation: 14 local Python tests passed; relative links checked. No evaluations/model runs.
+- Next file: `11-inference-and-ai-platforms/chapters/01-serving-patterns-and-capacity.md`.
+- Research: external documentation remains unverified due HTTP tunnel 403.
+- Validation: 14 Python tests pass; relative links checked. No model training or API calls.
 
 All phases remain incomplete.

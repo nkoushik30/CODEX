@@ -34,4 +34,4 @@ Status is file-based for 2026-12-08. `Partial` means content exists but does not
 
 Network source requests for Python, pytest and Linux documentation returned HTTP tunnel 403; no external-source content was fetched in this batch. Official links remain citations to verify later. Do not mark references verified until actual source pages are accessed and checked.
 
-## Next file: `10-model-training-and-adaptation/chapters/01-fine-tuning-and-peft.md`. Continue the remaining topics phase-by-phase; split large topics into chapters.
+## Next file: `11-inference-and-ai-platforms/chapters/01-serving-patterns-and-capacity.md`. Continue the remaining topics phase-by-phase; split large topics into chapters.
