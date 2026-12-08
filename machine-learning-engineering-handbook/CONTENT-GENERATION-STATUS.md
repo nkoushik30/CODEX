@@ -1,3 +1,7 @@
+## Dedicated topic update · Hyperparameter Optimization
+
+[Hyperparameter Optimization](10-hyperparameter-optimization/README.md): Dedicated grid/random/halving/Bayesian search and selection-bias coverage, small pipeline-based CV lab, one focused test, and separate task/scenario/interview/assessment materials. Synthetic score does not establish real model quality.
+
 ## Dedicated topic update · Validation Techniques
 
 [Validation Techniques](10-validation-techniques/README.md): Dedicated lesson covers holdout, group/time splits, leakage, nested selection and deployment fit. Three tests passed for expanding forward folds and gaps; practical/scenario/interview/assessment materials are separate. The helper does not verify feature or label leakage.

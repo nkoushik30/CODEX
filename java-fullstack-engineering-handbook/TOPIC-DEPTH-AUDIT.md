@@ -42,7 +42,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 11 | CSS3 | [CSS3](11-css3/theory.md). Dedicated lesson covers cascade, layout, responsive design, accessibility and performance; static CSS checks, separate tasks/scenarios/interview/assessment materials are present. Browser rendering and assistive-technology behavior remain unverified. |
 | 11 | JavaScript | [JavaScript for Full Stack Applications](11-javascript/theory.md). Dedicated language/browser lesson, query-state parser and Node tests, separate tasks/scenarios/interview/assessment materials and ECMAScript/MDN/OWASP references are present. Browser DOM, accessibility, security integration and framework behavior remain unverified. |
 | 11 | TypeScript | [TypeScript for Full Stack Applications](11-typescript/theory.md). Dedicated lesson covers structural typing, unions, generics, strict nulls and trust boundaries; exhaustive-state example typechecks with TypeScript 7.0.2. Separate tasks, scenarios, interviews and assessment key are present. Runtime schema validation and application integration remain untested. |
-| 12 | React hooks | Phase coverage. Dedicated package pending. |
+| 12 | React hooks | [React Hooks](12-react-hooks/theory.md). Dedicated hook rules/state/effect lesson, pure stale-request reducer with three Node tests, separate exercises/scenarios/interview/assessment materials and React references are present. No React component is mounted; lifecycle/accessibility behavior remains unverified. |
 | 12 | Application development | Phase coverage. Dedicated package pending. |
 | 12 | State management | Phase coverage. Dedicated package pending. |
 | 12 | Production frontend development | Phase coverage. Dedicated package pending. |

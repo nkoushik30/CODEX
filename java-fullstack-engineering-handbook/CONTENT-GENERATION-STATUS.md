@@ -1,3 +1,7 @@
+## Dedicated topic update · React Hooks
+
+[React Hooks](12-react-hooks/README.md): Dedicated rules/state/effect lesson, pure request-state reducer, three Node tests for active/stale completions, and separate practical/scenario/interview/assessment materials. No React component or effect lifecycle is exercised by the reducer fixture.
+
 ## Dedicated topic update · TypeScript for Full Stack Applications
 
 [TypeScript](11-typescript/README.md): Dedicated lesson and strict TypeScript 7.0.2 compile check, 12 practical tasks with separate solutions, five scenario responses, 25 interview Q&A and separate assessment key. Runtime JSON validation, authorization and browser integration are not claimed.

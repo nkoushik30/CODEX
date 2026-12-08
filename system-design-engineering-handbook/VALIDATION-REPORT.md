@@ -1,3 +1,7 @@
+## Dedicated topic verification · Replication Markdown link validation covered 453 Markdown files and 834 relative links with zero errors.
+
+[Replication](10-replication/README.md): Three tests passed for freshest eligible replica selection, stale-replica fallback and invalid offsets. No database, durability, RPO/RTO or failover protocol was exercised.
+
 ## Dedicated topic verification · Consistency and Availability Markdown link validation covered 443 Markdown files and 821 relative links with zero errors.
 
 [Consistency and Availability](10-consistency-and-availability/README.md): Three tests passed for a 99.9% monthly budget, independent series multiplication and R+W>N set intersection. No failure correlation, request-weighted SLO or quorum protocol was tested.

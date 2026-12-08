@@ -1,3 +1,7 @@
+## Dedicated topic update · Replication
+
+[Replication](10-replication/README.md): Dedicated replication and recovery lesson, offset-based freshness routing helper, three tests for eligible/fallback/invalid replica offsets, and separate tasks/scenarios/interview/assessment materials. The fixture is not a database replication stream.
+
 ## Dedicated topic update · Consistency and Availability
 
 [Consistency and Availability](10-consistency-and-availability/README.md): Dedicated lesson covers consistency guarantees, SLO/error budgets, partition behavior and quorum assumptions. Three tests passed for budget math, series calculation and quorum-set intersection; separate tasks, scenarios, interviews and assessment key accompany the arithmetic fixture.

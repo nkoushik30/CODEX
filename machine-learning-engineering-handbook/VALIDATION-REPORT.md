@@ -1,3 +1,7 @@
+## Dedicated topic verification · Hyperparameter Optimization Markdown link validation covered 446 Markdown files and 791 relative links with zero errors.
+
+[Hyperparameter Optimization](10-hyperparameter-optimization/README.md): One test passed for bounded parameter selection, score range and refit estimator. The synthetic search is not a benchmark, nested estimate or production result.
+
 ## Dedicated topic verification · Validation Techniques Markdown link validation covered 436 Markdown files and 778 relative links with zero errors.
 
 [Validation Techniques](10-validation-techniques/README.md): Three tests passed for forward ordering, expanding training folds, gaps and invalid inputs. No feature generation, group leakage, label-delay semantics or deployment representativeness was tested.

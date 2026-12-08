@@ -1,3 +1,7 @@
+## Dedicated topic verification · React Hooks Markdown link validation covered 442 Markdown files and 825 relative links with zero errors.
+
+[React Hooks](12-react-hooks/README.md): Three Node tests passed for valid completion, stale completion rejection and invalid actions. The reducer is framework-independent; React rendering, hooks and browser accessibility were not tested.
+
 ## Dedicated topic verification · TypeScript for Full Stack Applications Markdown link validation covered 432 Markdown files and 812 relative links with zero errors.
 
 [TypeScript](11-typescript/README.md): `tsc --strict --noEmit` passed on the sample. This verifies static compilation only, not runtime validation or application behavior.
