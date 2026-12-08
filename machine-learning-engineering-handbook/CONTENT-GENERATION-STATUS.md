@@ -1,3 +1,7 @@
+## Dedicated topic update · Validation Techniques
+
+[Validation Techniques](10-validation-techniques/README.md): Dedicated lesson covers holdout, group/time splits, leakage, nested selection and deployment fit. Three tests passed for expanding forward folds and gaps; practical/scenario/interview/assessment materials are separate. The helper does not verify feature or label leakage.
+
 ## Dedicated topic update · Clustering Metrics
 
 [Clustering Metrics](10-clustering-metrics/README.md): Dedicated treatment of internal/external validation, stability and scale limits, with a checked scikit-learn silhouette helper, three tests, separate practical/scenario solutions, 25 interview Q&A and a separate 30-item assessment key. Tests use tiny synthetic clusters only.

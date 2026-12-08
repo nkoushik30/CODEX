@@ -1,3 +1,7 @@
+## Dedicated topic verification · Consistency and Availability Markdown link validation covered 443 Markdown files and 821 relative links with zero errors.
+
+[Consistency and Availability](10-consistency-and-availability/README.md): Three tests passed for a 99.9% monthly budget, independent series multiplication and R+W>N set intersection. No failure correlation, request-weighted SLO or quorum protocol was tested.
+
 ## Dedicated topic verification · Distributed Systems Foundations Markdown link validation covered 433 Markdown files and 808 relative links with zero errors.
 
 [Distributed Systems Foundations](10-distributed-systems-foundations/README.md): Three tests passed for clock increment, causal/concurrent comparison, merge and invalid node input. No network, persistence, quorum or consensus implementation was exercised.

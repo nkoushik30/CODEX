@@ -1,3 +1,7 @@
+## Dedicated topic update · Consistency and Availability
+
+[Consistency and Availability](10-consistency-and-availability/README.md): Dedicated lesson covers consistency guarantees, SLO/error budgets, partition behavior and quorum assumptions. Three tests passed for budget math, series calculation and quorum-set intersection; separate tasks, scenarios, interviews and assessment key accompany the arithmetic fixture.
+
 ## Dedicated topic update · Distributed Systems Foundations
 
 [Distributed Systems Foundations](10-distributed-systems-foundations/README.md): Dedicated lesson covers causality, partial failure, consistency, retries, replication and partitioning, with vector-clock increment/merge/order fixture, three tests, 12 tasks, five scenarios and separate interview/assessment answers. The fixture does not simulate a distributed protocol.

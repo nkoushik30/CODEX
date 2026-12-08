@@ -1,3 +1,7 @@
+## Dedicated topic verification · TypeScript for Full Stack Applications Markdown link validation covered 432 Markdown files and 812 relative links with zero errors.
+
+[TypeScript](11-typescript/README.md): `tsc --strict --noEmit` passed on the sample. This verifies static compilation only, not runtime validation or application behavior.
+
 ## Dedicated topic verification · JavaScript for Full Stack Applications Markdown link validation covered 422 Markdown files and 799 relative links with zero errors.
 
 [JavaScript](11-javascript/README.md): Three Node tests passed for allowlisted query state, canonical serialization and malformed/boundary inputs. Browser DOM/history/accessibility behavior was not tested.

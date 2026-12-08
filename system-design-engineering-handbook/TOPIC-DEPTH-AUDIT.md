@@ -45,7 +45,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 9 | Rate limiting | [Rate Limiting](09-rate-limiting/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 9 | Content delivery networks | [Content Delivery Networks](09-content-delivery-networks/theory.md). Dedicated CDN lesson, safe cache-key helper and tests, separate practice/scenario/interview/assessment materials and vendor/protocol references are present. No edge provider, origin, purge propagation, cache policy or regional behavior was exercised. |
 | 10 | Distributed systems foundations | [Distributed Systems Foundations](10-distributed-systems-foundations/theory.md). Dedicated time/causality, failure, retry, replication, consistency and partitioning lesson; vector-clock fixture and tests; separate practical/scenario/interview/assessment materials and research sources are present. No protocol, network, durability or consensus behavior is simulated. |
-| 10 | Consistency and availability | Phase coverage. Dedicated package pending. |
+| 10 | Consistency and availability | [Consistency and Availability](10-consistency-and-availability/theory.md). Dedicated consistency/SLO lesson, error-budget/series/quorum arithmetic helper and three tests, separate practice/scenario/interview/assessment materials and research references are present. No quorum protocol, correlated failure or production SLO behavior is simulated. |
 | 10 | Replication | Phase coverage. Dedicated package pending. |
 | 10 | Distributed consensus | Phase coverage. Dedicated package pending. |
 | 10 | Distributed coordination | Phase coverage. Dedicated package pending. |

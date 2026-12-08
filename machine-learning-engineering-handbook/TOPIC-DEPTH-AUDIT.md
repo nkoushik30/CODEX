@@ -41,7 +41,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 10 | Regression metrics | [Regression Metrics](10-regression-metrics/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 10 | Classification metrics | [Classification Metrics](10-classification-metrics/theory.md). Dedicated lesson, thresholded metric helper, tests, practical/scenario/interview/assessment materials and sources are present. Calibration, confidence intervals, threshold optimization and real-data subgroup behavior remain outside the fixture. |
 | 10 | Clustering metrics | [Clustering Metrics](10-clustering-metrics/theory.md). Dedicated internal/external metric lesson, scikit-learn silhouette wrapper and tests, separate practice/scenario/interview/assessment materials and API references are present. Synthetic geometry only; large-scale sampling, stability and semantic usefulness remain unvalidated. |
-| 10 | Validation techniques | Phase coverage. Dedicated package pending. |
+| 10 | Validation techniques | [Validation Techniques](10-validation-techniques/theory.md). Dedicated leakage/split lesson, forward-fold helper with three passing tests, separate practical/scenario/interview/assessment materials and scikit-learn research references are present. Feature availability, group boundaries, label overlap and deployment representativeness remain outside the fixture. |
 | 10 | Hyperparameter optimization | Phase coverage. Dedicated package pending. |
 | 10 | Model interpretability | Phase coverage. Dedicated package pending. |
 | 11 | Neural network fundamentals | Phase coverage. Dedicated package pending. |

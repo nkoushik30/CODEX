@@ -1,3 +1,7 @@
+## Dedicated topic update · TypeScript for Full Stack Applications
+
+[TypeScript](11-typescript/README.md): Dedicated lesson and strict TypeScript 7.0.2 compile check, 12 practical tasks with separate solutions, five scenario responses, 25 interview Q&A and separate assessment key. Runtime JSON validation, authorization and browser integration are not claimed.
+
 ## Dedicated topic update · JavaScript for Full Stack Applications
 
 [JavaScript](11-javascript/README.md): Dedicated browser JavaScript lesson, safe query-state parser, 3 Node tests, 12 practical tasks with separate solutions, five scenario responses, 25 interview Q&A and a separate 30-item assessment key. Browser rendering, accessibility behavior and server-side validation are not claimed.
