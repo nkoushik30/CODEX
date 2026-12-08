@@ -23,7 +23,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 3 | Practical concurrency engineering | [Practical concurrency engineering](03-practical-concurrency-engineering/theory.md). Dedicated overload and retry lesson, capped-jitter helper, 12 tasks, five scenarios, 25 interviews and 30 assessment items with solutions. Distributed fault/load validation remains pending. |
 | 4 | OOP foundations | [Object-oriented design foundations](04-object-oriented-design/theory.md). Dedicated encapsulation, composition, cohesion and boundary lesson; Java lifecycle fixture, 12 tasks, five scenarios, 25 interviews and 30 assessment items plus solutions. Persistence and concurrent transition integration remain pending. |
 | 4 | SOLID principles | [SOLID principles](04-solid-principles/theory.md). Dedicated five-principle lesson and composable discount-policy fixture, 12 tasks, five scenarios, 25 interviews and 30 assessment items with solutions. Future maintainability is not inferred from a local test. |
-| 4 | Additional software design principles | Phase coverage. Dedicated package pending. |
+| 4 | Additional software design principles | [Additional software design principles](04-additional-software-design-principles/theory.md). Dedicated DRY/KISS/YAGNI/fail-fast lesson and Java validated retry configuration, 12 tasks, five scenarios, 25 interviews and 30 assessments with solutions. Design quality remains a contextual review, not a unit-test result. |
 | 4 | UML and software modeling | Phase coverage. Dedicated package pending. |
 | 5 | Creational design patterns | Phase coverage. Dedicated package pending. |
 | 5 | Structural design patterns | Phase coverage. Dedicated package pending. |

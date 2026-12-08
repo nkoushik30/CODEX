@@ -4,7 +4,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `04-pandas/theory.md`.
+**Exact next dedicated chapter:** `04-polars/theory.md`.
 
 Most recent dedicated package: [Linear algebra for Machine Learning](02-mathematics-for-machine-learning/linear-algebra/theory.md). Practice, scenario, interview, assessment and validation records accompany the topic.
 
@@ -23,6 +23,8 @@ Information theory now has finite-distribution entropy, cross-entropy, KL and mu
 Python data structures/algorithms now has seeded reference tests for search, sort and graph traversal. Array-library performance is not inferred.
 
 NumPy fundamentals now has shape, broadcasting and aliasing tests with small arrays. Large array/device performance remains unmeasured.
+
+Pandas now has schema, grouped aggregate and validated-join fixtures. Large-data memory/performance and model training are not implied.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

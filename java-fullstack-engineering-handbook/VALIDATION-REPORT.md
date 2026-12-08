@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · Database internals and optimization
+
+[Database internals and optimization](05-databases/database-internals-and-optimization/README.md) passed three CPython SQLite tests for conditional stock update, no-stock rejection, named index plan selection and missing SKU. This does not validate a production query plan. Link validation covered 233 Markdown files and 553 relative links, with zero errors.
+
 ## Dedicated topic verification · SQL
 
 [SQL](05-databases/sql/README.md) passed three CPython sqlite3 tests for parameterized left-join aggregation, window ranking and NULL predicates. No production database plan or dialect behavior was validated. Link validation covered 224 Markdown files and 544 relative links, with zero errors.

@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · Additional software design principles
+
+[Additional software design principles](04-additional-software-design-principles/README.md) compiled on Java 21 with `--release 21 -Xlint:all -Werror`; five assertions passed for valid delay ceilings and invalid configuration. No service retry behavior was exercised. Link validation covered 243 Markdown files and 562 relative links, with zero errors.
+
 ## Dedicated topic verification · SOLID principles
 
 [SOLID principles](04-solid-principles/README.md) compiled on Java 21 with `--release 21 -Xlint:all -Werror`; three assertions passed for two discount strategies and invalid policy output. No maintainability or integration claim was tested. Link validation covered 234 Markdown files and 552 relative links, with zero errors.

@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · Pandas
+
+[Pandas](04-pandas/README.md) passed three CPython tests for schema projection, grouped totals, many-to-one row preservation and invalid input rejection. No large dataset or model was evaluated. Link validation covered 238 Markdown files and 523 relative links, with zero errors.
+
 ## Dedicated topic verification · NumPy fundamentals
 
 [NumPy fundamentals](04-numpy/numpy-fundamentals/README.md) passed three tests for feature-axis broadcasting, view versus advanced-index copy, and shape/nonfinite validation on small arrays. No large workload benchmark was run. Link validation covered 229 Markdown files and 514 relative links, with zero errors.

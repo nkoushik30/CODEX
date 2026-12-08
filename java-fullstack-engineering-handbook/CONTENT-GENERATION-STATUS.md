@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · Database internals and optimization
+
+[Database internals and optimization](05-databases/database-internals-and-optimization/README.md) covers pages/indexes, WAL/MVCC, locks, plans and workload, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. SQLite fixture checks conditional updates and one named index plan only.
+
 ## Dedicated topic update · SQL
 
 [SQL](05-databases/sql/README.md) covers joins, aggregation, windows, NULL semantics, parameterization and plans, with 12 tasks, five scenarios, 25 interviews and 30 assessments plus solutions. Three SQLite tests verify query examples, not target-engine performance.

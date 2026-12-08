@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · Pandas
+
+[Pandas](04-pandas/README.md) covers schema, indexes, missing values, joins, leakage, time handling and memory, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Three tests use small in-memory frames.
+
 ## Dedicated topic update · NumPy fundamentals
 
 [NumPy fundamentals](04-numpy/numpy-fundamentals/README.md) covers shape, broadcasting, views/copies, dtype, reductions and seeded generators, with 12 tasks, five scenarios, 25 interviews and 30 assessments plus solutions. Three small-array tests passed.
