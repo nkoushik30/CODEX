@@ -64,3 +64,5 @@ Complete the five cases in [scenario practice](scenarios/README.md); compare you
 For Git object storage and branch/recovery workflows, read [Git internals and workflows](chapters/01-git-internals-and-workflows.md).
 
 See [branching, merging and conflict recovery](chapters/02-branching-merging-and-conflict-recovery.md) for safe integration and undo operations.
+
+Use [pull requests and repository security](chapters/03-pull-requests-and-repository-security.md) for hosted review controls.

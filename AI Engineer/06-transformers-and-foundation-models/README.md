@@ -22,3 +22,5 @@ Trace tokenization and attention shapes, then compare local and hosted model con
 ## Completion evidence
 
 Submit source and setup instructions, a test or evaluation report, error analysis, known limitations, and a short explanation of trade-offs. Reading alone does not complete this phase.
+
+See [tokenization, embeddings and attention](chapters/01-tokenization-and-attention.md) for transformer internals.
