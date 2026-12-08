@@ -1,3 +1,7 @@
+## Dedicated topic verification · AWS Observability and Security
+
+Repository link audit covered 925 Markdown files and 1390 relative links with zero errors. Three tests passed for simplified finding metadata/routing. No AWS telemetry, security service or incident workflow was configured.
+
 ## Dedicated topic verification · Networking and Edge Delivery
 
 Repository link audit covered 915 Markdown files and 1378 relative links with zero errors. Three tests passed for required edge-cache policy fields. No AWS networking, CDN, DNS or TLS configuration was inspected.

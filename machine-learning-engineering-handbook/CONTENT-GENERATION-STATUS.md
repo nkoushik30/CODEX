@@ -1,3 +1,7 @@
+## Dedicated topic update · Data and Model Versioning
+
+[Data and Model Versioning](18-data-model-versioning/README.md): Snapshot, feature, model and lineage controls with metadata fixture and separate solutions. No dataset store was versioned.
+
 ## Dedicated topic update · Experiment Tracking
 
 [Experiment Tracking](18-experiment-tracking/README.md): Run provenance, metrics, artifacts, comparison and access with metadata fixture and separate solutions. No tracker was deployed.

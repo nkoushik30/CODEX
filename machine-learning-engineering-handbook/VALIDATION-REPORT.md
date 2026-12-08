@@ -1,3 +1,7 @@
+## Dedicated topic verification · Data and Model Versioning
+
+Repository link audit covered 925 Markdown files and 1354 relative links with zero errors. Three tests passed for snapshot manifest completeness/nonblank fields. No digest generation, data snapshot or deletion workflow was exercised.
+
 ## Dedicated topic verification · Experiment Tracking
 
 Repository link audit covered 915 Markdown files and 1342 relative links with zero errors. Three tests passed for selected run metadata fields. No tracking server, artifact store or reproducibility run was used.

@@ -1,3 +1,7 @@
+## Dedicated topic update · AWS Observability and Security
+
+[AWS Observability and Security](17-aws-observability-security/README.md): Audit, telemetry, findings and response with routing fixture and separate solutions. No AWS services were configured.
+
 ## Dedicated topic update · Networking and Edge Delivery
 
 [Networking and Edge Delivery](17-networking-edge-delivery/README.md): VPC, egress, global routing, CDN/cache and security with cache-policy fixture and separate solutions. No AWS network was deployed.
