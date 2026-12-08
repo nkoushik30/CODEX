@@ -22,3 +22,6 @@ Train a small model; log configuration, seeds, metrics and checkpoints, and diag
 ## Completion evidence
 
 Submit source and setup instructions, a test or evaluation report, error analysis, known limitations, and a short explanation of trade-offs. Reading alone does not complete this phase.
+
+
+Begin with [neural network fundamentals](chapters/01-neural-network-basics.md).

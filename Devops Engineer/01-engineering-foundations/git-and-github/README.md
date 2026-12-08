@@ -59,3 +59,6 @@ Git Book: <https://git-scm.com/book/en/v2> · Git reference: <https://git-scm.co
 ## Scenario practice
 
 Complete the five cases in [scenario practice](scenarios/README.md); compare your evidence and repair plan with the independent [solutions](scenarios/SOLUTIONS.md).
+
+
+For Git object storage and branch/recovery workflows, read [Git internals and workflows](chapters/01-git-internals-and-workflows.md).

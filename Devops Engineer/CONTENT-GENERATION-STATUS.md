@@ -16,6 +16,7 @@ Status is file-based for 2026-12-08. `Partial` means material exists but does no
 | Network diagnostic tools | `01-engineering-foundations/networking/chapters/03-network-diagnostic-tools.md` | Partial | diagnostic flow | command reference with limits | 3 tasks | 5 failure cases | Generic | No (network 403) | Link check passed; captures not run |
 | CIDR/subnetting practical challenge | `01-engineering-foundations/networking/practical-tasks/task-04-cidr-subnetting.md` | Partial | route table exercise | calculation task + solution | 0 | No | No (network 403) | Link check passed; not run |
 | Firewalls, NAT and proxies | `01-engineering-foundations/networking/chapters/04-firewalls-nat-and-proxies.md` | Partial | Mermaid traffic flow | command/architecture notes | 3 tasks | 7 mistakes | Generic | No (network 403) | Link check passed; AWS not executed |
+| Git internals and workflows | `01-engineering-foundations/git-and-github/chapters/01-git-internals-and-workflows.md` | Partial | Git object model | commands/workflow examples | 4 tasks | 5 troubleshooting cases | Generic module Q&A | No (network 403) | Link check passed |
 | Git/GitHub | `01-engineering-foundations/git-and-github/` | Partial | No | Commands | 1 lab | 5 briefs | Generic | No | Link check passed |
 | Scripting/configuration | `01-engineering-foundations/scripting-and-configuration/` | Partial | No | Examples | 1 lab | 5 briefs | Generic | No | Link check passed |
 | Application foundations | Phase 2 | Outline/partial | No | No | No separate solutions | No | No | No | Not applicable |
@@ -24,4 +25,4 @@ Status is file-based for 2026-12-08. `Partial` means material exists but does no
 
 Network requests to systemd and Linux manual pages returned HTTP tunnel 403 in this batch. Source URLs are present in the chapter but have not been fetched or cross-checked for current version-specific behavior. No AWS resources were provisioned.
 
-## Next file: `01-engineering-foundations/git-and-github/chapters/01-git-internals-and-workflows.md`. Continue with Git and scripting; do not mark a phase complete based on its overview.
+## Next file: `01-engineering-foundations/git-and-github/chapters/02-branching-merging-and-conflict-recovery.md`. Continue with Git and scripting; do not mark a phase complete based on its overview.
