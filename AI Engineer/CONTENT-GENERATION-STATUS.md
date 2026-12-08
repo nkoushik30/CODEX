@@ -26,10 +26,11 @@ Status is file-based for 2026-12-08. `Partial` means content exists but does not
 | RAG engineering | `08-retrieval-and-rag-systems/rag-engineering/` | Partial | Partial | Conceptual | 1 lab/solution | No | No | No | Link check only |
 | Tool calling and agent workflows | `07-llm-application-engineering/chapters/02-tool-calling-and-agent-workflows.md` | Partial | sequence diagram | 4 tasks | injection/loop cases | No | No (network 403) | Not run; no provider call |
 | Prompt design and structured output | `07-llm-application-engineering/chapters/01-prompt-design-and-structured-output.md` | Partial | workflow in text | 4 tasks | injection cases | No | No (network 403) | Not run; no provider call |
+| Evaluation datasets and metrics | `09-evaluation-and-experimentation/chapters/01-evaluation-datasets-and-metrics.md` | Partial | process/workflow | 4 tasks | evaluation cases | No | No (network 403) | Not run; no model evaluation |
 | LLM evaluation | `09-evaluation-and-experimentation/llm-evaluation/` | Partial | No | No | No | No | No | No | Not run |
 | Model delivery/monitoring | `12-mlops-and-llmops/model-delivery-and-monitoring/` | Partial | Partial | No | No | No | No | No | Not run |
 | Other phase topics/subtopics | Phase guides 1–14 | Outline only | No | No | No | No | No | No | Not applicable |
 
 Network source requests for Python, pytest and Linux documentation returned HTTP tunnel 403; no external-source content was fetched in this batch. Official links remain citations to verify later. Do not mark references verified until actual source pages are accessed and checked.
 
-## Next file: `09-evaluation-and-experimentation/chapters/01-evaluation-dataset-and-metrics.md`. Continue the remaining topics phase-by-phase; split large topics into chapters.
+## Next file: `09-evaluation-and-experimentation/chapters/02-experiment-design-and-human-review.md`. Continue the remaining topics phase-by-phase; split large topics into chapters.

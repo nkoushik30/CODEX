@@ -2,10 +2,10 @@
 
 Snapshot: 2026-12-08.
 
-- Phase 1 foundations now include detailed Linux, networking, Git, Bash/Python automation and configuration chapters.
+- Phase 1 foundations are in progress; Phase 2 now has a substantive SDLC/DevOps workflow chapter.
 - Status ledger: [CONTENT-GENERATION-STATUS.md](CONTENT-GENERATION-STATUS.md).
-- Next file: `02-application-fundamentals/application-lifecycle-and-architecture/chapters/01-sdlc-and-devops-workflow.md`.
-- Research: official sources remain unverified due HTTP tunnel 403.
-- Validation: Bash syntax/runtime checks passed; Markdown links checked. No AWS resources were provisioned.
+- Next file: `02-application-fundamentals/application-lifecycle-and-architecture/chapters/02-service-architecture-and-twelve-factor.md`.
+- Research: official references remain unverified due HTTP tunnel 403.
+- Validation: Markdown links checked; Bash inventory syntax/runtime passed. No cloud resources used.
 
 All phases remain incomplete at detailed topic-package level.

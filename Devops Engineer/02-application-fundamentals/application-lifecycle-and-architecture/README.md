@@ -23,3 +23,5 @@ DevOps is a set of collaborative practices that shorten feedback while maintaini
 ## References
 
 Twelve-Factor App: <https://12factor.net/> · AWS Prescriptive Guidance: <https://docs.aws.amazon.com/prescriptive-guidance/latest/>
+
+See [SDLC and DevOps workflow](chapters/01-sdlc-and-devops-workflow.md) for change-to-operation flow.

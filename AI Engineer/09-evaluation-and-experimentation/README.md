@@ -22,3 +22,5 @@ Create a versioned evaluation set, run a baseline comparison, inspect failures a
 ## Completion evidence
 
 Submit source and setup instructions, a test or evaluation report, error analysis, known limitations, and a short explanation of trade-offs. Reading alone does not complete this phase.
+
+For evaluation-set design, metric selection and release gates, see [chapter 01](chapters/01-evaluation-datasets-and-metrics.md).
