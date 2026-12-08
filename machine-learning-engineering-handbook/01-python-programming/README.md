@@ -4,6 +4,7 @@ ML systems consume data through software. A small difference in argument default
 
 ## Available material
 
+- [Object-oriented Python](object-oriented-programming/README.md). Build an immutable feature row, composable transforms and a cooperative mixin trace.
 - [Python fundamentals · execution and data boundaries](python-fundamentals/README.md). Inspect code objects, trace name binding, and validate streams of observations with an explicit schema.
 
 Phase evidence starts with a fresh process running a deterministic profile and rejecting a malformed batch. Later phase work covers OOP, dependency management, concurrency, testing and reproducible experiment structure. Use the [content status](../CONTENT-GENERATION-STATUS.md) to distinguish written material from pending entries.

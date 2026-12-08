@@ -29,11 +29,17 @@ The current batch link checker covered 100 authored Markdown files and 288 relat
 
 The current dedicated batch link checker covered 108 authored Markdown files and 314 relative links with zero errors.
 
-## Current dedicated batch verification
+## Earlier dedicated verification · Java classes and objects
 
 [Java classes and objects](02-object-oriented-programming/classes-and-objects/theory.md). The full JDK 21 verifier compiled with `--release 21 -Xlint:all -Werror`. It passed 19 constructor, state and ownership assertions and 400 deterministic stock transitions, and matched the exact constructor initializer trace and stock demonstration output. No shared-service concurrency or persistence test was run.
 
 Verified that the package contains 12 practical tasks, five scenarios, 25 interview questions, and 30 assessment items, with matching separate answer keys. The repository check found zero errors across 117 Markdown files and 346 relative links.
+
+## Current dedicated batch verification
+
+[Java inheritance and polymorphism](02-object-oriented-programming/inheritance-and-polymorphism/theory.md). Java 21 compilation with `--release 21 -Xlint:all -Werror` passed. The verifier checked nine targeted cases and 6,316 bounded nonnegative quote cases, and matched the exact overload-selection and dynamic-dispatch output. No remote tariff or currency integration was executed.
+
+Verified that the package contains 12 practical tasks, five scenarios, 25 interview questions, and 30 assessment items, with matching separate answer keys. The repository check found zero errors across 126 Markdown files and 374 relative links.
 
 ## Opening package snapshot
 

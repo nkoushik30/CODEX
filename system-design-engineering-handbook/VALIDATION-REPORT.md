@@ -28,11 +28,17 @@ The current batch link checker covered 109 authored Markdown files and 312 relat
 
 The current dedicated batch link checker covered 118 authored Markdown files and 340 relative links with zero errors.
 
-## Current dedicated batch verification
+## Earlier dedicated verification · System Design reliability and availability
 
 [System Design reliability and availability](01-system-design-fundamentals/reliability-and-availability/theory.md). CPython 3.12.14 passed eight synthetic reliability tests. The model exercises exact request budget, zero observations and 100% objectives, clipped and overlapping time intervals, a conditional replica path, and independent RTO and RPO results. The demo reports 99.8% request availability with 2× burn and a modeled recovery that passes RTO and fails RPO. No live failure or backup restoration was exercised.
 
 Verified that the package contains 14 practical tasks, five scenarios, 25 interview questions, and 35 assessment items, with matching separate answer keys. The repository check found zero errors across 127 Markdown files and 372 relative links.
+
+## Current dedicated batch verification
+
+[System Design capacity estimation](01-system-design-fundamentals/capacity-estimation/theory.md). Eight CPython 3.12.14 tests passed on synthetic rates, storage and retention, cache and network, compute sizing, connection budgeting and input validation. The local fixture provides a 50 requests/s modeled edge peak and a 28.8 requests/s forecast origin peak under its declared assumptions. Capacity values are estimates and no serving throughput was measured.
+
+Verified that the package contains 16 practical tasks, five scenarios, 25 interview questions, and 35 assessment items, with matching separate answer keys. The repository check found zero errors across 136 Markdown files and 400 relative links.
 
 ## Opening package snapshot
 

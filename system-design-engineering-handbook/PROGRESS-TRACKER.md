@@ -1995,3 +1995,11 @@ Use these checkboxes to record your own evidence. Material availability is in [c
 - [ ] [Workplace scenarios](01-system-design-fundamentals/reliability-and-availability/scenarios.md)
 - [ ] [Interview questions](01-system-design-fundamentals/reliability-and-availability/interview-questions.md)
 - [ ] [Assessment](01-system-design-fundamentals/reliability-and-availability/assessment.md)
+
+## Dedicated study · System Design capacity estimation
+
+- [ ] [System Design capacity estimation](01-system-design-fundamentals/capacity-estimation/theory.md)
+- [ ] [Guided and independent practice](01-system-design-fundamentals/capacity-estimation/practical-tasks.md)
+- [ ] [Workplace scenarios](01-system-design-fundamentals/capacity-estimation/scenarios.md)
+- [ ] [Interview questions](01-system-design-fundamentals/capacity-estimation/interview-questions.md)
+- [ ] [Assessment](01-system-design-fundamentals/capacity-estimation/assessment.md)

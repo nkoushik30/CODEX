@@ -8,6 +8,8 @@ Use interfaces for meaningful contracts, abstract classes when implementations g
 
 [Classes and objects](classes-and-objects/README.md) covers ownership, invariants and the Java 21 construction lifecycle with runnable code, practice and assessments.
 
+[Inheritance and polymorphism](inheritance-and-polymorphism/README.md) traces Java's overload and override selection through a verified routing example.
+
 ## Interview and revision
 
 Explain why a record containing a `List` is not deeply immutable and when `List.copyOf` is sufficient.

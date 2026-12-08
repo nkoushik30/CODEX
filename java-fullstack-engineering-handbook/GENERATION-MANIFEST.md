@@ -4,9 +4,9 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `02-object-oriented-programming/inheritance-and-polymorphism/theory.md`.
+**Exact next dedicated chapter:** `02-object-oriented-programming/abstraction-and-interfaces/theory.md`.
 
-Most recent dedicated package: [Java classes and objects](02-object-oriented-programming/classes-and-objects/theory.md). Demonstrates class and object identity, private state ownership, constructors and delegation, class and instance initialization, and invariant checks. Inheritance, polymorphism, abstraction, interface contracts and the remaining OOP syllabus still require dedicated material.
+Most recent dedicated package: [Java inheritance and polymorphism](02-object-oriented-programming/inheritance-and-polymorphism/theory.md). Adds Java subtype and inheritance patterns, overloading and overriding, dynamic dispatch, static and private method distinctions, and common pricing contract tests. Interface and abstraction depth and the remaining OOP syllabus are still pending.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

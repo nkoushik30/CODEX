@@ -14,9 +14,13 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 [Java strings, command line and I/O](01-core-java/java-programming-fundamentals/chapters/03-strings-command-line-and-io.md) adds 12 practical tasks, 5 scenarios, 25 interview questions and 30 assessment questions, with worked solutions. See the [topic audit](TOPIC-DEPTH-AUDIT.md) for remaining depth.
 
-## Current dedicated batch
+## Earlier dedicated batch · Java classes and objects
 
 [Java classes and objects](02-object-oriented-programming/classes-and-objects/theory.md) adds 12 practical tasks, five scenarios, 25 interview questions and 30 assessment questions, with separate worked solutions. See the [topic audit](TOPIC-DEPTH-AUDIT.md) for remaining depth.
+
+## Current dedicated batch
+
+[Java inheritance and polymorphism](02-object-oriented-programming/inheritance-and-polymorphism/theory.md) adds 12 practical tasks, five scenarios, 25 interview questions and 30 assessment questions, with separate worked solutions. See the [topic audit](TOPIC-DEPTH-AUDIT.md) for remaining depth.
 
 ## Opening package snapshot
 

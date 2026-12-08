@@ -4,9 +4,9 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `01-python-programming/object-oriented-programming/theory.md`.
+**Exact next dedicated chapter:** `01-python-programming/advanced-python/theory.md`.
 
-Most recent dedicated package: [Python exceptions, files, modules and packages](01-python-programming/python-fundamentals/chapters/06-exceptions-files-modules-and-packages.md). Adds streaming UTF-8 JSON Lines validation, typed and chained failures, scoped file I/O, staged local publication and package invocation to the earlier runtime, control flow, functions and collections lessons. OOP, Advanced Python and Professional Python development remain separate syllabus modules.
+Most recent dedicated package: [Object-oriented Python](01-python-programming/object-oriented-programming/theory.md). Covers classes and instances, attribute ownership and binding, special methods and dataclasses, abstraction, multiple inheritance and C3, composition, polymorphism and the SOLID principles in a verified feature pipeline.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

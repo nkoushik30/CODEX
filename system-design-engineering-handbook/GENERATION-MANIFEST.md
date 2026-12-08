@@ -4,9 +4,9 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `01-system-design-fundamentals/capacity-estimation/theory.md`.
+**Exact next dedicated chapter:** `02-networking-communication/networking-foundations/theory.md`.
 
-Most recent dedicated package: [System Design reliability and availability](01-system-design-fundamentals/reliability-and-availability/theory.md). Covers the distinct service and data properties, failure domains and shared dependencies, availability arithmetic and percentages, objectives and budgets, repair measures, and separate RTO and RPO decisions. The tests verify a local model.
+Most recent dedicated package: [System Design capacity estimation](01-system-design-fundamentals/capacity-estimation/theory.md). Models active users and concurrency, request rates and mix, retention and replicas, bandwidth, cache, process memory, compute, database connection limits, growth and headroom. The local tests verify estimates under the stated assumptions.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

@@ -11,7 +11,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 1 | Scalability | [System Design scalability](01-system-design-fundamentals/scalability/theory.md). Dedicated package available for scale-up, scale-out, state, stage limits, partition skew, elasticity and fixed-job speedup. Capacity results are a local model. |
 | 1 | Performance | [System Design performance](01-system-design-fundamentals/performance/theory.md). Dedicated package available for response and service timing, network and disk boundaries, tail latency, rates, saturation, queueing and Little’s Law. The trace is modeled. |
 | 1 | Reliability and availability | [System Design reliability and availability](01-system-design-fundamentals/reliability-and-availability/theory.md). Covers the distinct service and data properties, failure domains and shared dependencies, availability arithmetic and percentages, objectives and budgets, repair measures, and separate RTO and RPO decisions. The tests verify a local model. |
-| 1 | Capacity estimation | Phase coverage. Dedicated package pending. |
+| 1 | Capacity estimation | [System Design capacity estimation](01-system-design-fundamentals/capacity-estimation/theory.md). Models active users and concurrency, request rates and mix, retention and replicas, bandwidth, cache, process memory, compute, database connection limits, growth and headroom. The local tests verify estimates under the stated assumptions. |
 | 2 | Networking foundations | Phase coverage. Dedicated package pending. |
 | 2 | Transport protocols | Phase coverage. Dedicated package pending. |
 | 2 | DNS | Phase coverage. Dedicated package pending. |

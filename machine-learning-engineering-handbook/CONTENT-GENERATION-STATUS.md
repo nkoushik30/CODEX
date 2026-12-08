@@ -14,9 +14,13 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 [Python collections, slicing and copying](01-python-programming/python-fundamentals/chapters/05-collections-slicing-and-copying.md) adds 12 practical tasks, 5 scenarios, 25 interview questions and 35 assessment questions, with worked solutions. See the [topic audit](TOPIC-DEPTH-AUDIT.md) for remaining depth.
 
-## Current dedicated batch
+## Earlier dedicated batch · Python exceptions, files, modules and packages
 
 [Python exceptions, files, modules and packages](01-python-programming/python-fundamentals/chapters/06-exceptions-files-modules-and-packages.md) adds 12 practical tasks, five scenarios, 25 interview questions and 35 assessment questions, with separate worked solutions. See the [topic audit](TOPIC-DEPTH-AUDIT.md) for remaining depth.
+
+## Current dedicated batch
+
+[Object-oriented Python](01-python-programming/object-oriented-programming/theory.md) adds 16 practical tasks, five scenarios, 25 interview questions and 35 assessment questions, with separate worked solutions. See the [topic audit](TOPIC-DEPTH-AUDIT.md) for remaining depth.
 
 ## Opening package snapshot
 

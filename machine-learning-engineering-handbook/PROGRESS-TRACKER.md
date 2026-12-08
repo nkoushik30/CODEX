@@ -2147,3 +2147,11 @@ Use these boxes to record your own evidence. Published content availability is i
 - [ ] [Workplace scenarios](01-python-programming/python-fundamentals/import-scenarios.md)
 - [ ] [Interview questions](01-python-programming/python-fundamentals/import-interview-questions.md)
 - [ ] [Assessment](01-python-programming/python-fundamentals/import-assessment.md)
+
+## Dedicated study · Object-oriented Python
+
+- [ ] [Object-oriented Python](01-python-programming/object-oriented-programming/theory.md)
+- [ ] [Guided and independent practice](01-python-programming/object-oriented-programming/practical-tasks.md)
+- [ ] [Workplace scenarios](01-python-programming/object-oriented-programming/scenarios.md)
+- [ ] [Interview questions](01-python-programming/object-oriented-programming/interview-questions.md)
+- [ ] [Assessment](01-python-programming/object-oriented-programming/assessment.md)

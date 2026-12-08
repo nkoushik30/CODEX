@@ -1697,3 +1697,11 @@ Use these boxes to record your own work. Availability lives in [content status](
 - [ ] [Workplace scenarios](02-object-oriented-programming/classes-and-objects/scenarios.md)
 - [ ] [Interview questions](02-object-oriented-programming/classes-and-objects/interview-questions.md)
 - [ ] [Assessment](02-object-oriented-programming/classes-and-objects/assessment.md)
+
+## Dedicated study · Java inheritance and polymorphism
+
+- [ ] [Java inheritance and polymorphism](02-object-oriented-programming/inheritance-and-polymorphism/theory.md)
+- [ ] [Guided and independent practice](02-object-oriented-programming/inheritance-and-polymorphism/practical-tasks.md)
+- [ ] [Workplace scenarios](02-object-oriented-programming/inheritance-and-polymorphism/scenarios.md)
+- [ ] [Interview questions](02-object-oriented-programming/inheritance-and-polymorphism/interview-questions.md)
+- [ ] [Assessment](02-object-oriented-programming/inheritance-and-polymorphism/assessment.md)

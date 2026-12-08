@@ -28,11 +28,17 @@ The current batch link checker covered 106 authored Markdown files and 285 relat
 
 The current dedicated batch link checker covered 114 authored Markdown files and 312 relative links with zero errors.
 
-## Current dedicated batch verification
+## Earlier dedicated verification · Python exceptions, files, modules and packages
 
 [Python exceptions, files, modules and packages](01-python-programming/python-fundamentals/chapters/06-exceptions-files-modules-and-packages.md). CPython 3.12.14 passed eight new feature import tests and 32 earlier fundamentals tests. The tests verify CLI and library paths, rejection classifications, silent import, limits, same-file guards, staging cleanup and unchanged destination on late validation, decoding or replacement errors. Staged files illustrate local visibility. Power-loss durability, multiple-writer coordination and model results were outside the execution scope.
 
 Verified that the package contains 12 practical tasks, five scenarios, 25 interview questions, and 35 assessment items, with matching separate answer keys. The repository check found zero errors across 122 Markdown files and 339 relative links.
+
+## Current dedicated batch verification
+
+[Object-oriented Python](01-python-programming/object-oriented-programming/theory.md). Eight CPython 3.12.14 tests passed. They verify checked immutable feature values, subclass-aware factories, composition order, compatible stage output, rejection paths and the cooperative diamond MRO. The fixture uses deterministic synthetic inputs and produces no trained or deployed model metrics.
+
+Verified that the package contains 16 practical tasks, five scenarios, 25 interview questions, and 35 assessment items, with matching separate answer keys. The repository check found zero errors across 131 Markdown files and 367 relative links.
 
 ## Opening package snapshot
 
