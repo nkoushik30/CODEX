@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Behavioral Design Patterns
+
+[Behavioral Design Patterns](05-behavioral-design-patterns/README.md): The Java 21 package demonstrates Strategy and synchronous Observer behavior, with 12 design tasks and separate solution outlines, five solved scenarios, 25 interview questions and a separate assessment key.
+
+
 ## Dedicated topic update · Structural Design Patterns
 
 [Structural Design Patterns](05-structural-design-patterns/README.md): Java 21 fixture compiled with -Xlint:all -Werror and passed three assertions for adapter translation and decorator invocation. Dedicated theory, tasks and guidance, five scenarios and solution notes, 25 interviews, and 30 assessment items with a key are present.

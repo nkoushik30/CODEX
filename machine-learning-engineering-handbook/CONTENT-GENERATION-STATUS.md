@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · SQL for Machine Learning Data Work
+
+[SQL for Machine Learning Data Work](05-sql/README.md): The SQL package documents row grain, joins, null and time semantics, point-in-time correctness and reproducibility. SQLite fixture passed three tests for aggregation, time bounds and bound values; it includes 12 practical tasks, five scenarios with separate solutions, 25 interviews and a separate assessment key.
+
+
 ## Dedicated topic update · Visualization for Machine Learning Engineering
 
 [Visualization for Machine Learning Engineering](04-visualization/README.md): Matplotlib histogram helper passed two tests on the Agg backend for labels, bin count, empty input and non-finite values. Dedicated theory, tasks and separate guidance, scenarios and solution notes, 25 interviews, and 30 assessment items with a key are present.

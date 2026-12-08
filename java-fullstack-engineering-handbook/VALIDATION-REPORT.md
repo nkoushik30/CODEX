@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · JDBC
+
+[JDBC](05-databases/jdbc/README.md): JDK 21 compile succeeded with -Xlint:all -Werror. No JDBC server/driver integration, pool, transaction or dialect behavior was executed. Separate practical solution, scenario solution and assessment-key files are present.
+
+
 ## Dedicated topic verification · Redis
 
 [Redis](05-databases/redis/README.md): Java 21.0.13 and CPython tests; the fixture is not a Redis integration test. The package contains a separate practical solution file, scenario solution file and assessment key. Repository-wide relative-link validation covered 260 Markdown files and 585 relative links, zero errors.

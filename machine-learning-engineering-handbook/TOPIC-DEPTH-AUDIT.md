@@ -22,8 +22,8 @@ Source: [the original syllabus](ROADMAP.md).
 | 4 | Pandas | [Pandas](04-pandas/theory.md). Dedicated schema, indexing, missing values, joins, leakage and memory lesson, DataFrame validation tests, 12 tasks, five scenarios, 25 interviews and 30 assessments with solutions. Large-data profile remains pending. |
 | 4 | Polars | [Polars](04-polars/theory.md). Dedicated lazy/eager and expression lesson, grouped lazy pipeline and two tests passed on Polars 2.2.0, 12 tasks, five scenarios, 25 interviews and 30 assessments with separate solutions. Large-data profiling remains pending. |
 | 4 | Exploratory data analysis | [Exploratory Data Analysis](04-exploratory-data-analysis/theory.md). Dedicated provenance, quality, distributions, leakage and reporting lesson; pandas profile tests, 12 tasks, five scenarios, 25 interviews and 30 assessments with solutions. No causal/model claim is inferred. |
-| Visualization | [Visualization for Machine Learning Engineering](04-visualization/theory.md). Dedicated theory, local fixture and practice/scenario/interview/assessment package are present; see validation report for tested scope and remaining integration limits. |
-| 5 | SQL | Phase coverage. Dedicated package pending. |
+| 4 | Visualization | [Visualization for Machine Learning Engineering](04-visualization/theory.md). Dedicated theory, local fixture and practice/scenario/interview/assessment package are present; see validation report for tested scope and remaining integration limits. |
+| 5 | SQL | [SQL for Machine Learning Data Work](05-sql/theory.md). Dedicated theory, lab and practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 5 | Data engineering | Phase coverage. Dedicated package pending. |
 | 5 | AWS data engineering integration | Phase coverage. Dedicated package pending. |
 | 6 | Data Preprocessing and Feature Engineering | Phase coverage. Dedicated package pending. |

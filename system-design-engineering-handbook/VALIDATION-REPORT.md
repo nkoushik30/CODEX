@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Behavioral Design Patterns Repository-wide Markdown link validation covered 280 Markdown files and 606 relative links, with zero errors.
+
+[Behavioral Design Patterns](05-behavioral-design-patterns/README.md): Compiled with -Xlint:all -Werror and passed four assertions. No durable messaging, thread-safety or distributed delivery was executed. Separate task solutions, scenario solutions and the assessment key are recorded in the package.
+
+
 ## Dedicated topic verification · Structural Design Patterns
 
 [Structural Design Patterns](05-structural-design-patterns/README.md): No external provider, remote proxy, authorization or cache integration was executed. The package contains a separate practical solution file, scenario solution file and assessment key. Repository-wide relative-link validation covered 271 Markdown files and 594 relative links, zero errors.

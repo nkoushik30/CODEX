@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · JDBC
+
+[JDBC](05-databases/jdbc/README.md): The JDBC package has a Java 21 PreparedStatement repository example and compile check, 12 implementation tasks with separate solution outlines, five scenarios and solutions, 25 interview questions, and a 30-item assessment with separate key.
+
+
 ## Dedicated topic update · Redis
 
 [Redis](05-databases/redis/README.md): Redis uses local TTL-cache model in Python rather than a Redis server; three tests passed for expiry boundary, deletion and invalid TTL. Dedicated theory, 12 tasks and separate guidance, five scenarios and solution notes, 25 interview answers, and 30 assessment items with a key are present.

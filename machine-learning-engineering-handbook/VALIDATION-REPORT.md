@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · SQL for Machine Learning Data Work Repository-wide Markdown link validation covered 274 Markdown files and 565 relative links, with zero errors.
+
+[SQL for Machine Learning Data Work](05-sql/README.md): SQLite validates the small deterministic query only. Warehouse cost, temporal correctness at scale and engine-specific plans remain untested. Separate task solutions, scenario solutions and the assessment key are recorded in the package.
+
+
 ## Dedicated topic verification · Visualization for Machine Learning Engineering
 
 [Visualization for Machine Learning Engineering](04-visualization/README.md): Python 3.x, NumPy and Matplotlib; synthetic fixture only, not chart interpretation or statistical validity. The package contains a separate practical solution file, scenario solution file and assessment key. Repository-wide relative-link validation covered 265 Markdown files and 553 relative links, zero errors.
