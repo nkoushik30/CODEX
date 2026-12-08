@@ -13,7 +13,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 2 | Linear algebra | [Linear algebra for Machine Learning](02-mathematics-for-machine-learning/linear-algebra/theory.md). Dedicated package includes a lab, practice, five scenarios, 25 interviews and separate assessment solutions. Further syllabus depth remains pending. |
 | 2 | Calculus | [Calculus for Machine Learning](02-mathematics-for-machine-learning/calculus/theory.md). Dedicated lesson, dependency-free derivative and gradient-descent fixture, 12 tasks with answers, five scenarios, 25 interview questions and 30 assessment items with separate key. Higher-dimensional autodiff and model integrations remain pending. |
 | 2 | Probability | [Probability for Machine Learning](02-mathematics-for-machine-learning/probability/theory.md). Dedicated finite-distribution lesson and fixture, 12 tasks, five scenarios, 25 interview questions and 30 assessment items with separate solutions. Continuous distributions and data-driven estimation remain pending. |
-| 2 | Probability distributions | Phase coverage. Dedicated package pending. |
+| 2 | Probability distributions | [Probability distributions](02-mathematics-for-machine-learning/probability-distributions/theory.md). Dedicated discrete/continuous lesson and scalar PMF/PDF fixture, 12 tasks, five scenarios, 25 interviews and 30 assessment items with separate answers. Fitting and goodness-of-fit evidence remain pending. |
 | 2 | Statistics | Phase coverage. Dedicated package pending. |
 | 2 | Optimization | Phase coverage. Dedicated package pending. |
 | 2 | Information theory | Phase coverage. Dedicated package pending. |

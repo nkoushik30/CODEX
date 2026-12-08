@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · Operating systems
+
+[Operating systems](03-operating-systems/README.md) passed three CPython tests for memory, CPU and external worker caps and invalid configuration. No target OS or container was exercised. Link validation covered 190 Markdown files and 501 relative links, with zero errors.
+
 ## Dedicated topic verification · Communication architectures
 
 [Communication architectures](02-networking-communication/communication-architectures/README.md) passed three CPython unit tests for first delivery, duplicate suppression and malformed identity. The state is process-local and volatile; no broker, database, crash recovery or end-to-end exactly-once claim was tested. The current checker covered 181 Markdown files and 492 relative links, with zero errors.

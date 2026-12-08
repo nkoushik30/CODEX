@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · Probability distributions
+
+[Probability distributions](02-mathematics-for-machine-learning/probability-distributions/README.md) covers discrete and continuous families, likelihood, numerical stability and fit checks, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Four unit tests verify scalar formulas only.
+
 ## Dedicated topic update · Probability
 
 [Probability for Machine Learning](02-mathematics-for-machine-learning/probability/README.md) covers events, conditioning, Bayes, moments, common discrete distributions, likelihood and calibration, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Four deterministic tests verify finite-PMF helpers, not statistical generalization.

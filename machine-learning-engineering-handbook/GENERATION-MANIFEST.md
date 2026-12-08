@@ -4,13 +4,15 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `02-mathematics-for-machine-learning/probability-distributions/theory.md`.
+**Exact next dedicated chapter:** `02-mathematics-for-machine-learning/statistics/theory.md`.
 
 Most recent dedicated package: [Linear algebra for Machine Learning](02-mathematics-for-machine-learning/linear-algebra/theory.md). Practice, scenario, interview, assessment and validation records accompany the topic.
 
 Calculus now has a dedicated package with a verified finite-difference and quadratic optimization fixture, separate task and assessment answers, and explicit limits. The phase remains incomplete overall; consult the audit.
 
 Probability now has a verified finite-PMF package with expectation, variance, entropy and Bayes examples. The package does not cover continuous distributions or estimation from a representative dataset.
+
+Probability distributions now has scalar Binomial/Normal calculations and boundary tests. It does not establish fit to any empirical dataset.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

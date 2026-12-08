@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · Multithreading and concurrency
+
+[Multithreading and concurrency](03-advanced-java/multithreading-concurrency/README.md) covers Java memory visibility, synchronization, executors, cancellation, virtual threads and overload, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. The bounded executor fixture checks one atomic-counter workload, not all schedules.
+
 ## Dedicated topic update · Functional programming
 
 [Functional programming in Java](03-advanced-java/functional-programming/README.md) covers functional interfaces, capture, streams, collectors, Optional and parallel pitfalls, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. The Java 21 fixture verifies filtering, grouping, ordering and an unmodifiable snapshot; it is not a performance benchmark.

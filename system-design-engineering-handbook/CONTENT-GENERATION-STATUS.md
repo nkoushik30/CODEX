@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · Operating systems
+
+[Operating systems](03-operating-systems/README.md) covers process/thread execution, virtual memory, I/O, syscalls, containers and resource limits, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. The helper is a simple bound calculation and is not runtime capacity evidence.
+
 ## Dedicated topic update · Communication architectures
 
 [Communication architectures](02-networking-communication/communication-architectures/README.md) covers RPC, messaging, delivery, ordering, outbox/inbox, schemas and operations, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. The in-memory duplicate-delivery fixture is not durable broker evidence.

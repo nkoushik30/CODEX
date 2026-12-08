@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · Probability distributions
+
+[Probability distributions](02-mathematics-for-machine-learning/probability-distributions/README.md) passed four CPython unit tests covering a Binomial PMF, boundaries, validation and Gaussian density. No random sampling, fitting or goodness-of-fit test was performed. Link validation covered 185 Markdown files and 469 relative links, with zero errors.
+
 ## Dedicated topic verification · Probability
 
 [Probability for Machine Learning](02-mathematics-for-machine-learning/probability/README.md) passed four CPython unit tests for Bernoulli moments, entropy, a Bayes base-rate calculation and invalid probability mass. The fixture is finite and deterministic; no statistical estimator or empirical calibration study was run. The current checker covered 176 Markdown files and 460 relative links, with zero errors.

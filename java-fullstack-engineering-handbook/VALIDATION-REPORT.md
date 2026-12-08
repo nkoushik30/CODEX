@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · Multithreading and concurrency
+
+[Multithreading and concurrency](03-advanced-java/multithreading-concurrency/README.md) compiled on OpenJDK 21 with `--release 21 -Xlint:all -Werror`; three assertion checks passed, including 1,000 increments on an eight-worker executor and invalid input handling. This does not exhaustively prove race freedom or benchmark scalability. Link validation covered 180 Markdown files and 496 relative links, with zero errors.
+
 ## Dedicated topic verification · Functional programming
 
 [Functional programming in Java](03-advanced-java/functional-programming/README.md) compiled on OpenJDK 21 using `--release 21 -Xlint:all -Werror`; five assertion checks passed. The local fixture verifies stream filtering, sort order, grouping totals, empty input and unmodifiable results. It is not a parallel performance measurement. The current checker covered 171 Markdown files and 486 relative links, with zero errors.
