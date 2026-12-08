@@ -1,3 +1,7 @@
+## Dedicated topic verification · Spring Cloud Markdown link validation covered 542 Markdown files and 955 relative links with zero errors.
+
+[Spring Cloud](15-spring-cloud/README.md): JDK 21 compile/run checks passed for list selection, wraparound and empty input. No Spring Cloud, registry, health checks or network client was exercised.
+
 ## Dedicated topic verification · Distributed Systems Foundations for Java Engineers Markdown link validation covered 532 Markdown files and 942 relative links with zero errors.
 
 [Distributed Systems Foundations](15-distributed-systems-foundations/README.md): JDK 21 compile/run assertions passed for capped delay, jitter and invalid attempts. No service, network, circuit-breaker or resilience behavior was exercised.

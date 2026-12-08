@@ -1,3 +1,7 @@
+## Dedicated topic update · Spring Cloud
+
+[Spring Cloud](15-spring-cloud/README.md): Dedicated discovery/config/gateway/resilience/security lesson, endpoint selection helper with JDK 21 compile/run assertions, and separate tasks/scenarios/interview/assessment materials. No Spring Cloud registry/client integration is claimed.
+
 ## Dedicated topic update · Distributed Systems Foundations for Java Engineers
 
 [Distributed Systems Foundations](15-distributed-systems-foundations/README.md): Dedicated timeout/retry/circuit/bulkhead/data-consistency lesson, Java retry policy with JDK 21 compile/run assertions, and separate practical/scenario/interview/assessment materials. The helper does not call or test distributed services.

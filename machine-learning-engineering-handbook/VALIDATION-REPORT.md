@@ -1,3 +1,7 @@
+## Dedicated topic verification · Convolutional Neural Networks Markdown link validation covered 546 Markdown files and 921 relative links with zero errors.
+
+[Convolutional Neural Networks](12-convolutional-neural-networks/README.md): `py_compile` passed for CNN and test source. PyTorch is unavailable; output shape, input validation, gradients and training were not executed.
+
 ## Dedicated topic verification · Image Processing Fundamentals Markdown link validation covered 536 Markdown files and 908 relative links with zero errors.
 
 [Image Processing Fundamentals](12-image-processing-fundamentals/README.md): Three tests passed for shape/dtype validation, crop bounds and normalized RGB output. No image decoder, resize interpolation or model preprocessing integration was exercised.

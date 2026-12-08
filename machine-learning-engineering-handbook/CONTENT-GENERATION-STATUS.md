@@ -1,3 +1,7 @@
+## Dedicated topic update · Convolutional Neural Networks
+
+[Convolutional Neural Networks](12-convolutional-neural-networks/README.md): Dedicated CNN mechanics, shapes, pooling and receptive-field lesson; PyTorch classifier and separate test source. Python syntax compilation passed; PyTorch is absent, so tensor/runtime/gradient tests were not run.
+
 ## Dedicated topic update · Image Processing Fundamentals
 
 [Image Processing Fundamentals](12-image-processing-fundamentals/README.md): Dedicated layout/color/range/augmentation/leakage lesson, NumPy RGB crop/scale helper with three tests and separate practical/scenario/interview/assessment answers. No file decoding or interpolation is performed.

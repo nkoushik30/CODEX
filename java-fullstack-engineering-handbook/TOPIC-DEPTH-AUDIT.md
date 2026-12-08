@@ -52,7 +52,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 14 | Frontend testing | [Frontend Testing](14-frontend-testing/theory.md). Dedicated unit/component/browser test strategy, a form validation contract and three Node tests. Playwright is available but Chromium is not, so browser, rendered accessibility, keyboard and viewport behavior remain untested. |
 | 14 | Quality and performance | [Software Quality and Performance](14-quality-and-performance/theory.md). Dedicated measurable objectives, tail latency, JVM profiling and reliability lesson; Java percentile helper compiles/runs under JDK 21. It computes sample percentiles only and does not benchmark service performance. |
 | 15 | Distributed systems foundations | [Distributed Systems Foundations for Java Engineers](15-distributed-systems-foundations/theory.md). Dedicated resilience, consistency, tracing and recovery lesson; capped retry helper compiles/runs under JDK 21. It validates retry arithmetic only and makes no service resilience claim. |
-| 15 | Spring Cloud | Phase coverage. Dedicated package pending. |
+| 15 | Spring Cloud | [Spring Cloud](15-spring-cloud/theory.md). Dedicated discovery/config/routing/resilience/security lesson; local endpoint selector compiles/runs under JDK 21. It does not integrate Spring Cloud, health discovery or retry behavior. |
 | 15 | Resilience patterns | Phase coverage. Dedicated package pending. |
 | 15 | Apache Kafka | Phase coverage. Dedicated package pending. |
 | 15 | RabbitMQ | Phase coverage. Dedicated package pending. |

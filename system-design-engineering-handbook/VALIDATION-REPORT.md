@@ -1,3 +1,7 @@
+## Dedicated topic verification · RabbitMQ Markdown link validation covered 553 Markdown files and 964 relative links with zero errors.
+
+[RabbitMQ](11-rabbitmq/README.md): Three tests passed for prefetch cap/ack release, duplicate/unknown acknowledgment and invalid configuration. No AMQP, persistence, routing or quorum queue was tested.
+
 ## Dedicated topic verification · Apache Kafka Markdown link validation covered 543 Markdown files and 951 relative links with zero errors.
 
 [Apache Kafka](11-apache-kafka/README.md): Three tests passed for commit-after-processing offset arithmetic, stable local key assignment and invalid inputs. No Kafka broker, replication, consumer group or transaction was exercised.

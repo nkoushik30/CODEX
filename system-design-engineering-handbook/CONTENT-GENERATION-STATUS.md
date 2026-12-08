@@ -1,3 +1,7 @@
+## Dedicated topic update · RabbitMQ
+
+[RabbitMQ](11-rabbitmq/README.md): Dedicated exchanges/delivery/confirm/prefetch/dead-letter lesson, local outstanding-delivery window with three tests and separate exercises/scenarios/interviews/assessment material. No RabbitMQ broker/client integration is included.
+
 ## Dedicated topic update · Apache Kafka
 
 [Apache Kafka](11-apache-kafka/README.md): Dedicated Kafka partition/producer/consumer/retention lesson, local offset and stable partition helper with three tests, plus separate exercises/scenarios/interviews/assessment key. No broker/client integration or durability behavior is claimed.
