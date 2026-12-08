@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Cache Eviction Algorithms
+
+[Cache Eviction Algorithms](08-cache-eviction-algorithms/README.md): The package compares LRU/LFU/FIFO/random, TTL and admission policies, plus a tested deterministic LRU fixture, 12 tasks, five scenarios and separate interview/assessment keys.
+
+
 ## Dedicated topic update · Caching Strategies
 
 [Caching Strategies](08-caching-strategies/README.md): The caching-strategies package contrasts read/write patterns, invalidation, coalescing, stale windows, cache outage protection, keys and metrics, with a local cache-aside fixture and separate answers.

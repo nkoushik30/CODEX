@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Cache Eviction Algorithms Markdown link validation covered 379 Markdown files and 737 relative links with zero errors.
+
+[Cache Eviction Algorithms](08-cache-eviction-algorithms/README.md): Three tests passed for recency eviction, update behavior and capacity validation. No Redis policy, byte-accounting, concurrency or workload-trace benchmark was run.
+
+
 ## Dedicated topic verification · Caching Strategies Markdown link validation covered 370 Markdown files and 726 relative links with zero errors.
 
 [Caching Strategies](08-caching-strategies/README.md): Three tests passed for hit/miss counting, invalidation reload and negative cache behavior. No distributed coherence or concurrent stampede handling was tested.

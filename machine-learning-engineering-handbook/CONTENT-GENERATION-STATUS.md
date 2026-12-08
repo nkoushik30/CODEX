@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Clustering
+
+[Clustering](09-clustering/README.md): The clustering package compares k-means, hierarchical, DBSCAN and mixture models, covering geometry, scaling, stability and limits of internal metrics, with separate practice/scenario/interview/assessment materials.
+
+
 ## Dedicated topic update · Machine Learning Algorithm Comparison
 
 [Machine Learning Algorithm Comparison](08-algorithm-comparison/README.md): The package compares linear, tree, ensemble and SVM families with fair split/tuning, calibration, uncertainty, compute and maintenance criteria plus separate task/scenario/interview/assessment materials.

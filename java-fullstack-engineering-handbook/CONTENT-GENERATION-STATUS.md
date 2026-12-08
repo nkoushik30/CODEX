@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Persistence Performance and Internal Behavior
+
+[Persistence Performance and Internal Behavior](09-performance-and-internal-behavior/README.md): The package covers persistence-context sizing, dirty checking/flush, N+1, fetch pagination, batching, caches and SQL measurement with 12 tasks, five scenarios, interviews and separate assessment answers.
+
+
 ## Dedicated topic update · Spring Data JPA
 
 [Spring Data JPA](09-spring-data-jpa/README.md): The Spring Data JPA package covers repository query shapes, projections, pagination, transaction proxies, locking, migrations and provider testing; 12 tasks, five scenarios, 25 interviews and separate assessment key accompany a page-contract fixture.

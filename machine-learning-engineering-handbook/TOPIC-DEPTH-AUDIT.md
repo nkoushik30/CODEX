@@ -34,7 +34,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 8 | Decision tree internals | [Decision Tree Internals](08-decision-tree-internals/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 8 | Gradient boosting internals | [Gradient Boosting Internals](08-gradient-boosting-internals/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 8 | Algorithm comparison | [Machine Learning Algorithm Comparison](08-algorithm-comparison/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
-| 9 | Clustering | Phase coverage. Dedicated package pending. |
+| 9 | Clustering | [Clustering](09-clustering/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 9 | Dimensionality reduction | Phase coverage. Dedicated package pending. |
 | 9 | Anomaly detection | Phase coverage. Dedicated package pending. |
 | 9 | Association rule learning | Phase coverage. Dedicated package pending. |

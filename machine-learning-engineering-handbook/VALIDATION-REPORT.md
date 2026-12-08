@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Clustering Markdown link validation covered 372 Markdown files and 694 relative links with zero errors.
+
+[Clustering](09-clustering/README.md): Two sklearn tests passed for grouping on a small synthetic set and invalid cluster count; no semantic cluster validity is inferred.
+
+
 ## Dedicated topic verification · Machine Learning Algorithm Comparison Markdown link validation covered 363 Markdown files and 683 relative links with zero errors.
 
 [Machine Learning Algorithm Comparison](08-algorithm-comparison/README.md): Two tests passed for a shared three-fold synthetic CV run across four candidate families and stable factory names. It is not a universal benchmark.
