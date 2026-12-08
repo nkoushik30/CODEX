@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · Statistics
+
+[Statistics for Machine Learning](02-mathematics-for-machine-learning/statistics/README.md) covers sampling, uncertainty, inference, testing and evaluation design, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Three tests verify small descriptive calculations, not general inferential validity.
+
 ## Dedicated topic update · Probability distributions
 
 [Probability distributions](02-mathematics-for-machine-learning/probability-distributions/README.md) covers discrete and continuous families, likelihood, numerical stability and fit checks, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Four unit tests verify scalar formulas only.

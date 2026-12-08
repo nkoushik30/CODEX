@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · Statistics
+
+[Statistics for Machine Learning](02-mathematics-for-machine-learning/statistics/README.md) passed three CPython unit tests for sample mean, sample variance, interval containment and invalid inputs. The normal-approximation interval was not tested on dependent or non-normal samples. Link validation covered 194 Markdown files and 478 relative links, with zero errors.
+
 ## Dedicated topic verification · Probability distributions
 
 [Probability distributions](02-mathematics-for-machine-learning/probability-distributions/README.md) passed four CPython unit tests covering a Binomial PMF, boundaries, validation and Gaussian density. No random sampling, fitting or goodness-of-fit test was performed. Link validation covered 185 Markdown files and 469 relative links, with zero errors.

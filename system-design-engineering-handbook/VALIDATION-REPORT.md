@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · Concurrency
+
+[Concurrency in system design](03-concurrency/README.md) passed three CPython unit tests for duplicate handling, 500 concurrent unique increments and invalid IDs. This is one live-process test and does not establish multi-process durability. Link validation covered 199 Markdown files and 510 relative links, with zero errors.
+
 ## Dedicated topic verification · Operating systems
 
 [Operating systems](03-operating-systems/README.md) passed three CPython tests for memory, CPU and external worker caps and invalid configuration. No target OS or container was exercised. Link validation covered 190 Markdown files and 501 relative links, with zero errors.

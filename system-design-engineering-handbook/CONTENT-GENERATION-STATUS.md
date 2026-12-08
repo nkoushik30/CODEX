@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · Concurrency
+
+[Concurrency in system design](03-concurrency/README.md) covers atomicity, idempotency, isolation, queueing and distributed coordination, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Its local mutex does not model durability or distributed coordination.
+
 ## Dedicated topic update · Operating systems
 
 [Operating systems](03-operating-systems/README.md) covers process/thread execution, virtual memory, I/O, syscalls, containers and resource limits, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. The helper is a simple bound calculation and is not runtime capacity evidence.

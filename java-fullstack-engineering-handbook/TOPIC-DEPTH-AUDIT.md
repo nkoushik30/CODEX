@@ -14,7 +14,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 3 | Generics | [Java generics](03-advanced-java/generics/theory.md). Dedicated chapter, runnable Java 21 lab, 12 tasks with answers, five scenarios, 25 interview questions and 30 assessment items with a separate key. Broader variance, compiler and library compatibility integrations remain pending. |
 | 3 | Functional programming | [Functional programming in Java](03-advanced-java/functional-programming/theory.md). Dedicated lesson, Java 21 stream/collector lab, 12 tasks, five scenarios, 25 interview questions and 30 assessment items with separate solutions. Benchmarking and production parallelism evidence remain pending. |
 | 3 | Multithreading and concurrency | [Multithreading and concurrency](03-advanced-java/multithreading-concurrency/theory.md). Dedicated Java 21 lesson and bounded executor fixture, 12 tasks, five scenarios, 25 interviews and 30 assessment items with separate answers. Broader memory-model litmus and production stress tests remain pending. |
-| 3 | Java I/O and additional APIs | Phase coverage. Dedicated package pending. |
+| 3 | Java I/O and additional APIs | [Java I/O and APIs](03-advanced-java/java-io-and-apis/theory.md). Dedicated Java 21 lesson and bounded UTF-8 reader, 12 tasks, five scenarios, 25 interviews and 30 assessment items with separate solutions. Disk, symlink and durability integration remain pending. |
 | 3 | JVM and performance engineering | Phase coverage. Dedicated package pending. |
 | 4 | Data Structures and Algorithms Using Java | Phase coverage. Dedicated package pending. |
 | 5 | Relational database fundamentals | Phase coverage. Dedicated package pending. |

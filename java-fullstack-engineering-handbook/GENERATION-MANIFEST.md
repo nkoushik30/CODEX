@@ -4,7 +4,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `03-advanced-java/java-io-and-apis/theory.md`.
+**Exact next dedicated chapter:** `03-advanced-java/jvm-performance-engineering/theory.md`.
 
 Most recent dedicated package: [Java Collections Framework](03-advanced-java/java-collections-framework/theory.md). Practice, scenario, interview, assessment and validation records accompany the topic.
 
@@ -13,6 +13,8 @@ Generics now has a dedicated package with Java 21 compile/run checks, separate t
 Functional programming now has a Java 21 stream/collector package and executable behavior checks. Parallel performance claims remain unvalidated.
 
 Multithreading/concurrency now has a Java 21 executor and atomic-counter fixture with bounded completion. This does not prove race freedom beyond the fixture.
+
+Java I/O now has a bounded UTF-8 read fixture and separate lessons and solutions. File-system security and durability claims remain unverified.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

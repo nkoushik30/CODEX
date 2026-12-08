@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · Java I/O
+
+[Java I/O and APIs](03-advanced-java/java-io-and-apis/README.md) compiled on OpenJDK 21 using `--release 21 -Xlint:all -Werror`; three assertions passed for UTF-8, empty input and byte-limit rejection. No filesystem, symlink or crash-durability behavior was tested. Link validation covered 189 Markdown files and 506 relative links, with zero errors.
+
 ## Dedicated topic verification · Multithreading and concurrency
 
 [Multithreading and concurrency](03-advanced-java/multithreading-concurrency/README.md) compiled on OpenJDK 21 with `--release 21 -Xlint:all -Werror`; three assertion checks passed, including 1,000 increments on an eight-worker executor and invalid input handling. This does not exhaustively prove race freedom or benchmark scalability. Link validation covered 180 Markdown files and 496 relative links, with zero errors.

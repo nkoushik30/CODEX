@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · Java I/O and APIs
+
+[Java I/O and APIs](03-advanced-java/java-io-and-apis/README.md) covers streams, encodings, NIO, ownership, bounds and serialization risks, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. The Java 21 in-memory reader fixture checks UTF-8 and size bounds only.
+
 ## Dedicated topic update · Multithreading and concurrency
 
 [Multithreading and concurrency](03-advanced-java/multithreading-concurrency/README.md) covers Java memory visibility, synchronization, executors, cancellation, virtual threads and overload, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. The bounded executor fixture checks one atomic-counter workload, not all schedules.

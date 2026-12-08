@@ -18,7 +18,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 2 | HTTP and HTTPS | [HTTP and HTTPS](02-networking-communication/http-https/theory.md). Dedicated protocol and design lesson, retry/cache policy fixture, 12 tasks with answers, five scenarios, 25 interview questions and 30 assessment items with separate key. Wire-level, TLS and proxy integration remains pending. |
 | 2 | Communication architectures | [Communication architectures](02-networking-communication/communication-architectures/theory.md). Dedicated request/response and messaging lesson, idempotent-consumer model, 12 tasks, five scenarios, 25 interview questions and 30 assessment items with separate solutions. Broker, durable outbox and load integration remain pending. |
 | 3 | Operating systems | [Operating systems](03-operating-systems/theory.md). Dedicated OS resource lesson and capacity helper, 12 tasks, five scenarios, 25 interviews and 30 assessment items with separate answers. Target-container load validation remains pending. |
-| 3 | Concurrency | Phase coverage. Dedicated package pending. |
+| 3 | Concurrency | [Concurrency in system design](03-concurrency/theory.md). Dedicated correctness/capacity lesson and process-local idempotent ledger, 12 tasks, five scenarios, 25 interviews and 30 assessment items with separate solutions. Durable multi-process and partition tests remain pending. |
 | 3 | Java concurrency | Phase coverage. Dedicated package pending. |
 | 3 | Practical concurrency engineering | Phase coverage. Dedicated package pending. |
 | 4 | OOP foundations | Phase coverage. Dedicated package pending. |

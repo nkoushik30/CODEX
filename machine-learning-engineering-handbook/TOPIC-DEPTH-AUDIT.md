@@ -14,7 +14,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 2 | Calculus | [Calculus for Machine Learning](02-mathematics-for-machine-learning/calculus/theory.md). Dedicated lesson, dependency-free derivative and gradient-descent fixture, 12 tasks with answers, five scenarios, 25 interview questions and 30 assessment items with separate key. Higher-dimensional autodiff and model integrations remain pending. |
 | 2 | Probability | [Probability for Machine Learning](02-mathematics-for-machine-learning/probability/theory.md). Dedicated finite-distribution lesson and fixture, 12 tasks, five scenarios, 25 interview questions and 30 assessment items with separate solutions. Continuous distributions and data-driven estimation remain pending. |
 | 2 | Probability distributions | [Probability distributions](02-mathematics-for-machine-learning/probability-distributions/theory.md). Dedicated discrete/continuous lesson and scalar PMF/PDF fixture, 12 tasks, five scenarios, 25 interviews and 30 assessment items with separate answers. Fitting and goodness-of-fit evidence remain pending. |
-| 2 | Statistics | Phase coverage. Dedicated package pending. |
+| 2 | Statistics | [Statistics for Machine Learning](02-mathematics-for-machine-learning/statistics/theory.md). Dedicated sampling and uncertainty lesson, mean/variance/interval fixture, 12 tasks, five scenarios, 25 interviews and 30 assessment items with separate solutions. Clustered, temporal and model-selection designs need further empirical work. |
 | 2 | Optimization | Phase coverage. Dedicated package pending. |
 | 2 | Information theory | Phase coverage. Dedicated package pending. |
 | 3 | Data Structures and Algorithms Using Python | Phase coverage. Dedicated package pending. |
