@@ -1,3 +1,7 @@
+## Dedicated topic update · Distributed Systems Foundations
+
+[Distributed Systems Foundations](10-distributed-systems-foundations/README.md): Dedicated lesson covers causality, partial failure, consistency, retries, replication and partitioning, with vector-clock increment/merge/order fixture, three tests, 12 tasks, five scenarios and separate interview/assessment answers. The fixture does not simulate a distributed protocol.
+
 ## Dedicated topic update · Content Delivery Networks
 
 [Content Delivery Networks](09-content-delivery-networks/README.md): Dedicated lesson covers cache keys, freshness, invalidation, origin protection, signed access and operations. Three safe URL/cache-key tests passed; provider behavior and real edge caching are not simulated. Practical tasks, scenario answers, interview Q&A and assessment key are separate.

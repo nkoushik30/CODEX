@@ -1,3 +1,7 @@
+## Dedicated topic update · JavaScript for Full Stack Applications
+
+[JavaScript](11-javascript/README.md): Dedicated browser JavaScript lesson, safe query-state parser, 3 Node tests, 12 practical tasks with separate solutions, five scenario responses, 25 interview Q&A and a separate 30-item assessment key. Browser rendering, accessibility behavior and server-side validation are not claimed.
+
 ## Dedicated topic update · CSS3
 
 [CSS3](11-css3/README.md): Dedicated CSS lesson, responsive/focus/reduced-motion stylesheet, two static checks, 12 tasks with separate solutions, five scenario responses, interview Q&A and separate assessment key. Browser layout and accessibility behavior are not claimed.

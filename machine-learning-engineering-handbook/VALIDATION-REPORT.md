@@ -1,3 +1,7 @@
+## Dedicated topic verification · Clustering Metrics Markdown link validation covered 426 Markdown files and 765 relative links with zero errors.
+
+[Clustering Metrics](10-clustering-metrics/README.md): Three tests passed for separated synthetic clusters, invalid label counts, input-size mismatch and sample bounds. No real-data quality, stability, fairness or large-scale cost claim is made.
+
 ## Dedicated topic verification · Classification Metrics Markdown link validation covered 417 Markdown files and 750 relative links with zero errors.
 
 [Classification Metrics](10-classification-metrics/README.md): Three tests passed for confusion counts/rates, no predicted positives and invalid inputs. Threshold selection, calibration, confidence intervals and population performance were not validated.

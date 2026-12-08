@@ -1,3 +1,7 @@
+## Dedicated topic verification · JavaScript for Full Stack Applications Markdown link validation covered 422 Markdown files and 799 relative links with zero errors.
+
+[JavaScript](11-javascript/README.md): Three Node tests passed for allowlisted query state, canonical serialization and malformed/boundary inputs. Browser DOM/history/accessibility behavior was not tested.
+
 ## Dedicated topic verification · CSS3 Markdown link validation covered 413 Markdown files and 784 relative links with zero errors.
 
 [CSS3](11-css3/README.md): Two static stylesheet checks passed. They inspect declarations only; no browser rendering, device reflow, contrast measurement or assistive-technology behavior was tested.

@@ -1,3 +1,7 @@
+## Dedicated topic update · Clustering Metrics
+
+[Clustering Metrics](10-clustering-metrics/README.md): Dedicated treatment of internal/external validation, stability and scale limits, with a checked scikit-learn silhouette helper, three tests, separate practical/scenario solutions, 25 interview Q&A and a separate 30-item assessment key. Tests use tiny synthetic clusters only.
+
 ## Dedicated topic update · Classification Metrics
 
 [Classification Metrics](10-classification-metrics/README.md): Dedicated lesson covers confusion-matrix rates, prevalence, threshold choice, ROC/PR, calibration and uncertainty; three helper tests passed, with separate practical, scenario, interview and assessment materials. The helper does not implement curve analysis or calibration.
