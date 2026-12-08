@@ -1,14 +1,14 @@
 # Distributed Systems Interview Preparation practical task solutions
 
-1. **Solution:** Define linearizable, sequential, causal and eventual guarantees with a concrete read/write sequence and client expectations.
-2. **Solution:** Calculate replica/read/write quorum intersection and discuss partitions, stale reads, availability and repair.
-3. **Solution:** Balance data/load locality with hot-key risk, ordering invariant and rebalancing cost.
-4. **Solution:** State term/epoch, quorum, fencing, lease/clock assumptions and stale leader behavior.
-5. **Solution:** Use stable event ID, idempotent consumer/inbox, durable effect and offset/ack ordering.
-6. **Solution:** Compare 2PC, saga/outbox/CDC and compensation under partial failure and consistency needs.
-7. **Solution:** Trace membership/partition/lease/fencing and define authoritative recovery and conflict reconciliation.
-8. **Solution:** Apply the theorem to specified partition/latency scenario and avoid slogans detached from system assumptions.
-9. **Solution:** Use propagated deadline, transient classification, bounded attempts/jitter and idempotency.
-10. **Solution:** Measure key skew, split/replica strategy and state which semantics cannot be preserved.
-11. **Solution:** Define injected fault, expected SLI/data invariant, abort guard and measured recovery evidence.
-12. **Solution:** State invariant, choice, alternative, cost, failure behavior and validation.
+1. **Solution:** Explain safety/liveness assumptions, leader role, log/commit behavior and operational readability without claiming one universally faster.
+2. **Solution:** State asynchronous model and crash failure; explain deterministic consensus termination limitation with possible delay/failure indistinguishability.
+3. **Solution:** Define faulty behavior and required assumptions/replica costs; choose threat model before BFT protocol.
+4. **Solution:** Trace terms/index/leader completeness, AppendEntries consistency and commit rule under leader change.
+5. **Solution:** Calculate overlap and explain membership/epoch/repair assumptions required for observed guarantee.
+6. **Solution:** Choose grow-only or PN-counter, define merge and duplicate/replay semantics plus metadata growth.
+7. **Solution:** Represent concurrent versions and explain causal relation/conflict resolution to client.
+8. **Solution:** Describe temporary substitute replicas and resulting consistency/repair limits.
+9. **Solution:** Discuss timeout suspicion, false positives, heartbeat load and network delay ambiguity.
+10. **Solution:** Assess etcd/ZooKeeper consistency, sessions/watches, leases, fencing and outage behavior from docs.
+11. **Solution:** Seed message delay/drop/partition/crash schedule and assert safety invariants separately from liveness.
+12. **Solution:** Summarize problem/model, assumptions, algorithm, guarantees and implementation limitations.

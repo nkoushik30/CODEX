@@ -2,20 +2,20 @@
 
 ## Scenario 1
 
-Check intersection/configuration, membership epochs, stale replica and consistency promise; repair and revise read policy.
+Do not commit without quorum; preserve safety and surface unavailable writes until recovery.
 
 ## Scenario 2
 
-Use quorum-confirmed epoch/fencing token and reject stale authority at storage boundary.
+Inspect membership epoch, replica set, read protocol and stale responses across configuration change.
 
 ## Scenario 3
 
-Move acknowledgment after durable idempotent effect or coordinate with outbox/inbox; test crash windows.
+Use fencing token validated by protected resource; lease expiration alone cannot stop stale client.
 
 ## Scenario 4
 
-Lookup operation by idempotency key, reconcile processor state, never blindly replay.
+Crash-fault protocol assumptions fail; use authenticated BFT design and stated replica/trust thresholds.
 
 ## Scenario 5
 
-Throttle/schedule repair, prioritize user traffic and monitor convergence/backlog.
+Check liveness assumptions/eventual synchrony and randomized timeout; distinguish safety from termination.

@@ -2,20 +2,20 @@
 
 ## Scenario 1
 
-Candidate spends 15 minutes listing requirements.
+Candidate answers every problem with microservices.
 
 ## Scenario 2
 
-Candidate draws complex diagram silently.
+Reviewer score differs by two points on same answer.
 
 ## Scenario 3
 
-Feedback says “be more confident”.
+Candidate has strong design but never asks requirements.
 
 ## Scenario 4
 
-Candidate memorizes one architecture for every problem.
+Mock debrief gives ten improvement goals.
 
 ## Scenario 5
 
-Mock coach gives solution instead of feedback.
+Interview problem is accidentally solved during practice.

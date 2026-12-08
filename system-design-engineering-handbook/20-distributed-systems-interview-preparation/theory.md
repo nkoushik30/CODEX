@@ -1,20 +1,21 @@
 # Distributed Systems Interview Preparation
 
-Distributed-systems interviews test precise reasoning under partial failure. State the operation, consistency guarantee, fault model and assumptions. Avoid claiming “exactly once,” “CAP” or “strong consistency” without describing what a client can observe.
+Distributed-systems interviews require reasoning from explicit models. State network timing assumptions, crash/Byzantine fault model, stable storage, membership and safety/liveness guarantees. An educational simulation can illustrate one invariant but is not a production consensus implementation.
 
-## Core reasoning patterns
+## Consensus and replication
 
-For replication, specify write acknowledgment, replica membership, read selection, quorum intersection, epochs, stale-read behavior and repair. Distinguish linearizable, sequential, causal and eventual consistency using operation histories. For leader election, discuss terms/epochs, quorum, fencing and clock/lease assumptions; a timeout alone does not prove a node is dead.
+Paxos uses proposal numbers/promises and quorum acceptances; Multi-Paxos amortizes leader selection for repeated values. Raft organizes terms, leader election, log replication, commit index and state machine application. Discuss leader completeness, log matching, current-term commit rule and membership transitions. FLP shows deterministic consensus termination cannot be guaranteed in a fully asynchronous system with even one crash failure; practical protocols rely on timing/failure-detector assumptions for liveness while preserving safety.
 
-For messaging, describe delivery semantics, offset/ack order, idempotent effects, outbox/inbox, poison message, replay and schema evolution. For transactions, compare 2PC blocking/coordinator risk with saga compensation and local transaction/outbox. For partitions, name which operations remain available and how conflict/recovery works.
+Crash fault tolerance differs from Byzantine tolerance, where nodes may send arbitrary/conflicting messages; authentication and larger quorum assumptions apply. Quorum intersection depends on membership/configuration. CRDTs/vector clocks support specific convergence/causality properties but can increase metadata/conflict handling. Sloppy quorum availability can weaken consistency and requires repair.
 
-## Interview practice
+## Interview approach
 
-Explain a concrete history or failure timeline. Calculate quorum overlap. Walk crash windows for a consumer. Identify hot keys and ordering constraints. State retry deadline/idempotency. Finish with invariant, alternative, residual risk and a test plan.
+Draw a message timeline. Track term, log index, quorum and durable state. Separate a counterexample that violates safety from a liveness stall. For locks, explain leases/clock uncertainty and require fencing at the resource. For simulators, seed delay/drop/partition schedules, assert invariants over traces and document unmodeled persistence/network behavior.
 
-## References
+## Research references
 
-- [Designing Data-Intensive Applications](https://dataintensive.net/)
-- [Jepsen analyses](https://jepsen.io/analyses)
-- [Raft paper](https://raft.github.io/raft.pdf)
-- [Google Spanner paper](https://research.google/pubs/spanner-googles-globally-distributed-database/)
+- Lamport, [Paxos Made Simple](https://lamport.azurewebsites.net/pubs/paxos-simple.pdf)
+- Ongaro & Ousterhout, [Raft](https://raft.github.io/raft.pdf)
+- Fischer, Lynch & Paterson, [Impossibility of Distributed Consensus](https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf)
+- Gilbert & Lynch, [Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services](https://users.ece.cmu.edu/~adrian/731-sp04/readings/GL-cap.pdf)
+- Shapiro et al., [Conflict-free Replicated Data Types](https://inria.hal.science/inria-00555588/document)

@@ -366,3 +366,11 @@ Snapshot on 2026-12-08. The introductory package is drafted, sourced and validat
 | 1 | Introduction to System Design | [Topic](01-system-design-fundamentals/introduction-to-system-design/README.md) | Introductory theory, architecture, numerical examples and troubleshooting | Context, component, sequence and selected deployment views | Java reservation adapter, capacity helper and demo | 12 with separate independent solutions | 5 with separate solutions | MADR, HTTP WG, OpenJDK and PostgreSQL examined | Java compilation, ten cases and demo output verified |
 | 1 | Requirements engineering, scalability, performance, reliability and capacity | [Syllabus](ROADMAP.md#requirements-engineering) | Pending dedicated chapters | Pending | Pending | Pending | Pending | Pending | Pending |
 | 2–20 | Networking through interview preparation | [Syllabus](ROADMAP.md) | Pending | Pending | Pending | Pending | Pending | Pending | Pending |
+
+## Dedicated topic update · Data Distribution depth completion
+
+[Data Distribution](10-data-distribution/README.md): Expanded migration/placement theory and executable stable hash, range, movement-plan and failure-domain placement fixtures. Nine CPython tests pass. The model does not store or move records, capture writes, or exercise traffic balancing.
+
+## Dedicated topic update · Phase 20 interview modules
+
+[Distributed Systems Interview Preparation](20-distributed-systems-interview-preparation/README.md) and [Mock Interviews](20-mock-interviews/README.md): Expanded failure-history and interviewer/feedback guidance. Three quorum checks and three feedback-schema checks pass. No distributed protocol or human interview was run.

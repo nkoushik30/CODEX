@@ -2,33 +2,33 @@
 
 Use explicit assumptions. The [separate answer key](solutions/assessment.md) gives expected reasoning.
 
-1. What is a mock interview?
-2. Why record timing?
-3. What is actionable feedback?
-4. What is rubric?
-5. Why use same rubric across attempts?
-6. What is deliberate practice?
-7. Why vary problems?
-8. What is calibration between reviewers?
-9. What is STAR?
-10. What makes behavioral evidence strong?
-11. How review diagram?
-12. What is timebox?
-13. How respond to hint?
-14. What is confidence versus certainty?
-15. How measure improvement?
-16. What is candidate self-review?
-17. What is interviewer role?
-18. Why avoid vague feedback?
-19. How handle disagreement in mock?
-20. What is practice plan?
-21. Why ask follow-up?
-22. What is evaluation bias?
-23. How reduce bias?
-24. What is feedback sandwich risk?
-25. How close a debrief?
-26. How would you approach: Run a 45-minute mock.
-27. How would you approach: Practice interviewer role.
-28. How would you approach: Review transcript.
-29. How would you approach: Score technical reasoning.
-30. How would you approach: Score communication.
+1. What is a calibrated interview rubric?
+2. What is reviewer calibration?
+3. Why use unseen prompts?
+4. What is targeted drill?
+5. How measure pacing?
+6. What is interviewer hint?
+7. Why request self-review?
+8. What is concrete feedback?
+9. Why avoid personality score?
+10. What is behavioral story?
+11. What is interviewer consistency?
+12. What is score anchor?
+13. How handle rubric disagreement?
+14. What is interview transfer?
+15. Why practice failure injection?
+16. What is whiteboard narration?
+17. What are nonverbal bias risks?
+18. How give actionable next step?
+19. What is mock role reversal?
+20. How compare attempts fairly?
+21. What is debrief?
+22. Why limit feedback goals?
+23. What is system design interview signal?
+24. How adapt to changed requirement?
+25. What is good close?
+26. How would you approach: Run an unseen HLD prompt.
+27. How would you approach: Practice technical deep dive.
+28. How would you approach: Practice response to interviewer hint.
+29. How would you approach: Run a behavioral reliability story.
+30. How would you approach: Test candidate time management.

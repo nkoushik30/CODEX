@@ -1,22 +1,27 @@
 # Mock Interviews
 
-Mock interviews are deliberate practice, not merely a recorded conversation. Use realistic timing and a consistent rubric. Feedback should refer to observable behavior and lead to a focused next drill. Rotate interviewer and candidate roles to understand both sides.
+Mock interviews help candidates build repeatable performance through realistic practice and specific feedback. Use an unseen prompt, clear time limit and consistent rubric. Test adaptation by changing a requirement; memorized diagrams are not sufficient.
 
-## Session format
+## Full session
 
-Before: choose role/level, problem, time limit, allowed tools and rubric. During: interviewer clarifies context, probes scale/failure/trade-offs and gives limited hints consistently; candidate communicates assumptions and decisions. Observer records timestamps, missed requirements, diagrams, estimates and response to change. After: candidate self-reviews first, then coach gives evidence-based feedback and prioritizes one or two goals.
+1. Agree role/level, time, prompt and rubric.
+2. Candidate leads; interviewer asks consistent probes and offers limited hints.
+3. Observer records timestamped behaviors, decisions, assumptions, diagrams and time.
+4. Candidate self-reviews before coach feedback.
+5. Coach gives evidence, impact and one or two practice actions.
+6. Schedule targeted drill and a new prompt to check transfer.
 
-## HLD rubric
+## Rubric and calibration
 
-Score requirement discovery, assumptions/estimates, architecture correctness, critical-path depth, consistency/failure analysis, security/privacy, alternatives/cost, diagram clarity and pacing. Behavioral rubric covers context, ownership, actions, impact and learning. Use anchored scores and examples; do not rate confidence/personality as a substitute for evidence.
+Score requirement discovery, estimation, architecture correctness, depth, consistency/failure, security, trade-offs, communication and pacing with anchored examples. Reviewers should calibrate on common cases and discuss disagreement from evidence. Avoid personality labels, accent/confidence proxies or vague feedback. Include interviewer behavior so candidates receive consistent conditions.
 
-## Improvement loop
+## Deliberate practice
 
-Practice targeted drills (estimates, consistency history, failure scenario), then full unseen problems. Compare attempts using same criteria. Change a requirement mid-round to test adaptability. Record next action, practice date and reviewer. Interviewers should ask consistent probes and avoid giving full solution before observing reasoning.
+Target clarification, capacity math, whiteboard narration, failure analysis or behavioral stories in short drills, then test in a full unseen round. Track progress by observed rubric evidence and time, not general impression. Keep feedback respectful, job-related and actionable.
 
 ## References
 
-- [Google re:Work structured interviews](https://rework.withgoogle.com/intl/en/guides/hiring-use-structured-interviewing/)
-- [Exponent interview practice](https://www.tryexponent.com/)
+- [Google re:Work structured interviewing](https://rework.withgoogle.com/intl/en/guides/hiring-use-structured-interviewing/)
 - [System Design Primer](https://github.com/donnemartin/system-design-primer)
+- [Exponent interview practice](https://www.tryexponent.com/)
 - [STAR method](https://careerservices.fas.harvard.edu/resources/create-a-strong-resume/)

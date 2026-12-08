@@ -2,20 +2,20 @@
 
 ## Scenario 1
 
-Prompt prioritization and assumptions; feedback asks which requirements change design and timeboxes clarification.
+Change team/scale/consistency constraints and ask for simpler alternative with operational consequence.
 
 ## Scenario 2
 
-Ask to narrate one request path; coach progressive drawing and data ownership labels.
+Compare behavioral evidence to anchor, discuss rubric ambiguity and calibrate before next mock.
 
 ## Scenario 3
 
-Translate to observable behavior: state assumptions, explain calculation, identify uncertainty and decision.
+Practice high-impact clarification and state assumptions before drawing.
 
 ## Scenario 4
 
-Change a key constraint and assess adaptation; practice requirement-to-mechanism reasoning.
+Prioritize one or two high-impact behaviors, with repeatable drill and follow-up measure.
 
 ## Scenario 5
 
-Ask questions/hints first, note candidate reasoning, then provide specific evidence-based debrief.
+Use unseen prompt variation and test transfer by changing key constraints.

@@ -2,20 +2,20 @@
 
 ## Scenario 1
 
-Write quorum succeeds while read quorum misses latest value.
+Raft leader sends entries but majority partition unavailable.
 
 ## Scenario 2
 
-Old leader continues writing after network partition.
+Client sees old value after quorum read due reconfiguration.
 
 ## Scenario 3
 
-Consumer commits offset before database effect.
+ZooKeeper lock client pauses beyond lease.
 
 ## Scenario 4
 
-Retry of a non-idempotent payment times out.
+Byzantine node sends conflicting values to peers.
 
 ## Scenario 5
 
-Anti-entropy creates large bandwidth spike.
+Consensus simulator never elects leader under message loss.
