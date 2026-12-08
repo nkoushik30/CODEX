@@ -22,3 +22,6 @@ Implement vector operations, sampling and confidence intervals; explain assumpti
 ## Completion evidence
 
 Submit source and setup instructions, a test or evaluation report, error analysis, known limitations, and a short explanation of trade-offs. Reading alone does not complete this phase.
+
+
+Start with [linear algebra for machine learning](chapters/01-linear-algebra-for-ml.md) and the [vector operations example](examples/vector_ops.py).

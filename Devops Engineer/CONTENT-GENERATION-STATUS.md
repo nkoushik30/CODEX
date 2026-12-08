@@ -5,6 +5,7 @@ Status is file-based for 2026-12-08. `Partial` means material exists but does no
 | Phase/topic | File path | Theory | Architecture | Code/examples | Practical tasks/solutions | Scenarios | Interview | References verified | Validation |
 |---|---|---|---|---|---|---|---|---|---|
 | Linux administration — processes/services | `01-engineering-foundations/linux-administration/chapters/04-processes-signals-and-services.md` | Partial | Partial | Commands/diagram | Lab 03 + solution notes | 5 existing briefs | 20 questions | No (network 403) | Link check passed |
+| Linux file permissions, ownership and ACLs | `01-engineering-foundations/linux-administration/chapters/05-file-permissions-and-acls.md` | Partial | Partial | command examples/flow diagram | 2 tasks + solution notes | No separate bank | 20 Linux Qs in module | No (network 403) | Link check passed; commands not executed |
 | Linux permissions/files/users | `01-engineering-foundations/linux-administration/README.md` | Partial | No | Commands | Some tasks | Combined module cases | General | No | Link check passed |
 | Networking | `01-engineering-foundations/networking/` | Partial | No | Command examples | 1 lab | 5 briefs | Generic | No | Link check passed |
 | Git/GitHub | `01-engineering-foundations/git-and-github/` | Partial | No | Commands | 1 lab | 5 briefs | Generic | No | Link check passed |
@@ -15,4 +16,4 @@ Status is file-based for 2026-12-08. `Partial` means material exists but does no
 
 Network requests to systemd and Linux manual pages returned HTTP tunnel 403 in this batch. Source URLs are present in the chapter but have not been fetched or cross-checked for current version-specific behavior. No AWS resources were provisioned.
 
-## Next file: `01-engineering-foundations/linux-administration/chapters/05-file-permissions-and-acls.md`. Continue Linux administration topics in roadmap order, then networking and Git; do not mark a phase complete based on its overview.
+## Next file: `01-engineering-foundations/linux-administration/chapters/06-users-groups-and-accounts.md`. Continue Linux administration topics in roadmap order, then networking and Git; do not mark a phase complete based on its overview.

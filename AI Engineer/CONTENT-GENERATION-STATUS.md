@@ -5,6 +5,7 @@ Status is file-based for 2026-12-08. `Partial` means content exists but does not
 | Phase/topic | File path | Theory | Architecture | Code/examples | Practical tasks/solutions | Scenarios | Interview | References verified | Validation |
 |---|---|---|---|---|---|---|---|---|---|
 | Python engineering | `01-software-and-python-foundations/python-engineering/` | Partial | Partial | Partial | Partial | 5 briefs + notes | 20 in chapter | No (network 403) | 5 Python unit tests passed; py_compile passed |
+| Linear algebra for ML | `02-mathematics-and-data-literacy/chapters/01-linear-algebra-for-ml.md` | Partial | Partial | vector example + 5 unit tests | 2 challenges | No | No | No (network 403) | tests passed |
 | Data quality/lineage | `03-data-engineering-for-ai/data-quality-and-lineage/` | Partial | No | No | 1 lab/solution | No | No | No | Link check only |
 | ML validation/metrics | `04-classical-machine-learning/model-validation-and-metrics/` | Partial | No | No | 1 lab/solution | No | No | No | Link check only |
 | PyTorch training | `05-deep-learning-and-pytorch/pytorch-training/` | Partial | No | Illustrative snippet | No separate lab | No | No | No | Not run |
@@ -16,4 +17,4 @@ Status is file-based for 2026-12-08. `Partial` means content exists but does not
 
 Network source requests for Python, pytest and Linux documentation returned HTTP tunnel 403; no external-source content was fetched in this batch. Official links remain citations to verify later. Do not mark references verified until actual source pages are accessed and checked.
 
-## Next file: `02-mathematics-and-data-literacy/chapters/01-linear-algebra-for-ml.md`. Continue the remaining topics phase-by-phase; split large topics into chapters.
+## Next file: `02-mathematics-and-data-literacy/chapters/02-probability-and-statistics.md`. Continue the remaining topics phase-by-phase; split large topics into chapters.

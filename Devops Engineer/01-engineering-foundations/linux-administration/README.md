@@ -98,3 +98,6 @@ Complete the [assessment](assessment.md) and review the separate [solutions](ass
 
 
 The independent [process-triage task](practical-tasks/task-03-process-triage.md) builds on the guided process lab; review the separate [solution notes](practical-tasks/SOLUTION.md) after attempting it.
+
+
+File authorization is covered in [permissions, ownership and ACLs](chapters/05-file-permissions-and-acls.md), with a separate [solution note](solutions/file-permissions.md).
