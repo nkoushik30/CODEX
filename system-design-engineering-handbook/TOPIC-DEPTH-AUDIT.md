@@ -7,7 +7,7 @@ Source: [the original syllabus](ROADMAP.md).
 | Phase | Syllabus module | Dedicated package status |
 |---:|---|---|
 | 1 | Introduction to System Design | Existing opening package. See course index for its actual scope. |
-| 1 | Requirements engineering | Phase coverage. Dedicated package pending. |
+| 1 | Requirements engineering | [Requirements engineering](01-system-design-fundamentals/requirements-engineering/theory.md). Dedicated package available with 14 exercises, scenarios, assessment and verified traceability fixtures. |
 | 1 | Scalability | Phase coverage. Dedicated package pending. |
 | 1 | Performance | Phase coverage. Dedicated package pending. |
 | 1 | Reliability and availability | Phase coverage. Dedicated package pending. |

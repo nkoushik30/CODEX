@@ -2,6 +2,10 @@
 
 Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase chapters, 20 practice guides, and 20 worked-answer files. These are phase-level lessons. Dedicated coverage and original depth criteria remain incomplete as recorded in the [topic depth audit](TOPIC-DEPTH-AUDIT.md). Use the project validation section or repository validation below to see execution scope.
 
+## Dedicated topic update
+
+[Requirements engineering](01-system-design-fundamentals/requirements-engineering/theory.md) adds 14 exercises, 5 scenarios, 25 interview questions and 35 assessment questions. The [topic audit](TOPIC-DEPTH-AUDIT.md) retains the original module boundary and unresolved depth.
+
 ## Opening package snapshot
 
 ### System Design Engineering content status

@@ -2115,3 +2115,11 @@ Use these boxes to record your own evidence. Published content availability is i
     - [ ] Future improvements.
     - [ ] Resume-ready project description.
     - [ ] Project-specific interview questions.
+
+## Added dedicated Phase 1 work
+
+- [ ] [Python types, conversions, operators and control flow](01-python-programming/python-fundamentals/chapters/03-types-conversions-operators-and-control-flow.md)
+- [ ] [Guided and independent practice](01-python-programming/python-fundamentals/practical-tasks/numeric-types.md)
+- [ ] [Five workplace scenarios](01-python-programming/python-fundamentals/numeric-scenarios.md)
+- [ ] [Interview questions](01-python-programming/python-fundamentals/numeric-interview-questions.md)
+- [ ] [Assessment](01-python-programming/python-fundamentals/numeric-assessment.md)

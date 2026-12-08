@@ -11,6 +11,12 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 - Frontend: React 19.3.1, TypeScript 5.9.3 and Vite 8.4.2 compiled and produced a bundle with Node 24. Browser end-to-end interaction and production deployment were not exercised.
 - Compose configuration parsed successfully. The database image was exercised directly. The Dockerfile's application image and complete Compose deployment have not been validated as a unit. No AWS resources were created.
 
+## Dedicated topic verification
+
+[Program structure, types and operators](01-core-java/java-programming-fundamentals/chapters/01-program-structure-types-and-operators.md). Compiled with JDK 21 `--release 21 -Xlint:all -Werror`. Passed 15 named quote cases, 1,000 seeded cross-checks against `BigDecimal` round-half-up, and the type-probe output comparison. These are local synthetic arithmetic and CLI fixtures, not a production pricing rule.
+
+The dedicated batch link check covered 92 authored Markdown files and 263 relative links in this handbook, with zero errors.
+
 ## Opening package snapshot
 
 ### Java Full Stack validation report

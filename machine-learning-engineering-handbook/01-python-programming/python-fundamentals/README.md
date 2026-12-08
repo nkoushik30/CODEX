@@ -8,6 +8,7 @@ Reproducible ML begins with executing the same code on the same inputs. This pac
 
 - [CPython execution, names and object identity](chapters/01-runtime-names-and-execution.md) explains code objects, frames, defaults, mutability and lookup rules.
 - [A streaming Python boundary for ML data](chapters/02-batch-boundaries-and-streaming.md) develops a validated JSON Lines profiler and a worked numerical example.
+- [Types, conversions, operators and control flow](chapters/03-types-conversions-operators-and-control-flow.md) includes a verified numeric feature classifier, [practice](practical-tasks/numeric-types.md), [scenarios](numeric-scenarios.md), [interview review](numeric-interview-questions.md) and [assessment](numeric-assessment.md).
 - [Latency profile notebook](notebooks/01-latency-profile.ipynb) verifies a hand calculated mean, the standard library result, and the CLI result.
 - [Practical tasks](practical-tasks/README.md), [separate exercise solutions](solutions/practical-tasks.md), [interview questions](interview-questions.md) and [assessment](assessment.md) support independent practice.
 - [References](references.md) record accessible primary material and research limits.

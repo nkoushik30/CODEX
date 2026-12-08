@@ -1,0 +1,17 @@
+{
+  "requirements": [
+    {"id": "F-01", "kind": "functional", "priority": "must", "owner": "booking", "statement": "An authenticated reader may reserve one available copy, with the result recorded before confirmation."},
+    {"id": "F-02", "kind": "functional", "priority": "must", "owner": "booking", "statement": "Retry under the same reader and key and payload returns the first outcome without another stock mutation."},
+    {"id": "Q-01", "kind": "quality", "priority": "must", "owner": "operations", "statement": "Eligible reservation attempts finish successfully within 250 ms for at least 999 per 1000 attempts over 28 days.", "measure": {"eligible_population": "authenticated syntactically valid reservation attempts, including timeouts and server failures", "window_days": 28, "good_ms": 250, "target_per_thousand": 999}},
+    {"id": "Q-02", "kind": "quality", "priority": "must", "owner": "identity", "statement": "Outcome status is exposed only to its authenticated owner."},
+    {"id": "C-01", "kind": "constraint", "priority": "must", "owner": "privacy", "statement": "The first release keeps operational records in its approved region."},
+    {"id": "A-01", "kind": "assumption", "priority": "could", "owner": "product", "statement": "Initial peak planning load is eight times the daily mean until measured traffic replaces the assumption."}
+  ],
+  "cases": [
+    {"id": "T-01", "covers": ["F-01"], "given": "Exactly one available copy and two different eligible requests", "when": "Both requests contend for that copy", "then": "One confirmation and one unavailable outcome are returned, and the inventory audit shows exactly one decrement."},
+    {"id": "T-02", "covers": ["F-02"], "given": "An authorized reservation was committed and its HTTP response was lost", "when": "The same authorized client resends the same key and payload", "then": "It receives the recorded outcome with no further stock decrement."},
+    {"id": "T-03", "covers": ["Q-01"], "given": "A 28-day ledger of eligible attempts with end-to-end duration and outcome", "when": "An outcome and latency indicator is evaluated", "then": "Successful attempts at or below 250 ms count as good. Timeouts, server failures and slower attempts count as bad."},
+    {"id": "T-04", "covers": ["Q-02"], "given": "Two authenticated readers in different accounts and a known operation key", "when": "The second reader asks for the first reader's outcome", "then": "The system returns the documented inaccessible-resource result and no private outcome fields."},
+    {"id": "T-05", "covers": ["C-01"], "given": "The documented region policy and an infrastructure inventory", "when": "A deployment and its logs and backups are classified by region", "then": "Every operational record system is in the approved region or the release gate rejects it."}
+  ]
+}

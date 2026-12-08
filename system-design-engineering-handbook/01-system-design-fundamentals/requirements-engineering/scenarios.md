@@ -1,0 +1,9 @@
+# Five requirements engineering scenarios
+
+Use the testable business and quality model in [theory](theory.md), then compare with the [worked scenario responses](solutions/scenarios.md). All vignettes are fictional.
+
+1. **Library pickup at semester start.** 100,000 readers make eight attempts each on a peak day. Faculty want exact 200 ms p95 confirmation and instant reminder delivery. Define separate service objectives, a hypothesis for surge traffic, and no-oversell and dependency-failure tests. Give a release decision for one month of historical counts at very different demand levels.
+2. **Clinic scheduling shared account.** Administrators can see appointment times but not patient notes. Staff assign temporary reviewers. Write resource-level requirements and Given/When/Then cases for expired assignment, cross-tenant access and an identity outage. Explain what gets monitored and retained.
+3. **Cancellation semantics failure.** The display told users a cancellation succeeded after only enqueuing a request. Build a user story, state definition, business failure acceptance cases, and a migration of the API statuses. Preserve prior callers through the change.
+4. **Operations cost boundary.** A legal team asks for six months of retry state, and operations cannot exceed a fixed database cost. 45,000 terminal outcomes arrive daily at 600 bytes each, two copies. Estimate total size and compare shorter windows, minimal tombstones and larger capacity. Distinguish facts, assumptions and product promises.
+5. **Contract after expansion.** Service adds a second facility whose request volume is one tenth of the first site. Global SLO passes but nearly all errors are at the smaller facility. Design aggregation, per-facility checks, measurement population and evidence needed to change priorities. Include a low-count case with no misleading success.

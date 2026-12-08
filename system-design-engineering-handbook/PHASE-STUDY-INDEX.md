@@ -26,3 +26,7 @@ Hands-on companion: [Runnable Java design labs](labs/README.md).
 | 18 | [Observability, Performance Engineering and SRE](18-observability-performance/README.md) | [Exercises](18-observability-performance/PRACTICE.md) | [Answer](18-observability-performance/SOLUTIONS.md) |
 | 19 | [Real-World System Design Case Studies](19-system-design-case-studies/README.md) | [Exercises](19-system-design-case-studies/PRACTICE.md) | [Answer](19-system-design-case-studies/SOLUTIONS.md) |
 | 20 | [System Design Interview Preparation](20-interview-preparation/README.md) | [Exercises](20-interview-preparation/PRACTICE.md) | [Answer](20-interview-preparation/SOLUTIONS.md) |
+
+## Dedicated topic work
+
+- [Requirements engineering](01-system-design-fundamentals/requirements-engineering/theory.md), with [practice](01-system-design-fundamentals/requirements-engineering/practical-tasks.md) and [assessment](01-system-design-fundamentals/requirements-engineering/assessment.md).

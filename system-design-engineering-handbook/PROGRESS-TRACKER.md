@@ -1963,3 +1963,11 @@ Use these checkboxes to record your own evidence. Material availability is in [c
     - [ ] Follow-up questions.
     - [ ] Evaluation rubric.
     - [ ] Complete reference solution.
+
+## Added dedicated Phase 1 work
+
+- [ ] [Requirements engineering](01-system-design-fundamentals/requirements-engineering/theory.md)
+- [ ] [Guided and independent practice](01-system-design-fundamentals/requirements-engineering/practical-tasks.md)
+- [ ] [Five workplace scenarios](01-system-design-fundamentals/requirements-engineering/scenarios.md)
+- [ ] [Interview questions](01-system-design-fundamentals/requirements-engineering/interview-questions.md)
+- [ ] [Assessment](01-system-design-fundamentals/requirements-engineering/assessment.md)

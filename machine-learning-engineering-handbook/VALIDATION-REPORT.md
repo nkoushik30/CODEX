@@ -10,6 +10,12 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 - The demonstration reproduced baseline MAE 24, near-zero fit MAE on a noiseless synthetic relation, and correct XOR classifications. These are fixture results without production or generalization claims.
 - The loopback inference endpoint passed two live HTTP checks covering a normal score and rejected boolean input. It uses fixed synthetic weights. No hosted model, AWS environment, fine-tuning, real-world dataset or GPU benchmark was exercised in this batch.
 
+## Dedicated topic verification
+
+[Python types, conversions, operators and control flow](01-python-programming/python-fundamentals/chapters/03-types-conversions-operators-and-control-flow.md). All eight numeric feature tests and eight prior Python fundamentals tests passed on CPython 3.12.14. The executable fixture accepted `12.5` and `0.0`, skipped one heartbeat and rejected a boolean and a nonfinite value. No model was trained for this topic.
+
+The dedicated batch link check covered 98 authored Markdown files and 262 relative links in this handbook, with zero errors.
+
 ## Opening package snapshot
 
 ### ML Engineering validation report

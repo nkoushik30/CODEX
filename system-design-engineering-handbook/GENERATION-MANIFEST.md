@@ -4,9 +4,11 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `01-system-design-fundamentals/requirements-engineering/theory.md`.
+**Exact next dedicated chapter:** `01-system-design-fundamentals/scalability/theory.md`.
 
-The existing opening packages remain in place. Use the [phase index](PHASE-STUDY-INDEX.md) for phase study and the [topic depth audit](TOPIC-DEPTH-AUDIT.md) for dedicated package status. The [validation report](VALIDATION-REPORT.md) distinguishes runnable code, tested applications, and exercises that still require a real deployment.
+Most recent dedicated package: [Requirements engineering](01-system-design-fundamentals/requirements-engineering/theory.md). Dedicated package available with 14 exercises, scenarios, assessment and verified traceability fixtures.
+
+See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 
 ## Opening package snapshot
 

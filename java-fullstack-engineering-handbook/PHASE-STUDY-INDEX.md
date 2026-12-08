@@ -24,3 +24,7 @@ Hands-on companion: [Local full stack capstone](projects/catalog/README.md).
 | 16 | [DevOps and AWS Deployment for Java Developers](16-devops-aws-deployment/README.md) | [Exercises](16-devops-aws-deployment/PRACTICE.md) | [Answer](16-devops-aws-deployment/SOLUTIONS.md) |
 | 17 | [System Design and Software Architecture](17-system-design-architecture/README.md) | [Exercises](17-system-design-architecture/PRACTICE.md) | [Answer](17-system-design-architecture/SOLUTIONS.md) |
 | 18 | [Capstone Projects and Interview Preparation](18-capstone-projects-interviews/README.md) | [Exercises](18-capstone-projects-interviews/PRACTICE.md) | [Answer](18-capstone-projects-interviews/SOLUTIONS.md) |
+
+## Dedicated topic work
+
+- [Program structure, types and operators](01-core-java/java-programming-fundamentals/chapters/01-program-structure-types-and-operators.md), with [practice](01-core-java/java-programming-fundamentals/practical-tasks.md) and [assessment](01-core-java/java-programming-fundamentals/assessment.md).

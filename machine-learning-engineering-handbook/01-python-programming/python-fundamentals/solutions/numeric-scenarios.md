@@ -1,0 +1,7 @@
+# Numeric feature scenario reference decisions
+
+1. `isinstance(True,int)` succeeds and truth-to-numeric conversion yields 1. Define an exact built-in numeric policy or an explicit adapter for producer-specific booleans. Alert on unexpected type and validate a mixed fixture. Consider whether the feature changed meaning before rolling forward.
+2. With `median=0.5`, `0 or median` yields 0.5. Use `value is None`, preserve observed zero and add missing flag if the model needs it. Put validation and normalization behind one versioned contract and compare identical train/serve fixture transformations.
+3. Define buckets `[n*1000,(n+1)*1000)` and derive `n=offset//1000`. -1 and -1000 go to start -1000, and 0 goes to start 0. Test adjacent negatives and the endpoint. Do not change historical used windows without assessing derived data and model version.
+4. Reject nonfinite values before scoring and use `json.dumps(..., allow_nan=False)` in strict serialization checks. Quote no raw user payload in diagnostics. Record timestamp, row reference and `not_finite` under authorized access. Treat batch reject or quarantine as a separate release policy.
+5. Collect counts while consuming a source once. Assert conservation for the chosen scope. A retry is a new read or a replay from a stable offset, so preserve event identity at the outer ingestion layer and deduplicate only under a documented repeated-event rule. Validate empty sources and deliberate duplicate events separately.

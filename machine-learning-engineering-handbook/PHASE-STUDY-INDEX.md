@@ -26,3 +26,7 @@ Hands-on companion: [Runnable Python phase labs](labs/README.md).
 | 18 | [MLOps and AWS Machine Learning Engineering](18-mlops-aws/README.md) | [Exercises](18-mlops-aws/PRACTICE.md) | [Answer](18-mlops-aws/SOLUTIONS.md) |
 | 19 | [ML System Design and Responsible AI](19-ml-system-design-responsible-ai/README.md) | [Exercises](19-ml-system-design-responsible-ai/PRACTICE.md) | [Answer](19-ml-system-design-responsible-ai/SOLUTIONS.md) |
 | 20 | [Capstone Projects and Interview Preparation](20-capstone-projects-interviews/README.md) | [Exercises](20-capstone-projects-interviews/PRACTICE.md) | [Answer](20-capstone-projects-interviews/SOLUTIONS.md) |
+
+## Dedicated topic work
+
+- [Python types, conversions, operators and control flow](01-python-programming/python-fundamentals/chapters/03-types-conversions-operators-and-control-flow.md), with [practice](01-python-programming/python-fundamentals/practical-tasks/numeric-types.md) and [assessment](01-python-programming/python-fundamentals/numeric-assessment.md).

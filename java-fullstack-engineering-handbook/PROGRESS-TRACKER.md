@@ -1665,3 +1665,11 @@ Use these boxes to record your own work. Availability lives in [content status](
     - [ ] Representative screenshots only when actually produced.
     - [ ] Resume-ready project description.
     - [ ] Project-specific interview questions.
+
+## Added dedicated Phase 1 work
+
+- [ ] [Program structure, types and operators](01-core-java/java-programming-fundamentals/chapters/01-program-structure-types-and-operators.md)
+- [ ] [Guided and independent practice](01-core-java/java-programming-fundamentals/practical-tasks.md)
+- [ ] [Five workplace scenarios](01-core-java/java-programming-fundamentals/scenarios.md)
+- [ ] [Interview questions](01-core-java/java-programming-fundamentals/interview-questions.md)
+- [ ] [Assessment](01-core-java/java-programming-fundamentals/assessment.md)

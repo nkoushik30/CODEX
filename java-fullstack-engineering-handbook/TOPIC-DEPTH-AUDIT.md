@@ -7,7 +7,7 @@ Source: [the original syllabus](ROADMAP.md).
 | Phase | Syllabus module | Dedicated package status |
 |---:|---|---|
 | 1 | Java ecosystem and architecture | Existing opening package. See course index for its actual scope. |
-| 1 | Java programming fundamentals | Phase coverage. Dedicated package pending. |
+| 1 | Java programming fundamentals | [Program structure, types and operators](01-core-java/java-programming-fundamentals/chapters/01-program-structure-types-and-operators.md). First dedicated chapter available. Control flow, methods, arrays, string operations and I/O depth remain pending. |
 | 2 | Object-Oriented Programming | Phase coverage. Dedicated package pending. |
 | 3 | Exception handling | Phase coverage. Dedicated package pending. |
 | 3 | Java Collections Framework | Phase coverage. Dedicated package pending. |

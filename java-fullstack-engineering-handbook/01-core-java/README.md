@@ -6,7 +6,7 @@ Most backend failures begin with evidence from a running program. Learning the c
 
 - [Java ecosystem and architecture](java-ecosystem-and-architecture/README.md) covers compilation, package layout, JDK tools, class loading, runtime memory, GC and release compatibility.
 
-The programming fundamentals topic follows this module. Its planned language, control flow, methods, arrays, strings and input/output coverage appears in the [syllabus](../ROADMAP.md). Use the [content status](../CONTENT-GENERATION-STATUS.md) to see which learning material is available.
+- [Java programming fundamentals](java-programming-fundamentals/README.md) covers structure, types, conversion and operators, with a checked number and pricing CLI. The [syllabus](../ROADMAP.md) lists remaining methods, arrays, strings and input/output material.
 
 ## Phase evidence
 
