@@ -63,7 +63,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 13 | Word embeddings | [Word Embeddings](13-word-embeddings/theory.md). Dedicated skip-gram/CBOW/GloVe, geometry, evaluation, bias and deployment lesson; cosine/memory arithmetic has three passing tests and separate practice, scenarios, interview and assessment materials. No embedding model was trained. |
 | 13 | Sequence modeling | [Sequence Modeling](13-sequence-modeling/theory.md). Dedicated HMM/CRF/RNN/LSTM/GRU, masking, leakage and streaming lesson; three synthetic mask/padding tests pass, with separate practical/scenario/interview/assessment materials. No sequence model was trained. |
 | 13 | Attention and Transformers | [Attention and Transformers](13-attention-transformers/theory.md). Dedicated scaled attention, masks, Transformer blocks, complexity and evaluation lesson; three numerical masked-attention tests pass, with separate practice and assessment materials. No model training/GPU was run. |
-| 13 | Transformer-based NLP models | Phase coverage. Dedicated package pending. |
+| 13 | Transformer-based NLP models | [Transformer-Based NLP Models](13-transformer-based-nlp-models/theory.md). Dedicated model families, fine-tuning, token/QA alignment, PEFT, evaluation, serving and safety lesson; three label/mask contract tests pass with separate practice and assessments. No Transformer runtime/training was executed. |
 | 13 | NLP projects | Phase coverage. Dedicated package pending. |
 | 14 | Time series fundamentals | Phase coverage. Dedicated package pending. |
 | 14 | Classical forecasting | Phase coverage. Dedicated package pending. |

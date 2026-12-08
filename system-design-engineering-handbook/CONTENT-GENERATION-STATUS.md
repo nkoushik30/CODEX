@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Probabilistic Data Structures](13-probabilistic-data-structures/theory.md) now covers Bloom, HLL, Count-Min and Cuckoo error/cost tradeoffs; its Bloom fixture passes and the topic has separate practice and assessment solutions.
+[Data Processing](14-data-processing/theory.md) now covers batch/stream semantics, event time, delivery, data quality and recovery, with passing synthetic window tests and separate answer sets.
 
 ## Opening package snapshot
 

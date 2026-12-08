@@ -229,7 +229,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated batch
 
-[Infrastructure and Observability](16-infrastructure-observability/theory.md) now covers IaC, telemetry, SLIs/SLOs, alerting and Java runtime signals, with passing SLO arithmetic and separate practice solutions.
+[Low-Level Design](17-low-level-design/theory.md) now covers object modeling, SOLID, state, concurrency and test design, with a passing state fixture and separate practice/assessment solutions.
 
 ## Opening package snapshot
 

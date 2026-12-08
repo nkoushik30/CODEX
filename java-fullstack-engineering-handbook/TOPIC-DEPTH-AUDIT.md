@@ -63,7 +63,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 16 | AWS fundamentals | [AWS Fundamentals](16-aws-fundamentals/theory.md). Dedicated IAM/network/compute/storage/reliability/cost lesson and AWS references; two local policy-shape tests pass with separate practice, scenarios, interviews and assessment solutions. No IAM evaluator or AWS account check ran. |
 | 16 | Deployment architectures | [Deployment Architectures](16-deployment-architectures/theory.md). Dedicated compute/topology, release, reliability and recovery lesson; three local canary threshold tests pass with separate practice/scenario/interview/assessment solutions. The fixture does not model statistical rollout confidence. |
 | 16 | Infrastructure and observability | [Infrastructure and Observability](16-infrastructure-observability/theory.md). Dedicated IaC, telemetry, SLI/SLO, alerting and Java signals lesson; three SLO budget tests pass with separate practice, scenarios, interview and assessment solutions. No Terraform or telemetry backend was exercised. |
-| 17 | Low-level design | Phase coverage. Dedicated package pending. |
+| 17 | Low-level design | [Low-Level Design](17-low-level-design/theory.md). Dedicated requirements, SOLID, object/state, patterns, concurrency and test process; two state-transition checks pass, with separate practice, scenario, interview and assessment solutions. |
 | 17 | Design patterns | Phase coverage. Dedicated package pending. |
 | 17 | Software architecture | Phase coverage. Dedicated package pending. |
 | 17 | High-level system design | Phase coverage. Dedicated package pending. |

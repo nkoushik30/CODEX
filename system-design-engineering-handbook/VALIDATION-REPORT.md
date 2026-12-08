@@ -1,3 +1,7 @@
+## Dedicated topic verification · Data Processing
+
+Markdown link validation covered 665 files and 1087 relative links with zero errors. Two tests passed for synthetic tumbling-window counts, watermark exclusion and invalid window size. No distributed state, checkpoint, backpressure or exactly-once behavior was exercised.
+
 ## Dedicated topic verification · Probabilistic Data Structures
 
 Markdown link validation covered 655 files and 1076 relative links with zero errors. Three tests passed for sample Bloom insertion lookup, empty-filter behavior and parameter validation. They do not measure false-positive rate or target-scale performance.

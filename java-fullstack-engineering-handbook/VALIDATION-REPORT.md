@@ -1,3 +1,7 @@
+## Dedicated topic verification · Low-Level Design
+
+Markdown link validation covered 652 files and 1076 relative links with zero errors. Two local tests passed for valid and invalid state transitions. No Java concurrency, persistence transaction or race was tested.
+
 ## Dedicated topic verification · Infrastructure and Observability
 
 Markdown link validation covered 642 files and 1065 relative links with zero errors. Three standard-library tests passed for allowed-failure budget, burn rate and invalid inputs. No IaC plan, telemetry backend or alert pipeline ran.

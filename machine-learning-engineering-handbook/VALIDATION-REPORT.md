@@ -1,3 +1,7 @@
+## Dedicated topic verification · Transformer-Based NLP Models
+
+Markdown link validation covered 656 files and 1042 relative links with zero errors. Three tests passed for toy subword label alignment, masked loss arithmetic and invalid indices. No pretrained model, tokenizer, GPU or quality result is claimed.
+
 ## Dedicated topic verification · Attention and Transformers
 
 Markdown link validation covered 646 files and 1031 relative links with zero errors. Three standard-library tests passed for masked attention output/weights and invalid mask. No gradients, GPU, Transformer model or training were evaluated.

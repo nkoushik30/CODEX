@@ -67,7 +67,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 13 | Storage systems | [Storage Systems](13-storage-systems/theory.md). Dedicated block/file/object/database, capacity, durability, operations and recovery tradeoffs; three capacity/restore tests pass, with separate practice, scenario, interview and assessment solutions. |
 | 13 | Search systems | [Search Systems](13-search-systems/theory.md). Dedicated analyzers, inverted/vector/hybrid retrieval, indexing, consistency, authorization and operations; three freshness helper tests pass, with separate practice/scenarios/interviews/assessment. No search engine or relevance benchmark was run. |
 | 13 | Probabilistic data structures | [Probabilistic Data Structures](13-probabilistic-data-structures/theory.md). Dedicated Bloom/HLL/Count-Min/Cuckoo design and error tradeoffs; three Bloom membership/parameter tests pass, with separate practice, scenarios, interviews and assessment solutions. No statistical FPR benchmark was run. |
-| 13 | Data processing | Phase coverage. Dedicated package pending. |
+| 13 | Data processing | [Data Processing](14-data-processing/theory.md). Dedicated batch/stream, event-time, delivery semantics, lake/warehouse, quality and recovery lesson; two synthetic window/late-event tests pass with separate tasks, scenarios, interviews and assessments. No distributed processor ran. |
 | 14 | Step 1 — Clarify the problem | Phase coverage. Dedicated package pending. |
 | 14 | Step 2 — Estimate scale | Phase coverage. Dedicated package pending. |
 | 14 | Step 3 — Design APIs | Phase coverage. Dedicated package pending. |

@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Attention and Transformers](13-attention-transformers/theory.md) now covers attention math/masks, block architecture, complexity and evaluation, with passing masked numerical examples and separate practice materials.
+[Transformer-Based NLP Models](13-transformer-based-nlp-models/theory.md) now covers fine-tuning and NLP task alignment, serving and safety; label/mask examples pass and practice solutions are separate.
 
 ## Opening package snapshot
 
