@@ -83,7 +83,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 15 | Identity Systems | [Identity Systems](15-identity-systems/theory.md). Federation, token validation, workload identity, authorization, lifecycle and recovery; three decoded-claim fixture tests pass with separate practice/scenario/interview/assessment answers. No signature or production policy was tested. |
 | 15 | Cryptography fundamentals | [Cryptography Fundamentals](15-cryptography-fundamentals/theory.md). AEAD/TLS, key lifecycle, passwords, recovery and migration; three key-rotation planning tests pass with separate practice/scenario/interview/assessment answers. No cryptography was performed. |
 | 15 | Application and Infrastructure Security | [Application and Infrastructure Security](15-application-infrastructure-security/theory.md). Input/auth controls, cloud identity, CI supply chain, containers, network and incident response; three baseline validator tests pass with separate exercises and answers. No infrastructure was inspected. |
-| 15 | Security architecture case studies | Phase coverage. Dedicated package pending. |
+| 15 | Security architecture case studies | [Security Architecture Case Studies](15-security-architecture-case-studies/theory.md). Multi-tenant, payments, cloud, document and supply-chain cases with threat/control/evidence method; three case-template tests pass with separate exercises and solutions. No deployment was inspected. |
 | 16 | Reliability fundamentals | Phase coverage. Dedicated package pending. |
 | 16 | Failure handling | Phase coverage. Dedicated package pending. |
 | 16 | Disaster recovery | Phase coverage. Dedicated package pending. |

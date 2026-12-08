@@ -1,3 +1,7 @@
+## Dedicated topic verification · Security Architecture Case Studies
+
+Repository link audit covered 825 Markdown files and 1270 relative links with zero errors. Three tests passed for case template completeness and blank-field rejection. No threat severity, controls or deployed system were assessed.
+
 ## Dedicated topic verification · Application and Infrastructure Security
 
 Repository link audit covered 815 Markdown files and 1258 relative links with zero errors. Three tests passed for required runtime-baseline fields. The fixture did not inspect infrastructure, containers or cloud policies.

@@ -1,3 +1,7 @@
+## Dedicated topic update · Security Architecture Case Studies
+
+[Security Architecture Case Studies](15-security-architecture-case-studies/README.md): Applied tenant, payment, cloud, document and supply-chain threat design with case template fixture and separate solutions. No deployed controls were inspected.
+
 ## Dedicated topic update · Application and Infrastructure Security
 
 [Application and Infrastructure Security](15-application-infrastructure-security/README.md): Application controls, cloud/IAM, CI/runtime supply chain and response with baseline fixture and separate practice/answers. No real infrastructure was checked.

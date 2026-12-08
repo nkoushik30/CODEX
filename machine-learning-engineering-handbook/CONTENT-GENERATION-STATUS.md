@@ -1,3 +1,7 @@
+## Dedicated topic update · LLM Evaluation
+
+[LLM Evaluation](15-llm-evaluation/README.md): Rubrics, holdouts, judge calibration, safety and production metrics with toy metric/gate tests and separate solutions. No model was evaluated.
+
 ## Dedicated topic update · LLM Serving and Optimization
 
 [LLM Serving and Optimization](15-llm-serving-optimization/README.md): Inference memory, batching, capacity, rollout and cost with a KV arithmetic fixture and separate exercises/solutions. No model/accelerator benchmark ran.

@@ -79,7 +79,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 15 | Retrieval-Augmented Generation | [Retrieval-Augmented Generation](15-retrieval-augmented-generation/theory.md). Ingestion, retrieval/reranking, evidence, access filters, evaluation and freshness; three citation-ID helper tests pass with separate tasks, scenarios, interviews and assessment key. No source entailment/model/index was exercised. |
 | 15 | AI agents | [AI Agents](15-ai-agents/theory.md). Tool authority, budgets, approvals, retries, memory and evaluations; three execution-budget tests pass with separate practice, scenarios, interviews and assessment key. No agent/tools were run. |
 | 15 | LLM serving and optimization | [LLM Serving and Optimization](15-llm-serving-optimization/theory.md). KV memory, batching, quantization, capacity, rollout and cost; three estimator checks pass with separate task/scenario/interview/assessment solutions. No model or accelerator was benchmarked. |
-| 15 | LLM evaluation | Phase coverage. Dedicated package pending. |
+| 15 | LLM evaluation | [LLM Evaluation](15-llm-evaluation/theory.md). Task metrics, test design, human/LLM judges, safety and online monitoring; three toy metric/gate tests pass with separate tasks, scenarios, interviews and assessment key. No model/benchmark was evaluated. |
 | 16 | Reinforcement Learning | Phase coverage. Dedicated package pending. |
 | 17 | Machine learning software architecture | Phase coverage. Dedicated package pending. |
 | 17 | Model serialization | Phase coverage. Dedicated package pending. |

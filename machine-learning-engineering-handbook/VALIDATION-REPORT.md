@@ -1,3 +1,7 @@
+## Dedicated topic verification · LLM Evaluation
+
+Repository link audit covered 826 Markdown files and 1236 relative links with zero errors. Three tests passed for toy precision/recall, threshold and safety-gate logic. No model, benchmark, human evaluation or judge calibration was run.
+
 ## Dedicated topic verification · LLM Serving and Optimization
 
 Repository link audit covered 816 Markdown files and 1224 relative links with zero errors. Three tests passed for KV tensor byte arithmetic and dimension bounds. It is an estimate only; no runtime/model/accelerator benchmark ran.
