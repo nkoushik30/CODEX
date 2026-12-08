@@ -1,3 +1,7 @@
+## Dedicated topic verification · Feature Stores
+
+Repository link audit covered 945 Markdown files and 1378 relative links with zero errors. Three tests passed for toy value/schema parity. No event-time join, feature store, freshness or tenant isolation was exercised.
+
 ## Dedicated topic verification · Pipeline Orchestration
 
 Repository link audit covered 935 Markdown files and 1366 relative links with zero errors. Three tests passed for workflow DAG cycle and node validation. No orchestrator, task execution or retry was exercised.

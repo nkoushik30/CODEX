@@ -1,3 +1,7 @@
+## Dedicated topic update · Feature Stores
+
+[Feature Stores](18-feature-stores/README.md): Offline/online parity, point-in-time correctness, freshness, governance and backfills with fixture and separate solutions. No store was run.
+
 ## Dedicated topic update · Pipeline Orchestration
 
 [Pipeline Orchestration](18-pipeline-orchestration/README.md): DAG execution, retries, backfills, approvals and security with structural validator and separate solutions. No orchestrator ran.

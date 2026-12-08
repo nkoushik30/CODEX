@@ -1,3 +1,7 @@
+## Dedicated topic update · Observability
+
+[Observability](18-observability/README.md): Metrics, logs, traces, cardinality, dashboards and alerts with small cardinality fixture and separate solutions. No backend was used.
+
 ## Dedicated topic update · AWS Architecture Case Studies
 
 [AWS Architecture Case Studies](17-aws-architecture-case-studies/README.md): Applied AWS patterns for web, commerce, ML, data, streaming and recovery with design checklist fixture and separate solutions. No resources were deployed.

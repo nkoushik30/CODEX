@@ -1,3 +1,7 @@
+## Dedicated topic verification · Observability
+
+Repository link audit covered 945 Markdown files and 1414 relative links with zero errors. Three tests passed for unique label tuple cardinality and threshold logic. No telemetry backend, trace or alert path was configured.
+
 ## Dedicated topic verification · AWS Architecture Case Studies
 
 Repository link audit covered 935 Markdown files and 1402 relative links with zero errors. Three tests passed for design review field completeness. No AWS services, prices, quotas or deployments were validated.
