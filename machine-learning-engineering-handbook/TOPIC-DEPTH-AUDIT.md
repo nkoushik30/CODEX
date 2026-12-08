@@ -38,7 +38,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 9 | Dimensionality reduction | [Dimensionality Reduction](09-dimensionality-reduction/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 9 | Anomaly detection | [Anomaly Detection](09-anomaly-detection/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 9 | Association rule learning | [Association Rule Learning](09-association-rule-learning/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
-| 10 | Regression metrics | Phase coverage. Dedicated package pending. |
+| 10 | Regression metrics | [Regression Metrics](10-regression-metrics/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 10 | Classification metrics | Phase coverage. Dedicated package pending. |
 | 10 | Clustering metrics | Phase coverage. Dedicated package pending. |
 | 10 | Validation techniques | Phase coverage. Dedicated package pending. |

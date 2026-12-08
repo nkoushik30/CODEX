@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Regression Metrics Markdown link validation covered 408 Markdown files and 741 relative links with zero errors.
+
+[Regression Metrics](10-regression-metrics/README.md): Three tests passed for metric arithmetic, pinball loss, constant-target handling and invalid vectors. No business-optimal metric is inferred.
+
+
 ## Dedicated topic verification · Association Rule Learning Markdown link validation covered 399 Markdown files and 729 relative links with zero errors.
 
 [Association Rule Learning](09-association-rule-learning/README.md): Two tests passed for known support/confidence/lift arithmetic and invalid itemset inputs. It does not mine frequent itemsets or establish statistical significance.

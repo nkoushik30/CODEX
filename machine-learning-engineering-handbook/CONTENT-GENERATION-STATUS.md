@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Regression Metrics
+
+[Regression Metrics](10-regression-metrics/README.md): The package covers MAE/RMSE/R²/MAPE limitations, quantile loss, horizon/cohort analysis and uncertainty, with tested NumPy helpers plus separate task/scenario/interview/assessment answers.
+
+
 ## Dedicated topic update · Association Rule Learning
 
 [Association Rule Learning](09-association-rule-learning/README.md): The package covers support, confidence, lift, Apriori/FP-growth, thresholds, stability, privacy and non-causal interpretation, with a tested metric helper and separate learning materials.

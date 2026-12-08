@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Rate Limiting Markdown link validation covered 415 Markdown files and 784 relative links with zero errors.
+
+[Rate Limiting](09-rate-limiting/README.md): Three tests passed for burst/refill, cost/capacity handling and wall-clock rollback. The fixture is single-process only and does not validate global quotas.
+
+
 ## Dedicated topic verification · API Architecture Markdown link validation covered 406 Markdown files and 772 relative links with zero errors.
 
 [API Architecture](09-api-architecture/README.md): Three tests passed for method/path/page-size contracts. No network transport, authentication or consumer compatibility integration was run.

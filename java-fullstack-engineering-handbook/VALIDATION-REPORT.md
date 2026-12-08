@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · HTML5 for Full Stack Applications Markdown link validation covered 404 Markdown files and 775 relative links with zero errors.
+
+[HTML5 for Full Stack Applications](11-html5/README.md): Two Python standard-library parser tests passed for landmarks, label target, language and viewport. No browser/accessibility audit was run.
+
+
 ## Dedicated topic verification · Web Application Security Markdown link validation covered 395 Markdown files and 763 relative links with zero errors.
 
 [Web Application Security](10-web-application-security/README.md): Java 21 compilation with -Xlint:all -Werror passed and four return-URL allowlist checks passed. This is a narrow control test, not a security audit.

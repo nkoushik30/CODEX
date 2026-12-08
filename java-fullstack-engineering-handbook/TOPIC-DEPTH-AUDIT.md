@@ -38,7 +38,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 10 | JWT and token security | [JWT and Token Security](10-jwt-token-security/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 10 | OAuth and OpenID Connect | [OAuth 2.0 and OpenID Connect](10-oauth-openid-connect/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 10 | Web application security | [Web Application Security](10-web-application-security/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
-| 11 | HTML5 | Phase coverage. Dedicated package pending. |
+| 11 | HTML5 | [HTML5 for Full Stack Applications](11-html5/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 11 | CSS3 | Phase coverage. Dedicated package pending. |
 | 11 | JavaScript | Phase coverage. Dedicated package pending. |
 | 11 | TypeScript | Phase coverage. Dedicated package pending. |

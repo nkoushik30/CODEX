@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · HTML5 for Full Stack Applications
+
+[HTML5 for Full Stack Applications](11-html5/README.md): The HTML package covers semantic structure, forms, accessibility, media, storage, security and progressive enhancement with 12 practical tasks, five scenarios and separate interview/assessment solutions.
+
+
 ## Dedicated topic update · Web Application Security
 
 [Web Application Security](10-web-application-security/README.md): The web-security package covers trust boundaries, validation/encoding, access control, CSRF, sessions, SSRF, headers, secrets and testing, with separate tasks, scenarios, interviews and assessment answers.

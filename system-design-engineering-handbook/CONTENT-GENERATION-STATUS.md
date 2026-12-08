@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Rate Limiting
+
+[Rate Limiting](09-rate-limiting/README.md): The package compares fixed/sliding windows and token/leaky buckets, keying, distributed limits, 429, retry budgets and fail behavior, with a tested local token bucket and separate answers.
+
+
 ## Dedicated topic update · API Architecture
 
 [API Architecture](09-api-architecture/README.md): The package compares REST, GraphQL, gRPC and messaging with contract evolution, authorization, retries, deadlines, rate/cost bounds and operations, plus separate tasks/scenarios/interview/assessment answers.
