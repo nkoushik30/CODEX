@@ -1,5 +1,13 @@
 # Validation Report
 
+## Dedicated topic verification · Relational database fundamentals
+
+[Relational database fundamentals](05-databases/relational-database-fundamentals/README.md) passed three sqlite3 tests for primary/foreign/unique/CHECK enforcement, composite lookup and rollback on invalid transaction. The tests use SQLite, not target deployment engines. Link validation covered 215 Markdown files and 535 relative links, with zero errors.
+
+## Dedicated topic verification · Relational database fundamentals
+
+[Relational database fundamentals](05-databases/relational-database-fundamentals/README.md) passed three CPython sqlite3 tests for primary/foreign/unique/check constraints, transaction rollback and a composite lookup. SQLite results do not validate PostgreSQL/MySQL isolation, plans or durability.
+
 ## Dedicated topic verification · Data Structures and Algorithms
 
 [Data Structures and Algorithms Using Java](04-data-structures-algorithms/README.md) compiled on Java 21 with `--release 21 -Xlint:all -Werror`; 104 assertions/examples passed, including 100 seeded merge-sort comparisons against `Arrays.sort`. This does not benchmark algorithm performance. Link validation covered 206 Markdown files and 524 relative links, with zero errors.

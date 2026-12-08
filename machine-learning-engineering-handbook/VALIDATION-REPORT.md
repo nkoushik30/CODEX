@@ -1,5 +1,13 @@
 # Validation Report
 
+## Dedicated topic verification · Data Structures and Algorithms
+
+[Data Structures and Algorithms](03-data-structures-algorithms/README.md) passed three CPython tests, including 100 seeded merge-sort comparisons, duplicate lower-bound behavior and BFS boundaries. No large-array performance test was run. Link validation covered 220 Markdown files and 505 relative links, with zero errors.
+
+## Dedicated topic verification · Data Structures and Algorithms
+
+[Data Structures and Algorithms](03-data-structures-algorithms/README.md) passed three CPython tests, including 100 seeded sort comparisons against `sorted`, lower-bound boundaries and BFS validation. No large-scale performance test was run.
+
 ## Dedicated topic verification · Information theory
 
 [Information theory](02-mathematics-for-machine-learning/information-theory/README.md) passed four CPython tests for entropy, KL support, cross-entropy and mutual information on exact small distributions. No sample estimator or real model was evaluated. Link validation covered 212 Markdown files and 496 relative links, with zero errors.

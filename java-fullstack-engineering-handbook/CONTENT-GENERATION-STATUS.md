@@ -1,5 +1,13 @@
 # Content Generation Status
 
+## Dedicated topic update · Relational database fundamentals
+
+[Relational database fundamentals](05-databases/relational-database-fundamentals/README.md) covers keys, normalization, constraints, transactions, isolation and indexing, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. SQLite tests validate local fixture constraints and rollback only.
+
+## Dedicated topic update · Relational database fundamentals
+
+[Relational database fundamentals](05-databases/relational-database-fundamentals/README.md) covers relation/key design, normalization, ACID/isolation and indexes, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Three in-memory SQLite tests validate selected constraints and rollback only.
+
 ## Dedicated topic update · Data Structures and Algorithms
 
 [Data Structures and Algorithms Using Java](04-data-structures-algorithms/README.md) covers complexity, core structures, sorting/searching, graphs, dynamic programming and correctness, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. A Java 21 verifier runs deterministic examples and 100 seeded differential sort cases.

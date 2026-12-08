@@ -1,5 +1,13 @@
 # Content Generation Status
 
+## Dedicated topic update · Data Structures and Algorithms
+
+[Data Structures and Algorithms](03-data-structures-algorithms/README.md) covers core Python structures, complexity, search/sort, graph traversal and dynamic programming, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Three test methods include 100 seeded sort/reference cases.
+
+## Dedicated topic update · Data Structures and Algorithms
+
+[Data Structures and Algorithms](03-data-structures-algorithms/README.md) covers Python structures, complexity, search/sort, graphs and dynamic programming, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Tests compare sorting to the standard library over 100 seeded inputs.
+
 ## Dedicated topic update · Information theory
 
 [Information theory](02-mathematics-for-machine-learning/information-theory/README.md) covers entropy, cross-entropy, KL, mutual information and ML connections, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Four tests use small exact distributions, not sample-based estimation.

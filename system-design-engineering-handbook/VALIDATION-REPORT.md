@@ -1,5 +1,13 @@
 # Validation Report
 
+## Dedicated topic verification · Object-oriented design
+
+[Object-oriented design](04-object-oriented-design/README.md) compiled on OpenJDK 21 with `--release 21 -Xlint:all -Werror`; five assertions passed for valid, repeated and rejected reservation transitions. No persistence or concurrency was exercised. Link validation covered 225 Markdown files and 539 relative links, with zero errors.
+
+## Dedicated topic verification · Object-oriented design
+
+[Object-oriented design foundations](04-object-oriented-design/README.md) compiled on Java 21 with `-Xlint:all -Werror` and passed five assertions for pending, confirmation, cancellation and illegal transition behavior. No persisted or concurrent lifecycle was tested.
+
 ## Dedicated topic verification · Practical concurrency engineering
 
 [Practical concurrency engineering](03-practical-concurrency-engineering/README.md) passed three CPython tests for exponential growth, cap, jitter scaling and input validation. No distributed service or retry storm was exercised. Link validation covered 217 Markdown files and 529 relative links, with zero errors.

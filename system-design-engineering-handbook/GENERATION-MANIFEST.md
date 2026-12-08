@@ -4,7 +4,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `04-object-oriented-design/theory.md`.
+**Exact next dedicated chapter:** `04-solid-principles/theory.md`.
 
 Most recent dedicated package: [DNS](02-networking-communication/dns/theory.md). Practice, scenario, interview, assessment and validation records accompany the topic.
 
@@ -19,6 +19,8 @@ Concurrency now has an in-process idempotent ledger fixture and recovery scenari
 Java concurrency now includes a semaphore gate with scope-safe permits. The limit is per JVM and is not a cluster-wide quota.
 
 Practical concurrency engineering now has retry-budget lessons and a tested capped backoff calculation. Service-level failure behavior remains unvalidated.
+
+Object-oriented design now includes a validated in-memory reservation lifecycle. Cross-process persistence and transition races remain open.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

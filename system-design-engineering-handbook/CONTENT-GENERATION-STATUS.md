@@ -1,5 +1,13 @@
 # Content Generation Status
 
+## Dedicated topic update · Object-oriented design
+
+[Object-oriented design foundations](04-object-oriented-design/README.md) covers encapsulation, abstraction, composition, identity and invariants, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. The Java fixture is in-memory and single-threaded.
+
+## Dedicated topic update · Object-oriented design
+
+[Object-oriented design foundations](04-object-oriented-design/README.md) covers encapsulation, abstraction, composition, invariants and dependency boundaries, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. The Java fixture validates only an in-memory reservation lifecycle.
+
 ## Dedicated topic update · Practical concurrency engineering
 
 [Practical concurrency engineering](03-practical-concurrency-engineering/README.md) covers admission, bounded queues, retry budgets, idempotency, hedging and recovery, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. The helper verifies backoff arithmetic only.
