@@ -8,7 +8,7 @@ Keep package modules, tests, examples and configuration separate. Use unit tests
 
 Validate environment variables and files when the program starts. Define precedence among defaults, environment and configuration. Keep credentials in a protected runtime source. Do not commit or log them. Reproducible ML experiments additionally record code revision, interpreter and dependency resolution, seeds, data version and configuration. A fixed seed improves repeatability for deterministic algorithms but does not make every asynchronous or numerical execution bit-identical.
 
-The adjacent exception lab passes four tests on Python 3.12. It validates behavior in the current environment. Wheel building, clean installation, package-index availability and cross-platform reproducibility remain separate verification steps.
+The adjacent exception lab passes four tests on Python 3.12. A separate [installable project](lab/package-demo/README.md) includes `pyproject.toml`, `requirements-dev.txt`, a `src/` package, environment-driven validated configuration, a mockable data edge, and a seeded sample experiment. Five tests pass; a wheel builds, installs into a separate target directory and runs with `python -m professional_ml`. This verifies one local packaging path. Conda, pytest/Ruff commands and cross-platform or bit-identical numerical reproducibility were not exercised.
 
 ## Sources
 

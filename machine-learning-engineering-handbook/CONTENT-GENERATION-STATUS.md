@@ -382,3 +382,7 @@ Added a bounded, seeded 200,000-row grouped aggregation and memory-footprint pro
 ## Phase 3 · Algorithm scale profile
 
 Added a deterministic 100,000-integer sorting comparison across teaching merge sort, Python `sorted`, and NumPy `argsort`. Outputs match; the local single-run profile is recorded in validation. Timings are hardware/runtime-specific, not generalized.
+
+## Phase 1 · Professional Python package integration
+
+Added an installable `src/` mini-project with typed configuration, environment overrides, mockable input, seeded output and optional lint/test requirements. Five unit tests pass; wheel build and clean target installation succeeded. Conda, pytest/Ruff and cross-platform runs remain unverified.
