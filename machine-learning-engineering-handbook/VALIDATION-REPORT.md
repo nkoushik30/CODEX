@@ -482,7 +482,7 @@ The direct `docs.python.org` execution model page was inaccessible from the envi
 |---|---|
 | Pure Python and NumPy linear algebra fixtures | 12 tests passed on NumPy 2.3.5 / CPython 3.12 |
 | Solve residual, invalid shapes, cosine zero norm, SVD reconstruction, batch transform | Passed |
-| Markdown files and relative links | 1066 files, 1522 links, 0 errors |
+| Markdown files and relative links | 1066 files, 1523 links, 0 errors |
 | Accelerator behavior / production-scale benchmark | Not run |
 
 ## Machine Learning Phase 2 · Probability estimation · 2026-12-08
@@ -493,3 +493,13 @@ The direct `docs.python.org` execution model page was inaccessible from the envi
 | Distribution family and fitting fixture | 9 tests passed |
 | Gaussian fit, independent held-out CDF distance, input validation, seeded bootstrap | Passed |
 | Statistical significance/p-value calibration, representative population study | Not performed |
+
+## Machine Learning Phase 2 · Neural optimization · 2026-12-08
+
+| Check | Result |
+|---|---|
+| Quadratic optimizer and NumPy neural-network tests | 6 passed |
+| Selected analytic gradients vs central differences | Passed |
+| Seeded XOR training / separate validation split / best checkpoint | Passed |
+| Framework autodiff, accelerator, real-data generalization, benchmark | Not run |
+| Markdown files and relative links | 1066 files, 1522 links, 0 errors |

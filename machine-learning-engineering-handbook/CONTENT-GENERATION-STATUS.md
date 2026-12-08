@@ -366,3 +366,7 @@ Added shape-aware NumPy examples for linear solves, residuals, projections, simi
 ## Phase 2 · Probability and distribution estimation
 
 Added data-based sample moments, covariance, Wilson binomial interval, and seeded bootstrap interval; added Gaussian maximum-likelihood fitting, held-out log likelihood and empirical-CDF distance. Nine tests pass in each package. Goodness-of-fit p-values are intentionally omitted because parameter fitting needs calibrated inference; bootstrap design still depends on sampling assumptions.
+
+## Phase 2 · Neural optimization and vector backpropagation
+
+Added a small NumPy two-layer classifier with analytic backprop, Adam updates, held-out validation and best-epoch restoration. Finite-difference gradient, synthetic XOR learning, and validation checks pass. This is a seeded educational example; no deep-learning framework or real-data claim is made.
