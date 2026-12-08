@@ -1,0 +1,5 @@
+# Process triage — solution approach
+
+First record scope and timestamps. Sample `ps` process state and resource use more than once, then compare with `vmstat` and I/O telemetry available on the host. Inspect `free`, `df`, cgroup counters and `/proc/PID/limits`; look for kernel OOM messages and service logs. Check listeners and application traces to distinguish local scheduling/resource pressure from a slow dependency.
+
+Form hypotheses such as CPU queueing, storage wait, memory reclaim/OOM, runaway worker creation or upstream timeout. Use low-impact measurements to eliminate them. If a controlled reproduction is needed, do it on a disposable VM. Apply one bounded change (for example, reduce excessive concurrency or fix a known leak), verify latency and resource metrics over a comparable interval, and retain a rollback. Load average is a count-like measure of runnable/uninterruptible tasks over time on Linux, not CPU percentage; confirm exact metric interpretation for the monitoring tool/kernel.

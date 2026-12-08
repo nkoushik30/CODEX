@@ -34,3 +34,16 @@ Unit-test deterministic preprocessing, schema validation and business rules. Use
 ## References
 
 Python docs: <https://docs.python.org/3/> · pytest: <https://docs.pytest.org/> · Python packaging: <https://packaging.python.org/en/latest/>
+
+
+## Complete topic chapter
+
+Read [Python runtime, projects and testing](chapters/01-runtime-projects-and-testing.md), then attempt its [five engineering scenarios](scenarios/README.md) before reading the separate [solution notes](scenarios/SOLUTIONS.md).
+
+
+## Assessment and task files
+
+Use the [assessment](assessment.md) and its [separate solutions](assessment-solutions.md). The provider challenge lives in [practical tasks](practical-tasks/task-02-provider-adapter.md); do not configure a paid provider for it. The executable JSONL example and unit tests are in [examples](examples/).
+
+
+Dependency management is covered in [chapter 02](chapters/02-dependency-management.md).

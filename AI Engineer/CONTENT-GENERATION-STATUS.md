@@ -1,0 +1,19 @@
+# AI Engineer content-generation status
+
+Status is file-based for 2026-12-08. `Partial` means content exists but does not meet all detailed textbook, exercise, scenario, research and validation requirements in the study-material prompt.
+
+| Phase/topic | File path | Theory | Architecture | Code/examples | Practical tasks/solutions | Scenarios | Interview | References verified | Validation |
+|---|---|---|---|---|---|---|---|---|---|
+| Python engineering | `01-software-and-python-foundations/python-engineering/` | Partial | Partial | Partial | Partial | 5 briefs + notes | 20 in chapter | No (network 403) | 5 Python unit tests passed; py_compile passed |
+| Data quality/lineage | `03-data-engineering-for-ai/data-quality-and-lineage/` | Partial | No | No | 1 lab/solution | No | No | No | Link check only |
+| ML validation/metrics | `04-classical-machine-learning/model-validation-and-metrics/` | Partial | No | No | 1 lab/solution | No | No | No | Link check only |
+| PyTorch training | `05-deep-learning-and-pytorch/pytorch-training/` | Partial | No | Illustrative snippet | No separate lab | No | No | No | Not run |
+| Transformer fundamentals | `06-transformers-and-foundation-models/transformer-fundamentals/` | Partial | No | No | No | No | No | No | Not run |
+| RAG engineering | `08-retrieval-and-rag-systems/rag-engineering/` | Partial | Partial | Conceptual | 1 lab/solution | No | No | No | Link check only |
+| LLM evaluation | `09-evaluation-and-experimentation/llm-evaluation/` | Partial | No | No | No | No | No | No | Not run |
+| Model delivery/monitoring | `12-mlops-and-llmops/model-delivery-and-monitoring/` | Partial | Partial | No | No | No | No | No | Not run |
+| Other phase topics/subtopics | Phase guides 1–14 | Outline only | No | No | No | No | No | No | Not applicable |
+
+Network source requests for Python, pytest and Linux documentation returned HTTP tunnel 403; no external-source content was fetched in this batch. Official links remain citations to verify later. Do not mark references verified until actual source pages are accessed and checked.
+
+## Next file: `02-mathematics-and-data-literacy/chapters/01-linear-algebra-for-ml.md`. Continue the remaining topics phase-by-phase; split large topics into chapters.

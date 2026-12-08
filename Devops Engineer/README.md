@@ -61,3 +61,5 @@ This is an evolving handbook. Phase 1 has dedicated learning guides for Linux, n
 - [Phase 12: Advanced cloud and platform](12-advanced-cloud-platform/README.md)
 - [Phase 13: Capstone projects](13-capstone-projects/README.md)
 - [Phase 14: Interview preparation](14-interview-preparation/README.md)
+
+Detailed generation progress: [CONTENT-GENERATION-STATUS.md](CONTENT-GENERATION-STATUS.md).

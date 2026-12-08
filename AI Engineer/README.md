@@ -40,3 +40,5 @@ The 14 phases progress through software foundations, math/data, classical ML, de
 ## Status
 
 This handbook is an initial learning repository. Phase overview guides are present; the module-level material and exercises are still being expanded. See the manifest and validation report for exact counts.
+
+Detailed generation progress: [CONTENT-GENERATION-STATUS.md](CONTENT-GENERATION-STATUS.md).

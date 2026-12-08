@@ -85,3 +85,16 @@ Commands and service names vary across distributions and versions. Examples are 
 ## Scenario practice
 
 Complete the five cases in [scenario practice](scenarios/README.md); compare your evidence and repair plan with the independent [solutions](scenarios/SOLUTIONS.md).
+
+
+## Process and service management chapter
+
+See [Processes, signals and systemd services](chapters/04-processes-signals-and-services.md) for lifecycle internals, commands, diagnostics, practical work and revision notes. A guided process-lifecycle solution is in [solutions](solutions/process-lifecycle.md).
+
+
+## Assessment
+
+Complete the [assessment](assessment.md) and review the separate [solutions](assessment-solutions.md). Topic-specific interview practice is in [interview questions](interview-questions.md).
+
+
+The independent [process-triage task](practical-tasks/task-03-process-triage.md) builds on the guided process lab; review the separate [solution notes](practical-tasks/SOLUTION.md) after attempting it.

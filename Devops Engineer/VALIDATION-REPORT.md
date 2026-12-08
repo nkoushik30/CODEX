@@ -1,22 +1,19 @@
 # Validation report
 
-Validation performed on 2026-12-07 against generated files in this directory.
+Batch validation performed on 2026-12-08.
 
 | Check | Result |
 |---|---:|
-| Roadmap phases indexed | 14 |
-| Generated Markdown files | 69 |
-| Phase guides | 14 |
-| Phase 1 topic guides | 4 |
-| Phase 2 introductory topic guides | 5 |
-| Phase 3 introductory topic guides | 4 |
-| Local labs and independent solution files | 5 each |
-| Scenario cases with solution notes | 20 |
+| Roadmap phase guides | 14 |
+| Markdown files | 78 |
+| Linux process/service chapter | 1 |
+| Linux labs with solution notes | 3 each (across the repository) |
+| Linux process interview questions | 20 |
 | Broken relative Markdown links | 0 |
-| Shell syntax checks (`bash -n`) | 1 passed |
+| `bash -n` checks | 1 passed for the host inventory example |
+| Runtime service-management commands executed | 0 |
 | AWS resources provisioned | 0 |
-| Runtime checks claimed | 0 |
-| Complete phases | 0 |
-| Missing/incomplete phases | 14 (all phase guides exist; all phases remain incomplete at topic-package level) |
+| External source pages fetched | 0 (requests returned HTTP tunnel 403) |
+| Completed phases | 0 |
 
-The Markdown checker scanned local links and found 0 broken target(s). The shell syntax check passed for `01-engineering-foundations/linux-administration/examples/host-inventory.sh`; the script was not run against a target host. Remote URLs, Mermaid rendering, and product-specific examples were not validated. See [generation manifest](GENERATION-MANIFEST.md) for remaining coverage and next planned file.
+The process/systemd lab was documented but not executed against a service. The local inventory script syntax check does not prove runtime behavior on another distribution. Exact systemd defaults and external source claims remain unverified. See [content status](CONTENT-GENERATION-STATUS.md).

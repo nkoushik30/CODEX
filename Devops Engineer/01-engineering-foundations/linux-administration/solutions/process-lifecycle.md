@@ -1,0 +1,5 @@
+# Process lifecycle solution notes
+
+For the controlled `sleep` exercise, capture the newly launched PID immediately, then verify command and owner with `ps -o pid,ppid,user,stat,cmd -p "$pid"`. Send `kill -TERM "$pid"`, wait for it, and confirm it no longer appears. The shell may report a signal-derived status rather than a normal zero exit. A safe escalation example waits a bounded interval and checks that the same process is still present before sending `SIGKILL`; a reused PID must not be targeted.
+
+For the service challenge, use `systemctl status UNIT` and `journalctl -u UNIT --since ...` before changing it. Confirm the active unit and config path with `systemctl cat UNIT`; run the program's config validator if documented. Correct the invalid port in a reviewed diff, run `systemctl daemon-reload` only if unit files changed, restart the local unit, confirm active state and listening socket, then issue a health request. Preserve the old config for rollback. Service names and commands vary by distribution.
