@@ -1,3 +1,7 @@
+## Dedicated topic verification · Distributed Coordination Markdown link validation covered 473 Markdown files and 860 relative links with zero errors.
+
+[Distributed Coordination](10-distributed-coordination/README.md): Three tests passed for increasing fencing values and stale-token rejection. No multi-process lock, durable issuer, lease or consensus behavior was exercised.
+
 ## Dedicated topic verification · Distributed Consensus Markdown link validation covered 463 Markdown files and 847 relative links with zero errors.
 
 [Distributed Consensus](10-distributed-consensus/README.md): Three tests passed for majority threshold, one vote per voter and unknown nodes. No network, persistence, term advancement, log replication or protocol safety was exercised.

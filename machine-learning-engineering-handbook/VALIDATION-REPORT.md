@@ -1,3 +1,7 @@
+## Dedicated topic verification · Neural Network Fundamentals Markdown link validation covered 466 Markdown files and 817 relative links with zero errors.
+
+[Neural Network Fundamentals](11-neural-network-fundamentals/README.md): Two tests passed for finite-difference gradient agreement and shape/label rejection. No deep network, optimizer, training framework or generalization behavior was validated.
+
 ## Dedicated topic verification · Model Interpretability Markdown link validation covered 456 Markdown files and 804 relative links with zero errors.
 
 [Model Interpretability](10-model-interpretability/README.md): Two tests passed for a synthetic signal feature and invalid repeat count. No causal effect, explanation faithfulness, fairness or real-data performance was validated.

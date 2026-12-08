@@ -1,3 +1,7 @@
+## Dedicated topic update · Neural Network Fundamentals
+
+[Neural Network Fundamentals](11-neural-network-fundamentals/README.md): Dedicated lesson covers forward pass, backpropagation, losses, gradients and generalization. Two tests passed for analytic-vs-finite-difference gradients and invalid inputs; separate practice/scenario/interview/assessment materials are present. The lab is one scalar neuron only.
+
 ## Dedicated topic update · Model Interpretability
 
 [Model Interpretability](10-model-interpretability/README.md): Dedicated global/local explanation and method-limit lesson, permutation-importance helper, two synthetic tests, separate practical/scenario/interview/assessment materials and sources. Tests demonstrate API behavior only, not explanation fidelity or fairness.

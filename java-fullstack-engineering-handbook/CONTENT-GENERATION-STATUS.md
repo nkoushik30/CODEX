@@ -1,3 +1,7 @@
+## Dedicated topic update · State Management
+
+[State Management](12-state-management/README.md): Dedicated state ownership and cache-invalidation lesson, immutable normalized entity reducer with three Node tests, and separate 12 tasks/solutions, five scenarios, 25 interview Q&A and assessment key. No server cache or persistence layer is implemented.
+
 ## Dedicated topic update · Frontend Application Development
 
 [Frontend Application Development](12-application-development/README.md): Dedicated application-architecture lesson, duplicate-submit and stale-response state machine with three Node tests, plus separate practical tasks/solutions, five scenarios, 25 interview Q&A and a 30-item assessment key. UI, transport and server validation are not claimed.

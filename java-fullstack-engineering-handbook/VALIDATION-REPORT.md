@@ -1,3 +1,7 @@
+## Dedicated topic verification · State Management Markdown link validation covered 462 Markdown files and 851 relative links with zero errors.
+
+[State Management](12-state-management/README.md): Three Node tests passed for upsert identity, immutability, removal and invalid actions. No browser store, cross-user cache behavior or persistence was tested.
+
 ## Dedicated topic verification · Frontend Application Development Markdown link validation covered 452 Markdown files and 838 relative links with zero errors.
 
 [Frontend Application Development](12-application-development/README.md): Three Node tests passed for duplicate-submit gating, request-id matching and failure/invalid action handling. No DOM, accessibility or backend behavior was tested.

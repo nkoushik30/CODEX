@@ -1,3 +1,7 @@
+## Dedicated topic update · Distributed Coordination
+
+[Distributed Coordination](10-distributed-coordination/README.md): Dedicated lease/fencing/watch lesson, process-local monotonically increasing token issuer and three tests for stale-holder rejection and ordering; separate practical/scenario/interview/assessment materials. It is not a distributed coordination service.
+
 ## Dedicated topic update · Distributed Consensus
 
 [Distributed Consensus](10-distributed-consensus/README.md): Dedicated consensus safety/liveness, Raft/quorum and membership lesson; single-term majority/vote fixture with three tests; separate practical/scenario/interview/assessment materials. The fixture is not Raft or Paxos.
