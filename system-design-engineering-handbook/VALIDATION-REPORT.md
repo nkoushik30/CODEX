@@ -1,3 +1,7 @@
+## Dedicated topic verification · Messaging Patterns Markdown link validation covered 533 Markdown files and 938 relative links with zero errors.
+
+[Messaging Patterns](11-messaging-patterns/README.md): Three tests passed for exponential growth/cap, jitter bounds and invalid configuration. The helper schedules no retry and persists no dead-letter state.
+
 ## Dedicated topic verification · Messaging Fundamentals Markdown link validation covered 523 Markdown files and 925 relative links with zero errors.
 
 [Messaging Fundamentals](11-messaging-fundamentals/README.md): Three tests passed for repeated unacknowledged delivery, acknowledgment removal and monotonic local ids. No broker, persistence, replication or ordering partition was tested.

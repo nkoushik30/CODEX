@@ -1,3 +1,7 @@
+## Dedicated topic verification · Advanced Deep Learning Markdown link validation covered 526 Markdown files and 895 relative links with zero errors.
+
+[Advanced Deep Learning](11-advanced-deep-learning/README.md): `py_compile` passed for residual block and test source. PyTorch is unavailable, so no tensor shapes, gradients, dropout behavior or training quality were executed.
+
 ## Dedicated topic verification · TensorFlow and Keras Markdown link validation covered 516 Markdown files and 882 relative links with zero errors.
 
 [TensorFlow and Keras](11-tensorflow-and-keras/README.md): Python syntax compilation passed for model and test source. TensorFlow is not installed; framework APIs, training, serialization and device behavior were not exercised.

@@ -1,3 +1,7 @@
+## Dedicated topic update · Advanced Deep Learning
+
+[Advanced Deep Learning](11-advanced-deep-learning/README.md): Dedicated residual/normalization/transfer/attention/scale lesson and PyTorch residual block with separate tests. Python syntax compilation passed; PyTorch is absent, so tensor, gradient and dropout evaluation behavior did not run.
+
 ## Dedicated topic update · TensorFlow and Keras
 
 [TensorFlow and Keras](11-tensorflow-and-keras/README.md): Dedicated model, compile/fit, tf.data, reproducibility and serving lesson with a binary logits classifier and separate test source. `py_compile` passed; TensorFlow is absent, so runtime/training/device checks did not run.

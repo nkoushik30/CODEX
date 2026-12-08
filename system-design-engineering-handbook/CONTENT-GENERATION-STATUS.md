@@ -1,3 +1,7 @@
+## Dedicated topic update · Messaging Patterns
+
+[Messaging Patterns](11-messaging-patterns/README.md): Dedicated outbox/inbox, request/reply, retry/dead-letter and operational pattern lesson; deterministic capped retry-delay helper with three tests; separate task/scenario/interview/assessment materials. No broker or DLQ service is implemented.
+
 ## Dedicated topic update · Messaging Fundamentals
 
 [Messaging Fundamentals](11-messaging-fundamentals/README.md): Dedicated delivery/acknowledgment, ordering, retry and retention lesson; in-memory queue fixture with three tests; separate practical/scenario/interview/assessment materials. It does not model broker durability or distribution.

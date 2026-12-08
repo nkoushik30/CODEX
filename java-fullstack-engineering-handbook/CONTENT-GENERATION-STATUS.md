@@ -1,3 +1,7 @@
+## Dedicated topic update · Software Quality and Performance
+
+[Software Quality and Performance](14-quality-and-performance/README.md): Dedicated quality/performance measurement lesson and JDK 21 percentile helper with compile/run assertion check, plus separate tasks/scenarios/interview/assessment materials. The fixture does not measure JVM/service performance.
+
 ## Dedicated topic update · Frontend Testing
 
 [Frontend Testing](14-frontend-testing/README.md): Dedicated unit/component/browser test strategy and accessibility/async guidance; form validation helper with three Node tests, plus separate practice/scenario/interview/assessment materials. Browser tests did not run because Chromium is absent.

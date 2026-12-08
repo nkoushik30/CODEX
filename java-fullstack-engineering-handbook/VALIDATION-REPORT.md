@@ -1,3 +1,7 @@
+## Dedicated topic verification · Software Quality and Performance Markdown link validation covered 522 Markdown files and 929 relative links with zero errors.
+
+[Software Quality and Performance](14-quality-and-performance/README.md): JDK 21 compilation and percentile assertions passed. This verifies nearest-rank arithmetic only; no JMH benchmark, load test or production profile was run.
+
 ## Dedicated topic verification · Frontend Testing Markdown link validation covered 512 Markdown files and 916 relative links with zero errors.
 
 [Frontend Testing](14-frontend-testing/README.md): Three Node tests passed for form validation. Playwright library exists but its Chromium executable is absent; no browser, rendered accessibility or viewport verification ran.
