@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[DNS](02-networking-communication/dns/theory.md) has practical exercises, five scenarios, 25 interview questions and 35 assessment questions, with separate solutions. See the depth audit for remaining syllabus coverage.
+[AWS Messaging](11-aws-messaging/theory.md) has a service-selection guide, Spring SNS/SQS workflow, CloudFormation sample, local simulation and separate practice and assessment solutions.
 
 ## Opening package snapshot
 

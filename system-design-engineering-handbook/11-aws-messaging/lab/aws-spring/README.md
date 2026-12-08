@@ -1,0 +1,5 @@
+# Spring Boot AWS order workflow
+
+This sample accepts an idempotent order request, writes order plus outbox in one PostgreSQL transaction, publishes outbox events to SNS, consumes from SQS, records event ids transactionally, and deletes the SQS message only after processing commits. Duplicate SNS/SQS delivery is expected; the unique inbox key prevents repeating the local state transition. SQS redrive policy must route poison messages to a DLQ.
+
+Run with Java 21, PostgreSQL, AWS SDK v2, AWS credentials via the default provider chain, and `AWS_REGION`, `DATABASE_URL`, `DATABASE_USER`, `DATABASE_PASSWORD`, `ORDER_TOPIC_ARN`, `ORDER_QUEUE_URL`. Grant least-privilege `sns:Publish`, `sqs:ReceiveMessage/DeleteMessage` and database access. The repository has no AWS SDK dependencies cached and no AWS account was used, so Maven compilation and cloud execution were not verified. The scheduler is a compact teaching poller; production deployments should use bounded worker pools, structured metrics, graceful shutdown and a managed listener integration.

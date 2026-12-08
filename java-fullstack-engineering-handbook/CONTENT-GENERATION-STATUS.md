@@ -229,7 +229,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated batch
 
-[Java Collections Framework](03-advanced-java/java-collections-framework/theory.md) has practical exercises, five scenarios, 25 interview questions and 30 assessment questions, with separate solutions. See the depth audit for remaining syllabus coverage.
+[Resilience Patterns](15-resilience-patterns/theory.md) has a runnable Java fixture, 12 practical exercises, five scenarios, 25 interview questions and 30 assessment items, with separate solutions.
 
 ## Opening package snapshot
 

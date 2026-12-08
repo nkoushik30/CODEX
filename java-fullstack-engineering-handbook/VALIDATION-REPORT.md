@@ -1,3 +1,7 @@
+## Dedicated topic verification · Resilience patterns
+
+Markdown link validation covered 552 files and 966 relative links with zero errors. The JDK 21 compile/run assertions passed for breaker open, cooldown probe, close, and invalid threshold (verified earlier in the batch). The implementation is a single-threaded state model; it does not exercise races, resilience libraries, service calls, or production metrics.
+
 ## Dedicated topic verification · Spring Cloud Markdown link validation covered 542 Markdown files and 955 relative links with zero errors.
 
 [Spring Cloud](15-spring-cloud/README.md): JDK 21 compile/run checks passed for list selection, wraparound and empty input. No Spring Cloud, registry, health checks or network client was exercised.

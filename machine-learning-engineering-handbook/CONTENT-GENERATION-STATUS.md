@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Linear algebra for Machine Learning](02-mathematics-for-machine-learning/linear-algebra/theory.md) has practical exercises, five scenarios, 25 interview questions and 35 assessment questions, with separate solutions. See the depth audit for remaining syllabus coverage.
+[CNN Architectures](12-cnn-architectures/theory.md) has an architecture comparison, model-zoo source, practical exercises, scenarios, interviews and assessments with separate solutions; PyTorch runtime checks remain unavailable.
 
 ## Opening package snapshot
 

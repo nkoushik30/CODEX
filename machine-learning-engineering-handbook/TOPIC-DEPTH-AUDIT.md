@@ -53,7 +53,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 11 | Advanced deep learning | [Advanced Deep Learning](11-advanced-deep-learning/theory.md). Dedicated residual/norm/dropout, transfer learning, attention and systems lesson with PyTorch residual block and separate test source. Both Python files pass syntax compilation. PyTorch is absent, so tensor behavior, gradients and train/eval semantics are unverified. |
 | 12 | Image processing fundamentals | [Image Processing Fundamentals](12-image-processing-fundamentals/theory.md). Dedicated image representation, transforms, leakage and pipeline lesson; NumPy RGB validator/center crop with three tests; separate practice/scenario/interview/assessment material and references are present. Image decoding and interpolation are not implemented. |
 | 12 | Convolutional Neural Networks | [Convolutional Neural Networks](12-convolutional-neural-networks/theory.md). Dedicated convolution/padding/stride/pooling/receptive-field lesson and PyTorch CNN source with separate tests; syntax compilation passed. PyTorch is absent, so tensor shapes/gradients and training remain unverified. |
-| 12 | CNN architectures | Phase coverage. Dedicated package pending. |
+| 12 | CNN architectures | [CNN Architectures](12-cnn-architectures/theory.md). Dedicated architecture comparison, PyTorch model-zoo source, syntax-checked tests, separate practical/scenario/interview/assessment materials and references. PyTorch is absent, so tensor shapes, parameter counts, accuracy and latency were not measured. |
 | 12 | Image classification | Phase coverage. Dedicated package pending. |
 | 12 | Object detection | Phase coverage. Dedicated package pending. |
 | 12 | Image segmentation | Phase coverage. Dedicated package pending. |

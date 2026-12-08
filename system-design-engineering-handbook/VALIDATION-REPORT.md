@@ -1,3 +1,7 @@
+## Dedicated topic verification · AWS messaging
+
+Markdown link validation covered 566 files and 979 relative links with zero errors. All three local workflow simulation tests passed; the Spring Maven POM parses as XML. Maven/AWS SDK dependencies and an AWS account were unavailable, so the Spring application and CloudFormation template were not deployed or cloud-validated. No AWS resources were created.
+
 ## Dedicated topic verification · RabbitMQ Markdown link validation covered 553 Markdown files and 964 relative links with zero errors.
 
 [RabbitMQ](11-rabbitmq/README.md): Three tests passed for prefetch cap/ack release, duplicate/unknown acknowledgment and invalid configuration. No AMQP, persistence, routing or quorum queue was tested.

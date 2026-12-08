@@ -1,0 +1,45 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Standard SNS-to-SQS order workflow with redrive policy
+Resources:
+  OrderTopic:
+    Type: AWS::SNS::Topic
+    Properties:
+      TopicName: order-created
+  OrderDeadLetterQueue:
+    Type: AWS::SQS::Queue
+    Properties:
+      QueueName: order-created-dlq
+      MessageRetentionPeriod: 1209600
+  OrderQueue:
+    Type: AWS::SQS::Queue
+    Properties:
+      QueueName: order-created
+      VisibilityTimeout: 60
+      RedrivePolicy:
+        deadLetterTargetArn: !GetAtt OrderDeadLetterQueue.Arn
+        maxReceiveCount: 5
+  OrderQueuePolicy:
+    Type: AWS::SQS::QueuePolicy
+    Properties:
+      Queues: [!Ref OrderQueue]
+      PolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal: { Service: sns.amazonaws.com }
+            Action: sqs:SendMessage
+            Resource: !GetAtt OrderQueue.Arn
+            Condition:
+              ArnEquals: { aws:SourceArn: !Ref OrderTopic }
+  OrderSubscription:
+    Type: AWS::SNS::Subscription
+    DependsOn: OrderQueuePolicy
+    Properties:
+      TopicArn: !Ref OrderTopic
+      Protocol: sqs
+      Endpoint: !GetAtt OrderQueue.Arn
+      RawMessageDelivery: true
+Outputs:
+  TopicArn: { Value: !Ref OrderTopic }
+  QueueUrl: { Value: !Ref OrderQueue }
+  DeadLetterQueueArn: { Value: !GetAtt OrderDeadLetterQueue.Arn }

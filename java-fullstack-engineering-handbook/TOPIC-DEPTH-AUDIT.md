@@ -53,7 +53,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 14 | Quality and performance | [Software Quality and Performance](14-quality-and-performance/theory.md). Dedicated measurable objectives, tail latency, JVM profiling and reliability lesson; Java percentile helper compiles/runs under JDK 21. It computes sample percentiles only and does not benchmark service performance. |
 | 15 | Distributed systems foundations | [Distributed Systems Foundations for Java Engineers](15-distributed-systems-foundations/theory.md). Dedicated resilience, consistency, tracing and recovery lesson; capped retry helper compiles/runs under JDK 21. It validates retry arithmetic only and makes no service resilience claim. |
 | 15 | Spring Cloud | [Spring Cloud](15-spring-cloud/theory.md). Dedicated discovery/config/routing/resilience/security lesson; local endpoint selector compiles/runs under JDK 21. It does not integrate Spring Cloud, health discovery or retry behavior. |
-| 15 | Resilience patterns | Phase coverage. Dedicated package pending. |
+| 15 | Resilience patterns | [Resilience Patterns](15-resilience-patterns/theory.md). Dedicated circuit-breaker state model, Java fixture, 12 exercises, five scenarios, 25 interview questions and 30 assessment items with separate solutions. JDK 21 checks passed for open/close transitions and recovery; the fixture is single-threaded and is not a production integration. |
 | 15 | Apache Kafka | Phase coverage. Dedicated package pending. |
 | 15 | RabbitMQ | Phase coverage. Dedicated package pending. |
 | 15 | Advanced microservices patterns | Phase coverage. Dedicated package pending. |
