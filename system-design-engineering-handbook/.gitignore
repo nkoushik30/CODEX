@@ -1,0 +1,8 @@
+*.class
+*.jar
+**/build/
+**/target/
+**/.idea/
+**/.work/
+.env
+.DS_Store

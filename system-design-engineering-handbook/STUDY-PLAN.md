@@ -1,0 +1,21 @@
+# System Design Engineering study plans
+
+Use 18–22 hours/week for 90 days, 10–14 for 180 days, or 6–9 for 365 days. Reserve regular time for one numerical estimate, one Java or architecture exercise, one primary source reading, and a short spoken review. Make every milestone observable with a test, decision record or reproduced failure. The table assigns weekly objectives. Later curriculum entries serve as syllabus until they have written chapters.
+
+| Milestone | 90 day week | 180 day weekly objectives | 365 day weekly objectives | Checkpoint and dependency |
+|---|---:|---|---|---|
+| Fundamentals | 1 | 1 design views and scope, 2 capacity and reliability | 1 system intro, 2 requirements, 3 scalability, 4 performance and capacity | Run the reservation lab, draw the request path, and estimate demand. |
+| Network and execution | 2 | 3 transport, DNS and HTTP, 4 OS and concurrency | 5 networks, 6 HTTP and DNS, 7 OS, 8 Java concurrency and tests | Trace request timing and reproduce a controlled race. Uses vocabulary and units. |
+| OOP and patterns | 3 | 5 object boundaries and SOLID, 6 patterns and UML | 9 object modeling, 10 SOLID, 11 creational/structural patterns, 12 behavior and enterprise patterns | Refactor a component and verify behavior. |
+| Low-Level Design | 4 | 7 reservation LLD and tests, 8 design an extensible workflow | 13 LLD workflow, 14 parking or booking, 15 inventory, 16 refactor and mock interview | Submit a Java design with invariant, class and sequence diagrams. |
+| Databases and caching | 5 | 9 schema and indexing, 10 transactions and caching | 17 schemas, 18 internals, 19 transactions, 20 replication and caches | Show an actual query plan and a cache invalidation demonstration. |
+| Traffic and interfaces | 6 | 11 load balancing, 12 rate limiting and API contracts | 21 balancing, 22 API, 23 rate limits, 24 content delivery | Simulate a hot target and justify admission limits. |
+| Distributed systems | 7 | 13 replication and consistency, 14 coordination and partitions | 25 failure models, 26 consistency, 27 consensus, 28 data placement, clocks and identifiers | Read an original paper and predict then test a failure. |
+| Messaging and services | 8 | 15 delivery and replays, 16 service architecture and resilience | 29 messaging, 30 Kafka, 31 event patterns, 32 microservices and resilience | Show replay-safe message handling in a local fixture. |
+| Storage and HLD | 9 | 17 search and storage, 18 HLD walkthrough | 33 storage, 34 search and data processing, 35 HLD contracts, 36 scaling and trade-offs | Explain query, storage and traffic estimates for one system. |
+| Security, recovery and observability | 10 | 19 identities and trust, 20 recovery metrics and tests | 37 threat modeling, 38 identity, 39 recovery, 40 observability | Reproduce a scoped failure and verify safe recovery. |
+| AWS and capacity lab | 11 | 21 cloud design, 22 performance and observability experiment | 41 AWS foundations, 42 AWS deployment design, 43 performance, 44 SRE and cost | Compare local and cloud deployment assumptions. Review cost before use. |
+| Case studies | 12 | 23 load a basic design, 24 solve an advanced failure case | 45 beginner case, 46 intermediate case, 47 advanced case, 48 capstone design | Present one complete design with experiments and trade-offs. |
+| Reviews and interviews | 13 | 25 timed LLD and HLD, 26 mock interviews and recovery review | 49 timed LLD, 50 timed HLD, 51 distributed failure mock, 52 capstone presentation | Review gaps, justify constraints, run the project and explain one alternative. |
+
+In the intensive route days 85–90 are a shortened final week. In the balanced route days 176–180 are a shortened final week. Day 365 is a portfolio review with one system diagram, one calculation and one debugging example. P0 for entry-level preparation covers basic networking, Java LLD, a tested invariant, SQL structure, API and caching basics, and a clear HLD discussion. P1 adds service reliability, observability and production-oriented testing. P2 covers deeper distributed and cloud architecture. P3 covers specialist consensus, multi-region deployments and advanced coordination, which are better learned after operating reliable simpler systems. Senior level evidence includes owned incidents, migration choices and measured trade-offs.
