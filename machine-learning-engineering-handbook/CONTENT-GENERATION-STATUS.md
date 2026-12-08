@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · Probability
+
+[Probability for Machine Learning](02-mathematics-for-machine-learning/probability/README.md) covers events, conditioning, Bayes, moments, common discrete distributions, likelihood and calibration, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Four deterministic tests verify finite-PMF helpers, not statistical generalization.
+
 ## Dedicated topic update · Calculus
 
 [Calculus for Machine Learning](02-mathematics-for-machine-learning/calculus/README.md) covers derivatives, gradients, chain rule, numerical differentiation and optimization, with 12 tasks, five scenarios, 25 interview questions and 30 assessment questions plus separate solutions. The pure-Python fixture's unit tests verify finite differences and a convex quadratic only. See the topic audit for remaining syllabus depth.

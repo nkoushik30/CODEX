@@ -12,7 +12,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 3 | Exception handling | [Exception handling](03-advanced-java/exception-handling/theory.md). Dedicated topic package includes code, practical tasks, scenarios, interviews and a separate assessment key. Further syllabus depth and integration remain pending. |
 | 3 | Java Collections Framework | [Java Collections Framework](03-advanced-java/java-collections-framework/theory.md). Dedicated package includes a lab, practice, five scenarios, 25 interviews and separate assessment solutions. Further syllabus depth remains pending. |
 | 3 | Generics | [Java generics](03-advanced-java/generics/theory.md). Dedicated chapter, runnable Java 21 lab, 12 tasks with answers, five scenarios, 25 interview questions and 30 assessment items with a separate key. Broader variance, compiler and library compatibility integrations remain pending. |
-| 3 | Functional programming | Phase coverage. Dedicated package pending. |
+| 3 | Functional programming | [Functional programming in Java](03-advanced-java/functional-programming/theory.md). Dedicated lesson, Java 21 stream/collector lab, 12 tasks, five scenarios, 25 interview questions and 30 assessment items with separate solutions. Benchmarking and production parallelism evidence remain pending. |
 | 3 | Multithreading and concurrency | Phase coverage. Dedicated package pending. |
 | 3 | Java I/O and additional APIs | Phase coverage. Dedicated package pending. |
 | 3 | JVM and performance engineering | Phase coverage. Dedicated package pending. |

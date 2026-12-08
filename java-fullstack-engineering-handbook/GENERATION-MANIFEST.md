@@ -4,11 +4,13 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `03-advanced-java/functional-programming/theory.md`.
+**Exact next dedicated chapter:** `03-advanced-java/multithreading-concurrency/theory.md`.
 
 Most recent dedicated package: [Java Collections Framework](03-advanced-java/java-collections-framework/theory.md). Practice, scenario, interview, assessment and validation records accompany the topic.
 
 Generics now has a dedicated package with Java 21 compile/run checks, separate task and assessment answers, and documented erasure limitations. The phase remains incomplete overall; consult the audit.
+
+Functional programming now has a Java 21 stream/collector package and executable behavior checks. Parallel performance claims remain unvalidated.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

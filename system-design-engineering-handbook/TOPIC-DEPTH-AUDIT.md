@@ -16,7 +16,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 2 | Transport protocols | [Transport protocols](02-networking-communication/transport-protocols/theory.md). Dedicated topic package includes code, practical tasks, scenarios, interviews and a separate assessment key. Further syllabus depth and integration remain pending. |
 | 2 | DNS | [DNS](02-networking-communication/dns/theory.md). Dedicated package includes a lab, practice, five scenarios, 25 interviews and separate assessment solutions. Further syllabus depth remains pending. |
 | 2 | HTTP and HTTPS | [HTTP and HTTPS](02-networking-communication/http-https/theory.md). Dedicated protocol and design lesson, retry/cache policy fixture, 12 tasks with answers, five scenarios, 25 interview questions and 30 assessment items with separate key. Wire-level, TLS and proxy integration remains pending. |
-| 2 | Communication architectures | Phase coverage. Dedicated package pending. |
+| 2 | Communication architectures | [Communication architectures](02-networking-communication/communication-architectures/theory.md). Dedicated request/response and messaging lesson, idempotent-consumer model, 12 tasks, five scenarios, 25 interview questions and 30 assessment items with separate solutions. Broker, durable outbox and load integration remain pending. |
 | 3 | Operating systems | Phase coverage. Dedicated package pending. |
 | 3 | Concurrency | Phase coverage. Dedicated package pending. |
 | 3 | Java concurrency | Phase coverage. Dedicated package pending. |

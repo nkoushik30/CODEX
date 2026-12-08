@@ -12,7 +12,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 1 | Professional Python development | [Professional Python development](01-python-programming/professional-python/theory.md). Dedicated topic package includes code, practical tasks, scenarios, interviews and a separate assessment key. Further syllabus depth and integration remain pending. |
 | 2 | Linear algebra | [Linear algebra for Machine Learning](02-mathematics-for-machine-learning/linear-algebra/theory.md). Dedicated package includes a lab, practice, five scenarios, 25 interviews and separate assessment solutions. Further syllabus depth remains pending. |
 | 2 | Calculus | [Calculus for Machine Learning](02-mathematics-for-machine-learning/calculus/theory.md). Dedicated lesson, dependency-free derivative and gradient-descent fixture, 12 tasks with answers, five scenarios, 25 interview questions and 30 assessment items with separate key. Higher-dimensional autodiff and model integrations remain pending. |
-| 2 | Probability | Phase coverage. Dedicated package pending. |
+| 2 | Probability | [Probability for Machine Learning](02-mathematics-for-machine-learning/probability/theory.md). Dedicated finite-distribution lesson and fixture, 12 tasks, five scenarios, 25 interview questions and 30 assessment items with separate solutions. Continuous distributions and data-driven estimation remain pending. |
 | 2 | Probability distributions | Phase coverage. Dedicated package pending. |
 | 2 | Statistics | Phase coverage. Dedicated package pending. |
 | 2 | Optimization | Phase coverage. Dedicated package pending. |

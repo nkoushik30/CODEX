@@ -4,11 +4,13 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `02-networking-communication/communication-architectures/theory.md`.
+**Exact next dedicated chapter:** `03-operating-systems/theory.md`.
 
 Most recent dedicated package: [DNS](02-networking-communication/dns/theory.md). Practice, scenario, interview, assessment and validation records accompany the topic.
 
 HTTP and HTTPS now has a dedicated design chapter and verified policy fixture with separate tasks, scenario responses and assessment key. Wire and TLS integration remains pending; consult the audit.
+
+Communication architectures now has a dedicated messaging and RPC package with a verified process-local deduplication model. It does not establish broker or durable end-to-end delivery behavior.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · Communication architectures
+
+[Communication architectures](02-networking-communication/communication-architectures/README.md) passed three CPython unit tests for first delivery, duplicate suppression and malformed identity. The state is process-local and volatile; no broker, database, crash recovery or end-to-end exactly-once claim was tested. The current checker covered 181 Markdown files and 492 relative links, with zero errors.
+
 ## Dedicated topic verification · HTTP and HTTPS
 
 [HTTP and HTTPS](02-networking-communication/http-https/README.md) has four passing CPython unit tests for retry classification, status families and shared-cache decisions. The helper does not send HTTP, implement TLS, or validate a proxy/CDN. The final checker covered 172 Markdown files and 483 relative links, with zero errors.

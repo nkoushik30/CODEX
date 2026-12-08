@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · Functional programming
+
+[Functional programming in Java](03-advanced-java/functional-programming/README.md) compiled on OpenJDK 21 using `--release 21 -Xlint:all -Werror`; five assertion checks passed. The local fixture verifies stream filtering, sort order, grouping totals, empty input and unmodifiable results. It is not a parallel performance measurement. The current checker covered 171 Markdown files and 486 relative links, with zero errors.
+
 ## Dedicated topic verification · Generics
 
 [Java generics](03-advanced-java/generics/README.md) compiled with Java 21 `--release 21 -Xlint:all -Werror`; six executable assertions passed with assertions enabled. The fixture covers basic type parameters, a numeric bound, a PECS copy, defensive copying and empty-input behavior. It does not establish external library binary compatibility. The final checker covered 162 Markdown files and 476 relative links, with zero errors.

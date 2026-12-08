@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · Probability
+
+[Probability for Machine Learning](02-mathematics-for-machine-learning/probability/README.md) passed four CPython unit tests for Bernoulli moments, entropy, a Bayes base-rate calculation and invalid probability mass. The fixture is finite and deterministic; no statistical estimator or empirical calibration study was run. The current checker covered 176 Markdown files and 460 relative links, with zero errors.
+
 ## Dedicated topic verification · Calculus
 
 [Calculus for Machine Learning](02-mathematics-for-machine-learning/calculus/README.md) has four passing CPython unit tests for analytic quadratic gradients, central differences, gradient descent convergence and invalid inputs. The fixture is deterministic and dependency-free. It does not validate a deep-learning framework, model training or generalization. The final checker covered 167 Markdown files and 451 relative links, with zero errors.

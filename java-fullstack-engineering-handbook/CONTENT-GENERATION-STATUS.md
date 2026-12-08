@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · Functional programming
+
+[Functional programming in Java](03-advanced-java/functional-programming/README.md) covers functional interfaces, capture, streams, collectors, Optional and parallel pitfalls, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. The Java 21 fixture verifies filtering, grouping, ordering and an unmodifiable snapshot; it is not a performance benchmark.
+
 ## Dedicated topic update · Generics
 
 [Java generics](03-advanced-java/generics/README.md) covers bounds, invariance, PECS, erasure, inference and restrictions, with 12 tasks, five scenarios, 25 interview questions and 30 assessment questions plus separate solutions. The Java 21 fixture compiles with warnings treated as errors and checks type-safe producer/consumer behavior. See the topic audit for remaining syllabus depth.

@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · Communication architectures
+
+[Communication architectures](02-networking-communication/communication-architectures/README.md) covers RPC, messaging, delivery, ordering, outbox/inbox, schemas and operations, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. The in-memory duplicate-delivery fixture is not durable broker evidence.
+
 ## Dedicated topic update · HTTP and HTTPS
 
 [HTTP and HTTPS](02-networking-communication/http-https/README.md) covers protocol semantics, idempotency, cache policy, deadlines, retries and TLS boundaries, with 12 tasks, five scenarios, 25 interview questions and 30 assessment questions plus separate solutions. The fixture verifies pure retry/cache policy only; wire and TLS integration remains open. See the topic audit for remaining syllabus depth.
