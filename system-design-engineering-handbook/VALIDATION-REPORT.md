@@ -1,3 +1,7 @@
+## Dedicated topic verification · Architecture styles
+
+Markdown link validation covered 576 files and 990 relative links with zero errors. Two standard-library tests passed for normalized weighted score and invalid-input handling. The score is a transparent discussion aid, not an empirical architecture benchmark.
+
 ## Dedicated topic verification · AWS messaging
 
 Markdown link validation covered 566 files and 979 relative links with zero errors. All three local workflow simulation tests passed; the Spring Maven POM parses as XML. Maven/AWS SDK dependencies and an AWS account were unavailable, so the Spring application and CloudFormation template were not deployed or cloud-validated. No AWS resources were created.

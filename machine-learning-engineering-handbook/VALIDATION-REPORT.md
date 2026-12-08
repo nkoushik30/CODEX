@@ -1,3 +1,7 @@
+## Dedicated topic verification · Image classification
+
+Markdown link validation covered 566 files and 943 relative links with zero errors. Three standard-library tests passed for confusion matrix, macro-F1, threshold boundary and input validation. No dataset, image model, training, calibration fit or held-out evaluation ran.
+
 ## Dedicated topic verification · CNN architectures
 
 Markdown link validation covered 556 files and 932 relative links with zero errors. Python syntax compilation passed for the model source and tests. PyTorch/torchvision are unavailable here, so no model construction, tensor shape, parameter count, accuracy, training, or latency result is claimed.

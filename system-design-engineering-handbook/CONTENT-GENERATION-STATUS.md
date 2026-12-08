@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[AWS Messaging](11-aws-messaging/theory.md) has a service-selection guide, Spring SNS/SQS workflow, CloudFormation sample, local simulation and separate practice and assessment solutions.
+[Architecture Styles](12-architecture-styles/theory.md) compares common architectural styles and decision criteria, with a tested scoring fixture and separate practice, scenario and assessment solutions.
 
 ## Opening package snapshot
 

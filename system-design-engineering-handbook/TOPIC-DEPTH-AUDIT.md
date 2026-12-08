@@ -58,7 +58,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 11 | Apache Kafka | [Apache Kafka](11-apache-kafka/theory.md). Dedicated topics/partitions, producer durability, consumer groups/offsets and retention lesson; local partition/offset helper with three tests; separate practical/scenario/interview/assessment materials and Kafka references are present. No broker or client is used. |
 | 11 | RabbitMQ | [RabbitMQ](11-rabbitmq/theory.md). Dedicated exchanges, confirms/acks, prefetch, quorum queues and dead-letter lesson; local delivery-window fixture with three tests; separate task/scenario/interview/assessment package and broker references are present. No AMQP broker or persistence is exercised. |
 | 11 | AWS messaging | [AWS Messaging](11-aws-messaging/theory.md). Dedicated service-selection lesson, Spring Boot SNS/SQS outbox/inbox example, CloudFormation template, local workflow simulation, separate tasks/scenarios/interviews/assessment and AWS references. Three simulation tests passed; Maven/AWS deployment was not run and no AWS resources were created. |
-| 12 | Architecture styles | Phase coverage. Dedicated package pending. |
+| 12 | Architecture styles | [Architecture Styles](12-architecture-styles/theory.md). Dedicated layered, modular monolith, hexagonal, microservices, event-driven, CQRS and event-sourcing comparison; weighted decision fixture has two passing tests and separate practice/scenario/interview/assessment materials. Score arithmetic does not select architecture without evidence. |
 | 12 | Domain-driven design | Phase coverage. Dedicated package pending. |
 | 12 | Microservices architecture | Phase coverage. Dedicated package pending. |
 | 12 | Microservices resilience patterns | Phase coverage. Dedicated package pending. |

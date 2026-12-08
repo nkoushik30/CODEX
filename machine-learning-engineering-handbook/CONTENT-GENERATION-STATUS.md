@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[CNN Architectures](12-cnn-architectures/theory.md) has an architecture comparison, model-zoo source, practical exercises, scenarios, interviews and assessments with separate solutions; PyTorch runtime checks remain unavailable.
+[Image Classification](12-image-classification/theory.md) now covers split hygiene, losses, class imbalance, calibration and inference, with tested metric examples and separate practice and answer materials.
 
 ## Opening package snapshot
 

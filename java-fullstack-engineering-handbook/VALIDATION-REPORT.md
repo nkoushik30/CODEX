@@ -1,3 +1,7 @@
+## Dedicated topic verification · Apache Kafka
+
+Markdown link validation covered 562 files and 977 relative links with zero errors. Three standard-library tests passed for stable key partition mapping, per-partition append order and committed offset position. This is a deterministic illustration only; no broker, replication, protocol or group rebalance was tested.
+
 ## Dedicated topic verification · Resilience patterns
 
 Markdown link validation covered 552 files and 966 relative links with zero errors. The JDK 21 compile/run assertions passed for breaker open, cooldown probe, close, and invalid threshold (verified earlier in the batch). The implementation is a single-threaded state model; it does not exercise races, resilience libraries, service calls, or production metrics.

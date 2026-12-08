@@ -229,7 +229,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated batch
 
-[Resilience Patterns](15-resilience-patterns/theory.md) has a runnable Java fixture, 12 practical exercises, five scenarios, 25 interview questions and 30 assessment items, with separate solutions.
+[Apache Kafka](15-apache-kafka/theory.md) now has a partition/offset lesson, local simulator with tests, practical tasks, scenarios, interview bank and assessment with separate solutions.
 
 ## Opening package snapshot
 
