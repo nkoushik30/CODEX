@@ -1,3 +1,7 @@
+## Dedicated topic verification · Chaos Engineering
+
+Repository link audit covered 875 Markdown files and 1330 relative links with zero errors. Three tests passed for experiment metadata and bounded-cohort rules. No live/staging fault injection or control-plane test was performed.
+
 ## Dedicated topic verification · Deployment Reliability
 
 Repository link audit covered 865 Markdown files and 1318 relative links with zero errors. Three tests passed for release threshold and hard safety gate logic. No rollout, canary or rollback was executed.

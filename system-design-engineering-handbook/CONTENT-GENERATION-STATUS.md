@@ -1,3 +1,7 @@
+## Dedicated topic update · Chaos Engineering
+
+[Chaos Engineering](16-chaos-engineering/README.md): Hypothesis-led, bounded fault experiments with metadata fixture and separate solutions. No fault injection ran.
+
 ## Dedicated topic update · Deployment Reliability
 
 [Deployment Reliability](16-deployment-reliability/README.md): Progressive delivery, compatibility, rollback and release health with gate fixture and separate solutions. No deployment was operated.

@@ -1,3 +1,7 @@
+## Dedicated topic verification · Model-Serving Patterns
+
+Repository link audit covered 875 Markdown files and 1294 relative links with zero errors. Three tests passed for toy async latency and quality-adjusted throughput calculations. No model or serving environment was benchmarked.
+
 ## Dedicated topic verification · API Development
 
 Repository link audit covered 865 Markdown files and 1282 relative links with zero errors. Three tests passed for vector dimension, finite-value and range validation. No HTTP server, identity provider or rate limiter was exercised.

@@ -1,3 +1,7 @@
+## Dedicated topic update · Model-Serving Patterns
+
+[Model-Serving Patterns](17-model-serving-patterns/README.md): Online, batch, async, edge and ensemble patterns with SLA arithmetic fixture and separate solutions. No benchmark ran.
+
 ## Dedicated topic update · API Development
 
 [API Development](17-api-development/README.md): Inference contracts, auth, validation, limits and observability with input fixture and separate solutions. No server was deployed.

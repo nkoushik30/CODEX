@@ -84,7 +84,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 17 | Machine learning software architecture | [Machine Learning Software Architecture](17-ml-software-architecture/theory.md). Contracts, artifacts, registry, parity, serving and lineage; three schema fixture tests pass with separate task/scenario/interview/assessment answers. No pipeline was deployed. |
 | 17 | Model serialization | [Model Serialization](17-model-serialization/theory.md). Safe formats, transform/runtime compatibility, provenance, signatures and lifecycle; three manifest fixture tests pass with separate tasks/scenarios/interviews/assessment key. No artifact was loaded. |
 | 17 | API development | [API Development](17-api-development/theory.md). Contract/schema, authorization, idempotency, errors and observability; three input validator tests pass with separate practical/scenario/interview/assessment solutions. No API server was deployed. |
-| 17 | Model-serving patterns | Phase coverage. Dedicated package pending. |
+| 17 | Model-serving patterns | [Model-Serving Patterns](17-model-serving-patterns/theory.md). Online/batch/async/edge, features, ensembles, rollout and TCO; three arithmetic tests pass with separate practice/scenario/interview/assessment solutions. No serving benchmark ran. |
 | 17 | Containerization | Phase coverage. Dedicated package pending. |
 | 17 | User interfaces | Phase coverage. Dedicated package pending. |
 | 18 | MLOps fundamentals | Phase coverage. Dedicated package pending. |
