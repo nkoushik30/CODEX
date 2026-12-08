@@ -81,7 +81,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 14 | Step 11 — Design monitoring and operations | [Design Monitoring and Operations](14-monitoring-operations/theory.md). SLI/SLO, burn alerts, telemetry, dashboards, runbooks, canaries and reviews; three SLO arithmetic checks pass with separate practice/scenario/interview/assessment answers. No service was monitored. |
 | 15 | Security foundations | [Security Foundations](15-security-foundations/theory.md). Threat models/STRIDE, identity, authorization, data/app controls, supply chain and incident response; three register validation tests pass with separate tasks/scenarios/interviews/assessment key. No security review was performed. |
 | 15 | Identity Systems | [Identity Systems](15-identity-systems/theory.md). Federation, token validation, workload identity, authorization, lifecycle and recovery; three decoded-claim fixture tests pass with separate practice/scenario/interview/assessment answers. No signature or production policy was tested. |
-| 15 | Cryptography fundamentals | Phase coverage. Dedicated package pending. |
+| 15 | Cryptography fundamentals | [Cryptography Fundamentals](15-cryptography-fundamentals/theory.md). AEAD/TLS, key lifecycle, passwords, recovery and migration; three key-rotation planning tests pass with separate practice/scenario/interview/assessment answers. No cryptography was performed. |
 | 15 | Application and infrastructure security | Phase coverage. Dedicated package pending. |
 | 15 | Security architecture case studies | Phase coverage. Dedicated package pending. |
 | 16 | Reliability fundamentals | Phase coverage. Dedicated package pending. |

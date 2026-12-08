@@ -1,3 +1,7 @@
+## Dedicated topic update · Cryptography Fundamentals
+
+[Cryptography Fundamentals](15-cryptography-fundamentals/README.md): Encryption primitives, key lifecycle and recovery with rotation-plan fixture and separate solutions. No cryptographic operation was run.
+
 ## Dedicated topic update · Identity Systems
 
 [Identity Systems](15-identity-systems/README.md): Federation, service identity, token policy and authorization, with decoded-claim fixture and separate solutions. No signed token verification was exercised.

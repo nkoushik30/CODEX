@@ -1,3 +1,7 @@
+## Dedicated topic verification · AI Agents
+
+Repository link audit covered 806 Markdown files and 1212 relative links with zero errors. Three tests passed for run budget bounds and invalid counters. No model, tool, approval flow or external side effect was executed.
+
 ## Dedicated topic verification · Retrieval-Augmented Generation
 
 Repository link audit covered 796 Markdown files and 1200 relative links with zero errors. Three tests passed for citation-ID presence and invalid claim input. The fixture does not check entailment, retrieval, model output or access control.

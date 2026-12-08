@@ -1,3 +1,7 @@
+## Dedicated topic update · AI Agents
+
+[AI Agents](15-ai-agents/README.md): Agent boundaries, tool permissions, budgets, approvals and recovery with execution-budget fixture and separate solutions. No agent runtime was called.
+
 ## Dedicated topic update · Retrieval-Augmented Generation
 
 [Retrieval-Augmented Generation](15-retrieval-augmented-generation/README.md): Evidence flow, access filters, citation evaluation and freshness, with citation-ID fixture and separate solutions. No model/provider/index was run.
