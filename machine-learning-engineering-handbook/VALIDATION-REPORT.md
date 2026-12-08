@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Machine Learning Algorithm Comparison Markdown link validation covered 363 Markdown files and 683 relative links with zero errors.
+
+[Machine Learning Algorithm Comparison](08-algorithm-comparison/README.md): Two tests passed for a shared three-fold synthetic CV run across four candidate families and stable factory names. It is not a universal benchmark.
+
+
 ## Dedicated topic verification · Gradient Boosting Internals Markdown link validation covered 354 Markdown files and 671 relative links with zero errors.
 
 [Gradient Boosting Internals](08-gradient-boosting-internals/README.md): Two sklearn tests passed for fitting a synthetic nonlinear signal and configuration validation; no real-world comparison claim is made.

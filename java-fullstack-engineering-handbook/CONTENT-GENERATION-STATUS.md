@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Spring Data JPA
+
+[Spring Data JPA](09-spring-data-jpa/README.md): The Spring Data JPA package covers repository query shapes, projections, pagination, transaction proxies, locking, migrations and provider testing; 12 tasks, five scenarios, 25 interviews and separate assessment key accompany a page-contract fixture.
+
+
 ## Dedicated topic update · JPA Entity Relationships
 
 [JPA Entity Relationships](09-entity-relationships/README.md): The entity-relationships package covers ownership, cascade/orphan semantics, fetch plans, N+1, identity, constraints and transactions, with SQLite relationship fixture plus 12 tasks, five scenarios, interviews and separate answer keys.

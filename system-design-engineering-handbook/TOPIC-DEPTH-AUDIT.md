@@ -37,7 +37,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 7 | Database scaling | [Database Scaling](07-database-engineering/scaling/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 7 | Database selection | [Database Selection](07-database-engineering/selection/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 8 | Caching fundamentals | [Caching Fundamentals](08-caching-fundamentals/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
-| 8 | Caching strategies | Phase coverage. Dedicated package pending. |
+| 8 | Caching strategies | [Caching Strategies](08-caching-strategies/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 8 | Cache eviction algorithms | Phase coverage. Dedicated package pending. |
 | 8 | Distributed caching | Phase coverage. Dedicated package pending. |
 | 9 | Load balancing | Phase coverage. Dedicated package pending. |

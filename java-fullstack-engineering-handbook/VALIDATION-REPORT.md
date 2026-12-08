@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Spring Data JPA Markdown link validation covered 359 Markdown files and 717 relative links with zero errors.
+
+[Spring Data JPA](09-spring-data-jpa/README.md): Java 21 compile/run checks passed with -Xlint:all -Werror and three assertions for bounded paging and immutable page content. No Spring Data/JPA provider or database dialect was executed.
+
+
 ## Dedicated topic verification · JPA Entity Relationships Markdown link validation covered 350 Markdown files and 705 relative links with zero errors.
 
 [JPA Entity Relationships](09-entity-relationships/README.md): Three SQLite tests passed for cascade lifecycle, foreign-key/composite-key enforcement and email uniqueness. No JPA provider/proxy behavior was executed.

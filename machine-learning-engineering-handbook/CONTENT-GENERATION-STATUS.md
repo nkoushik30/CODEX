@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Machine Learning Algorithm Comparison
+
+[Machine Learning Algorithm Comparison](08-algorithm-comparison/README.md): The package compares linear, tree, ensemble and SVM families with fair split/tuning, calibration, uncertainty, compute and maintenance criteria plus separate task/scenario/interview/assessment materials.
+
+
 ## Dedicated topic update · Gradient Boosting Internals
 
 [Gradient Boosting Internals](08-gradient-boosting-internals/README.md): The package covers additive loss optimization, shrinkage, tree complexity, histogram methods, early stopping, imbalance and serving cost with separate task/scenario/interview/assessment solutions.

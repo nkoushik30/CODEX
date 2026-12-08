@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Caching Strategies
+
+[Caching Strategies](08-caching-strategies/README.md): The caching-strategies package contrasts read/write patterns, invalidation, coalescing, stale windows, cache outage protection, keys and metrics, with a local cache-aside fixture and separate answers.
+
+
 ## Dedicated topic update · Caching Fundamentals
 
 [Caching Fundamentals](08-caching-fundamentals/README.md): The caching package covers cache patterns, invalidation, TTL, stampede, consistency, security and operational signals, plus a local deterministic TTL model with separate practice/scenario/interview/assessment answers.

@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Caching Strategies Markdown link validation covered 370 Markdown files and 726 relative links with zero errors.
+
+[Caching Strategies](08-caching-strategies/README.md): Three tests passed for hit/miss counting, invalidation reload and negative cache behavior. No distributed coherence or concurrent stampede handling was tested.
+
+
 ## Dedicated topic verification · Caching Fundamentals Markdown link validation covered 361 Markdown files and 714 relative links with zero errors.
 
 [Caching Fundamentals](08-caching-fundamentals/README.md): Three local tests passed for value lookup, expiry boundary, overwrite and invalid TTL. The helper has no distributed consistency/eviction/concurrency guarantees.
