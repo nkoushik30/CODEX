@@ -522,3 +522,13 @@ The direct `docs.python.org` execution model page was inaccessible from the envi
 | NumPy / Pandas measured group aggregation time | One run: 0.0102 / 0.0266 seconds; not a benchmark |
 | Runtime versions | NumPy 2.3.5, Pandas 2.2.3; Polars not installed in this runtime |
 | Markdown files and relative links | 1066 files, 1525 links, 0 errors |
+
+## Machine Learning Phase 3 · Algorithm profile · 2026-12-08
+
+| Check | Result |
+|---|---|
+| Dataset | 100,000 seeded integers |
+| Python `sorted` / teaching merge sort / NumPy `argsort` single run | 0.0245 / 0.2794 / 0.0135 seconds |
+| Outputs | All matched exactly |
+| Approximate Python input list / NumPy int64 input storage | 3,600,984 / 800,000 bytes |
+| Interpretation | One local observation; not a repeated benchmark or general performance claim |

@@ -378,3 +378,7 @@ Added low-cardinality categorical plug-in entropy and mutual-information calcula
 ## Phase 4 · Array and dataframe workload profile
 
 Added a bounded, seeded 200,000-row grouped aggregation and memory-footprint profile. NumPy and Pandas outputs match in the current runtime. Polars is optional and was unavailable here; previously recorded Polars 2.2.0 unit checks remain separate evidence. Single-run timings are not general performance claims.
+
+## Phase 3 · Algorithm scale profile
+
+Added a deterministic 100,000-integer sorting comparison across teaching merge sort, Python `sorted`, and NumPy `argsort`. Outputs match; the local single-run profile is recorded in validation. Timings are hardware/runtime-specific, not generalized.
