@@ -26,3 +26,6 @@ Submit source and setup instructions, a test or evaluation report, error analysi
 ## Topic guide
 
 [Baseline and error analysis](../04-classical-machine-learning/model-validation-and-metrics/README.md) · [Lab 01](../04-classical-machine-learning/model-validation-and-metrics/labs/lab-01/README.md)
+
+
+Start with [supervised learning fundamentals](chapters/01-supervised-learning.md).

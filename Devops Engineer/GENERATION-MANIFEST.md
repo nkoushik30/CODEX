@@ -2,10 +2,10 @@
 
 Snapshot: 2026-12-08.
 
-- Substantive Linux chapters: process/service, permissions/ACLs, users/groups, filesystems/storage, logging/journald. Networking chapter now covers IP addressing, CIDR and routing.
+- Substantive Linux chapters: process/service, permissions, identities, filesystems and logging; networking chapters now cover IP/routing and DNS/TCP/HTTP/TLS.
 - Status ledger: [CONTENT-GENERATION-STATUS.md](CONTENT-GENERATION-STATUS.md).
-- Next planned file: `01-engineering-foundations/networking/chapters/02-dns-tcp-and-http.md`.
-- Research: primary pages remain unverified; network requests return HTTP tunnel 403.
-- Validation: Markdown links checked; Bash inventory syntax passed; system operations and AWS labs were not executed.
+- Next planned file: `01-engineering-foundations/networking/chapters/03-network-diagnostic-tools.md`.
+- Research: sources remain unverified due HTTP tunnel 403.
+- Validation: Markdown links checked; `bash -n` passed for the inventory script. No system services or AWS resources were changed.
 
 All phases remain incomplete at detailed topic-package level.

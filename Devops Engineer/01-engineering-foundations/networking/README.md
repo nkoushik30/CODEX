@@ -66,3 +66,6 @@ Complete the five cases in [scenario practice](scenarios/README.md); compare you
 
 
 See [IP addressing, subnetting and routing](chapters/01-ip-addressing-and-routing.md) for CIDR calculations and packet next-hop behavior.
+
+
+For name resolution and request-layer debugging, read [DNS, TCP, HTTP and TLS](chapters/02-dns-tcp-http-and-tls.md).
