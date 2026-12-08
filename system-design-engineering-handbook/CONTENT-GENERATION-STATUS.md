@@ -1,3 +1,7 @@
+## Dedicated topic update · Metrics and Monitoring
+
+[Metrics and Monitoring](18-metrics-monitoring/README.md): Instrument types, SLI queries, cardinality, telemetry health and alerts with arithmetic fixture and separate solutions. No metrics backend was configured.
+
 ## Dedicated topic update · Observability
 
 [Observability](18-observability/README.md): Metrics, logs, traces, cardinality, dashboards and alerts with small cardinality fixture and separate solutions. No backend was used.

@@ -1,3 +1,7 @@
+## Dedicated topic verification · Metrics and Monitoring
+
+Repository link audit covered 955 Markdown files and 1426 relative links with zero errors. Three tests passed for simple SLI/burn arithmetic and invalid denominators. No metrics source, histogram or alert was configured.
+
 ## Dedicated topic verification · Observability
 
 Repository link audit covered 945 Markdown files and 1414 relative links with zero errors. Three tests passed for unique label tuple cardinality and threshold logic. No telemetry backend, trace or alert path was configured.

@@ -1,3 +1,7 @@
+## Dedicated topic update · Model Monitoring
+
+[Model Monitoring](18-model-monitoring/README.md): Drift, delayed labels, subgroup quality, alerts and governance with cohort fixture and separate solutions. No production model was monitored.
+
 ## Dedicated topic update · Feature Stores
 
 [Feature Stores](18-feature-stores/README.md): Offline/online parity, point-in-time correctness, freshness, governance and backfills with fixture and separate solutions. No store was run.
