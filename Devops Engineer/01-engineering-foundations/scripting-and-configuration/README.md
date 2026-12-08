@@ -66,3 +66,5 @@ Bash manual: <https://www.gnu.org/software/bash/manual/> · Python tutorial: <ht
 ## Scenario practice
 
 Complete the five cases in [scenario practice](scenarios/README.md); compare your evidence and repair plan with the independent [solutions](scenarios/SOLUTIONS.md).
+
+See [safe Bash scripting](chapters/01-bash-safe-scripting.md) and the [inventory example](examples/safe_inventory.sh).

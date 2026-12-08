@@ -21,6 +21,7 @@ Status is file-based for 2026-12-08. `Partial` means material exists but does no
 | Branching, merging and conflict recovery | `01-engineering-foundations/git-and-github/chapters/02-branching-merging-and-conflict-recovery.md` | Partial | merge/recovery flow | command examples | 4 tasks | 5 failures | Generic module Q&A | No (network 403) | Link check passed; local exercises not run |
 | PR review and GitHub repository security | `01-engineering-foundations/git-and-github/chapters/03-pull-requests-and-repository-security.md` | Partial | workflow/security flow | review/security tasks | 3 tasks | credential scenarios | Generic module Q&A | No (network 403) | Link check passed |
 | Git/GitHub | `01-engineering-foundations/git-and-github/` | Partial | No | Commands | 1 lab | 5 briefs | Generic | No | Link check passed |
+| Safe Bash scripting | `01-engineering-foundations/scripting-and-configuration/chapters/01-bash-safe-scripting.md` | Partial | shell expansion model | script/example | 3 tasks | 5 troubleshooting cases | Generic module Q&A | No (network 403) | `bash -n` and safe temp-dir run passed |
 | Scripting/configuration | `01-engineering-foundations/scripting-and-configuration/` | Partial | No | Examples | 1 lab | 5 briefs | Generic | No | Link check passed |
 | Application foundations | Phase 2 | Outline/partial | No | No | No separate solutions | No | No | No | Not applicable |
 | AWS foundations | Phase 3 | Outline/partial | No | No | No AWS lab authorization used | No | No | No | Not applicable |
@@ -28,4 +29,4 @@ Status is file-based for 2026-12-08. `Partial` means material exists but does no
 
 Network requests to systemd and Linux manual pages returned HTTP tunnel 403 in this batch. Source URLs are present in the chapter but have not been fetched or cross-checked for current version-specific behavior. No AWS resources were provisioned.
 
-## Next file: `01-engineering-foundations/scripting-and-configuration/chapters/01-bash-safe-scripting.md`. Continue with Bash and Python; do not mark a phase complete based on its overview.
+## Next file: `01-engineering-foundations/scripting-and-configuration/chapters/02-python-automation.md`. Continue with Bash and Python; do not mark a phase complete based on its overview.
