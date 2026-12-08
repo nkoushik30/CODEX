@@ -229,7 +229,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated batch
 
-[Docker](16-docker/theory.md) now covers reproducible builds, runtime isolation, JVM signals/resources and image security, with static policy tests and separate practice, scenarios and assessment solutions.
+[CI/CD](16-ci-cd/theory.md) now covers secure Java pipelines, immutable artifact promotion, rollout and database migration, with tested policy rules and separate practice/answer sets.
 
 ## Opening package snapshot
 

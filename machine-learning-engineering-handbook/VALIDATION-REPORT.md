@@ -1,3 +1,7 @@
+## Dedicated topic verification · Traditional NLP
+
+Markdown link validation covered 616 files and 998 relative links with zero errors. Two tests passed on a tiny synthetic binary corpus for multinomial Naive Bayes and invalid input handling. This does not estimate generalization or production performance.
+
 ## Dedicated topic verification · Text Processing Fundamentals
 
 Markdown link validation covered 606 files and 987 relative links with zero errors. Three standard-library tests passed for NFC normalization, basic token extraction and counts. The fixture does not support language-specific segmentation, subword vocabularies or model training.

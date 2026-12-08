@@ -1,3 +1,7 @@
+## Dedicated topic verification · CI/CD
+
+Markdown link validation covered 612 files and 1032 relative links with zero errors. Three tests passed for stage order, same artifact identity and rejection of rebuild identity changes. No CI provider, signing service or deployment target was run.
+
 ## Dedicated topic verification · Docker
 
 Markdown link validation covered 602 files and 1021 relative links with zero errors. Two standard-library tests passed for minimum explicit-user policy and root/latest/credential flags. This is a small static check, not a Dockerfile parser or image security scan; no image was built.

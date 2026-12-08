@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Advanced Architectural Patterns](12-advanced-architectural-patterns/theory.md) now compares CQRS, event sourcing, cells, sharding, caching and multi-region tradeoffs, with tested helpers and separate practice/assessment solutions.
+[Spring Cloud Implementation](12-spring-cloud-implementation/theory.md) now covers config, discovery, gateway, clients and resilience. A local client-budget fixture passes; no Spring service was started.
 
 ## Opening package snapshot
 

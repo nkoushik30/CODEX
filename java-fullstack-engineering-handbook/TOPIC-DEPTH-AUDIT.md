@@ -59,7 +59,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 15 | Advanced microservices patterns | [Advanced Microservices Patterns](15-advanced-microservices-patterns/theory.md). Dedicated outbox/inbox, saga, compatibility, migration and resilience patterns; two local failure-window tests pass and separate practice, scenario, interview and assessment solutions are present. No broker/database service integration was run. |
 | 16 | Linux and Git | [Linux and Git](16-linux-and-git/theory.md). Dedicated process/filesystem/security and Git recovery workflows, Java service operations, references and four passing local input/redaction tests; separate practice, scenarios, interviews and assessment solutions are present. No host inspection was performed. |
 | 16 | Docker | [Docker](16-docker/theory.md). Dedicated image/build/runtime/security/operations lesson; two local policy fixture tests pass, with separate tasks, scenarios, interviews and assessment answers. The static checker is illustrative, not a parser/scanner. |
-| 16 | CI/CD | Phase coverage. Dedicated package pending. |
+| 16 | CI/CD | [CI/CD](16-ci-cd/theory.md). Dedicated pipeline, artifact promotion, tests, rollout, security and delivery metrics; three local manifest policy tests pass, with separate tasks/scenarios/interviews/assessment. No CI provider was executed. |
 | 16 | AWS fundamentals | Phase coverage. Dedicated package pending. |
 | 16 | Deployment architectures | Phase coverage. Dedicated package pending. |
 | 16 | Infrastructure and observability | Phase coverage. Dedicated package pending. |

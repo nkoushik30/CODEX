@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Text Processing Fundamentals](13-text-processing-fundamentals/theory.md) now covers Unicode, tokenizers, leakage, sparse features and text safety, with passing normalization examples and separate practice materials.
+[Traditional NLP](13-traditional-nlp/theory.md) now covers sparse models, evaluation, leakage and deployment; its tiny Naive Bayes example passes local tests, with separate exercises and assessment solutions.
 
 ## Opening package snapshot
 
