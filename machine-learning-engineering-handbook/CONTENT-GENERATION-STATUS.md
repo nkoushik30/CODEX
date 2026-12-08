@@ -1,3 +1,7 @@
+## Dedicated topic update · Reinforcement Learning
+
+[Reinforcement Learning](16-reinforcement-learning/README.md): MDP, value methods, evaluation, safety and offline risks with return arithmetic fixture and separate solutions. No policy was trained.
+
 ## Dedicated topic update · LLM Evaluation
 
 [LLM Evaluation](15-llm-evaluation/README.md): Rubrics, holdouts, judge calibration, safety and production metrics with toy metric/gate tests and separate solutions. No model was evaluated.

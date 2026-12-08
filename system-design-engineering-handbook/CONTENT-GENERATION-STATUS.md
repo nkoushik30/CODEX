@@ -1,3 +1,7 @@
+## Dedicated topic update · Reliability Fundamentals
+
+[Reliability Fundamentals](16-reliability-fundamentals/README.md): Objectives, failures, resilience and recovery with arithmetic fixture and separate solutions. No live reliability was measured.
+
 ## Dedicated topic update · Security Architecture Case Studies
 
 [Security Architecture Case Studies](15-security-architecture-case-studies/README.md): Applied tenant, payment, cloud, document and supply-chain threat design with case template fixture and separate solutions. No deployed controls were inspected.

@@ -1,3 +1,7 @@
+## Dedicated topic verification · Reliability Fundamentals
+
+Repository link audit covered 835 Markdown files and 1282 relative links with zero errors. Three tests passed for toy availability/series arithmetic and invalid counts. Independence is illustrative; no deployment or failure drill was measured.
+
 ## Dedicated topic verification · Security Architecture Case Studies
 
 Repository link audit covered 825 Markdown files and 1270 relative links with zero errors. Three tests passed for case template completeness and blank-field rejection. No threat severity, controls or deployed system were assessed.

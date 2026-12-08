@@ -1,3 +1,7 @@
+## Dedicated topic verification · Reinforcement Learning
+
+Repository link audit covered 835 Markdown files and 1246 relative links with zero errors. Three tests passed for discounted returns and terminal Q-learning target. No policy, environment or safety constraint was executed.
+
 ## Dedicated topic verification · LLM Evaluation
 
 Repository link audit covered 826 Markdown files and 1236 relative links with zero errors. Three tests passed for toy precision/recall, threshold and safety-gate logic. No model, benchmark, human evaluation or judge calibration was run.
