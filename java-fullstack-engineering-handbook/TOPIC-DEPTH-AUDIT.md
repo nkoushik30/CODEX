@@ -24,7 +24,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 5 | MongoDB | [MongoDB](05-databases/mongodb/theory.md). Dedicated document modeling, atomicity, indexing, consistency and operations lesson; local validator/tests, 12 tasks, five scenarios, 25 interviews and 30 assessments with solutions. No MongoDB server execution is claimed. |
 | 5 | Redis | [Redis](05-databases/redis/theory.md). Dedicated theory, local fixture and practice/scenario/interview/assessment package are present; see validation report for tested scope and remaining integration limits. |
 | 6 | JDBC | [JDBC](05-databases/jdbc/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; validation scope and integration gaps are recorded. |
-| 6 | Maven | Phase coverage. Dedicated package pending. |
+| 6 | Maven | [Maven](06-build-tools/maven/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 6 | Gradle | Phase coverage. Dedicated package pending. |
 | 6 | Servlet and JSP | Phase coverage. Dedicated package pending. |
 | 7 | Aspect-Oriented Programming | Phase coverage. Dedicated package pending. |

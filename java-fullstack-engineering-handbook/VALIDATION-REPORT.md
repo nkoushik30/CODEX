@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Maven
+
+[Maven](06-build-tools/maven/README.md): Maven 3.9.11 offline `validate` passed. JDK 21 compiled the fixture with warnings treated as errors, built a JAR and verified its output. Full Maven package could not resolve an uncached compiler plugin because Maven Central DNS was unavailable; this is not reported as a Maven package pass.
+
+
 ## Dedicated topic verification · JDBC
 
 [JDBC](05-databases/jdbc/README.md): JDK 21 compile succeeded with -Xlint:all -Werror. No JDBC server/driver integration, pool, transaction or dialect behavior was executed. Separate practical solution, scenario solution and assessment-key files are present.

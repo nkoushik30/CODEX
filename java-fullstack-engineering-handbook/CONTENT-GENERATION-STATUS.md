@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Maven
+
+[Maven](06-build-tools/maven/README.md): The Maven package covers coordinates, dependency scopes/resolution, lifecycle, plugin pinning, profiles and reproducibility, with 12 solved tasks, five solved scenarios, 25 interview model answers and 30 assessment prompts with a separate key.
+
+
 ## Dedicated topic update · JDBC
 
 [JDBC](05-databases/jdbc/README.md): The JDBC package has a Java 21 PreparedStatement repository example and compile check, 12 implementation tasks with separate solution outlines, five scenarios and solutions, 25 interview questions, and a 30-item assessment with separate key.

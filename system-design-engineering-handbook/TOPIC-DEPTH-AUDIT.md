@@ -28,7 +28,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 5 | Creational design patterns | [Creational design patterns](05-creational-design-patterns/theory.md). Dedicated Factory/Builder/Prototype/Singleton tradeoff lesson, Java 21 construction fixture, 12 tasks, five scenarios, 25 interviews and 30 assessments with solutions. The fixture is intentionally small. |
 | 5 | Structural design patterns | [Structural Design Patterns](05-structural-design-patterns/theory.md). Dedicated theory, local fixture and practice/scenario/interview/assessment package are present; see validation report for tested scope and remaining integration limits. |
 | 5 | Behavioral design patterns | [Behavioral Design Patterns](05-behavioral-design-patterns/theory.md). Dedicated theory, lab and practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
-| 5 | Enterprise application patterns | Phase coverage. Dedicated package pending. |
+| 5 | Enterprise application patterns | [Enterprise Application Patterns](05-enterprise-application-patterns/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 6 | LLD methodology | Phase coverage. Dedicated package pending. |
 | 6 | Mandatory Low-Level Design case studies | Phase coverage. Dedicated package pending. |
 | 7 | Database fundamentals | Phase coverage. Dedicated package pending. |

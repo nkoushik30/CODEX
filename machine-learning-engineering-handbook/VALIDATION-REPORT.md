@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · ML Data Engineering
+
+[ML Data Engineering](05-data-engineering/README.md): CPython tests validate a process-local event helper only, not distributed ingestion, durable checkpoints or exactly-once side effects.
+
+
 ## Dedicated topic verification · SQL for Machine Learning Data Work Repository-wide Markdown link validation covered 274 Markdown files and 565 relative links, with zero errors.
 
 [SQL for Machine Learning Data Work](05-sql/README.md): SQLite validates the small deterministic query only. Warehouse cost, temporal correctness at scale and engine-specific plans remain untested. Separate task solutions, scenario solutions and the assessment key are recorded in the package.

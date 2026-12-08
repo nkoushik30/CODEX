@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · ML Data Engineering
+
+[ML Data Engineering](05-data-engineering/README.md): The data-engineering package covers event identity, temporal semantics, idempotency, schema/quality checks, backfills, partitioning and privacy. Three tests passed for local contract rejection, duplicate suppression and deterministic aggregation; package includes practice, scenarios, interviews and assessments with separate answers.
+
+
 ## Dedicated topic update · SQL for Machine Learning Data Work
 
 [SQL for Machine Learning Data Work](05-sql/README.md): The SQL package documents row grain, joins, null and time semantics, point-in-time correctness and reproducibility. SQLite fixture passed three tests for aggregation, time bounds and bound values; it includes 12 practical tasks, five scenarios with separate solutions, 25 interviews and a separate assessment key.

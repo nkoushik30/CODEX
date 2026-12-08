@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Enterprise Application Patterns
+
+[Enterprise Application Patterns](05-enterprise-application-patterns/README.md): The enterprise-patterns package covers Service Layer, Domain Model, Repository, Data Mapper, Unit of Work, Identity Map, DTO and CQRS, with 12 solved tasks, five scenarios, 25 interview model answers and 30 assessment answers.
+
+
 ## Dedicated topic update · Behavioral Design Patterns
 
 [Behavioral Design Patterns](05-behavioral-design-patterns/README.md): The Java 21 package demonstrates Strategy and synchronous Observer behavior, with 12 design tasks and separate solution outlines, five solved scenarios, 25 interview questions and a separate assessment key.
