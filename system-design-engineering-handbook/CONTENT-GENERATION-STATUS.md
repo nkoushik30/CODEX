@@ -1,3 +1,7 @@
+## Dedicated topic update · Intermediate-Level Systems
+
+[Intermediate-Level Systems](19-intermediate-systems/README.md): Five multi-component HLD patterns with fanout/storage arithmetic and separate solutions. Designs are instructional only.
+
 ## Dedicated topic update · Beginner-Level Systems
 
 [Beginner-Level Systems](19-beginner-systems/README.md): Five foundational HLD patterns and interview structure with sizing fixture and separate solutions. No system was deployed.

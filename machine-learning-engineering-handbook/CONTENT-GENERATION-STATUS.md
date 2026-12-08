@@ -1,3 +1,7 @@
+## Dedicated topic update · ML System Design Fundamentals
+
+[ML System Design Fundamentals](19-ml-system-design-fundamentals/README.md): Product-to-model architecture, feedback and governance with design readiness fixture and separate solutions. No model was deployed.
+
 ## Dedicated topic update · Production MLOps Projects
 
 [Production MLOps Projects](18-production-mlops-projects/README.md): End-to-end batch, fraud, document, RAG and vision projects with readiness checklist and separate solutions. No production results are claimed.

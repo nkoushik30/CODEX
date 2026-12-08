@@ -1,3 +1,7 @@
+## Dedicated topic verification · Intermediate-Level Systems
+
+Repository link audit covered 1005 Markdown files and 1486 relative links with zero errors. Three tests passed for toy fanout/storage estimates. No architecture was implemented or load-tested.
+
 ## Dedicated topic verification · Beginner-Level Systems
 
 Repository link audit covered 995 Markdown files and 1474 relative links with zero errors. Three tests passed for toy storage/code-space estimates. No implementation or load test was performed.
