@@ -21,4 +21,6 @@ python -m unittest discover -s tests -v
 - [Primary sources](RESOURCES.md) and [research papers](RESEARCH-PAPERS.md)
 - [Content status](CONTENT-GENERATION-STATUS.md), [generation manifest](GENERATION-MANIFEST.md) and [validation report](VALIDATION-REPORT.md)
 
-This edition has one developed opening topic package. The rest of Python fundamentals and later courses remain pending in the curriculum tracker.
+Study chapters and practice now cover all 20 phases at phase level. Use the [phase study index](PHASE-STUDY-INDEX.md) to navigate them and the [topic depth audit](TOPIC-DEPTH-AUDIT.md) to see where dedicated chapters remain incomplete.
+
+**Executable companion:** [Runnable Python phase labs](labs/README.md).

@@ -1,6 +1,6 @@
 # System Design Engineering study plans
 
-Use 18–22 hours/week for 90 days, 10–14 for 180 days, or 6–9 for 365 days. Reserve regular time for one numerical estimate, one Java or architecture exercise, one primary source reading, and a short spoken review. Make every milestone observable with a test, decision record or reproduced failure. The table assigns weekly objectives. Later curriculum entries serve as syllabus until they have written chapters.
+Use 18–22 hours/week for 90 days, 10–14 for 180 days, or 6–9 for 365 days. Reserve regular time for one numerical estimate, one Java or architecture exercise, one primary source reading, and a short spoken review. Make every milestone observable with a test, decision record or reproduced failure. The table assigns weekly objectives. Each phase includes a chapter and exercises. Dedicated subtopics have a separate depth audit.
 
 | Milestone | 90 day week | 180 day weekly objectives | 365 day weekly objectives | Checkpoint and dependency |
 |---|---:|---|---|---|

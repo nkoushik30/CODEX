@@ -1,0 +1,28 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: catalog
+      POSTGRES_USER: catalog
+      POSTGRES_PASSWORD: ${DATABASE_PASSWORD:?set a disposable local database password}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U catalog -d catalog"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    volumes:
+      - catalog_data:/var/lib/postgresql/data
+  api:
+    build: .
+    environment:
+      DATABASE_URL: jdbc:postgresql://db/catalog
+      DATABASE_USER: catalog
+      DATABASE_PASSWORD: ${DATABASE_PASSWORD:?set a disposable local database password}
+      CATALOG_WRITE_TOKEN: ${CATALOG_WRITE_TOKEN:-}
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8080:8080"
+volumes:
+  catalog_data:

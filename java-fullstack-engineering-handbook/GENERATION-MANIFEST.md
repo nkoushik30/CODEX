@@ -1,4 +1,16 @@
-# Generation manifest
+# Generation Manifest
+
+Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase chapters, 18 practice guides, and 18 worked-answer files. These are phase-level lessons. Dedicated coverage and original depth criteria remain incomplete as recorded in the [topic depth audit](TOPIC-DEPTH-AUDIT.md). Use the project validation section or repository validation below to see execution scope.
+
+## Current dedicated topic queue
+
+**Exact next dedicated chapter:** `01-core-java/java-programming-fundamentals/chapters/01-program-structure-types-and-operators.md`.
+
+The existing opening packages remain in place. Use the [phase index](PHASE-STUDY-INDEX.md) for phase study and the [topic depth audit](TOPIC-DEPTH-AUDIT.md) for dedicated package status. The [validation report](VALIDATION-REPORT.md) distinguishes runnable code, tested applications, and exercises that still require a real deployment.
+
+## Opening package snapshot
+
+### Generation manifest
 
 Snapshot on 2026-12-08. Current phase is 1, Core Java. The completed writing batch is [Java ecosystem and architecture](01-core-java/java-ecosystem-and-architecture/README.md). Its three chapters, runnable source files, verifier, practice, interview and assessment files are indexed there. The [validation report](VALIDATION-REPORT.md) records specific execution evidence and unverified areas. Primary research used accessible OpenJDK source and vendor metadata. Direct specification HTML was inaccessible from the environment.
 

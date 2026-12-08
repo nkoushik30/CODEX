@@ -1,4 +1,18 @@
-# ML Engineering validation report
+# Validation Report
+
+Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase chapters, 20 practice guides, and 20 worked-answer files. These are phase-level lessons. Dedicated coverage and original depth criteria remain incomplete as recorded in the [topic depth audit](TOPIC-DEPTH-AUDIT.md). Use the project validation section or repository validation below to see execution scope.
+
+## Phase expansion validation
+
+- 20 substantive phase chapters, 20 guided exercises, 20 independent challenges and 20 separate solution files are indexed. The detailed topic criteria remain pending in the audit.
+- 90 authored Markdown files and 234 relative links checked, with zero errors. Installed dependencies and build output were excluded.
+- The [phase lab suite](labs/README.md) passed 14 checks on Python 3.12.14, NumPy 2.3.5, Pandas 2.2.3 and scikit-learn 1.8.0. The synthetic fixtures verify data shape, finite differences, leakage controls, outcomes, retrieval isolation and artifact identity.
+- The demonstration reproduced baseline MAE 24, near-zero fit MAE on a noiseless synthetic relation, and correct XOR classifications. These are fixture results without production or generalization claims.
+- The loopback inference endpoint passed two live HTTP checks covering a normal score and rejected boolean input. It uses fixed synthetic weights. No hosted model, AWS environment, fine-tuning, real-world dataset or GPU benchmark was exercised in this batch.
+
+## Opening package snapshot
+
+### ML Engineering validation report
 
 Partial curriculum snapshot on 2026-12-08. The opening package was tested on CPython 3.12.14 on Linux.
 

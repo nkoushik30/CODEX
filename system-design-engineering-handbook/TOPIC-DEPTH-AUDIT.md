@@ -1,0 +1,118 @@
+# Topic depth audit
+
+The curriculum below preserves the original module boundaries. Each phase has study material and practice. A module listed here still needs a dedicated textbook package unless its status says a package exists. This is a conservative audit: explanations within a phase chapter count as coverage, but do not count as complete standalone module packages.
+
+Source: [the original syllabus](ROADMAP.md).
+
+| Phase | Syllabus module | Dedicated package status |
+|---:|---|---|
+| 1 | Introduction to System Design | Existing opening package. See course index for its actual scope. |
+| 1 | Requirements engineering | Phase coverage. Dedicated package pending. |
+| 1 | Scalability | Phase coverage. Dedicated package pending. |
+| 1 | Performance | Phase coverage. Dedicated package pending. |
+| 1 | Reliability and availability | Phase coverage. Dedicated package pending. |
+| 1 | Capacity estimation | Phase coverage. Dedicated package pending. |
+| 2 | Networking foundations | Phase coverage. Dedicated package pending. |
+| 2 | Transport protocols | Phase coverage. Dedicated package pending. |
+| 2 | DNS | Phase coverage. Dedicated package pending. |
+| 2 | HTTP and HTTPS | Phase coverage. Dedicated package pending. |
+| 2 | Communication architectures | Phase coverage. Dedicated package pending. |
+| 3 | Operating systems | Phase coverage. Dedicated package pending. |
+| 3 | Concurrency | Phase coverage. Dedicated package pending. |
+| 3 | Java concurrency | Phase coverage. Dedicated package pending. |
+| 3 | Practical concurrency engineering | Phase coverage. Dedicated package pending. |
+| 4 | OOP foundations | Phase coverage. Dedicated package pending. |
+| 4 | SOLID principles | Phase coverage. Dedicated package pending. |
+| 4 | Additional software design principles | Phase coverage. Dedicated package pending. |
+| 4 | UML and software modeling | Phase coverage. Dedicated package pending. |
+| 5 | Creational design patterns | Phase coverage. Dedicated package pending. |
+| 5 | Structural design patterns | Phase coverage. Dedicated package pending. |
+| 5 | Behavioral design patterns | Phase coverage. Dedicated package pending. |
+| 5 | Enterprise application patterns | Phase coverage. Dedicated package pending. |
+| 6 | LLD methodology | Phase coverage. Dedicated package pending. |
+| 6 | Mandatory Low-Level Design case studies | Phase coverage. Dedicated package pending. |
+| 7 | Database fundamentals | Phase coverage. Dedicated package pending. |
+| 7 | Database internals | Phase coverage. Dedicated package pending. |
+| 7 | Transactions and concurrency | Phase coverage. Dedicated package pending. |
+| 7 | Database scaling | Phase coverage. Dedicated package pending. |
+| 7 | Database selection | Phase coverage. Dedicated package pending. |
+| 8 | Caching fundamentals | Phase coverage. Dedicated package pending. |
+| 8 | Caching strategies | Phase coverage. Dedicated package pending. |
+| 8 | Cache eviction algorithms | Phase coverage. Dedicated package pending. |
+| 8 | Distributed caching | Phase coverage. Dedicated package pending. |
+| 9 | Load balancing | Phase coverage. Dedicated package pending. |
+| 9 | API architecture | Phase coverage. Dedicated package pending. |
+| 9 | Rate limiting | Phase coverage. Dedicated package pending. |
+| 9 | Content delivery networks | Phase coverage. Dedicated package pending. |
+| 10 | Distributed systems foundations | Phase coverage. Dedicated package pending. |
+| 10 | Consistency and availability | Phase coverage. Dedicated package pending. |
+| 10 | Replication | Phase coverage. Dedicated package pending. |
+| 10 | Distributed consensus | Phase coverage. Dedicated package pending. |
+| 10 | Distributed coordination | Phase coverage. Dedicated package pending. |
+| 10 | Distributed time and ordering | Phase coverage. Dedicated package pending. |
+| 10 | Data distribution | Phase coverage. Dedicated package pending. |
+| 10 | Distributed identifiers | Phase coverage. Dedicated package pending. |
+| 10 | Distributed transactions | Phase coverage. Dedicated package pending. |
+| 11 | Messaging fundamentals | Phase coverage. Dedicated package pending. |
+| 11 | Messaging patterns | Phase coverage. Dedicated package pending. |
+| 11 | Apache Kafka | Phase coverage. Dedicated package pending. |
+| 11 | RabbitMQ | Phase coverage. Dedicated package pending. |
+| 11 | AWS messaging | Phase coverage. Dedicated package pending. |
+| 12 | Architecture styles | Phase coverage. Dedicated package pending. |
+| 12 | Domain-driven design | Phase coverage. Dedicated package pending. |
+| 12 | Microservices architecture | Phase coverage. Dedicated package pending. |
+| 12 | Microservices resilience patterns | Phase coverage. Dedicated package pending. |
+| 12 | Advanced architectural patterns | Phase coverage. Dedicated package pending. |
+| 12 | Spring Cloud implementation | Phase coverage. Dedicated package pending. |
+| 13 | Storage systems | Phase coverage. Dedicated package pending. |
+| 13 | Search systems | Phase coverage. Dedicated package pending. |
+| 13 | Probabilistic data structures | Phase coverage. Dedicated package pending. |
+| 13 | Data processing | Phase coverage. Dedicated package pending. |
+| 14 | Step 1 — Clarify the problem | Phase coverage. Dedicated package pending. |
+| 14 | Step 2 — Estimate scale | Phase coverage. Dedicated package pending. |
+| 14 | Step 3 — Design APIs | Phase coverage. Dedicated package pending. |
+| 14 | Step 4 — Design data models | Phase coverage. Dedicated package pending. |
+| 14 | Step 5 — Create the baseline architecture | Phase coverage. Dedicated package pending. |
+| 14 | Step 6 — Identify bottlenecks | Phase coverage. Dedicated package pending. |
+| 14 | Step 7 — Scale the design | Phase coverage. Dedicated package pending. |
+| 14 | Step 8 — Address reliability | Phase coverage. Dedicated package pending. |
+| 14 | Step 9 — Address security | Phase coverage. Dedicated package pending. |
+| 14 | Step 10 — Explain trade-offs | Phase coverage. Dedicated package pending. |
+| 14 | Step 11 — Design monitoring and operations | Phase coverage. Dedicated package pending. |
+| 15 | Security foundations | Phase coverage. Dedicated package pending. |
+| 15 | Identity systems | Phase coverage. Dedicated package pending. |
+| 15 | Cryptography fundamentals | Phase coverage. Dedicated package pending. |
+| 15 | Application and infrastructure security | Phase coverage. Dedicated package pending. |
+| 15 | Security architecture case studies | Phase coverage. Dedicated package pending. |
+| 16 | Reliability fundamentals | Phase coverage. Dedicated package pending. |
+| 16 | Failure handling | Phase coverage. Dedicated package pending. |
+| 16 | Disaster recovery | Phase coverage. Dedicated package pending. |
+| 16 | Deployment reliability | Phase coverage. Dedicated package pending. |
+| 16 | Chaos engineering | Phase coverage. Dedicated package pending. |
+| 17 | AWS cloud foundations | Phase coverage. Dedicated package pending. |
+| 17 | Compute architecture | Phase coverage. Dedicated package pending. |
+| 17 | Storage and database architecture | Phase coverage. Dedicated package pending. |
+| 17 | Networking and edge delivery | Phase coverage. Dedicated package pending. |
+| 17 | AWS observability and security | Phase coverage. Dedicated package pending. |
+| 17 | AWS architecture case studies | Phase coverage. Dedicated package pending. |
+| 18 | Observability | Phase coverage. Dedicated package pending. |
+| 18 | Metrics and monitoring | Phase coverage. Dedicated package pending. |
+| 18 | Performance engineering | Phase coverage. Dedicated package pending. |
+| 18 | Load testing | Phase coverage. Dedicated package pending. |
+| 18 | Site Reliability Engineering | Phase coverage. Dedicated package pending. |
+| 19 | Beginner-level systems | Phase coverage. Dedicated package pending. |
+| 19 | Intermediate-level systems | Phase coverage. Dedicated package pending. |
+| 19 | Advanced-level systems | Phase coverage. Dedicated package pending. |
+| 19 | Mandatory structure for every HLD case study | Phase coverage. Dedicated package pending. |
+| 19 | Real-world architecture accuracy | Phase coverage. Dedicated package pending. |
+| 20 | Interview methodology | Phase coverage. Dedicated package pending. |
+| 20 | Low-Level Design interview preparation | Phase coverage. Dedicated package pending. |
+| 20 | High-Level Design interview preparation | Phase coverage. Dedicated package pending. |
+| 20 | Distributed systems interview preparation | Phase coverage. Dedicated package pending. |
+| 20 | Mock interviews | Phase coverage. Dedicated package pending. |
+
+## Dedicated package acceptance
+
+Mark a module complete only after its substantive topics have researched explanations, working examples with appropriate outputs, separately solved practice, requested case scenarios, interview preparation, assessments and versioned validation. Architecture, mathematical reasoning, comparisons and troubleshooting must match the topic. Provider or language constraints must be disclosed with verified scope. Do not count reused phase exercises or sketches as new runnable capstones.
+
+Within Distributed Systems, a [dedicated consistent-hashing chapter and verified Java fixture](10-distributed-systems/consistent-hashing.md) cover part of Data distribution. The rest of that module retains pending status.

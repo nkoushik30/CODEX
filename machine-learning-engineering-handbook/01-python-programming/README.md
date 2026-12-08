@@ -7,3 +7,7 @@ ML systems consume data through software. A small difference in argument default
 - [Python fundamentals · execution and data boundaries](python-fundamentals/README.md). Inspect code objects, trace name binding, and validate streams of observations with an explicit schema.
 
 Phase evidence starts with a fresh process running a deterministic profile and rejecting a malformed batch. Later phase work covers OOP, dependency management, concurrency, testing and reproducible experiment structure. Use the [content status](../CONTENT-GENERATION-STATUS.md) to distinguish written material from pending entries.
+
+## Additional phase study
+
+Continue with the [Phase 1 companion chapter](phase-study.md), [practice](PRACTICE.md) and [worked solution](SOLUTIONS.md).

@@ -1,0 +1,75 @@
+# Topic depth audit
+
+The curriculum below preserves the original module boundaries. Each phase has study material and practice. A module listed here still needs a dedicated textbook package unless its status says a package exists. This is a conservative audit: explanations within a phase chapter count as coverage, but do not count as complete standalone module packages.
+
+Source: [the original syllabus](ROADMAP.md).
+
+| Phase | Syllabus module | Dedicated package status |
+|---:|---|---|
+| 1 | Java ecosystem and architecture | Existing opening package. See course index for its actual scope. |
+| 1 | Java programming fundamentals | Phase coverage. Dedicated package pending. |
+| 2 | Object-Oriented Programming | Phase coverage. Dedicated package pending. |
+| 3 | Exception handling | Phase coverage. Dedicated package pending. |
+| 3 | Java Collections Framework | Phase coverage. Dedicated package pending. |
+| 3 | Generics | Phase coverage. Dedicated package pending. |
+| 3 | Functional programming | Phase coverage. Dedicated package pending. |
+| 3 | Multithreading and concurrency | Phase coverage. Dedicated package pending. |
+| 3 | Java I/O and additional APIs | Phase coverage. Dedicated package pending. |
+| 3 | JVM and performance engineering | Phase coverage. Dedicated package pending. |
+| 4 | Data Structures and Algorithms Using Java | Phase coverage. Dedicated package pending. |
+| 5 | Relational database fundamentals | Phase coverage. Dedicated package pending. |
+| 5 | SQL | Phase coverage. Dedicated package pending. |
+| 5 | Database internals and optimization | Phase coverage. Dedicated package pending. |
+| 5 | PostgreSQL and MySQL | Phase coverage. Dedicated package pending. |
+| 5 | MongoDB | Phase coverage. Dedicated package pending. |
+| 5 | Redis | Phase coverage. Dedicated package pending. |
+| 6 | JDBC | Phase coverage. Dedicated package pending. |
+| 6 | Maven | Phase coverage. Dedicated package pending. |
+| 6 | Gradle | Phase coverage. Dedicated package pending. |
+| 6 | Servlet and JSP | Phase coverage. Dedicated package pending. |
+| 7 | Aspect-Oriented Programming | Phase coverage. Dedicated package pending. |
+| 7 | Spring MVC | Phase coverage. Dedicated package pending. |
+| 8 | REST API development | Phase coverage. Dedicated package pending. |
+| 8 | Enterprise application development | Phase coverage. Dedicated package pending. |
+| 8 | Production Spring Boot | Phase coverage. Dedicated package pending. |
+| 9 | Entity relationships | Phase coverage. Dedicated package pending. |
+| 9 | Spring Data JPA | Phase coverage. Dedicated package pending. |
+| 9 | Performance and internal behavior | Phase coverage. Dedicated package pending. |
+| 10 | JWT and token security | Phase coverage. Dedicated package pending. |
+| 10 | OAuth and OpenID Connect | Phase coverage. Dedicated package pending. |
+| 10 | Web application security | Phase coverage. Dedicated package pending. |
+| 11 | HTML5 | Phase coverage. Dedicated package pending. |
+| 11 | CSS3 | Phase coverage. Dedicated package pending. |
+| 11 | JavaScript | Phase coverage. Dedicated package pending. |
+| 11 | TypeScript | Phase coverage. Dedicated package pending. |
+| 12 | React hooks | Phase coverage. Dedicated package pending. |
+| 12 | Application development | Phase coverage. Dedicated package pending. |
+| 12 | State management | Phase coverage. Dedicated package pending. |
+| 12 | Production frontend development | Phase coverage. Dedicated package pending. |
+| 13 | Full Stack Application Integration | Phase coverage. Dedicated package pending. |
+| 14 | Testing fundamentals | Phase coverage. Dedicated package pending. |
+| 14 | Java and Spring Boot testing | Phase coverage. Dedicated package pending. |
+| 14 | Frontend testing | Phase coverage. Dedicated package pending. |
+| 14 | Quality and performance | Phase coverage. Dedicated package pending. |
+| 15 | Distributed systems foundations | Phase coverage. Dedicated package pending. |
+| 15 | Spring Cloud | Phase coverage. Dedicated package pending. |
+| 15 | Resilience patterns | Phase coverage. Dedicated package pending. |
+| 15 | Apache Kafka | Phase coverage. Dedicated package pending. |
+| 15 | RabbitMQ | Phase coverage. Dedicated package pending. |
+| 15 | Advanced microservices patterns | Phase coverage. Dedicated package pending. |
+| 16 | Linux and Git | Phase coverage. Dedicated package pending. |
+| 16 | Docker | Phase coverage. Dedicated package pending. |
+| 16 | CI/CD | Phase coverage. Dedicated package pending. |
+| 16 | AWS fundamentals | Phase coverage. Dedicated package pending. |
+| 16 | Deployment architectures | Phase coverage. Dedicated package pending. |
+| 16 | Infrastructure and observability | Phase coverage. Dedicated package pending. |
+| 17 | Low-level design | Phase coverage. Dedicated package pending. |
+| 17 | Design patterns | Phase coverage. Dedicated package pending. |
+| 17 | Software architecture | Phase coverage. Dedicated package pending. |
+| 17 | High-level system design | Phase coverage. Dedicated package pending. |
+| 17 | System design case studies | Phase coverage. Dedicated package pending. |
+| 18 | Capstone Projects and Interview Preparation | Phase coverage. Dedicated package pending. |
+
+## Dedicated package acceptance
+
+Mark a module complete only after its substantive topics have researched explanations, working examples with appropriate outputs, separately solved practice, requested case scenarios, interview preparation, assessments and versioned validation. Architecture, mathematical reasoning, comparisons and troubleshooting must match the topic. Provider or language constraints must be disclosed with verified scope. Do not count reused phase exercises or sketches as new runnable capstones.

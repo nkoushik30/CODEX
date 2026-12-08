@@ -1,6 +1,6 @@
 # ML Engineering study plans
 
-Choose 18–22 hours per week for 90 days, 10–13 for 180 days, or 6–9 for 365 days. In each full week spend roughly 20% solving math problems, 15% practicing SQL, and 15% reviewing outputs and answering interview questions. Spend the other half writing and evaluating Python. Keep experiment records, compare results on a fixed dataset, and show one failure and repair before advancing. Later courses in this schedule are syllabus objectives as their study material is developed.
+Choose 18–22 hours per week for 90 days, 10–13 for 180 days, or 6–9 for 365 days. In each full week spend roughly 20% solving math problems, 15% practicing SQL, and 15% reviewing outputs and answering interview questions. Spend the other half writing and evaluating Python. Keep experiment records, compare results on a fixed dataset, and show one failure and repair before advancing. Later courses in this schedule are syllabus objectives while dedicated topics are expanded.
 
 | Milestone | 90 day week | 180 day weekly objectives | 365 day weekly objectives | Project checkpoint and dependency |
 |---|---:|---|---|---|

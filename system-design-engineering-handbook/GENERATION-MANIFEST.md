@@ -1,4 +1,16 @@
-# Generation manifest
+# Generation Manifest
+
+Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase chapters, 20 practice guides, and 20 worked-answer files. These are phase-level lessons. Dedicated coverage and original depth criteria remain incomplete as recorded in the [topic depth audit](TOPIC-DEPTH-AUDIT.md). Use the project validation section or repository validation below to see execution scope.
+
+## Current dedicated topic queue
+
+**Exact next dedicated chapter:** `01-system-design-fundamentals/requirements-engineering/theory.md`.
+
+The existing opening packages remain in place. Use the [phase index](PHASE-STUDY-INDEX.md) for phase study and the [topic depth audit](TOPIC-DEPTH-AUDIT.md) for dedicated package status. The [validation report](VALIDATION-REPORT.md) distinguishes runnable code, tested applications, and exercises that still require a real deployment.
+
+## Opening package snapshot
+
+### Generation manifest
 
 Recorded on 2026-12-08. Current course is System Design Fundamentals, Phase 1. The [introduction](01-system-design-fundamentals/introduction-to-system-design/README.md) contains the first textbook chapter package, architecture diagrams, calculations, runnable Java code, tests, exercises, scenarios, and separate assessment and solutions. The capacity figures are modeled assumptions. The runnable implementation verifies one JVM's behavior. The production database, network, deployment and notification designs remain prospective and require independent validation. Research and access outcomes are recorded in the [topic references](01-system-design-fundamentals/introduction-to-system-design/references.md) and execution details in the [validation report](VALIDATION-REPORT.md).
 

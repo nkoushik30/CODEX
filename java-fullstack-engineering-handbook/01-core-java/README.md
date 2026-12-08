@@ -11,3 +11,7 @@ The programming fundamentals topic follows this module. Its planned language, co
 ## Phase evidence
 
 Compile and launch a small CLI from source, classes and an executable JAR. Explain which class is loaded and why the selected runtime accepts it. Once the language chapters are available, extend the CLI to parse typed input, validate it, process a collection of values and report errors. Build an artifact and reproduce one deliberately wrong launch setting before demonstrating the fix. The phase is incomplete until both operating and programming competencies can be assessed.
+
+## Additional phase study
+
+Continue with the [Phase 1 companion chapter](phase-study.md), [practice](PRACTICE.md) and [worked solution](SOLUTIONS.md).

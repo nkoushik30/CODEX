@@ -16,4 +16,6 @@ This compiles the Java 21 examples and test harness in a temporary directory and
 - [Learning progress](PROGRESS-TRACKER.md), [content status](CONTENT-GENERATION-STATUS.md), and [generation manifest](GENERATION-MANIFEST.md)
 - [Validation report](VALIDATION-REPORT.md), [versions](TECHNOLOGY-VERSIONS.md), [glossary](GLOSSARY.md), [resources](RESOURCES.md), and [papers](RESEARCH-PAPERS.md)
 
-This edition contains the introductory topic package. The status tables identify which other topics remain pending.
+Study chapters and practice now cover all 20 phases at phase level. Use the [phase study index](PHASE-STUDY-INDEX.md) to navigate them and the [topic depth audit](TOPIC-DEPTH-AUDIT.md) to see where dedicated chapters remain incomplete.
+
+**Executable companion:** [Runnable Java design labs](labs/README.md).

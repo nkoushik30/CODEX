@@ -1,4 +1,10 @@
-# Java Full Stack content status
+# Content Generation Status
+
+Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase chapters, 18 practice guides, and 18 worked-answer files. These are phase-level lessons. Dedicated coverage and original depth criteria remain incomplete as recorded in the [topic depth audit](TOPIC-DEPTH-AUDIT.md). Use the project validation section or repository validation below to see execution scope.
+
+## Opening package snapshot
+
+### Java Full Stack content status
 
 Recorded on 2026-12-08. The opening topic is developed and validated within the scope below. The full requested curriculum remains incomplete.
 

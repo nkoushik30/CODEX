@@ -1,0 +1,8 @@
+body { font-family: system-ui, sans-serif; margin: 0; color: #1f2937; background: #f8fafc; }
+main { max-width: 64rem; margin: 2rem auto; padding: 0 1rem; }
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-block: 1rem; }
+select, button { font: inherit; padding: .4rem .65rem; }
+:focus-visible { outline: 3px solid #1455aa; outline-offset: 2px; }
+table { width: 100%; border-collapse: collapse; background: white; }
+caption { text-align: left; margin: .5rem 0; font-weight: 600; }
+th, td { text-align: left; padding: .6rem; border-bottom: 1px solid #cbd5e1; }

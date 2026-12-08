@@ -1,0 +1,110 @@
+# Topic depth audit
+
+The curriculum below preserves the original module boundaries. Each phase has study material and practice. A module listed here still needs a dedicated textbook package unless its status says a package exists. This is a conservative audit: explanations within a phase chapter count as coverage, but do not count as complete standalone module packages.
+
+Source: [the original syllabus](ROADMAP.md).
+
+| Phase | Syllabus module | Dedicated package status |
+|---:|---|---|
+| 1 | Python fundamentals | Existing opening package. See course index for its actual scope. |
+| 1 | Object-oriented programming | Phase coverage. Dedicated package pending. |
+| 1 | Advanced Python | Phase coverage. Dedicated package pending. |
+| 1 | Professional Python development | Phase coverage. Dedicated package pending. |
+| 2 | Linear algebra | Phase coverage. Dedicated package pending. |
+| 2 | Calculus | Phase coverage. Dedicated package pending. |
+| 2 | Probability | Phase coverage. Dedicated package pending. |
+| 2 | Probability distributions | Phase coverage. Dedicated package pending. |
+| 2 | Statistics | Phase coverage. Dedicated package pending. |
+| 2 | Optimization | Phase coverage. Dedicated package pending. |
+| 2 | Information theory | Phase coverage. Dedicated package pending. |
+| 3 | Data Structures and Algorithms Using Python | Phase coverage. Dedicated package pending. |
+| 4 | NumPy | Phase coverage. Dedicated package pending. |
+| 4 | Pandas | Phase coverage. Dedicated package pending. |
+| 4 | Polars | Phase coverage. Dedicated package pending. |
+| 4 | Exploratory data analysis | Phase coverage. Dedicated package pending. |
+| 4 | Visualization | Phase coverage. Dedicated package pending. |
+| 5 | SQL | Phase coverage. Dedicated package pending. |
+| 5 | Data engineering | Phase coverage. Dedicated package pending. |
+| 5 | AWS data engineering integration | Phase coverage. Dedicated package pending. |
+| 6 | Data Preprocessing and Feature Engineering | Phase coverage. Dedicated package pending. |
+| 7 | Machine Learning Fundamentals | Phase coverage. Dedicated package pending. |
+| 8 | Regression algorithms | Phase coverage. Dedicated package pending. |
+| 8 | Classification algorithms | Phase coverage. Dedicated package pending. |
+| 8 | Ensemble learning | Phase coverage. Dedicated package pending. |
+| 8 | Decision tree internals | Phase coverage. Dedicated package pending. |
+| 8 | Gradient boosting internals | Phase coverage. Dedicated package pending. |
+| 8 | Algorithm comparison | Phase coverage. Dedicated package pending. |
+| 9 | Clustering | Phase coverage. Dedicated package pending. |
+| 9 | Dimensionality reduction | Phase coverage. Dedicated package pending. |
+| 9 | Anomaly detection | Phase coverage. Dedicated package pending. |
+| 9 | Association rule learning | Phase coverage. Dedicated package pending. |
+| 10 | Regression metrics | Phase coverage. Dedicated package pending. |
+| 10 | Classification metrics | Phase coverage. Dedicated package pending. |
+| 10 | Clustering metrics | Phase coverage. Dedicated package pending. |
+| 10 | Validation techniques | Phase coverage. Dedicated package pending. |
+| 10 | Hyperparameter optimization | Phase coverage. Dedicated package pending. |
+| 10 | Model interpretability | Phase coverage. Dedicated package pending. |
+| 11 | Neural network fundamentals | Phase coverage. Dedicated package pending. |
+| 11 | Activation functions | Phase coverage. Dedicated package pending. |
+| 11 | Loss functions | Phase coverage. Dedicated package pending. |
+| 11 | Neural network optimization | Phase coverage. Dedicated package pending. |
+| 11 | PyTorch | Phase coverage. Dedicated package pending. |
+| 11 | TensorFlow and Keras | Phase coverage. Dedicated package pending. |
+| 11 | Advanced deep learning | Phase coverage. Dedicated package pending. |
+| 12 | Image processing fundamentals | Phase coverage. Dedicated package pending. |
+| 12 | Convolutional Neural Networks | Phase coverage. Dedicated package pending. |
+| 12 | CNN architectures | Phase coverage. Dedicated package pending. |
+| 12 | Image classification | Phase coverage. Dedicated package pending. |
+| 12 | Object detection | Phase coverage. Dedicated package pending. |
+| 12 | Image segmentation | Phase coverage. Dedicated package pending. |
+| 12 | Advanced computer vision | Phase coverage. Dedicated package pending. |
+| 13 | Text processing fundamentals | Phase coverage. Dedicated package pending. |
+| 13 | Traditional NLP | Phase coverage. Dedicated package pending. |
+| 13 | Word embeddings | Phase coverage. Dedicated package pending. |
+| 13 | Sequence modeling | Phase coverage. Dedicated package pending. |
+| 13 | Attention and Transformers | Phase coverage. Dedicated package pending. |
+| 13 | Transformer-based NLP models | Phase coverage. Dedicated package pending. |
+| 13 | NLP projects | Phase coverage. Dedicated package pending. |
+| 14 | Time series fundamentals | Phase coverage. Dedicated package pending. |
+| 14 | Classical forecasting | Phase coverage. Dedicated package pending. |
+| 14 | Machine learning forecasting | Phase coverage. Dedicated package pending. |
+| 14 | Deep learning forecasting | Phase coverage. Dedicated package pending. |
+| 14 | Recommendation systems | Phase coverage. Dedicated package pending. |
+| 15 | Generative AI fundamentals | Phase coverage. Dedicated package pending. |
+| 15 | LLM internals | Phase coverage. Dedicated package pending. |
+| 15 | Text generation | Phase coverage. Dedicated package pending. |
+| 15 | Prompt engineering | Phase coverage. Dedicated package pending. |
+| 15 | LLM fine-tuning | Phase coverage. Dedicated package pending. |
+| 15 | Embeddings and vector databases | Phase coverage. Dedicated package pending. |
+| 15 | Retrieval-Augmented Generation | Phase coverage. Dedicated package pending. |
+| 15 | AI agents | Phase coverage. Dedicated package pending. |
+| 15 | LLM serving and optimization | Phase coverage. Dedicated package pending. |
+| 15 | LLM evaluation | Phase coverage. Dedicated package pending. |
+| 16 | Reinforcement Learning | Phase coverage. Dedicated package pending. |
+| 17 | Machine learning software architecture | Phase coverage. Dedicated package pending. |
+| 17 | Model serialization | Phase coverage. Dedicated package pending. |
+| 17 | API development | Phase coverage. Dedicated package pending. |
+| 17 | Model-serving patterns | Phase coverage. Dedicated package pending. |
+| 17 | Containerization | Phase coverage. Dedicated package pending. |
+| 17 | User interfaces | Phase coverage. Dedicated package pending. |
+| 18 | MLOps fundamentals | Phase coverage. Dedicated package pending. |
+| 18 | Experiment tracking | Phase coverage. Dedicated package pending. |
+| 18 | Data and model versioning | Phase coverage. Dedicated package pending. |
+| 18 | Pipeline orchestration | Phase coverage. Dedicated package pending. |
+| 18 | Feature stores | Phase coverage. Dedicated package pending. |
+| 18 | Model monitoring | Phase coverage. Dedicated package pending. |
+| 18 | AWS fundamentals | Phase coverage. Dedicated package pending. |
+| 18 | Amazon SageMaker AI | Phase coverage. Dedicated package pending. |
+| 18 | Amazon Bedrock | Phase coverage. Dedicated package pending. |
+| 18 | Production MLOps projects | Phase coverage. Dedicated package pending. |
+| 19 | ML system design fundamentals | Phase coverage. Dedicated package pending. |
+| 19 | Scalable ML architecture | Phase coverage. Dedicated package pending. |
+| 19 | System design case studies | Phase coverage. Dedicated package pending. |
+| 19 | Responsible AI | Phase coverage. Dedicated package pending. |
+| 20 | Beginner projects | Phase coverage. Dedicated package pending. |
+| 20 | Intermediate projects | Phase coverage. Dedicated package pending. |
+| 20 | Advanced projects | Phase coverage. Dedicated package pending. |
+
+## Dedicated package acceptance
+
+Mark a module complete only after its substantive topics have researched explanations, working examples with appropriate outputs, separately solved practice, requested case scenarios, interview preparation, assessments and versioned validation. Architecture, mathematical reasoning, comparisons and troubleshooting must match the topic. Provider or language constraints must be disclosed with verified scope. Do not count reused phase exercises or sketches as new runnable capstones.

@@ -21,4 +21,6 @@ This command builds and exercises the first topic's dependency free examples fro
 - [Glossary](GLOSSARY.md) and [source index](RESOURCES.md)
 - [Content status](CONTENT-GENERATION-STATUS.md), [generation manifest](GENERATION-MANIFEST.md) and [validation report](VALIDATION-REPORT.md)
 
-This edition contains the first Java topic package. Later topics in the syllabus are listed as pending. Progress on implementation and learning outcomes is tracked separately.
+Study chapters and practice now cover all 18 phases at phase level. Use the [phase study index](PHASE-STUDY-INDEX.md) to navigate them and the [topic depth audit](TOPIC-DEPTH-AUDIT.md) to see where dedicated chapters remain incomplete.
+
+**Executable companion:** [Local full stack capstone](projects/catalog/README.md).

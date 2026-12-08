@@ -5,3 +5,7 @@ Before selecting a database, cache or message broker, establish the user promise
 The [introductory package](introduction-to-system-design/README.md) works through context, HLD, LLD, component design, data and infrastructure views, calculations and a concurrent Java fixture. Follow it with your own architecture decision record and test. Later work develops [requirements engineering](../ROADMAP.md#requirements-engineering) as a separate topic, followed by scalability, performance, reliability and capacity estimation. See [content status](../CONTENT-GENERATION-STATUS.md) for written coverage.
 
 Phase evidence begins with a design that traces the user promise to a measured test. To finish the entire phase when material is available, quantify expected and peak demand, define measurable service objectives and constraints, and explain how evidence would change a deployment decision.
+
+## Additional phase study
+
+Continue with the [Phase 1 companion chapter](phase-study.md), [practice](PRACTICE.md) and [worked solution](SOLUTIONS.md).

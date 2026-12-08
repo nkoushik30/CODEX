@@ -1,4 +1,18 @@
-# System Design Engineering validation report
+# Validation Report
+
+Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase chapters, 20 practice guides, and 20 worked-answer files. These are phase-level lessons. Dedicated coverage and original depth criteria remain incomplete as recorded in the [topic depth audit](TOPIC-DEPTH-AUDIT.md). Use the project validation section or repository validation below to see execution scope.
+
+## Phase expansion validation
+
+- 20 substantive phase chapters, 20 guided exercises, 20 independent challenges and 20 separate solution files are indexed. The detailed topic criteria remain pending in the audit.
+- 91 authored Markdown files and 250 relative links checked, with zero errors. Installed dependencies and build output were excluded.
+- The [new Java labs](labs/README.md) compiled under Java 21 with `-Xlint:all -Werror`. Five test groups passed covering rate limiting, eviction and TTL, replay, quorum/backlog/interval arithmetic, and consistent hashing.
+- Adding one member moved 5,325 of 20,000 deterministic keys with 128 virtual tokens per node. The fixture also verified movement only to the new node, removal, stable membership input order and distinct replicas. This is an algorithm fixture rather than a load measurement or cluster test.
+- The cache, replay, and partition examples are local. External brokers, replica failover, regional infrastructure, production performance and cost were not validated in this batch.
+
+## Opening package snapshot
+
+### System Design Engineering validation report
 
 Partial curriculum snapshot on 2026-12-08. Scope is the opening topic in System Design Fundamentals.
 

@@ -1,6 +1,6 @@
 # Java Full Stack study plans
 
-Choose 18–22 hours weekly for 90 days, 9–12 hours for 180 days, or 6–8 hours for 365 days. The syllabus guides later weeks as their textbooks are developed. For every full week, reserve about 20% of time for data structures and algorithm practice, 15% for SQL (start with sample tables), and 15% for revision, mock questions and documenting evidence. Use the remaining time to build and debug. In the 90 day plan, days 85–90 are the final review. In the 180 day plan, days 176–180 are final review. In the 365 day plan, day 365 is the final portfolio review.
+Choose 18–22 hours weekly for 90 days, 9–12 hours for 180 days, or 6–8 hours for 365 days. The syllabus guides later weeks alongside the phase chapters. For every full week, reserve about 20% of time for data structures and algorithm practice, 15% for SQL (start with sample tables), and 15% for revision, mock questions and documenting evidence. Use the remaining time to build and debug. In the 90 day plan, days 85–90 are the final review. In the 180 day plan, days 176–180 are final review. In the 365 day plan, day 365 is the final portfolio review.
 
 | Milestone | 90 day week | 180 day weeks and objectives | 365 day weeks and objectives | Evidence and dependencies |
 |---|---:|---|---|---|

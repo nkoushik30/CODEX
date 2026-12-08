@@ -1,4 +1,10 @@
-# System Design Engineering content status
+# Content Generation Status
+
+Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase chapters, 20 practice guides, and 20 worked-answer files. These are phase-level lessons. Dedicated coverage and original depth criteria remain incomplete as recorded in the [topic depth audit](TOPIC-DEPTH-AUDIT.md). Use the project validation section or repository validation below to see execution scope.
+
+## Opening package snapshot
+
+### System Design Engineering content status
 
 Snapshot on 2026-12-08. The introductory package is drafted, sourced and validated within the local scope below. The full requested curriculum remains incomplete.
 

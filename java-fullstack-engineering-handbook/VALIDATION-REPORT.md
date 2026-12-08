@@ -1,4 +1,19 @@
-# Java Full Stack validation report
+# Validation Report
+
+Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase chapters, 18 practice guides, and 18 worked-answer files. These are phase-level lessons. Dedicated coverage and original depth criteria remain incomplete as recorded in the [topic depth audit](TOPIC-DEPTH-AUDIT.md). Use the project validation section or repository validation below to see execution scope.
+
+## Phase expansion validation
+
+- 18 substantive phase chapters, 18 guided exercises, 18 independent challenges and 18 separate solution files are indexed. The detailed topic criteria remain pending in the audit.
+- 83 authored Markdown files and 231 relative links checked, with zero errors. Installed dependencies and build output were excluded.
+- Spring Boot catalog: Maven 3.9.11 and JDK 21, four integration tests passed on H2, including security, validation, uniqueness and bounded stock. The initial test run exposed provider-level uniqueness error mapping and an order-sensitive seed assertion. Both were corrected before the passing run.
+- Executable JAR: six loopback HTTP assertions passed on H2 and independently on PostgreSQL 17. Flyway initialized the PostgreSQL schema and a direct query confirmed stock reached zero after accepted and rejected attempts. The disposable database container was cleaned up.
+- Frontend: React 19.3.1, TypeScript 5.9.3 and Vite 8.4.2 compiled and produced a bundle with Node 24. Browser end-to-end interaction and production deployment were not exercised.
+- Compose configuration parsed successfully. The database image was exercised directly. The Dockerfile's application image and complete Compose deployment have not been validated as a unit. No AWS resources were created.
+
+## Opening package snapshot
+
+### Java Full Stack validation report
 
 Partial curriculum snapshot on 2026-12-08. Only the opening Core Java topic has implementations.
 
