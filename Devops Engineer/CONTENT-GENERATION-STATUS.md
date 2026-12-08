@@ -33,6 +33,7 @@ Status is file-based for 2026-12-08. `Partial` means material exists but does no
 | Transactions, caching and migrations | `02-application-fundamentals/web-data-and-caching/chapters/02-transactions-caching-and-data-migrations.md` | Partial | Data/migration flows | Transaction and cache patterns | 2 exercises with worked outlines | 4 operational cases | Review questions | No (network 403) | Link check passed |
 
 | Timeouts, retries and idempotency | `02-application-fundamentals/distributed-systems-and-resilience/chapters/01-timeouts-retries-and-idempotency.md` | Partial | Request/failure flow | timeout and retry patterns | checkout exercise with worked approach | 4 failure cases | Review questions | No (network 403) | Link check passed |
+| Circuit breakers and bulkheads | `02-application-fundamentals/distributed-systems-and-resilience/chapters/02-circuit-breakers-and-bulkheads.md` | Partial | Breaker and recovery states | fallback patterns and metrics | catalog resilience exercise | 5 failure cases | Review questions | No (network 403) | Link check passed |
 Network requests to systemd and Linux manual pages returned HTTP tunnel 403 in this batch. Source URLs are present in the chapter but have not been fetched or cross-checked for current version-specific behavior. No AWS resources were provisioned.
 
-## Next file: `02-application-fundamentals/distributed-systems-and-resilience/chapters/02-circuit-breakers-and-bulkheads.md`. Continue with web/application fundamentals; do not mark a phase complete based on its overview.
+## Next file: `03-aws-cloud-engineering/chapters/01-aws-accounts-regions-and-shared-responsibility.md`. Continue with web/application fundamentals; do not mark a phase complete based on its overview.

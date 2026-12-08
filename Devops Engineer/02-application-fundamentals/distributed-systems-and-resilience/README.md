@@ -21,3 +21,4 @@ AWS Well-Architected Reliability Pillar: <https://docs.aws.amazon.com/wellarchit
 ## Detailed chapters
 
 - [Timeouts, retries and idempotency](chapters/01-timeouts-retries-and-idempotency.md)
+- [Circuit breakers and bulkheads](chapters/02-circuit-breakers-and-bulkheads.md)

@@ -6,7 +6,8 @@ Snapshot: 2026-12-08.
 - Status ledger: [CONTENT-GENERATION-STATUS.md](CONTENT-GENERATION-STATUS.md).
 - Application fundamentals now include proxy/data-store and transaction/cache/migration chapters; continue the resilience topics.
 - Distributed systems now includes timeouts, retries and idempotency; continue circuit breakers, bulkheads and graceful degradation.
-- Next file: `02-application-fundamentals/distributed-systems-and-resilience/chapters/02-circuit-breakers-and-bulkheads.md`.
+- Resilience now includes timeout/retry/idempotency and circuit-breaker/bulkhead chapters; proceed into AWS account and regional foundations.
+- Next file: `03-aws-cloud-engineering/chapters/01-aws-accounts-regions-and-shared-responsibility.md`.
 - Research: external sources remain unverified due HTTP tunnel 403.
 - Validation: Markdown links checked; Bash sample syntax/runtime passed. No builds/AWS resources were run.
 

@@ -28,3 +28,4 @@ Submit source and setup instructions, a test or evaluation report, error analysi
 - [Threat modeling and prompt injection](chapters/01-ai-threat-modeling-and-prompt-injection.md)
 - [Privacy, data handling and governance](chapters/02-privacy-and-governance.md)
 - [Model supply chains and red teaming](chapters/03-model-supply-chain-and-red-teaming.md)
+- [Abuse monitoring and incident response](chapters/04-abuse-monitoring-and-incident-response.md)

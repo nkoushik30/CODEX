@@ -5,7 +5,7 @@ Batch validated on 2026-12-08; this batch added two web/data chapters and one re
 | Check | Result |
 |---|---:|
 | Roadmap phase guides | 14 |
-| Markdown files | 105 |
+| Markdown files | 106 |
 | Substantive Linux process/service chapter | 1 |
 | Detailed application/data/resilience chapters | 5 |
 | Substantive Linux permissions/ACL chapter | 1 |

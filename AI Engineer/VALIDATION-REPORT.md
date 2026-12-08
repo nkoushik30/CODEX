@@ -11,7 +11,7 @@ Batch validated on 2026-12-08; this batch added three AI security chapters and r
 | Scenario briefs with solution notes | 5 |
 | Python unit tests | 14 passed across three example modules |
 | Python compile checks | 2 passed |
-| Markdown files | 74 |
+| Markdown files | 75 |
 | Broken relative Markdown links | 0 |
 | External source pages fetched | 0 (HTTP tunnel 403) |
 | Model/API calls or training runs | 0 |
