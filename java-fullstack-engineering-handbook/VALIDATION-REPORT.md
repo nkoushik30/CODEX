@@ -1,3 +1,7 @@
+## Dedicated topic verification · Java Capstone booking slice
+
+Markdown link validation covered 703 files and 1133 relative links with zero errors. The existing three Python interval tests pass. Java 21 source for booking overlap, cancellation, key-bound idempotency and a check runner is included, but this image has Java runtime only and no `javac`; compilation/runtime validation remains pending. The Java slice uses synchronized in-memory state, not a database/full stack.
+
 ## Dedicated topic verification · Java Full Stack Capstone
 
 Markdown link validation covered 702 files and 1131 relative links with zero errors. Three tests passed for interval overlap and invalid duration. The fixture is not timezone-aware or concurrency safe; no full capstone application was built.

@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Deep Learning Forecasting](14-deep-learning-forecasting/theory.md) now covers architectures, origin windows, losses and serving; MAE/quantile examples pass and separate practice materials are included.
+[Recommendation Systems](14-recommendation-systems/theory.md) now covers candidate/ranker architecture, collaborative/content methods, cold start and biased evaluation; the toy similarity/filter fixture passes and answer sets are separate.
 
 ## Opening package snapshot
 

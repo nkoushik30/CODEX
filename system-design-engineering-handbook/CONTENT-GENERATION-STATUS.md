@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Create the Baseline Architecture](14-baseline-architecture/theory.md) now provides a baseline design workflow and component obligations, with passing completeness checks and separate answer sets.
+[Identify Bottlenecks](14-identify-bottlenecks/theory.md) now provides a measurement-first diagnosis method and queue saturation example, with separate practice/scenario/assessment solutions.
 
 ## Opening package snapshot
 

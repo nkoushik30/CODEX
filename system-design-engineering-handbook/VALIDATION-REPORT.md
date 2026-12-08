@@ -1,3 +1,7 @@
+## Dedicated topic verification · Identify Bottlenecks
+
+Markdown link validation covered 725 files and 1153 relative links with zero errors. Two tests passed for backlog growth and constant-rate drain arithmetic. No queueing simulation, distributed trace or service profile was executed.
+
 ## Dedicated topic verification · Create the Baseline Architecture
 
 Markdown link validation covered 715 files and 1142 relative links with zero errors. Two tests passed for required component fields and missing-field rejection. A complete manifest does not establish architecture quality or reliability.
