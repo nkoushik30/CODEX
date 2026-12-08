@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[LLM Internals](15-llm-internals/theory.md) now explains tokenizer/model coupling, Transformer internals, KV cache, inference stages and cost; the memory estimator passes and separate practice answers are included.
+[Text Generation](15-text-generation/theory.md) now covers decoding, context, streaming and output safety; softmax/greedy/budget fixtures pass with separate practice and assessment solutions.
 
 ## Opening package snapshot
 

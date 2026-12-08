@@ -1,3 +1,7 @@
+## Dedicated topic verification · Address Security
+
+The repository-wide link audit covered 755 Markdown files and 1186 relative links with zero errors. Three tests passed for threat-register completeness and empty or missing field handling. This is a template validation only; no threat assessment, penetration test or live access-control test was performed.
+
 ## Dedicated topic verification · Address Reliability
 
 Markdown link validation covered 745 files and 1175 relative links with zero errors. Three tests passed for independent-series availability arithmetic, RTO/RPO representation and invalid targets. Independence assumptions are illustrative; no real failure/restore drill ran.

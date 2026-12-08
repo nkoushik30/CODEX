@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Address Reliability](14-address-reliability/theory.md) now covers SLOs, failure analysis, redundancy, recovery and restore drills; availability/objective fixtures pass with separate practice and assessment solutions.
+[Address Security](14-address-security/theory.md) now covers threat modeling through incident response, with a tested threat-register template and separate practice/scenario/interview/assessment material.
 
 ## Opening package snapshot
 

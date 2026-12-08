@@ -1,3 +1,7 @@
+## Dedicated topic verification · Text Generation
+
+The repository-wide link audit covered 756 Markdown files and 1152 relative links with zero errors. Three standard-library tests passed for temperature softmax, greedy selection, context-budget boundaries and invalid inputs. No language-model output, schema-constrained generation, safety behavior or provider integration was exercised.
+
 ## Dedicated topic verification · LLM Internals
 
 Markdown link validation covered 746 files and 1141 relative links with zero errors. Three standard-library tests passed for model weight/KV cache memory arithmetic and invalid configuration. Estimates exclude allocator/runtime overhead; no LLM runtime/provider was invoked.
