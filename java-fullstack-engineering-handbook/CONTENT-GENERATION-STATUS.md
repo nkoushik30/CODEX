@@ -1,3 +1,7 @@
+## Dedicated topic update · Full Stack Application Integration
+
+[Full Stack Application Integration](13-full-stack-application-integration/README.md): Dedicated cross-layer contract/security/failure lesson, pure HTTP response classifier with three Node tests, and separate practical tasks/solutions, scenario responses, 25 interview Q&A and assessment key. No API server or end-to-end environment is claimed.
+
 ## Dedicated topic update · Production Frontend Development
 
 [Production Frontend Development](12-production-frontend-development/README.md): Dedicated production performance, security, privacy, rollout and accessibility material; metric-budget checker with three Node tests; 12 tasks/solutions, five scenarios, 25 interview Q&A and separate assessment key. The helper does not measure browser performance.

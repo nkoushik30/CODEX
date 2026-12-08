@@ -1,3 +1,7 @@
+## Dedicated topic verification · Full Stack Application Integration Markdown link validation covered 482 Markdown files and 877 relative links with zero errors.
+
+[Full Stack Application Integration](13-full-stack-application-integration/README.md): Three Node tests passed for JSON/204 handling, HTTP/malformed response classification and invalid status. No network, auth, CORS, DB or server integration was tested.
+
 ## Dedicated topic verification · Production Frontend Development Markdown link validation covered 472 Markdown files and 864 relative links with zero errors.
 
 [Production Frontend Development](12-production-frontend-development/README.md): Three Node tests passed for valid budgets, over-budget/missing values and invalid metrics. No browser, Core Web Vitals or user experience was measured.

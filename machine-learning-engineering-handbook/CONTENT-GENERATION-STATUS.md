@@ -1,3 +1,7 @@
+## Dedicated topic update · Loss Functions
+
+[Loss Functions](11-loss-functions/README.md): Dedicated regression/classification loss and reduction lesson, stable BCE-with-logits and Huber helpers, three tests for known values/extremes/invalid input, and separate tasks/scenario/interview/assessment materials. No optimization or generalization outcome is implied.
+
 ## Dedicated topic update · Activation Functions
 
 [Activation Functions](11-activation-functions/README.md): Dedicated sigmoid/tanh/ReLU/GELU/softmax, gradient and initialization lesson; NumPy implementation with three tests for known values, normalization and invalid logits; separate practice/scenario/interview/assessment answers. No training-quality claim.

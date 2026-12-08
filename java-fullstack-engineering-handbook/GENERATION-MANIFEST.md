@@ -4,7 +4,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `13-full-stack-application-integration/theory.md`.
+**Exact next dedicated chapter:** `14-testing-fundamentals/theory.md`.
 
 Most recent dedicated package: [Java Collections Framework](03-advanced-java/java-collections-framework/theory.md). Practice, scenario, interview, assessment and validation records accompany the topic.
 

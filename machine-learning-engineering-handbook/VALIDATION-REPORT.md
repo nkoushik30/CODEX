@@ -1,3 +1,7 @@
+## Dedicated topic verification · Loss Functions Markdown link validation covered 486 Markdown files and 843 relative links with zero errors.
+
+[Loss Functions](11-loss-functions/README.md): Three tests passed for BCE values and extreme logits, Huber regions and input validation. No model training, probability calibration or task quality was evaluated.
+
 ## Dedicated topic verification · Activation Functions Markdown link validation covered 476 Markdown files and 830 relative links with zero errors.
 
 [Activation Functions](11-activation-functions/README.md): Three tests passed for scalar outputs, stable normalized softmax and invalid inputs. No architecture benchmark, gradient-training or model-quality comparison was run.

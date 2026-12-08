@@ -1,3 +1,7 @@
+## Dedicated topic update · Data Distribution
+
+[Data Distribution](10-data-distribution/README.md): Dedicated partition strategy, hot-key and migration lesson, deterministic rendezvous-hash ownership helper with three tests, plus separate tasks/scenario/interview/assessment materials. It assigns owners only; it does not migrate data.
+
 ## Dedicated topic update · Distributed Time and Ordering
 
 [Distributed Time and Ordering](10-distributed-time-and-ordering/README.md): Dedicated physical/monotonic/logical clock lesson, Lamport tick/receive/tie-break fixture with three tests, and separate tasks/scenarios/interview/assessment materials. Logical scalar order is not represented as proof of causality.

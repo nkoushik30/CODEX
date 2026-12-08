@@ -1,3 +1,7 @@
+## Dedicated topic verification · Data Distribution Markdown link validation covered 493 Markdown files and 886 relative links with zero errors.
+
+[Data Distribution](10-data-distribution/README.md): Three tests passed for deterministic assignment, invalid nodes and membership behavior where reassigned keys move to the added node. No real traffic balance or data migration was tested.
+
 ## Dedicated topic verification · Distributed Time and Ordering Markdown link validation covered 483 Markdown files and 873 relative links with zero errors.
 
 [Distributed Time and Ordering](10-distributed-time-and-ordering/README.md): Three tests passed for causal receive advancement, deterministic tie-break and invalid inputs. No NTP/PTP synchronization, physical uncertainty or sequencer was tested.
