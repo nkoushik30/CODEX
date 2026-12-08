@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Classification Algorithms
+
+[Classification Algorithms](08-classification-algorithms/README.md): The classification package compares logistic regression, Naive Bayes, trees, ensembles and SVM, with threshold, calibration, imbalance and validation guidance plus separate practice and assessment answers.
+
+
 ## Dedicated topic update · Regression Algorithms
 
 [Regression Algorithms](08-regression-algorithms/README.md): The regression package compares OLS/Ridge, regularization, metric choice, residuals and validation, with sklearn fixtures and separate practical/scenario/interview/assessment answers.

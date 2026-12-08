@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Classification Algorithms Markdown link validation covered 327 Markdown files and 635 relative links with zero errors.
+
+[Classification Algorithms](08-classification-algorithms/README.md): Three tests passed for confusion counts, a separable synthetic baseline and input rejection. No real population, subgroup or calibration performance is claimed.
+
+
 ## Dedicated topic verification · Regression Algorithms Markdown link validation covered 318 Markdown files and 623 relative links with zero errors.
 
 [Regression Algorithms](08-regression-algorithms/README.md): Three tests passed for metric arithmetic, recovery of a known linear signal and invalid-input handling. Synthetic data does not establish performance on real data.

@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Database Transactions and Concurrency Markdown link validation covered 334 Markdown files and 678 relative links with zero errors.
+
+[Database Transactions and Concurrency](07-database-engineering/transactions-and-concurrency/README.md): Four SQLite tests passed for transfer commit, explicit rollback, stale-version rejection and constraint behavior. No target-engine concurrent schedule was tested.
+
+
 ## Dedicated topic verification · Database Internals Markdown link validation covered 325 Markdown files and 666 relative links with zero errors.
 
 [Database Internals](07-database-engineering/internals/README.md): Three SQLite tests passed for conditional inventory update, underflow rejection and primary-key query plan. No PostgreSQL WAL/MVCC or production plan behavior was tested.

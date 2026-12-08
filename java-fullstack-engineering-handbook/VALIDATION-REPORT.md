@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · REST API Development Markdown link validation covered 323 Markdown files and 669 relative links with zero errors.
+
+[REST API Development](08-rest-api-development/README.md): Java 21 compilation with -Xlint:all -Werror passed; four assertions passed for ID/key/pagination boundaries. No HTTP server or persistence was exercised.
+
+
 ## Dedicated topic verification · Spring MVC Markdown link validation covered 314 Markdown files and 657 relative links with zero errors.
 
 [Spring MVC](07-spring-mvc/README.md): Java 21 compilation with -Xlint:all -Werror passed and three assertions passed for DTO allowlisting/validation/status mapping. Framework routing, filters and container behavior were not executed.

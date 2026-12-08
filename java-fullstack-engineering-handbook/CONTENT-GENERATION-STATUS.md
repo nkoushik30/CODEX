@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · REST API Development
+
+[REST API Development](08-rest-api-development/README.md): The API package covers HTTP semantics, idempotency, pagination, conditional updates, stable errors, authorization, versioning and OpenAPI, with 12 task solutions, five scenarios, 25 interview Q&A and 30 assessment answers.
+
+
 ## Dedicated topic update · Spring MVC
 
 [Spring MVC](07-spring-mvc/README.md): The Spring MVC package covers dispatcher/request flow, DTOs, validation, errors, security, content negotiation and testing, with 12 tasks, five scenarios, 25 interview Q&A and 30 assessment answers.

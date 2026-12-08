@@ -33,7 +33,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 6 | Mandatory Low-Level Design case studies | [Low-Level Design Case Studies: Parking Lot](06-low-level-design/case-studies/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 7 | Database fundamentals | [Database Fundamentals](07-database-engineering/fundamentals/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 7 | Database internals | [Database Internals](07-database-engineering/internals/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
-| 7 | Transactions and concurrency | Phase coverage. Dedicated package pending. |
+| 7 | Transactions and concurrency | [Database Transactions and Concurrency](07-database-engineering/transactions-and-concurrency/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 7 | Database scaling | Phase coverage. Dedicated package pending. |
 | 7 | Database selection | Phase coverage. Dedicated package pending. |
 | 8 | Caching fundamentals | Phase coverage. Dedicated package pending. |

@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Database Transactions and Concurrency
+
+[Database Transactions and Concurrency](07-database-engineering/transactions-and-concurrency/README.md): The package covers isolation anomalies, optimistic/pessimistic locking, deadlocks, retries, idempotency and timeout ambiguity, with dedicated tasks, five solved scenarios, interviews and a separate assessment key.
+
+
 ## Dedicated topic update · Database Internals
 
 [Database Internals](07-database-engineering/internals/README.md): The package covers plans, pages/indexes, WAL, MVCC, locks, recovery and operations with 12 tasks, five scenarios, 25 interviews and a separate assessment key.
