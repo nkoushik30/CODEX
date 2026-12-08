@@ -89,7 +89,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 16 | Disaster Recovery | [Disaster Recovery](16-disaster-recovery/theory.md). Impact analysis, RTO/RPO, backups, failover, recovery/failback and exercises; three target comparison tests pass with separate practice and answers. No restore was performed. |
 | 16 | Deployment Reliability | [Deployment Reliability](16-deployment-reliability/theory.md). Progressive delivery, compatibility, health checks, rollback and release metrics; three gate tests pass with separate tasks/scenarios/interview/assessment key. No deployment was run. |
 | 16 | Chaos Engineering | [Chaos Engineering](16-chaos-engineering/theory.md). Hypothesis, steady state, scoped fault, abort, kill switch and learning; three experiment metadata tests pass with separate tasks and answers. No fault was injected. |
-| 17 | AWS cloud foundations | Phase coverage. Dedicated package pending. |
+| 17 | AWS Cloud Foundations | [AWS Cloud Foundations](17-aws-cloud-foundations/theory.md). Accounts/IAM/VPC, storage/compute, audit/cost/recovery; three cost arithmetic tests pass with separate tasks/scenarios/interview/assessment key. No AWS resources were deployed. |
 | 17 | Compute architecture | Phase coverage. Dedicated package pending. |
 | 17 | Storage and database architecture | Phase coverage. Dedicated package pending. |
 | 17 | Networking and edge delivery | Phase coverage. Dedicated package pending. |

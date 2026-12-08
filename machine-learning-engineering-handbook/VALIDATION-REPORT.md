@@ -1,3 +1,7 @@
+## Dedicated topic verification · Containerization
+
+Repository link audit covered 885 Markdown files and 1306 relative links with zero errors. Three tests passed for image/runtime metadata fields. No image, registry, container engine or cluster was used.
+
 ## Dedicated topic verification · Model-Serving Patterns
 
 Repository link audit covered 875 Markdown files and 1294 relative links with zero errors. Three tests passed for toy async latency and quality-adjusted throughput calculations. No model or serving environment was benchmarked.

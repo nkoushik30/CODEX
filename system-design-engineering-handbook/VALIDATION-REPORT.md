@@ -1,3 +1,7 @@
+## Dedicated topic verification · AWS Cloud Foundations
+
+Repository link audit covered 885 Markdown files and 1342 relative links with zero errors. Three tests passed for supplied component cost arithmetic and input validation. No AWS account/API/pricing catalog was queried.
+
 ## Dedicated topic verification · Chaos Engineering
 
 Repository link audit covered 875 Markdown files and 1330 relative links with zero errors. Three tests passed for experiment metadata and bounded-cohort rules. No live/staging fault injection or control-plane test was performed.

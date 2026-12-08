@@ -1,3 +1,7 @@
+## Dedicated topic update · AWS Cloud Foundations
+
+[AWS Cloud Foundations](17-aws-cloud-foundations/README.md): Governance, identity, network, data and operations with cost arithmetic fixture and separate solutions. No AWS resources were deployed.
+
 ## Dedicated topic update · Chaos Engineering
 
 [Chaos Engineering](16-chaos-engineering/README.md): Hypothesis-led, bounded fault experiments with metadata fixture and separate solutions. No fault injection ran.

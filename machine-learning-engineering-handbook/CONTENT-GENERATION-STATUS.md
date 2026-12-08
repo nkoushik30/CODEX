@@ -1,3 +1,7 @@
+## Dedicated topic update · Containerization
+
+[Containerization](17-containerization/README.md): Supply chain, image/runtime hardening and rollout with metadata fixture and separate solutions. No image was built.
+
 ## Dedicated topic update · Model-Serving Patterns
 
 [Model-Serving Patterns](17-model-serving-patterns/README.md): Online, batch, async, edge and ensemble patterns with SLA arithmetic fixture and separate solutions. No benchmark ran.
