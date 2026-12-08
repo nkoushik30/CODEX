@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Database Internals
+
+[Database Internals](07-database-engineering/internals/README.md): The package covers plans, pages/indexes, WAL, MVCC, locks, recovery and operations with 12 tasks, five scenarios, 25 interviews and a separate assessment key.
+
+
 ## Dedicated topic update · Database Fundamentals
 
 [Database Fundamentals](07-database-engineering/fundamentals/README.md): The database fundamentals package covers modeling, constraints, transactions, indexes, consistency, recovery and technology choice with SQLite examples and separate practice/scenario/interview/assessment answers.

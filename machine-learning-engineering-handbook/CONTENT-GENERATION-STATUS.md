@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Regression Algorithms
+
+[Regression Algorithms](08-regression-algorithms/README.md): The regression package compares OLS/Ridge, regularization, metric choice, residuals and validation, with sklearn fixtures and separate practical/scenario/interview/assessment answers.
+
+
 ## Dedicated topic update · Machine Learning Fundamentals
 
 [Machine Learning Fundamentals](07-machine-learning-fundamentals/README.md): The package covers learning setup, valid splits, optimization, regularization, evaluation and responsible use. A NumPy least-squares fixture passed three tests; separate task/scenario/interview/assessment files are included.

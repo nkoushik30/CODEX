@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Spring MVC
+
+[Spring MVC](07-spring-mvc/README.md): The Spring MVC package covers dispatcher/request flow, DTOs, validation, errors, security, content negotiation and testing, with 12 tasks, five scenarios, 25 interview Q&A and 30 assessment answers.
+
+
 ## Dedicated topic update · Aspect-Oriented Programming
 
 [Aspect-Oriented Programming](07-aspect-oriented-programming/README.md): The AOP package covers pointcuts, advice, proxy boundaries, self-invocation, transactions, security and observability, with 12 solved tasks, five scenario solutions, 25 interview prompts and 30 assessment answers.

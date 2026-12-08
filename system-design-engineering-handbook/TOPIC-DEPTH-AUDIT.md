@@ -32,7 +32,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 6 | LLD methodology | [Low-Level Design Methodology](06-low-level-design/methodology/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 6 | Mandatory Low-Level Design case studies | [Low-Level Design Case Studies: Parking Lot](06-low-level-design/case-studies/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 7 | Database fundamentals | [Database Fundamentals](07-database-engineering/fundamentals/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
-| 7 | Database internals | Phase coverage. Dedicated package pending. |
+| 7 | Database internals | [Database Internals](07-database-engineering/internals/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 7 | Transactions and concurrency | Phase coverage. Dedicated package pending. |
 | 7 | Database scaling | Phase coverage. Dedicated package pending. |
 | 7 | Database selection | Phase coverage. Dedicated package pending. |

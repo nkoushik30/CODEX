@@ -28,7 +28,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 6 | Gradle | [Gradle](06-build-tools/gradle/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 6 | Servlet and JSP | [Servlets and JSP](06-web-development/servlet-jsp/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 7 | Aspect-Oriented Programming | [Aspect-Oriented Programming](07-aspect-oriented-programming/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
-| 7 | Spring MVC | Phase coverage. Dedicated package pending. |
+| 7 | Spring MVC | [Spring MVC](07-spring-mvc/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 8 | REST API development | Phase coverage. Dedicated package pending. |
 | 8 | Enterprise application development | Phase coverage. Dedicated package pending. |
 | 8 | Production Spring Boot | Phase coverage. Dedicated package pending. |

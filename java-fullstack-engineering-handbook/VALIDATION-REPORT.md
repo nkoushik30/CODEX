@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Spring MVC Markdown link validation covered 314 Markdown files and 657 relative links with zero errors.
+
+[Spring MVC](07-spring-mvc/README.md): Java 21 compilation with -Xlint:all -Werror passed and three assertions passed for DTO allowlisting/validation/status mapping. Framework routing, filters and container behavior were not executed.
+
+
 ## Dedicated topic verification · Aspect-Oriented Programming
 
 [Aspect-Oriented Programming](07-aspect-oriented-programming/README.md): Java 21 compilation with -Xlint:all -Werror passed and three assertions passed for timing/exception propagation. The fixture is explicit decorator composition, not Spring proxy behavior.

@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Regression Algorithms Markdown link validation covered 318 Markdown files and 623 relative links with zero errors.
+
+[Regression Algorithms](08-regression-algorithms/README.md): Three tests passed for metric arithmetic, recovery of a known linear signal and invalid-input handling. Synthetic data does not establish performance on real data.
+
+
 ## Dedicated topic verification · Machine Learning Fundamentals
 
 [Machine Learning Fundamentals](07-machine-learning-fundamentals/README.md): The fixture recovers a known synthetic line and rejects bad inputs; it does not establish real-data generalization or model selection.
