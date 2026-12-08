@@ -57,7 +57,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 15 | Apache Kafka | [Apache Kafka](15-apache-kafka/theory.md). Dedicated partitions/key ordering, durability, consumer offsets, replay and operations lesson; local offset/partition model has three passing tests, with separate exercises, five scenarios, 25 interviews and 30 assessment items plus solutions. No Kafka broker/client semantics are exercised. |
 | 15 | RabbitMQ | [RabbitMQ](15-rabbitmq/theory.md). Dedicated exchanges, routing, confirms/returns, consumer acknowledgments, prefetch, retry/DLQ and operations; local routing/delivery model has two passing tests, with separate practice, scenario, interview and assessment solutions. No broker/AMQP behavior is claimed. |
 | 15 | Advanced microservices patterns | [Advanced Microservices Patterns](15-advanced-microservices-patterns/theory.md). Dedicated outbox/inbox, saga, compatibility, migration and resilience patterns; two local failure-window tests pass and separate practice, scenario, interview and assessment solutions are present. No broker/database service integration was run. |
-| 16 | Linux and Git | Phase coverage. Dedicated package pending. |
+| 16 | Linux and Git | [Linux and Git](16-linux-and-git/theory.md). Dedicated process/filesystem/security and Git recovery workflows, Java service operations, references and four passing local input/redaction tests; separate practice, scenarios, interviews and assessment solutions are present. No host inspection was performed. |
 | 16 | Docker | Phase coverage. Dedicated package pending. |
 | 16 | CI/CD | Phase coverage. Dedicated package pending. |
 | 16 | AWS fundamentals | Phase coverage. Dedicated package pending. |

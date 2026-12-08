@@ -1,3 +1,7 @@
+## Dedicated topic verification · Linux and Git
+
+Markdown link validation covered 592 files and 1010 relative links with zero errors. Four standard-library tests passed for PID validation, redaction and graceful-signal default. No host process/filesystem/network inspection was performed; this is not a shell integration test.
+
 ## Dedicated topic verification · Advanced Microservices Patterns
 
 Markdown link validation covered 582 files and 999 relative links with zero errors. Two local tests passed for unique business creation, outbox intent, duplicate publish and inbox deduplication. This is an in-memory model; no database transaction, broker delivery or saga recovery service was tested.

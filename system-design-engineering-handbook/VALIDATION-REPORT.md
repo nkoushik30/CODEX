@@ -1,3 +1,7 @@
+## Dedicated topic verification · Microservices Resilience Patterns
+
+Markdown link validation covered 605 files and 1021 relative links with zero errors. Three standard-library tests passed for capped exponential delay and remaining deadline arithmetic. No distributed clock, remote cancellation or service failure was simulated.
+
 ## Dedicated topic verification · Microservices Architecture
 
 Markdown link validation covered 595 files and 1010 relative links with zero errors. Two standard-library tests passed for unique declared data ownership, synchronous path latency arithmetic and cycle rejection. This does not model distributed tail latency or validate a deployed service topology.

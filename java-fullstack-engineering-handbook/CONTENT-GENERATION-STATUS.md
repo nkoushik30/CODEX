@@ -229,7 +229,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated batch
 
-[Advanced Microservices Patterns](15-advanced-microservices-patterns/theory.md) now covers outbox/inbox, sagas, schema evolution, migration and failure controls, with a tested local crash-window illustration and separate practice/answer sets.
+[Linux and Git](16-linux-and-git/theory.md) now covers safe Linux/JVM triage and Git recovery, backed by input/redaction checks and separate exercises, scenarios, interview and assessment solutions.
 
 ## Opening package snapshot
 

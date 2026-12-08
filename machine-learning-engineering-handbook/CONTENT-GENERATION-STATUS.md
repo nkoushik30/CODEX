@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Image Segmentation](12-image-segmentation/theory.md) now covers task types, architectures, mask handling, metrics and deployment, with tested synthetic overlap metrics and separate practice/assessment solutions.
+[Advanced Computer Vision](12-advanced-computer-vision/theory.md) now covers representation learning, video/3D, robustness and reproducibility, with group split leakage checks and separate practice materials.
 
 ## Opening package snapshot
 

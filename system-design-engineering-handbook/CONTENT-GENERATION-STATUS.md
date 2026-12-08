@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Microservices Architecture](12-microservices-architecture/theory.md) now covers boundaries, data ownership, runtime and operations, with tested ownership/dependency helpers and separate practice and solutions.
+[Microservices Resilience Patterns](12-microservices-resilience-patterns/theory.md) now covers failure budgets, timeouts, retry, isolation, degradation and recovery with tested budget helpers and separate answer materials.
 
 ## Opening package snapshot
 

@@ -1,3 +1,7 @@
+## Dedicated topic verification · Advanced Computer Vision
+
+Markdown link validation covered 596 files and 976 relative links with zero errors. Three standard-library tests passed for group disjointness, leakage rejection and frame duration arithmetic. No vision model was run or evaluated.
+
 ## Dedicated topic verification · Image Segmentation
 
 Markdown link validation covered 586 files and 965 relative links with zero errors. Three standard-library tests passed for per-class IoU/Dice, absent-class handling and input validation. No images, annotations, training or model evaluation ran.
