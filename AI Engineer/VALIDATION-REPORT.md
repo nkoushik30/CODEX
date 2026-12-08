@@ -6,7 +6,7 @@ Batch validated on 2026-12-08; this batch added three AI security chapters and r
 |---|---:|
 | Phase overview files | 14 |
 | Detailed topic README guides | 8 |
-| Additional detailed chapters | 6 |
+| Additional detailed chapters | 7 |
 | Lab guides and separate solution notes | 4 each |
 | Scenario briefs with solution notes | 5 |
 | Python unit tests | 14 passed across three example modules |
