@@ -2,10 +2,10 @@
 
 Snapshot: 2026-12-08.
 
-- Linux/networking chapters are in progress; Git now covers internals, branch recovery and PR/repository security.
+- Linux, networking and Git topics now have detailed chapters on core concepts and operations.
 - Status ledger: [CONTENT-GENERATION-STATUS.md](CONTENT-GENERATION-STATUS.md).
-- Next file: `01-engineering-foundations/git-and-github/chapters/04-tags-releases-and-hooks.md`.
-- Research: external sources remain unverified due HTTP tunnel 403.
-- Validation: relative links checked; Bash inventory syntax passed. Workflow exercises are documented but not executed.
+- Next file: `01-engineering-foundations/scripting-and-configuration/chapters/01-bash-safe-scripting.md`.
+- Research: official references remain unverified due HTTP tunnel 403.
+- Validation: Markdown links checked; host inventory passed Bash syntax check. Git commands are not claimed as executed in new chapters.
 
-All phases remain incomplete at detailed topic-package level.
+All phases remain incomplete at topic-package level.

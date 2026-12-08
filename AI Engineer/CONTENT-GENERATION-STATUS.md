@@ -20,6 +20,7 @@ Status is file-based for 2026-12-08. `Partial` means content exists but does not
 | Optimization and regularization | `05-deep-learning-and-pytorch/chapters/02-optimization-and-regularization.md` | Partial | training loop | concepts/tasks | 4 tasks | No scenario bank | No | No (network 403) | Not run |
 | PyTorch training | `05-deep-learning-and-pytorch/pytorch-training/` | Partial | No | Illustrative snippet | No separate lab | No | No | No | Not run |
 | Tokenization and attention | `06-transformers-and-foundation-models/chapters/01-tokenization-and-attention.md` | Partial | Mermaid architecture | concepts/tasks | 4 tasks | No scenario bank | No | No (network 403) | Not run |
+| Foundation-model inference and selection | `06-transformers-and-foundation-models/chapters/02-inference-and-model-selection.md` | Partial | inference lifecycle | 4 tasks | No scenario bank | No | No (network 403) | Not run; no model/API call |
 | Transformer fundamentals | `06-transformers-and-foundation-models/transformer-fundamentals/` | Partial | No | No | No | No | No | No | Not run |
 | RAG engineering | `08-retrieval-and-rag-systems/rag-engineering/` | Partial | Partial | Conceptual | 1 lab/solution | No | No | No | Link check only |
 | LLM evaluation | `09-evaluation-and-experimentation/llm-evaluation/` | Partial | No | No | No | No | No | No | Not run |
@@ -28,4 +29,4 @@ Status is file-based for 2026-12-08. `Partial` means content exists but does not
 
 Network source requests for Python, pytest and Linux documentation returned HTTP tunnel 403; no external-source content was fetched in this batch. Official links remain citations to verify later. Do not mark references verified until actual source pages are accessed and checked.
 
-## Next file: `06-transformers-and-foundation-models/chapters/02-inference-and-model-selection.md`. Continue the remaining topics phase-by-phase; split large topics into chapters.
+## Next file: `07-llm-application-engineering/chapters/01-prompt-design-and-structured-output.md`. Continue the remaining topics phase-by-phase; split large topics into chapters.

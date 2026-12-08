@@ -66,3 +66,5 @@ For Git object storage and branch/recovery workflows, read [Git internals and wo
 See [branching, merging and conflict recovery](chapters/02-branching-merging-and-conflict-recovery.md) for safe integration and undo operations.
 
 Use [pull requests and repository security](chapters/03-pull-requests-and-repository-security.md) for hosted review controls.
+
+For version tags, release workflow and hook limits, see [tags, releases and hooks](chapters/04-tags-releases-and-hooks.md).

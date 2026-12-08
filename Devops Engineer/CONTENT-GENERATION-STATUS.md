@@ -10,6 +10,7 @@ Status is file-based for 2026-12-08. `Partial` means material exists but does no
 | Linux users/groups/service accounts | `01-engineering-foundations/linux-administration/chapters/06-users-groups-and-accounts.md` | Partial | Partial | commands/identity flow | 2 tasks + solution | No separate bank | 20 Linux Qs in module | No (network 403) | Link check passed; system commands not run |
 | Linux filesystems, mounts and storage | `01-engineering-foundations/linux-administration/chapters/07-filesystems-and-storage.md` | Partial | Partial | commands/table | 2 tasks, no execution | No separate bank | 20 Linux Qs in module | No (network 403) | Link check passed |
 | Linux logging, journald and rotation | `01-engineering-foundations/linux-administration/chapters/08-logging-and-journald.md` | Partial | Partial | command sequence/table | 3 tasks | No separate bank | 20 Linux Qs in module | No (network 403) | Link check passed; system logs not queried |
+| Git tags, releases and hooks | `01-engineering-foundations/git-and-github/chapters/04-tags-releases-and-hooks.md` | Partial | release flow | commands and use cases | 3 tasks | security notes | Generic | No (network 403) | Link check passed; commands not run |
 | Networking | `01-engineering-foundations/networking/` | Partial | No | Command examples | 1 lab | 5 briefs | Generic | No | Link check passed |
 | IP addressing, subnetting and routing | `01-engineering-foundations/networking/chapters/01-ip-addressing-and-routing.md` | Partial | Partial | Mermaid flow/commands | 3 tasks | No separate bank | Generic | No (network 403) | Link check passed |
 | DNS, TCP, HTTP and TLS | `01-engineering-foundations/networking/chapters/02-dns-tcp-http-and-tls.md` | Partial | Request diagram | commands | 3 tasks | 5 failure cases | Generic | No (network 403) | Link check passed |
@@ -27,4 +28,4 @@ Status is file-based for 2026-12-08. `Partial` means material exists but does no
 
 Network requests to systemd and Linux manual pages returned HTTP tunnel 403 in this batch. Source URLs are present in the chapter but have not been fetched or cross-checked for current version-specific behavior. No AWS resources were provisioned.
 
-## Next file: `01-engineering-foundations/git-and-github/chapters/04-tags-releases-and-hooks.md`. Continue with Git and scripting; do not mark a phase complete based on its overview.
+## Next file: `01-engineering-foundations/scripting-and-configuration/chapters/01-bash-safe-scripting.md`. Continue with Bash and Python; do not mark a phase complete based on its overview.
