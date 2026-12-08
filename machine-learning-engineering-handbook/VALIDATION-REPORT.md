@@ -511,3 +511,14 @@ The direct `docs.python.org` execution model page was inaccessible from the envi
 | Exact finite information and empirical categorical estimates | 10 tests passed |
 | Balanced independent/dependent samples, smoothing and validation | Passed |
 | High-dimensional continuous estimation / inferential calibration | Not performed |
+
+## Machine Learning Phase 4 · Tabular profile · 2026-12-08
+
+| Check | Result |
+|---|---|
+| Profile workload | 200,000 rows, 128 groups, 4 float64 value columns; seeded data |
+| NumPy/Pandas aggregate output | Matched exactly within 1e-9 tolerance |
+| NumPy / Pandas resident data footprint | 7,200,000 / 7,200,132 bytes |
+| NumPy / Pandas measured group aggregation time | One run: 0.0102 / 0.0266 seconds; not a benchmark |
+| Runtime versions | NumPy 2.3.5, Pandas 2.2.3; Polars not installed in this runtime |
+| Markdown files and relative links | 1066 files, 1525 links, 0 errors |

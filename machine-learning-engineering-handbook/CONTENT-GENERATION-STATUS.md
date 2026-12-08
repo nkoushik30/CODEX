@@ -374,3 +374,7 @@ Added a small NumPy two-layer classifier with analytic backprop, Adam updates, h
 ## Phase 2 · Empirical information measures
 
 Added low-cardinality categorical plug-in entropy and mutual-information calculations with optional pseudocount smoothing. Ten exact and seeded tests pass. Continuous/high-dimensional estimation and estimator-bias calibration are explicitly outside this fixture.
+
+## Phase 4 · Array and dataframe workload profile
+
+Added a bounded, seeded 200,000-row grouped aggregation and memory-footprint profile. NumPy and Pandas outputs match in the current runtime. Polars is optional and was unavailable here; previously recorded Polars 2.2.0 unit checks remain separate evidence. Single-run timings are not general performance claims.
