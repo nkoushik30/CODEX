@@ -1,3 +1,7 @@
+## Dedicated topic verification · AWS Fundamentals
+
+Markdown link validation covered 622 files and 1043 relative links with zero errors. Two local tests passed for narrowly defined wildcard action/public principal checks. It is not an IAM policy simulator, and no AWS resource or account was accessed.
+
 ## Dedicated topic verification · CI/CD
 
 Markdown link validation covered 612 files and 1032 relative links with zero errors. Three tests passed for stage order, same artifact identity and rejection of rebuild identity changes. No CI provider, signing service or deployment target was run.

@@ -1,3 +1,7 @@
+## Dedicated topic verification · Word Embeddings
+
+Markdown link validation covered 626 files and 1009 relative links with zero errors. Three standard-library tests passed for cosine similarity, zero-vector validation and table memory arithmetic. No corpus or embedding model was trained.
+
 ## Dedicated topic verification · Traditional NLP
 
 Markdown link validation covered 616 files and 998 relative links with zero errors. Two tests passed on a tiny synthetic binary corpus for multinomial Naive Bayes and invalid input handling. This does not estimate generalization or production performance.

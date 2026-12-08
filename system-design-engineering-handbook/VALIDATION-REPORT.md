@@ -1,3 +1,7 @@
+## Dedicated topic verification · Storage Systems
+
+Markdown link validation covered 635 files and 1054 relative links with zero errors. Three standard-library tests passed for replication/headroom capacity, restore-time arithmetic and invalid inputs. The calculation excludes real-world service overhead and contention.
+
 ## Dedicated topic verification · Spring Cloud Implementation
 
 Markdown link validation covered 625 files and 1043 relative links with zero errors. Three tests passed for timeout/retry budget validity and invalid settings. No Spring context, discovery service, gateway or HTTP client was started.

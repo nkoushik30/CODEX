@@ -229,7 +229,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated batch
 
-[CI/CD](16-ci-cd/theory.md) now covers secure Java pipelines, immutable artifact promotion, rollout and database migration, with tested policy rules and separate practice/answer sets.
+[AWS Fundamentals](16-aws-fundamentals/theory.md) now covers IAM, VPC, compute, storage, reliability and cost; its policy-shape fixture passes and separate practice/assessment answers are included.
 
 ## Opening package snapshot
 

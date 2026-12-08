@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Spring Cloud Implementation](12-spring-cloud-implementation/theory.md) now covers config, discovery, gateway, clients and resilience. A local client-budget fixture passes; no Spring service was started.
+[Storage Systems](13-storage-systems/theory.md) now compares storage models, capacity, durability and recovery, with a tested capacity/restore calculator and separate practice materials.
 
 ## Opening package snapshot
 

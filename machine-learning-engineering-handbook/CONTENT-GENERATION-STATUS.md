@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Traditional NLP](13-traditional-nlp/theory.md) now covers sparse models, evaluation, leakage and deployment; its tiny Naive Bayes example passes local tests, with separate exercises and assessment solutions.
+[Word Embeddings](13-word-embeddings/theory.md) now covers static embedding methods, geometry, evaluation, bias and OOV handling, with tested cosine/memory helpers and separate practice solutions.
 
 ## Opening package snapshot
 
