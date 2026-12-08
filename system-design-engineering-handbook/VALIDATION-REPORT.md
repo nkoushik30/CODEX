@@ -1,3 +1,7 @@
+## Dedicated topic verification · Performance Engineering
+
+Repository link audit covered 965 Markdown files and 1438 relative links with zero errors. Three tests passed for illustrative queue utilization/wait formula. No system load, profiler or benchmark was run.
+
 ## Dedicated topic verification · Metrics and Monitoring
 
 Repository link audit covered 955 Markdown files and 1426 relative links with zero errors. Three tests passed for simple SLI/burn arithmetic and invalid denominators. No metrics source, histogram or alert was configured.

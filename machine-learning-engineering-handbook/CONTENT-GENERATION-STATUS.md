@@ -1,3 +1,7 @@
+## Dedicated topic update · AWS Fundamentals for ML
+
+[AWS Fundamentals for ML](18-aws-fundamentals/README.md): AWS data, identity, VPC, compute, telemetry and cost with IAM scope fixture and separate solutions. No AWS APIs were used.
+
 ## Dedicated topic update · Model Monitoring
 
 [Model Monitoring](18-model-monitoring/README.md): Drift, delayed labels, subgroup quality, alerts and governance with cohort fixture and separate solutions. No production model was monitored.

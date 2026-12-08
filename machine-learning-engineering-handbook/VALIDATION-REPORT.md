@@ -1,3 +1,7 @@
+## Dedicated topic verification · AWS Fundamentals for ML
+
+Repository link audit covered 965 Markdown files and 1402 relative links with zero errors. Three tests passed for toy IAM scope checks. No IAM simulator, AWS account or service API was used.
+
 ## Dedicated topic verification · Model Monitoring
 
 Repository link audit covered 955 Markdown files and 1390 relative links with zero errors. Three tests passed for toy mature-cohort rates and completeness. No drift, fairness or production label pipeline was measured.

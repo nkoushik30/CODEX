@@ -97,7 +97,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 17 | AWS architecture case studies | [AWS Architecture Case Studies](17-aws-architecture-case-studies/theory.md). Static web, commerce, ML, data lake, streaming and DR; three design template tests pass with separate tasks/scenarios/interviews/assessment key. No AWS architecture was deployed. |
 | 18 | Observability | [Observability](18-observability/theory.md). Metrics/logs/traces, RED/USE, cardinality, privacy, alerts and dashboards; three label cardinality tests pass with separate practice and solutions. No telemetry backend was used. |
 | 18 | Metrics and monitoring | [Metrics and Monitoring](18-metrics-monitoring/theory.md). RED/USE, counters/histograms, SLI denominators, cardinality, telemetry gaps and alerts; three arithmetic tests pass with separate tasks and solutions. No metrics backend was used. |
-| 18 | Performance engineering | Phase coverage. Dedicated package pending. |
+| 18 | Performance Engineering | [Performance Engineering](18-performance-engineering/theory.md). Workload modeling, RED/USE, tail latency, load methods, queues and optimization; three queue arithmetic tests pass with separate practice and solutions. No load test ran. |
 | 18 | Load testing | Phase coverage. Dedicated package pending. |
 | 18 | Site Reliability Engineering | Phase coverage. Dedicated package pending. |
 | 19 | Beginner-level systems | Phase coverage. Dedicated package pending. |
