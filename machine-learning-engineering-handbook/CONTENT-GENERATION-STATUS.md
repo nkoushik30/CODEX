@@ -1,3 +1,7 @@
+## Dedicated topic update · LLM Fine-Tuning
+
+[LLM Fine-Tuning](15-llm-fine-tuning/README.md): PEFT, training data governance, evaluation and release; includes a LoRA parameter estimator and separate exercises/solutions. No model training was run.
+
 ## Dedicated topic update · Prompt Engineering
 
 [Prompt Engineering](15-prompt-engineering/README.md): Task contracts, examples, tool/output safety and prompt evaluation; includes a cohort aggregation fixture with separate practical, scenario, interview and assessment answers. No model provider was called.

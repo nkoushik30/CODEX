@@ -78,7 +78,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 14 | Step 8 — Address reliability | [Address Reliability](14-address-reliability/theory.md). Dedicated SLO, failure analysis, redundancy, recovery, backups and chaos testing; three availability/objective checks pass with separate exercises, scenarios, interview bank and assessment key. No live failure drill was run. |
 | 14 | Step 9 — Address security | [Address Security](14-address-security/theory.md). Dedicated threat modeling, identity, authorization, data protection, app controls and incident response; three threat-register completeness tests pass with separate tasks, scenarios, interviews and assessment key. No penetration test was run. |
 | 14 | Step 10 — Explain trade-offs | [Explain Trade-offs](14-explain-tradeoffs/theory.md). Requirement-led comparisons, uncertainty, ADRs and revisit triggers; three weighted-score validation tests pass with separate practice, scenarios, interviews and assessment key. No architecture was measured. |
-| 14 | Step 11 — Design monitoring and operations | Phase coverage. Dedicated package pending. |
+| 14 | Step 11 — Design monitoring and operations | [Design Monitoring and Operations](14-monitoring-operations/theory.md). SLI/SLO, burn alerts, telemetry, dashboards, runbooks, canaries and reviews; three SLO arithmetic checks pass with separate practice/scenario/interview/assessment answers. No service was monitored. |
 | 15 | Security foundations | Phase coverage. Dedicated package pending. |
 | 15 | Identity systems | Phase coverage. Dedicated package pending. |
 | 15 | Cryptography fundamentals | Phase coverage. Dedicated package pending. |

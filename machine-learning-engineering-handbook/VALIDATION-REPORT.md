@@ -1,3 +1,7 @@
+## Dedicated topic verification · LLM Fine-Tuning
+
+Repository link audit covered 776 Markdown files and 1176 relative links with zero errors. Three tests passed for one-projection LoRA parameter arithmetic and invalid bounds. This estimate omits training/runtime memory; no model, data set, optimizer or accelerator was used.
+
 ## Dedicated topic verification · Prompt Engineering
 
 Repository link audit covered 766 Markdown files and 1164 relative links with zero errors. Three tests passed for prompt metric aggregation by cohort, input validation and safety-score bounds. The fixture made no model calls and does not validate human labels or statistical significance.

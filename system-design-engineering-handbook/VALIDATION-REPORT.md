@@ -1,3 +1,7 @@
+## Dedicated topic verification · Design Monitoring and Operations
+
+Repository link audit covered 775 Markdown files and 1210 relative links with zero errors. Three tests passed for SLO budget/burn arithmetic and invalid objectives. No live service, telemetry source, alert or dashboard was configured.
+
 ## Dedicated topic verification · Explain Trade-offs
 
 Repository link audit covered 765 Markdown files and 1198 relative links with zero errors. Three tests passed for normalized weighted scoring and invalid criteria/weights. The scores are user-supplied judgments; no architecture workload or production system was measured.

@@ -1,3 +1,7 @@
+## Dedicated topic update · Design Monitoring and Operations
+
+[Design Monitoring and Operations](14-monitoring-operations/README.md): SLI/SLO, telemetry, alerting and incident operations; includes budget arithmetic and separate exercises/solutions. No live monitoring was configured.
+
 ## Dedicated topic update · Explain Trade-offs
 
 [Explain Trade-offs](14-explain-tradeoffs/README.md): Requirement-led comparisons, assumption sensitivity and ADR communication; includes a transparent weighted scoring fixture and separate practice/interview/assessment answers.
