@@ -34,12 +34,14 @@ Recorded on 2026-12-08. Current course is System Design Fundamentals, Phase 1. T
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `05-creational-design-patterns/theory.md`.
+**Exact next dedicated chapter:** `05-structural-design-patterns/theory.md`.
 
 Most recent dedicated batch adds [object-oriented design](04-object-oriented-design/theory.md), [SOLID principles](04-solid-principles/theory.md), concurrency engineering and communication topics. Each has separate practical, scenario, interview and assessment materials. The [topic audit](TOPIC-DEPTH-AUDIT.md) remains the authoritative coverage ledger; all remaining syllabus modules still require review.
 
 Additional design principles now has an immutable validated retry-config fixture. It demonstrates fail-fast bounds and does not rank team design quality.
 
 UML/software modeling now includes Mermaid context, class, state and sequence views. They are proposed examples; local render validation remains pending.
+
+Creational patterns now has a tested enum factory and validated builder fixture. Resource/plugin lifecycle behavior is outside its scope.
 
 Remaining Phase 1 topics and Phases 2–20 are listed in the [content status](CONTENT-GENERATION-STATUS.md) and [syllabus](ROADMAP.md). Topic directories are created as substantive material is written.

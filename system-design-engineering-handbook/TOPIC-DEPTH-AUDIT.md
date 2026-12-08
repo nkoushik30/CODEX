@@ -25,7 +25,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 4 | SOLID principles | [SOLID principles](04-solid-principles/theory.md). Dedicated five-principle lesson and composable discount-policy fixture, 12 tasks, five scenarios, 25 interviews and 30 assessment items with solutions. Future maintainability is not inferred from a local test. |
 | 4 | Additional software design principles | [Additional software design principles](04-additional-software-design-principles/theory.md). Dedicated DRY/KISS/YAGNI/fail-fast lesson and Java validated retry configuration, 12 tasks, five scenarios, 25 interviews and 30 assessments with solutions. Design quality remains a contextual review, not a unit-test result. |
 | 4 | UML and software modeling | [UML and software modeling](04-uml-and-software-modeling/theory.md). Dedicated view selection and modeling lesson with context/container, class, lifecycle and sequence Mermaid examples, 12 tasks, five scenarios, 25 interviews and 30 assessments with solutions. Local rendering was unavailable. |
-| 5 | Creational design patterns | Phase coverage. Dedicated package pending. |
+| 5 | Creational design patterns | [Creational design patterns](05-creational-design-patterns/theory.md). Dedicated Factory/Builder/Prototype/Singleton tradeoff lesson, Java 21 construction fixture, 12 tasks, five scenarios, 25 interviews and 30 assessments with solutions. The fixture is intentionally small. |
 | 5 | Structural design patterns | Phase coverage. Dedicated package pending. |
 | 5 | Behavioral design patterns | Phase coverage. Dedicated package pending. |
 | 5 | Enterprise application patterns | Phase coverage. Dedicated package pending. |

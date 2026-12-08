@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · Creational design patterns
+
+[Creational design patterns](05-creational-design-patterns/README.md) compiled on OpenJDK 21 with warnings treated as errors; four assertions passed for factory output, builder values and invalid settings. No external resource lifecycle was exercised. Link validation covered 262 Markdown files and 582 relative links, with zero errors.
+
 ## Dedicated topic verification · UML and software modeling
 
 [UML and software modeling](04-uml-and-software-modeling/README.md) contains four Mermaid views with source links checked. No local Mermaid renderer was available, so rendering in the target GitHub view remains unverified. Link validation covered 253 Markdown files and 572 relative links, with zero errors.

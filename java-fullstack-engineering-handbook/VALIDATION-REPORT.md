@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · MongoDB
+
+[MongoDB](05-databases/mongodb/README.md) passed three CPython tests for product field types, required keys, price bounds and bounded tags. No BSON/server schema, transaction or failover behavior was executed. Link validation covered 251 Markdown files and 573 relative links, with zero errors.
+
 ## Dedicated topic verification · PostgreSQL and MySQL
 
 [PostgreSQL and MySQL](05-databases/postgresql-and-mysql/README.md) includes dialect SQL examples and review material, but the servers/clients were unavailable; no engine execution is claimed. Link validation covered 242 Markdown files and 564 relative links, with zero errors.

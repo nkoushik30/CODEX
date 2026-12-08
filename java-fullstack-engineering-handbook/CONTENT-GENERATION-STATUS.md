@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · MongoDB
+
+[MongoDB](05-databases/mongodb/README.md) covers document modeling, indexes, atomicity, consistency, replication and sharding, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Three tests validate a Python document contract only; no database server was run.
+
 ## Dedicated topic update · PostgreSQL and MySQL
 
 [PostgreSQL and MySQL](05-databases/postgresql-and-mysql/README.md) covers engine differences, transaction behavior, JDBC pools, migrations, backup and recovery, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Dialect scripts are included but were not executed against servers.

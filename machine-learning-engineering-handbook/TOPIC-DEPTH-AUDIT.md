@@ -21,7 +21,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 4 | NumPy | [NumPy fundamentals](04-numpy/numpy-fundamentals/theory.md). Dedicated shapes, dtypes, broadcasting, view/copy, reduction and randomness lesson, 12 tasks, five scenarios, 25 interviews and 30 assessment items with solutions. Tests use small arrays; large workload profile remains pending. |
 | 4 | Pandas | [Pandas](04-pandas/theory.md). Dedicated schema, indexing, missing values, joins, leakage and memory lesson, DataFrame validation tests, 12 tasks, five scenarios, 25 interviews and 30 assessments with solutions. Large-data profile remains pending. |
 | 4 | Polars | [Polars](04-polars/theory.md). Dedicated lazy/eager and expression lesson, grouped lazy pipeline and two tests passed on Polars 2.2.0, 12 tasks, five scenarios, 25 interviews and 30 assessments with separate solutions. Large-data profiling remains pending. |
-| 4 | Exploratory data analysis | Phase coverage. Dedicated package pending. |
+| 4 | Exploratory data analysis | [Exploratory Data Analysis](04-exploratory-data-analysis/theory.md). Dedicated provenance, quality, distributions, leakage and reporting lesson; pandas profile tests, 12 tasks, five scenarios, 25 interviews and 30 assessments with solutions. No causal/model claim is inferred. |
 | 4 | Visualization | Phase coverage. Dedicated package pending. |
 | 5 | SQL | Phase coverage. Dedicated package pending. |
 | 5 | Data engineering | Phase coverage. Dedicated package pending. |

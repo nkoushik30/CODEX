@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · Creational design patterns
+
+[Creational design patterns](05-creational-design-patterns/README.md) covers factory, abstract factory, builder, prototype and singleton tradeoffs, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Java fixture checks a small factory and builder.
+
 ## Dedicated topic update · UML and software modeling
 
 [UML and software modeling](04-uml-and-software-modeling/README.md) adds context/container, class, state and sequence Mermaid views, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Local diagram rendering was not available.

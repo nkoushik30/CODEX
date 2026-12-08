@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · Exploratory Data Analysis
+
+[EDA](04-exploratory-data-analysis/README.md) covers provenance, quality checks, distributions, leakage, subgroups and reproducibility, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Three tests cover a small pandas diagnostic helper.
+
 ## Dedicated topic update · Polars
 
 [Polars](04-polars/README.md) covers lazy plans, expressions, schema, nulls, joins and streaming, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Two Polars 2.2.0 tests passed from a temporary package install; no large-data benchmark was run.
