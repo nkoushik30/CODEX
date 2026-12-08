@@ -1,3 +1,7 @@
+## Dedicated topic verification · Distributed Time and Ordering Markdown link validation covered 483 Markdown files and 873 relative links with zero errors.
+
+[Distributed Time and Ordering](10-distributed-time-and-ordering/README.md): Three tests passed for causal receive advancement, deterministic tie-break and invalid inputs. No NTP/PTP synchronization, physical uncertainty or sequencer was tested.
+
 ## Dedicated topic verification · Distributed Coordination Markdown link validation covered 473 Markdown files and 860 relative links with zero errors.
 
 [Distributed Coordination](10-distributed-coordination/README.md): Three tests passed for increasing fencing values and stale-token rejection. No multi-process lock, durable issuer, lease or consensus behavior was exercised.

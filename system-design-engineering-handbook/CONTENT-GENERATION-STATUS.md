@@ -1,3 +1,7 @@
+## Dedicated topic update · Distributed Time and Ordering
+
+[Distributed Time and Ordering](10-distributed-time-and-ordering/README.md): Dedicated physical/monotonic/logical clock lesson, Lamport tick/receive/tie-break fixture with three tests, and separate tasks/scenarios/interview/assessment materials. Logical scalar order is not represented as proof of causality.
+
 ## Dedicated topic update · Distributed Coordination
 
 [Distributed Coordination](10-distributed-coordination/README.md): Dedicated lease/fencing/watch lesson, process-local monotonically increasing token issuer and three tests for stale-holder rejection and ordering; separate practical/scenario/interview/assessment materials. It is not a distributed coordination service.

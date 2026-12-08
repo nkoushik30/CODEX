@@ -1,3 +1,7 @@
+## Dedicated topic verification · Activation Functions Markdown link validation covered 476 Markdown files and 830 relative links with zero errors.
+
+[Activation Functions](11-activation-functions/README.md): Three tests passed for scalar outputs, stable normalized softmax and invalid inputs. No architecture benchmark, gradient-training or model-quality comparison was run.
+
 ## Dedicated topic verification · Neural Network Fundamentals Markdown link validation covered 466 Markdown files and 817 relative links with zero errors.
 
 [Neural Network Fundamentals](11-neural-network-fundamentals/README.md): Two tests passed for finite-difference gradient agreement and shape/label rejection. No deep network, optimizer, training framework or generalization behavior was validated.

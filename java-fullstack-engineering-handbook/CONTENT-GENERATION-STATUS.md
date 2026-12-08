@@ -1,3 +1,7 @@
+## Dedicated topic update · Production Frontend Development
+
+[Production Frontend Development](12-production-frontend-development/README.md): Dedicated production performance, security, privacy, rollout and accessibility material; metric-budget checker with three Node tests; 12 tasks/solutions, five scenarios, 25 interview Q&A and separate assessment key. The helper does not measure browser performance.
+
 ## Dedicated topic update · State Management
 
 [State Management](12-state-management/README.md): Dedicated state ownership and cache-invalidation lesson, immutable normalized entity reducer with three Node tests, and separate 12 tasks/solutions, five scenarios, 25 interview Q&A and assessment key. No server cache or persistence layer is implemented.

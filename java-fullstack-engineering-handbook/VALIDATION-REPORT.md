@@ -1,3 +1,7 @@
+## Dedicated topic verification · Production Frontend Development Markdown link validation covered 472 Markdown files and 864 relative links with zero errors.
+
+[Production Frontend Development](12-production-frontend-development/README.md): Three Node tests passed for valid budgets, over-budget/missing values and invalid metrics. No browser, Core Web Vitals or user experience was measured.
+
 ## Dedicated topic verification · State Management Markdown link validation covered 462 Markdown files and 851 relative links with zero errors.
 
 [State Management](12-state-management/README.md): Three Node tests passed for upsert identity, immutability, removal and invalid actions. No browser store, cross-user cache behavior or persistence was tested.

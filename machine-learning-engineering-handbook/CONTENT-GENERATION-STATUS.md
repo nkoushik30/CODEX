@@ -1,3 +1,7 @@
+## Dedicated topic update · Activation Functions
+
+[Activation Functions](11-activation-functions/README.md): Dedicated sigmoid/tanh/ReLU/GELU/softmax, gradient and initialization lesson; NumPy implementation with three tests for known values, normalization and invalid logits; separate practice/scenario/interview/assessment answers. No training-quality claim.
+
 ## Dedicated topic update · Neural Network Fundamentals
 
 [Neural Network Fundamentals](11-neural-network-fundamentals/README.md): Dedicated lesson covers forward pass, backpropagation, losses, gradients and generalization. Two tests passed for analytic-vs-finite-difference gradients and invalid inputs; separate practice/scenario/interview/assessment materials are present. The lab is one scalar neuron only.
