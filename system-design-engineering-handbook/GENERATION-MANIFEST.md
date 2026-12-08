@@ -4,7 +4,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `04-solid-principles/theory.md`.
+**Exact next dedicated chapter:** `05-behavioral-design-patterns/theory.md`.
 
 Most recent dedicated package: [DNS](02-networking-communication/dns/theory.md). Practice, scenario, interview, assessment and validation records accompany the topic.
 
@@ -22,6 +22,8 @@ Practical concurrency engineering now has retry-budget lessons and a tested capp
 
 Object-oriented design now includes a validated in-memory reservation lifecycle. Cross-process persistence and transition races remain open.
 
+Structural patterns now has Java Adapter and Decorator examples with compile/run checks. Other patterns and remote/security behavior require further examples and integrations.
+
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 
 ## Opening package snapshot
@@ -30,11 +32,11 @@ See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUD
 
 Recorded on 2026-12-08. Current course is System Design Fundamentals, Phase 1. The [introduction](01-system-design-fundamentals/introduction-to-system-design/README.md) contains the first textbook chapter package, architecture diagrams, calculations, runnable Java code, tests, exercises, scenarios, and separate assessment and solutions. The capacity figures are modeled assumptions. The runnable implementation verifies one JVM's behavior. The production database, network, deployment and notification designs remain prospective and require independent validation. Research and access outcomes are recorded in the [topic references](01-system-design-fundamentals/introduction-to-system-design/references.md) and execution details in the [validation report](VALIDATION-REPORT.md).
 
-**Exact next pending file:** `01-system-design-fundamentals/requirements-engineering/theory.md`.
+**Exact next dedicated chapter:** `01-system-design-fundamentals/requirements-engineering/theory.md`.
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `05-structural-design-patterns/theory.md`.
+**Exact next dedicated chapter:** `05-behavioral-design-patterns/theory.md`.
 
 Most recent dedicated batch adds [object-oriented design](04-object-oriented-design/theory.md), [SOLID principles](04-solid-principles/theory.md), concurrency engineering and communication topics. Each has separate practical, scenario, interview and assessment materials. The [topic audit](TOPIC-DEPTH-AUDIT.md) remains the authoritative coverage ledger; all remaining syllabus modules still require review.
 

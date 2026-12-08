@@ -4,7 +4,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `05-databases/redis/theory.md`.
+**Exact next dedicated chapter:** `05-databases/jdbc/theory.md`.
 
 Most recent dedicated package: [Java Collections Framework](03-advanced-java/java-collections-framework/theory.md). Practice, scenario, interview, assessment and validation records accompany the topic.
 
@@ -29,6 +29,8 @@ Database internals and optimization now includes conditional updates and an SQLi
 PostgreSQL/MySQL now has version-sensitive isolation and operations coverage plus dialect examples. Neither server script was executed in this environment.
 
 MongoDB now has a bounded product-document application contract and tests. Server-side validation, query plans and replica behavior remain untested.
+
+Redis now has an implementation-independent lesson and deterministic TTL-cache fixture. Three tests pass; no Redis service behavior is claimed.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

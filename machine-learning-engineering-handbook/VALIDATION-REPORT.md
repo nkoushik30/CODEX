@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Visualization for Machine Learning Engineering
+
+[Visualization for Machine Learning Engineering](04-visualization/README.md): Python 3.x, NumPy and Matplotlib; synthetic fixture only, not chart interpretation or statistical validity. The package contains a separate practical solution file, scenario solution file and assessment key. Repository-wide relative-link validation covered 265 Markdown files and 553 relative links, zero errors.
+
+
 ## Dedicated topic verification · Exploratory Data Analysis
 
 [EDA](04-exploratory-data-analysis/README.md) passed three CPython tests for row count, duplicate IDs, missing values, numeric range and absent key rejection. These summaries do not establish representativeness or causal effects. Link validation covered 256 Markdown files and 541 relative links, with zero errors.

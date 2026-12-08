@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Redis
+
+[Redis](05-databases/redis/README.md): Java 21.0.13 and CPython tests; the fixture is not a Redis integration test. The package contains a separate practical solution file, scenario solution file and assessment key. Repository-wide relative-link validation covered 260 Markdown files and 585 relative links, zero errors.
+
+
 ## Dedicated topic verification · MongoDB
 
 [MongoDB](05-databases/mongodb/README.md) passed three CPython tests for product field types, required keys, price bounds and bounded tags. No BSON/server schema, transaction or failover behavior was executed. Link validation covered 251 Markdown files and 573 relative links, with zero errors.

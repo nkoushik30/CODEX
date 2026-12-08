@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Visualization for Machine Learning Engineering
+
+[Visualization for Machine Learning Engineering](04-visualization/README.md): Matplotlib histogram helper passed two tests on the Agg backend for labels, bin count, empty input and non-finite values. Dedicated theory, tasks and separate guidance, scenarios and solution notes, 25 interviews, and 30 assessment items with a key are present.
+
+
 ## Dedicated topic update · Exploratory Data Analysis
 
 [EDA](04-exploratory-data-analysis/README.md) covers provenance, quality checks, distributions, leakage, subgroups and reproducibility, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Three tests cover a small pandas diagnostic helper.

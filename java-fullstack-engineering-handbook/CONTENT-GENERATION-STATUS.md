@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Redis
+
+[Redis](05-databases/redis/README.md): Redis uses local TTL-cache model in Python rather than a Redis server; three tests passed for expiry boundary, deletion and invalid TTL. Dedicated theory, 12 tasks and separate guidance, five scenarios and solution notes, 25 interview answers, and 30 assessment items with a key are present.
+
+
 ## Dedicated topic update · MongoDB
 
 [MongoDB](05-databases/mongodb/README.md) covers document modeling, indexes, atomicity, consistency, replication and sharding, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Three tests validate a Python document contract only; no database server was run.

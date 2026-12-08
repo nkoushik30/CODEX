@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Structural Design Patterns
+
+[Structural Design Patterns](05-structural-design-patterns/README.md): No external provider, remote proxy, authorization or cache integration was executed. The package contains a separate practical solution file, scenario solution file and assessment key. Repository-wide relative-link validation covered 271 Markdown files and 594 relative links, zero errors.
+
+
 ## Dedicated topic verification · Creational design patterns
 
 [Creational design patterns](05-creational-design-patterns/README.md) compiled on OpenJDK 21 with warnings treated as errors; four assertions passed for factory output, builder values and invalid settings. No external resource lifecycle was exercised. Link validation covered 262 Markdown files and 582 relative links, with zero errors.

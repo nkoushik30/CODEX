@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Structural Design Patterns
+
+[Structural Design Patterns](05-structural-design-patterns/README.md): Java 21 fixture compiled with -Xlint:all -Werror and passed three assertions for adapter translation and decorator invocation. Dedicated theory, tasks and guidance, five scenarios and solution notes, 25 interviews, and 30 assessment items with a key are present.
+
+
 ## Dedicated topic update · Creational design patterns
 
 [Creational design patterns](05-creational-design-patterns/README.md) covers factory, abstract factory, builder, prototype and singleton tradeoffs, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Java fixture checks a small factory and builder.

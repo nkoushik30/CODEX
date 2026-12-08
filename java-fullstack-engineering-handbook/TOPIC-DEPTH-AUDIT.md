@@ -22,7 +22,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 5 | Database internals and optimization | [Database internals and optimization](05-databases/database-internals-and-optimization/theory.md). Dedicated storage, WAL/MVCC, locking and plan lesson; SQLite conditional update and index-plan checks, 12 tasks, five scenarios, 25 interviews and 30 assessments with solutions. Production engine evidence remains pending. |
 | 5 | PostgreSQL and MySQL | [PostgreSQL and MySQL](05-databases/postgresql-and-mysql/theory.md). Dedicated engine comparison, dialect SQL examples, 12 tasks, five scenarios, 25 interviews and 30 assessment items with separate solutions. Server scripts remain unexecuted here; version-specific validation is pending. |
 | 5 | MongoDB | [MongoDB](05-databases/mongodb/theory.md). Dedicated document modeling, atomicity, indexing, consistency and operations lesson; local validator/tests, 12 tasks, five scenarios, 25 interviews and 30 assessments with solutions. No MongoDB server execution is claimed. |
-| 5 | Redis | Phase coverage. Dedicated package pending. |
+| Redis | [Redis](05-databases/redis/theory.md). Dedicated theory, local fixture and practice/scenario/interview/assessment package are present; see validation report for tested scope and remaining integration limits. |
 | 6 | JDBC | Phase coverage. Dedicated package pending. |
 | 6 | Maven | Phase coverage. Dedicated package pending. |
 | 6 | Gradle | Phase coverage. Dedicated package pending. |
