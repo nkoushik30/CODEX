@@ -100,7 +100,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 19 | ML system design fundamentals | [ML System Design Fundamentals](19-ml-system-design-fundamentals/theory.md). Product-to-model lifecycle, recommender/fraud/search, online evaluation, feedback, serving and governance; three design completeness tests pass with separate exercises and answers. No model was deployed. |
 | 19 | Scalable ML architecture | [Scalable ML Architecture](19-scalable-ml-architecture/theory.md). Data/training/serving/tenant/global scaling, cost and SLO; three arithmetic helper tests pass with separate practice/scenario/interview/assessment content. No scaling benchmark was run. |
 | 19 | System design case studies | [ML System Design Case Studies](19-ml-system-design-case-studies/theory.md). Recommender, fraud, search, ads, forecasting, RAG and moderation with evidence tiers; three case template tests pass with separate tasks/scenarios/interviews/assessment key. Cases are design exercises. |
-| 19 | Responsible AI | Phase coverage. Dedicated package pending. |
+| 19 | Responsible AI | [Responsible AI](19-responsible-ai/theory.md). Intended use, harm/fairness, privacy, transparency, oversight and monitoring; three review checklist tests pass with separate tasks, scenarios, interview and assessment answers. No population fairness audit ran. |
 | 20 | Beginner projects | Phase coverage. Dedicated package pending. |
 | 20 | Intermediate projects | Phase coverage. Dedicated package pending. |
 | 20 | Advanced projects | Phase coverage. Dedicated package pending. |

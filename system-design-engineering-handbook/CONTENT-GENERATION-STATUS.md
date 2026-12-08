@@ -1,3 +1,7 @@
+## Dedicated topic update · Real-World Architecture Accuracy
+
+[Real-World Architecture Accuracy](19-real-world-architecture-accuracy/README.md): Source-backed claim review, assumptions, estimates and lifecycle with metadata fixture and separate solutions. URLs were not independently checked.
+
 ## Dedicated topic update · Mandatory Structure for HLD Case Studies
 
 [Mandatory Structure](19-hld-case-study-structure/README.md): Reusable eleven-part HLD case format with completeness fixture and separate solutions. No system implementation is implied.

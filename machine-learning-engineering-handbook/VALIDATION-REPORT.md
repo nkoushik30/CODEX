@@ -1,3 +1,7 @@
+## Dedicated topic verification · Responsible AI
+
+Repository link audit covered 1035 Markdown files and 1486 relative links with zero errors. Three tests passed for review checklist completeness. No fairness, privacy or impact assessment was conducted.
+
 ## Dedicated topic verification · ML System Design Case Studies
 
 Repository link audit covered 1025 Markdown files and 1474 relative links with zero errors. Three tests passed for case section/evidence label checks. No domain model, online experiment or deployment was performed.

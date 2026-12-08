@@ -1,3 +1,7 @@
+## Dedicated topic update · Responsible AI
+
+[Responsible AI](19-responsible-ai/README.md): Intended use, harm, fairness, privacy, oversight and lifecycle with review checklist and separate solutions. No fairness audit was performed.
+
 ## Dedicated topic update · ML System Design Case Studies
 
 [ML System Design Case Studies](19-ml-system-design-case-studies/README.md): Seven end-to-end domain cases with evidence labeling and separate solutions. Designs only; no production results claimed.
