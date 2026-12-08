@@ -362,3 +362,7 @@ Snapshot on 2026-12-08. Topics without runnable material and detailed chapters r
 ## Phase 2 · Linear algebra extension
 
 Added shape-aware NumPy examples for linear solves, residuals, projections, similarity, SVD reconstruction and batch transforms. Twelve existing and new tests pass. Small deterministic fixtures only; no accelerator or production benchmark is claimed.
+
+## Phase 2 · Probability and distribution estimation
+
+Added data-based sample moments, covariance, Wilson binomial interval, and seeded bootstrap interval; added Gaussian maximum-likelihood fitting, held-out log likelihood and empirical-CDF distance. Nine tests pass in each package. Goodness-of-fit p-values are intentionally omitted because parameter fitting needs calibrated inference; bootstrap design still depends on sampling assumptions.

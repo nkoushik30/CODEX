@@ -484,3 +484,12 @@ The direct `docs.python.org` execution model page was inaccessible from the envi
 | Solve residual, invalid shapes, cosine zero norm, SVD reconstruction, batch transform | Passed |
 | Markdown files and relative links | 1066 files, 1522 links, 0 errors |
 | Accelerator behavior / production-scale benchmark | Not run |
+
+## Machine Learning Phase 2 · Probability estimation · 2026-12-08
+
+| Check | Result |
+|---|---|
+| Probability helpers and estimation fixture | 9 tests passed |
+| Distribution family and fitting fixture | 9 tests passed |
+| Gaussian fit, independent held-out CDF distance, input validation, seeded bootstrap | Passed |
+| Statistical significance/p-value calibration, representative population study | Not performed |
