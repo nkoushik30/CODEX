@@ -1,3 +1,7 @@
+## Dedicated topic verification · Microservices Architecture
+
+Markdown link validation covered 595 files and 1010 relative links with zero errors. Two standard-library tests passed for unique declared data ownership, synchronous path latency arithmetic and cycle rejection. This does not model distributed tail latency or validate a deployed service topology.
+
 ## Dedicated topic verification · Domain-Driven Design
 
 Markdown link validation covered 586 files and 1001 relative links with zero errors. Three standard-library tests passed for term ownership, ambiguity rejection and boundary translation. The sample is a small catalog illustration, not an expert-led domain model.

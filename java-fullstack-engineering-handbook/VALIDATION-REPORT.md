@@ -1,3 +1,7 @@
+## Dedicated topic verification · Advanced Microservices Patterns
+
+Markdown link validation covered 582 files and 999 relative links with zero errors. Two local tests passed for unique business creation, outbox intent, duplicate publish and inbox deduplication. This is an in-memory model; no database transaction, broker delivery or saga recovery service was tested.
+
 ## Dedicated topic verification · RabbitMQ
 
 Markdown link validation covered 572 files and 988 relative links with zero errors. Two standard-library tests passed for topic-key wildcard routing and ack/redelivery state. No Java AMQP client, broker, durable queue, publisher confirm or quorum behavior was executed.

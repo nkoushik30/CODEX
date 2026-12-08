@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Object Detection](12-object-detection/theory.md) now covers model families, box evaluation, NMS, leakage and serving, with tested geometry fixtures and separate practice and answer materials.
+[Image Segmentation](12-image-segmentation/theory.md) now covers task types, architectures, mask handling, metrics and deployment, with tested synthetic overlap metrics and separate practice/assessment solutions.
 
 ## Opening package snapshot
 

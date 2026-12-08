@@ -229,7 +229,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated batch
 
-[RabbitMQ](15-rabbitmq/theory.md) now covers Java-side delivery design, routing and operations with a tested local semantics illustration, tasks, scenarios, interviews and assessment keys.
+[Advanced Microservices Patterns](15-advanced-microservices-patterns/theory.md) now covers outbox/inbox, sagas, schema evolution, migration and failure controls, with a tested local crash-window illustration and separate practice/answer sets.
 
 ## Opening package snapshot
 

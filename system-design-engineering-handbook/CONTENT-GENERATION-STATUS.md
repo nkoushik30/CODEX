@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Domain-Driven Design](12-domain-driven-design/theory.md) now covers bounded contexts, strategic relationships, tactical patterns and integration, with a tested context ownership fixture and separate practice/assessment solutions.
+[Microservices Architecture](12-microservices-architecture/theory.md) now covers boundaries, data ownership, runtime and operations, with tested ownership/dependency helpers and separate practice and solutions.
 
 ## Opening package snapshot
 
