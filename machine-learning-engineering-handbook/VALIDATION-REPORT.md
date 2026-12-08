@@ -1,3 +1,7 @@
+## Dedicated topic verification · MLOps Fundamentals
+
+Repository link audit covered 905 Markdown files and 1330 relative links with zero errors. Three tests passed for run lineage field/digest-prefix checks. No orchestrator or pipeline was executed.
+
 ## Dedicated topic verification · User Interfaces for ML
 
 Repository link audit covered 895 Markdown files and 1318 relative links with zero errors. Three tests passed for a toy feedback consent/sensitivity/retention predicate. No UI or user study was run.

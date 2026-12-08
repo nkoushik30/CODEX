@@ -1,3 +1,7 @@
+## Dedicated topic update · Storage and Database Architecture
+
+[Storage and Database Architecture](17-storage-database-architecture/README.md): Storage selection, consistency, migration, recovery and security with sizing fixture and separate solutions. No database was deployed.
+
 ## Dedicated topic update · Compute Architecture
 
 [Compute Architecture](17-compute-architecture/README.md): AWS compute selection, scaling, GPU, failure and cost with N+1 arithmetic and separate solutions. No infrastructure was provisioned.

@@ -1,3 +1,7 @@
+## Dedicated topic update · MLOps Fundamentals
+
+[MLOps Fundamentals](18-mlops-fundamentals/README.md): Lifecycle, lineage, CI/CD, governance and monitoring with run metadata fixture and separate solutions. No pipeline ran.
+
 ## Dedicated topic update · User Interfaces for ML
 
 [User Interfaces for ML](17-user-interfaces/README.md): Uncertainty, accessible workflow, human review, feedback and privacy with small policy fixture and separate solutions. No user study ran.

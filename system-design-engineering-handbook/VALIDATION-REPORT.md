@@ -1,3 +1,7 @@
+## Dedicated topic verification · Storage and Database Architecture
+
+Repository link audit covered 905 Markdown files and 1366 relative links with zero errors. Three tests passed for simple raw/index/replica arithmetic. No engine, migration, query or restore was exercised.
+
 ## Dedicated topic verification · Compute Architecture
 
 Repository link audit covered 895 Markdown files and 1354 relative links with zero errors. Three tests passed for idealized N+1 capacity arithmetic. No AWS quota, accelerator or deployment test was performed.
