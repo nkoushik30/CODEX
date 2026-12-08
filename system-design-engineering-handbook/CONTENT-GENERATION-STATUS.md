@@ -1,3 +1,7 @@
+## Dedicated topic update · Disaster Recovery
+
+[Disaster Recovery](16-disaster-recovery/README.md): RTO/RPO, backup, failover, restore and failback with objective comparison fixture and separate solutions. No recovery drill ran.
+
 ## Dedicated topic update · Failure Handling
 
 [Failure Handling](16-failure-handling/README.md): Timeouts, retry policy, idempotency and failover with retry fixture and separate solutions. No distributed failure was exercised.

@@ -1,3 +1,7 @@
+## Dedicated topic verification · Model Serialization
+
+Repository link audit covered 855 Markdown files and 1270 relative links with zero errors. Three tests passed for manifest field/digest-prefix validation. No artifact signature, loading safety or prediction parity was tested.
+
 ## Dedicated topic verification · Machine Learning Software Architecture
 
 Repository link audit covered 845 Markdown files and 1258 relative links with zero errors. Three tests passed for feature name/type contract checks. No training/serving pipeline was deployed or parity measured.

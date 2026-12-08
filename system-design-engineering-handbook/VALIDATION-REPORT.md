@@ -1,3 +1,7 @@
+## Dedicated topic verification · Disaster Recovery
+
+Repository link audit covered 855 Markdown files and 1306 relative links with zero errors. Three tests passed for comparing supplied RTO/RPO observations to targets. No backup restoration, failover or recovery exercise was run.
+
 ## Dedicated topic verification · Failure Handling
 
 Repository link audit covered 845 Markdown files and 1294 relative links with zero errors. Three tests passed for capped delay arithmetic and retry policy. The fixture does not implement jitter, network behavior or fault recovery.

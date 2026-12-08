@@ -1,3 +1,7 @@
+## Dedicated topic update · Model Serialization
+
+[Model Serialization](17-model-serialization/README.md): Artifact formats, preprocessing parity, provenance and lifecycle with manifest fixture and separate solutions. No model artifact was loaded.
+
 ## Dedicated topic update · Machine Learning Software Architecture
 
 [Machine Learning Software Architecture](17-ml-software-architecture/README.md): Model contracts, registry, parity and rollout with schema fixture and separate solutions. No pipeline deployment was tested.
