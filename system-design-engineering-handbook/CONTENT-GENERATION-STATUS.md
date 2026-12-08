@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Microservices Resilience Patterns](12-microservices-resilience-patterns/theory.md) now covers failure budgets, timeouts, retry, isolation, degradation and recovery with tested budget helpers and separate answer materials.
+[Advanced Architectural Patterns](12-advanced-architectural-patterns/theory.md) now compares CQRS, event sourcing, cells, sharding, caching and multi-region tradeoffs, with tested helpers and separate practice/assessment solutions.
 
 ## Opening package snapshot
 

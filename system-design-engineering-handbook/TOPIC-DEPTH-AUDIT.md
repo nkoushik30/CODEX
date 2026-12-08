@@ -62,7 +62,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 12 | Domain-driven design | [Domain-Driven Design](12-domain-driven-design/theory.md). Dedicated strategic/tactical design, context maps, aggregates and integration boundaries; context ownership fixture has three passing tests and separate practice/scenario/interview/assessment materials. Sample catalog is illustrative, not domain discovery. |
 | 12 | Microservices architecture | [Microservices Architecture](12-microservices-architecture/theory.md). Dedicated service boundaries, data ownership, runtime, deployment and organizational operations; dependency-path/owner fixture has two passing tests and separate practice, scenarios, interviews and assessment solutions. |
 | 12 | Microservices resilience patterns | [Microservices Resilience Patterns](12-microservices-resilience-patterns/theory.md). Dedicated deadlines/retries/bulkheads/circuit breakers/degradation/recovery lesson and references; three retry/deadline budget tests pass, with separate tasks, scenarios, interview bank and assessment key. |
-| 12 | Advanced architectural patterns | Phase coverage. Dedicated package pending. |
+| 12 | Advanced architectural patterns | [Advanced Architectural Patterns](12-advanced-architectural-patterns/theory.md). Dedicated CQRS/event sourcing, cells, sharding, cache, multi-region and control patterns; shard/cache helper has three passing tests and separate practice/scenario/interview/assessment material. |
 | 12 | Spring Cloud implementation | Phase coverage. Dedicated package pending. |
 | 13 | Storage systems | Phase coverage. Dedicated package pending. |
 | 13 | Search systems | Phase coverage. Dedicated package pending. |

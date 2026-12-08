@@ -58,7 +58,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 12 | Object detection | [Object Detection](12-object-detection/theory.md). Dedicated detector families, box matching, IoU/AP/NMS, data leakage and serving lesson; synthetic geometry fixture has three passing tests, with separate tasks/scenarios/interviews/assessment and answer files. No detector was trained or benchmarked. |
 | 12 | Image segmentation | [Image Segmentation](12-image-segmentation/theory.md). Dedicated semantic/instance/panoptic scope, architectures, losses, metrics and deployment; synthetic IoU/Dice fixture has three passing tests, with separate tasks/scenarios/interviews/assessment. No segmentation model was trained. |
 | 12 | Advanced computer vision | [Advanced Computer Vision](12-advanced-computer-vision/theory.md). Dedicated self-supervision, domain shift, video/3D/multimodal, robustness and experiment controls; three group-split/duration tests pass, with separate practice and assessment materials. No model quality or safety validation is claimed. |
-| 13 | Text processing fundamentals | Phase coverage. Dedicated package pending. |
+| 13 | Text processing fundamentals | [Text Processing Fundamentals](13-text-processing-fundamentals/theory.md). Dedicated Unicode, tokenization, vectorization, leakage and text safety lesson; three standard-library normalization/token tests pass, with separate practice and assessment solutions. The fixture is not a multilingual tokenizer. |
 | 13 | Traditional NLP | Phase coverage. Dedicated package pending. |
 | 13 | Word embeddings | Phase coverage. Dedicated package pending. |
 | 13 | Sequence modeling | Phase coverage. Dedicated package pending. |

@@ -229,7 +229,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated batch
 
-[Linux and Git](16-linux-and-git/theory.md) now covers safe Linux/JVM triage and Git recovery, backed by input/redaction checks and separate exercises, scenarios, interview and assessment solutions.
+[Docker](16-docker/theory.md) now covers reproducible builds, runtime isolation, JVM signals/resources and image security, with static policy tests and separate practice, scenarios and assessment solutions.
 
 ## Opening package snapshot
 

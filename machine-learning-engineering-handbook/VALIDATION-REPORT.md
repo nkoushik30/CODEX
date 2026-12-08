@@ -1,3 +1,7 @@
+## Dedicated topic verification · Text Processing Fundamentals
+
+Markdown link validation covered 606 files and 987 relative links with zero errors. Three standard-library tests passed for NFC normalization, basic token extraction and counts. The fixture does not support language-specific segmentation, subword vocabularies or model training.
+
 ## Dedicated topic verification · Advanced Computer Vision
 
 Markdown link validation covered 596 files and 976 relative links with zero errors. Three standard-library tests passed for group disjointness, leakage rejection and frame duration arithmetic. No vision model was run or evaluated.

@@ -1,3 +1,7 @@
+## Dedicated topic verification · Docker
+
+Markdown link validation covered 602 files and 1021 relative links with zero errors. Two standard-library tests passed for minimum explicit-user policy and root/latest/credential flags. This is a small static check, not a Dockerfile parser or image security scan; no image was built.
+
 ## Dedicated topic verification · Linux and Git
 
 Markdown link validation covered 592 files and 1010 relative links with zero errors. Four standard-library tests passed for PID validation, redaction and graceful-signal default. No host process/filesystem/network inspection was performed; this is not a shell integration test.

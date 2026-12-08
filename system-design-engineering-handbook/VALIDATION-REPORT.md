@@ -1,3 +1,7 @@
+## Dedicated topic verification · Advanced Architectural Patterns
+
+Markdown link validation covered 615 files and 1032 relative links with zero errors. Three standard-library tests passed for shard count arithmetic, invalid assignment and cache freshness parameter bounds. No distributed rebalancing or cache consistency was simulated.
+
 ## Dedicated topic verification · Microservices Resilience Patterns
 
 Markdown link validation covered 605 files and 1021 relative links with zero errors. Three standard-library tests passed for capped exponential delay and remaining deadline arithmetic. No distributed clock, remote cancellation or service failure was simulated.

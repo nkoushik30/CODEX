@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Advanced Computer Vision](12-advanced-computer-vision/theory.md) now covers representation learning, video/3D, robustness and reproducibility, with group split leakage checks and separate practice materials.
+[Text Processing Fundamentals](13-text-processing-fundamentals/theory.md) now covers Unicode, tokenizers, leakage, sparse features and text safety, with passing normalization examples and separate practice materials.
 
 ## Opening package snapshot
 
