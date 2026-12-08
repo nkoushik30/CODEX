@@ -1,3 +1,7 @@
+## Dedicated topic verification · Content Delivery Networks Markdown link validation covered 424 Markdown files and 793 relative links with zero errors.
+
+[Content Delivery Networks](09-content-delivery-networks/README.md): Three cache-key tests passed for query allowlisting, root normalization and unsafe URL rejection. No CDN, origin or edge behavior was exercised.
+
 # Validation Report
 
 ## Dedicated topic verification · Rate Limiting Markdown link validation covered 415 Markdown files and 784 relative links with zero errors.

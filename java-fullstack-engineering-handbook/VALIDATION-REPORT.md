@@ -1,3 +1,7 @@
+## Dedicated topic verification · CSS3 Markdown link validation covered 413 Markdown files and 784 relative links with zero errors.
+
+[CSS3](11-css3/README.md): Two static stylesheet checks passed. They inspect declarations only; no browser rendering, device reflow, contrast measurement or assistive-technology behavior was tested.
+
 # Validation Report
 
 ## Dedicated topic verification · HTML5 for Full Stack Applications Markdown link validation covered 404 Markdown files and 775 relative links with zero errors.

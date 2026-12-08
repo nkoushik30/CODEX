@@ -39,7 +39,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 10 | OAuth and OpenID Connect | [OAuth 2.0 and OpenID Connect](10-oauth-openid-connect/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 10 | Web application security | [Web Application Security](10-web-application-security/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 11 | HTML5 | [HTML5 for Full Stack Applications](11-html5/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
-| 11 | CSS3 | Phase coverage. Dedicated package pending. |
+| 11 | CSS3 | [CSS3](11-css3/theory.md). Dedicated lesson covers cascade, layout, responsive design, accessibility and performance; static CSS checks, separate tasks/scenarios/interview/assessment materials are present. Browser rendering and assistive-technology behavior remain unverified. |
 | 11 | JavaScript | Phase coverage. Dedicated package pending. |
 | 11 | TypeScript | Phase coverage. Dedicated package pending. |
 | 12 | React hooks | Phase coverage. Dedicated package pending. |

@@ -1,3 +1,7 @@
+## Dedicated topic update · CSS3
+
+[CSS3](11-css3/README.md): Dedicated CSS lesson, responsive/focus/reduced-motion stylesheet, two static checks, 12 tasks with separate solutions, five scenario responses, interview Q&A and separate assessment key. Browser layout and accessibility behavior are not claimed.
+
 # Content Generation Status
 
 ## Dedicated topic update · HTML5 for Full Stack Applications

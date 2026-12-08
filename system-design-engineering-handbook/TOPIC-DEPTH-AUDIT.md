@@ -43,7 +43,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 9 | Load balancing | [Load Balancing](09-load-balancing/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 9 | API architecture | [API Architecture](09-api-architecture/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 9 | Rate limiting | [Rate Limiting](09-rate-limiting/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
-| 9 | Content delivery networks | Phase coverage. Dedicated package pending. |
+| 9 | Content delivery networks | [Content Delivery Networks](09-content-delivery-networks/theory.md). Dedicated CDN lesson, safe cache-key helper and tests, separate practice/scenario/interview/assessment materials and vendor/protocol references are present. No edge provider, origin, purge propagation, cache policy or regional behavior was exercised. |
 | 10 | Distributed systems foundations | Phase coverage. Dedicated package pending. |
 | 10 | Consistency and availability | Phase coverage. Dedicated package pending. |
 | 10 | Replication | Phase coverage. Dedicated package pending. |

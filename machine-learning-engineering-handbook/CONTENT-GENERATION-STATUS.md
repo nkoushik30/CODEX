@@ -1,3 +1,7 @@
+## Dedicated topic update · Classification Metrics
+
+[Classification Metrics](10-classification-metrics/README.md): Dedicated lesson covers confusion-matrix rates, prevalence, threshold choice, ROC/PR, calibration and uncertainty; three helper tests passed, with separate practical, scenario, interview and assessment materials. The helper does not implement curve analysis or calibration.
+
 # Content Generation Status
 
 ## Dedicated topic update · Regression Metrics

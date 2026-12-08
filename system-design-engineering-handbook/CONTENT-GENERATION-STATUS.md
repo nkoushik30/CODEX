@@ -1,3 +1,7 @@
+## Dedicated topic update · Content Delivery Networks
+
+[Content Delivery Networks](09-content-delivery-networks/README.md): Dedicated lesson covers cache keys, freshness, invalidation, origin protection, signed access and operations. Three safe URL/cache-key tests passed; provider behavior and real edge caching are not simulated. Practical tasks, scenario answers, interview Q&A and assessment key are separate.
+
 # Content Generation Status
 
 ## Dedicated topic update · Rate Limiting

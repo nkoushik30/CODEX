@@ -1,3 +1,7 @@
+## Dedicated topic verification · Classification Metrics Markdown link validation covered 417 Markdown files and 750 relative links with zero errors.
+
+[Classification Metrics](10-classification-metrics/README.md): Three tests passed for confusion counts/rates, no predicted positives and invalid inputs. Threshold selection, calibration, confidence intervals and population performance were not validated.
+
 # Validation Report
 
 ## Dedicated topic verification · Regression Metrics Markdown link validation covered 408 Markdown files and 741 relative links with zero errors.
