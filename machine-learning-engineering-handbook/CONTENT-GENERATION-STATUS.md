@@ -1,3 +1,7 @@
+## Dedicated topic update · API Development
+
+[API Development](17-api-development/README.md): Inference contracts, auth, validation, limits and observability with input fixture and separate solutions. No server was deployed.
+
 ## Dedicated topic update · Model Serialization
 
 [Model Serialization](17-model-serialization/README.md): Artifact formats, preprocessing parity, provenance and lifecycle with manifest fixture and separate solutions. No model artifact was loaded.

@@ -87,7 +87,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 16 | Reliability Fundamentals | [Reliability Fundamentals](16-reliability-fundamentals/theory.md). SLI/SLO, fault domains, resilience, recovery and operational validation; three arithmetic tests pass with separate exercises and solutions. No system reliability was measured. |
 | 16 | Failure Handling | [Failure Handling](16-failure-handling/theory.md). Deadlines, retries, idempotency, breakers, fallback, failover and recovery; three retry-policy tests pass with separate exercises/solutions. No fault injection was performed. |
 | 16 | Disaster Recovery | [Disaster Recovery](16-disaster-recovery/theory.md). Impact analysis, RTO/RPO, backups, failover, recovery/failback and exercises; three target comparison tests pass with separate practice and answers. No restore was performed. |
-| 16 | Deployment reliability | Phase coverage. Dedicated package pending. |
+| 16 | Deployment Reliability | [Deployment Reliability](16-deployment-reliability/theory.md). Progressive delivery, compatibility, health checks, rollback and release metrics; three gate tests pass with separate tasks/scenarios/interview/assessment key. No deployment was run. |
 | 16 | Chaos engineering | Phase coverage. Dedicated package pending. |
 | 17 | AWS cloud foundations | Phase coverage. Dedicated package pending. |
 | 17 | Compute architecture | Phase coverage. Dedicated package pending. |

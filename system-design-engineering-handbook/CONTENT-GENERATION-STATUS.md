@@ -1,3 +1,7 @@
+## Dedicated topic update · Deployment Reliability
+
+[Deployment Reliability](16-deployment-reliability/README.md): Progressive delivery, compatibility, rollback and release health with gate fixture and separate solutions. No deployment was operated.
+
 ## Dedicated topic update · Disaster Recovery
 
 [Disaster Recovery](16-disaster-recovery/README.md): RTO/RPO, backup, failover, restore and failback with objective comparison fixture and separate solutions. No recovery drill ran.
