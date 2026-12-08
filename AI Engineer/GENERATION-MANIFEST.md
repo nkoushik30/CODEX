@@ -2,10 +2,10 @@
 
 Snapshot: 2026-12-08.
 
-- AI chapters include evaluation dataset/metric design, in addition to the model/data/application foundations.
+- Evaluation material now includes dataset/metric design and experiment/human-review methodology.
 - Status ledger: [CONTENT-GENERATION-STATUS.md](CONTENT-GENERATION-STATUS.md).
-- Next file: `09-evaluation-and-experimentation/chapters/02-experiment-design-and-human-review.md`.
-- Research: official sources remain unverified due HTTP tunnel 403.
-- Validation: 14 example unit tests pass; relative links checked. No model evaluations were run.
+- Next file: `10-model-training-and-adaptation/chapters/01-fine-tuning-and-peft.md`.
+- Research: sources remain unverified due HTTP tunnel 403.
+- Validation: 14 local Python tests passed; relative links checked. No evaluations/model runs.
 
 All phases remain incomplete.

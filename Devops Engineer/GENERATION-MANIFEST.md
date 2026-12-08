@@ -2,10 +2,10 @@
 
 Snapshot: 2026-12-08.
 
-- Phase 1 foundations are in progress; Phase 2 now has a substantive SDLC/DevOps workflow chapter.
+- Phase 2 now contains detailed SDLC and service-architecture chapters; Phase 1 material remains in progress.
 - Status ledger: [CONTENT-GENERATION-STATUS.md](CONTENT-GENERATION-STATUS.md).
-- Next file: `02-application-fundamentals/application-lifecycle-and-architecture/chapters/02-service-architecture-and-twelve-factor.md`.
-- Research: official references remain unverified due HTTP tunnel 403.
-- Validation: Markdown links checked; Bash inventory syntax/runtime passed. No cloud resources used.
+- Next file: `02-application-fundamentals/apis-configuration-and-health/chapters/01-http-api-contracts.md`.
+- Research: official sources remain unverified due HTTP tunnel 403.
+- Validation: Markdown links checked; Bash inventory sample syntax/runtime passed. No AWS provisioning.
 
-All phases remain incomplete at detailed topic-package level.
+All phases remain incomplete.
