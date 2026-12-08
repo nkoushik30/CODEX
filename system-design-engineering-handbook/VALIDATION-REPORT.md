@@ -1,3 +1,7 @@
+## Dedicated topic verification · Messaging Fundamentals Markdown link validation covered 523 Markdown files and 925 relative links with zero errors.
+
+[Messaging Fundamentals](11-messaging-fundamentals/README.md): Three tests passed for repeated unacknowledged delivery, acknowledgment removal and monotonic local ids. No broker, persistence, replication or ordering partition was tested.
+
 ## Dedicated topic verification · Distributed Transactions Markdown link validation covered 513 Markdown files and 912 relative links with zero errors.
 
 [Distributed Transactions](10-distributed-transactions/README.md): Three tests passed for successful saga, reverse compensation and recorded compensation failure. The fixture has no durable journal, crash recovery or network.

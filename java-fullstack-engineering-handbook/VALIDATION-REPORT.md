@@ -1,3 +1,7 @@
+## Dedicated topic verification · Frontend Testing Markdown link validation covered 512 Markdown files and 916 relative links with zero errors.
+
+[Frontend Testing](14-frontend-testing/README.md): Three Node tests passed for form validation. Playwright library exists but its Chromium executable is absent; no browser, rendered accessibility or viewport verification ran.
+
 ## Dedicated topic verification · Java and Spring Boot Testing Markdown link validation covered 502 Markdown files and 903 relative links with zero errors.
 
 [Java and Spring Boot Testing](14-java-and-spring-boot-testing/README.md): Two JUnit 5 tests passed through JUnit Platform with JDK 21 and cached dependencies. They test a service contract only; no Spring Boot context, MVC, JPA or database is exercised.

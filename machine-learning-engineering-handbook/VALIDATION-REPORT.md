@@ -1,3 +1,7 @@
+## Dedicated topic verification · TensorFlow and Keras Markdown link validation covered 516 Markdown files and 882 relative links with zero errors.
+
+[TensorFlow and Keras](11-tensorflow-and-keras/README.md): Python syntax compilation passed for model and test source. TensorFlow is not installed; framework APIs, training, serialization and device behavior were not exercised.
+
 ## Dedicated topic verification · PyTorch Markdown link validation covered 506 Markdown files and 869 relative links with zero errors.
 
 [PyTorch](11-pytorch/README.md): `py_compile` passed for the model and test source. PyTorch is absent from the environment; no runtime or gradient tests ran.

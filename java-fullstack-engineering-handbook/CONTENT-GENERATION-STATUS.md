@@ -1,3 +1,7 @@
+## Dedicated topic update · Frontend Testing
+
+[Frontend Testing](14-frontend-testing/README.md): Dedicated unit/component/browser test strategy and accessibility/async guidance; form validation helper with three Node tests, plus separate practice/scenario/interview/assessment materials. Browser tests did not run because Chromium is absent.
+
 ## Dedicated topic update · Java and Spring Boot Testing
 
 [Java and Spring Boot Testing](14-java-and-spring-boot-testing/README.md): Dedicated JUnit 5 and Spring slice guidance, fake-repository service test, and separate tasks/scenarios/interview/assessment materials. Two JUnit tests passed; Spring context/MVC/JPA are not run by this fixture.

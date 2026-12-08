@@ -1,3 +1,7 @@
+## Dedicated topic update · Messaging Fundamentals
+
+[Messaging Fundamentals](11-messaging-fundamentals/README.md): Dedicated delivery/acknowledgment, ordering, retry and retention lesson; in-memory queue fixture with three tests; separate practical/scenario/interview/assessment materials. It does not model broker durability or distribution.
+
 ## Dedicated topic update · Distributed Transactions
 
 [Distributed Transactions](10-distributed-transactions/README.md): Dedicated 2PC/saga/outbox/idempotency lesson, in-memory reverse-compensation runner with three tests, and separate practical/scenario/interview/assessment materials. No durable recovery or distributed atomic commit is claimed.

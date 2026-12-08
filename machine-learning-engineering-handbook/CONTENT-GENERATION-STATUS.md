@@ -1,3 +1,7 @@
+## Dedicated topic update · TensorFlow and Keras
+
+[TensorFlow and Keras](11-tensorflow-and-keras/README.md): Dedicated model, compile/fit, tf.data, reproducibility and serving lesson with a binary logits classifier and separate test source. `py_compile` passed; TensorFlow is absent, so runtime/training/device checks did not run.
+
 ## Dedicated topic update · PyTorch
 
 [PyTorch](11-pytorch/README.md): Dedicated tensor/autograd/training/evaluation/checkpoint lesson and tiny classifier/training-step example with separate test source. Python syntax compilation passed; PyTorch is not installed, so model execution, framework API compatibility and gradient behavior were not validated.
