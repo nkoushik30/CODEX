@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Gradle
+
+[Gradle](06-build-tools/gradle/README.md): Gradle itself and its DSL were not executed because no Gradle executable/wrapper is available. The JDK 21 fallback compiled with warnings as errors, packaged a JAR and checked output.
+
+
 ## Dedicated topic verification · Maven
 
 [Maven](06-build-tools/maven/README.md): Maven 3.9.11 offline `validate` passed. JDK 21 compiled the fixture with warnings treated as errors, built a JAR and verified its output. Full Maven package could not resolve an uncached compiler plugin because Maven Central DNS was unavailable; this is not reported as a Maven package pass.

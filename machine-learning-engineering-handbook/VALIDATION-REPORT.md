@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · AWS Data Engineering Integration
+
+[AWS Data Engineering Integration](05-aws-data-engineering-integration/README.md): Only pure local path validation ran. No AWS account/API, IAM, Glue, Athena or KMS behavior was executed.
+
+
 ## Dedicated topic verification · ML Data Engineering
 
 [ML Data Engineering](05-data-engineering/README.md): CPython tests validate a process-local event helper only, not distributed ingestion, durable checkpoints or exactly-once side effects.

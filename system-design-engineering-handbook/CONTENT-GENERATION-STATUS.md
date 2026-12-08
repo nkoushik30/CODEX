@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Low-Level Design Methodology
+
+[Low-Level Design Methodology](06-low-level-design/methodology/README.md): The LLD methodology package covers requirements, invariants, APIs, collaboration, persistence, concurrency and tests; Java 21 fixture passed three transition assertions, plus 12 solved tasks, five scenario notes, 25 interviews and a 30-item assessment with separate answers.
+
+
 ## Dedicated topic update · Enterprise Application Patterns
 
 [Enterprise Application Patterns](05-enterprise-application-patterns/README.md): The enterprise-patterns package covers Service Layer, Domain Model, Repository, Data Mapper, Unit of Work, Identity Map, DTO and CQRS, with 12 solved tasks, five scenarios, 25 interview model answers and 30 assessment answers.

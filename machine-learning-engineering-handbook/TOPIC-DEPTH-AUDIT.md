@@ -25,7 +25,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 4 | Visualization | [Visualization for Machine Learning Engineering](04-visualization/theory.md). Dedicated theory, local fixture and practice/scenario/interview/assessment package are present; see validation report for tested scope and remaining integration limits. |
 | 5 | SQL | [SQL for Machine Learning Data Work](05-sql/theory.md). Dedicated theory, lab and practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 5 | Data engineering | [ML Data Engineering](05-data-engineering/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
-| 5 | AWS data engineering integration | Phase coverage. Dedicated package pending. |
+| 5 | AWS data engineering integration | [AWS Data Engineering Integration](05-aws-data-engineering-integration/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 6 | Data Preprocessing and Feature Engineering | Phase coverage. Dedicated package pending. |
 | 7 | Machine Learning Fundamentals | Phase coverage. Dedicated package pending. |
 | 8 | Regression algorithms | Phase coverage. Dedicated package pending. |

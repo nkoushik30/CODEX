@@ -29,7 +29,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 5 | Structural design patterns | [Structural Design Patterns](05-structural-design-patterns/theory.md). Dedicated theory, local fixture and practice/scenario/interview/assessment package are present; see validation report for tested scope and remaining integration limits. |
 | 5 | Behavioral design patterns | [Behavioral Design Patterns](05-behavioral-design-patterns/theory.md). Dedicated theory, lab and practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 5 | Enterprise application patterns | [Enterprise Application Patterns](05-enterprise-application-patterns/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
-| 6 | LLD methodology | Phase coverage. Dedicated package pending. |
+| 6 | LLD methodology | [Low-Level Design Methodology](06-low-level-design/methodology/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 6 | Mandatory Low-Level Design case studies | Phase coverage. Dedicated package pending. |
 | 7 | Database fundamentals | Phase coverage. Dedicated package pending. |
 | 7 | Database internals | Phase coverage. Dedicated package pending. |

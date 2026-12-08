@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Gradle
+
+[Gradle](06-build-tools/gradle/README.md): Gradle theory, a Kotlin DSL build, 12 task/solution pairs, five scenario responses, 25 interview prompts/model answers and 30 assessment items with a separate key are included.
+
+
 ## Dedicated topic update · Maven
 
 [Maven](06-build-tools/maven/README.md): The Maven package covers coordinates, dependency scopes/resolution, lifecycle, plugin pinning, profiles and reproducibility, with 12 solved tasks, five solved scenarios, 25 interview model answers and 30 assessment prompts with a separate key.

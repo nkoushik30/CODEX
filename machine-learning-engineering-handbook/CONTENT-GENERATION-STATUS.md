@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · AWS Data Engineering Integration
+
+[AWS Data Engineering Integration](05-aws-data-engineering-integration/README.md): The AWS integration package covers S3 layout, Glue Catalog/jobs, Athena cost, IAM/Lake Formation boundaries, data versioning and operations; three local tests passed for path safety and calendar constraints, with separate tasks/scenarios/interviews/assessment answers.
+
+
 ## Dedicated topic update · ML Data Engineering
 
 [ML Data Engineering](05-data-engineering/README.md): The data-engineering package covers event identity, temporal semantics, idempotency, schema/quality checks, backfills, partitioning and privacy. Three tests passed for local contract rejection, duplicate suppression and deterministic aggregation; package includes practice, scenarios, interviews and assessments with separate answers.

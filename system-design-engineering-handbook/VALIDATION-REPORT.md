@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Low-Level Design Methodology
+
+[Low-Level Design Methodology](06-low-level-design/methodology/README.md): Java 21 compiled with -Xlint:all -Werror. The local state machine is not concurrent, persisted or a complete interview case study.
+
+
 ## Dedicated topic verification · Enterprise Application Patterns
 
 [Enterprise Application Patterns](05-enterprise-application-patterns/README.md): Java 21 compilation with -Xlint:all -Werror passed and four assertions passed. The fixture is in-memory; no persistence transaction, concurrent uniqueness or outbox integration was run.
