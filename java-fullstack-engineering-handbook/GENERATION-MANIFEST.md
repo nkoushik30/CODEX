@@ -4,9 +4,9 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `01-core-java/java-programming-fundamentals/chapters/02-control-flow-methods-and-arrays.md`.
+**Exact next dedicated chapter:** `01-core-java/java-programming-fundamentals/chapters/03-strings-command-line-and-io.md`.
 
-Most recent dedicated package: [Program structure, types and operators](01-core-java/java-programming-fundamentals/chapters/01-program-structure-types-and-operators.md). First dedicated chapter available. Control flow, methods, arrays, string operations and I/O depth remain pending.
+Most recent dedicated package: [Java control flow, methods and arrays](01-core-java/java-programming-fundamentals/chapters/02-control-flow-methods-and-arrays.md). Two dedicated chapters cover program structure, types, operators, control flow, methods, overloads and arrays. Strings and I/O depth remain pending.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

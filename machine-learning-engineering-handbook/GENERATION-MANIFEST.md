@@ -4,9 +4,9 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `01-python-programming/python-fundamentals/chapters/04-functions-arguments-and-scope.md`.
+**Exact next dedicated chapter:** `01-python-programming/python-fundamentals/chapters/05-collections-slicing-and-copying.md`.
 
-Most recent dedicated package: [Python types, conversions, operators and control flow](01-python-programming/python-fundamentals/chapters/03-types-conversions-operators-and-control-flow.md). Opening chapters and a dedicated types/control flow chapter available. Function APIs, collections depth, I/O and modules remain pending.
+Most recent dedicated package: [Python functions, arguments and scope](01-python-programming/python-fundamentals/chapters/04-functions-arguments-and-scope.md). Dedicated chapters cover the runtime, data boundaries, numeric control flow and function signatures, defaults and scope. Collection operations, copying and module/I/O depth remain pending.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

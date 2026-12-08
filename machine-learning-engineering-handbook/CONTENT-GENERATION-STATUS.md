@@ -6,6 +6,10 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 [Python types, conversions, operators and control flow](01-python-programming/python-fundamentals/chapters/03-types-conversions-operators-and-control-flow.md) adds 12 exercises, 5 scenarios, 25 interview questions and 35 assessment questions. The [topic audit](TOPIC-DEPTH-AUDIT.md) retains the original module boundary and unresolved depth.
 
+## Current dedicated batch
+
+[Python functions, arguments and scope](01-python-programming/python-fundamentals/chapters/04-functions-arguments-and-scope.md) adds 12 practical tasks, 5 scenarios, 25 interview questions and 35 assessment questions, with worked solutions. See the [topic audit](TOPIC-DEPTH-AUDIT.md) for the remaining depth.
+
 ## Opening package snapshot
 
 ### ML Engineering content status

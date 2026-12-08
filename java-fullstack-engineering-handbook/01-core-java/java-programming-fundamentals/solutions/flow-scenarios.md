@@ -1,0 +1,7 @@
+# Java control flow scenario solutions
+
+1. First-match query validates only visited rows. Import must run full validation before publication. Fixture `{{7},{-2}}` shows the query can return `(0,0)` while the import fails. If callers need both, calculate first match and continue validation in one scan.
+2. Traverse by each row length, represent empty rows explicitly and reject or preserve null as declared. Clone each primitive row for independent snapshot. Stable count and mutation-after-copy tests detect shallow cloning. Mutable arrays read during concurrent copy require a separate publication contract.
+3. Compile the existing client against the new API and detect ambiguity for unrelated arrays. Prefer descriptive overload names or an explicitly typed argument where allowed by contract. Widening may be chosen before boxing; test actual caller signatures. Existing binaries and rebuilt clients need separate compatibility checks.
+4. Use an outer `continue` for excluded aisle and keep distinct `excluded` evidence. Audit may perform full validation under access policy. A query can stop at first match, but audit must visit declared scope. Include one invalid record outside the query scope and another within audit scope.
+5. Choose an invariant where each iteration consumes exactly one index, including when skipping unavailable. A `for` with increment in update clause avoids accidental skipped update. Test final position count on `[-1,-1,0]` with a synthetic bound and add no-match and first-match cases. Sleep timing alone cannot prove progress correctness.

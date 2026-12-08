@@ -6,6 +6,10 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 [Requirements engineering](01-system-design-fundamentals/requirements-engineering/theory.md) adds 14 exercises, 5 scenarios, 25 interview questions and 35 assessment questions. The [topic audit](TOPIC-DEPTH-AUDIT.md) retains the original module boundary and unresolved depth.
 
+## Current dedicated batch
+
+[System Design scalability](01-system-design-fundamentals/scalability/theory.md) adds 14 practical tasks, 5 scenarios, 25 interview questions and 35 assessment questions, with worked solutions. See the [topic audit](TOPIC-DEPTH-AUDIT.md) for the remaining depth.
+
 ## Opening package snapshot
 
 ### System Design Engineering content status

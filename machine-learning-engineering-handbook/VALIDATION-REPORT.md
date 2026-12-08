@@ -16,6 +16,12 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 The dedicated batch link check covered 98 authored Markdown files and 262 relative links in this handbook, with zero errors.
 
+## Current dedicated batch verification
+
+[Python functions, arguments and scope](01-python-programming/python-fundamentals/chapters/04-functions-arguments-and-scope.md). Eight new fitted-function tests and the 16 existing Python fundamentals tests passed on Python 3.12. The fixture checked immutable training statistics, held-out transform, positional-only and keyword-only binding, variadic options, constant scale fallback and independent counters. No external model was loaded or served.
+
+The current batch link checker covered 106 authored Markdown files and 285 relative links with zero errors.
+
 ## Opening package snapshot
 
 ### ML Engineering validation report

@@ -17,6 +17,12 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 The dedicated batch link check covered 92 authored Markdown files and 263 relative links in this handbook, with zero errors.
 
+## Current dedicated batch verification
+
+[Java control flow, methods and arrays](01-core-java/java-programming-fundamentals/chapters/02-control-flow-methods-and-arrays.md). The Java 21 verifier compiled with `-Xlint:all -Werror`; 20 shelf cases and 200 generated jagged-array comparisons passed, along with the 15 existing quote checks, independent decimal comparisons and fixture outputs. Prefix lookup and complete validation were verified separately.
+
+The current batch link checker covered 100 authored Markdown files and 288 relative links with zero errors.
+
 ## Opening package snapshot
 
 ### Java Full Stack validation report

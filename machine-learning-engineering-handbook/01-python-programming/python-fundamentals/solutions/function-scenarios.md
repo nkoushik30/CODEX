@@ -1,0 +1,7 @@
+# Python functions scenario outcomes
+
+1. Fit on one split, preserve immutable training statistics, and call the same frozen transform for both held-out batches. With `[1,3]`, 9 maps to 7 regardless of other held-out values. Include fit version, artifact digest and feature schema with evaluation. Inspect split identities rather than relying on final metrics alone.
+2. `history=[]` evaluates once. Replace with immutable or `None` default and allocate per call. If explicit history is accepted, document whether copy or in-place accumulation is correct and test original untouched for a pure API.
+3. A duplicate or forbidden name can raise before execution. Domain validation raises only after binding. Keep a compatibility adapter where needed or version the call contract and test both old and new callers with actual invocation. Avoid silently swallowing extra flags in `**kwargs`.
+4. Two closures have independent state within one process. Verify interleaved calls and decide whether retry increments should count duplicates. Use an authorized metric source or mergeable per-node counters with scope/version tags; make observation and aggregation rules clear. A local closure isn't durable or thread safe by itself.
+5. A closure can resolve a shared variable when invoked, after all iterations. Factory binds each value separately. Freeze scalar centers or create immutable fitted data. Compare expected centers for three functions and mutate the source list to show fitted state is isolated under design.

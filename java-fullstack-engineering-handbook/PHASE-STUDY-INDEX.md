@@ -28,3 +28,4 @@ Hands-on companion: [Local full stack capstone](projects/catalog/README.md).
 ## Dedicated topic work
 
 - [Program structure, types and operators](01-core-java/java-programming-fundamentals/chapters/01-program-structure-types-and-operators.md), with [practice](01-core-java/java-programming-fundamentals/practical-tasks.md) and [assessment](01-core-java/java-programming-fundamentals/assessment.md).
+- [Java control flow, methods and arrays](01-core-java/java-programming-fundamentals/chapters/02-control-flow-methods-and-arrays.md) with [practice](01-core-java/java-programming-fundamentals/flow-practical-tasks.md) and [assessment](01-core-java/java-programming-fundamentals/flow-assessment.md).

@@ -17,3 +17,6 @@ expected=$'int sum wraps=-2147483648\nwiden before sum=2147483648\nnarrowed byte
 [[ $(<"$work/probe.txt") == "$expected" ]]
 "$java_tool" -cp "$work" handbook.fundamentals.QuoteCli 1199 3 1000 825 3
 printf 'Verified type probe output.\n'
+"$java_tool" -cp "$work" handbook.fundamentals.ShelfChecks
+"$java_tool" -cp "$work" handbook.fundamentals.ShelfCli summary
+"$java_tool" -cp "$work" handbook.fundamentals.ShelfCli locate 4

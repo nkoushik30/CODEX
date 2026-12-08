@@ -6,7 +6,7 @@ Source: [the original syllabus](ROADMAP.md).
 
 | Phase | Syllabus module | Dedicated package status |
 |---:|---|---|
-| 1 | Python fundamentals | [Python types, conversions, operators and control flow](01-python-programming/python-fundamentals/chapters/03-types-conversions-operators-and-control-flow.md). Opening chapters and a dedicated types/control flow chapter available. Function APIs, collections depth, I/O and modules remain pending. |
+| 1 | Python fundamentals | [Python functions, arguments and scope](01-python-programming/python-fundamentals/chapters/04-functions-arguments-and-scope.md). Dedicated chapters cover the runtime, data boundaries, numeric control flow and function signatures, defaults and scope. Collection operations, copying and module/I/O depth remain pending. |
 | 1 | Object-oriented programming | Phase coverage. Dedicated package pending. |
 | 1 | Advanced Python | Phase coverage. Dedicated package pending. |
 | 1 | Professional Python development | Phase coverage. Dedicated package pending. |

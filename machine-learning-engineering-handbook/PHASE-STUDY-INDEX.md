@@ -30,3 +30,4 @@ Hands-on companion: [Runnable Python phase labs](labs/README.md).
 ## Dedicated topic work
 
 - [Python types, conversions, operators and control flow](01-python-programming/python-fundamentals/chapters/03-types-conversions-operators-and-control-flow.md), with [practice](01-python-programming/python-fundamentals/practical-tasks/numeric-types.md) and [assessment](01-python-programming/python-fundamentals/numeric-assessment.md).
+- [Python functions, arguments and scope](01-python-programming/python-fundamentals/chapters/04-functions-arguments-and-scope.md) with [practice](01-python-programming/python-fundamentals/practical-tasks/functions-and-scope.md) and [assessment](01-python-programming/python-fundamentals/function-assessment.md).

@@ -1673,3 +1673,11 @@ Use these boxes to record your own work. Availability lives in [content status](
 - [ ] [Five workplace scenarios](01-core-java/java-programming-fundamentals/scenarios.md)
 - [ ] [Interview questions](01-core-java/java-programming-fundamentals/interview-questions.md)
 - [ ] [Assessment](01-core-java/java-programming-fundamentals/assessment.md)
+
+## Dedicated study: Java control flow, methods and arrays
+
+- [ ] [Java control flow, methods and arrays](01-core-java/java-programming-fundamentals/chapters/02-control-flow-methods-and-arrays.md)
+- [ ] [Guided and independent practice](01-core-java/java-programming-fundamentals/flow-practical-tasks.md)
+- [ ] [Workplace scenarios](01-core-java/java-programming-fundamentals/flow-scenarios.md)
+- [ ] [Interview questions](01-core-java/java-programming-fundamentals/flow-interview-questions.md)
+- [ ] [Assessment](01-core-java/java-programming-fundamentals/flow-assessment.md)

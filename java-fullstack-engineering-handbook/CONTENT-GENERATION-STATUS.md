@@ -6,6 +6,10 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 [Program structure, types and operators](01-core-java/java-programming-fundamentals/chapters/01-program-structure-types-and-operators.md) adds 12 exercises, 5 scenarios, 25 interview questions and 30 assessment questions. The [topic audit](TOPIC-DEPTH-AUDIT.md) retains the original module boundary and unresolved depth.
 
+## Current dedicated batch
+
+[Java control flow, methods and arrays](01-core-java/java-programming-fundamentals/chapters/02-control-flow-methods-and-arrays.md) adds 12 practical tasks, 5 scenarios, 25 interview questions and 30 assessment questions, with worked solutions. See the [topic audit](TOPIC-DEPTH-AUDIT.md) for the remaining depth.
+
 ## Opening package snapshot
 
 ### Java Full Stack content status

@@ -4,9 +4,9 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `01-system-design-fundamentals/scalability/theory.md`.
+**Exact next dedicated chapter:** `01-system-design-fundamentals/performance/theory.md`.
 
-Most recent dedicated package: [Requirements engineering](01-system-design-fundamentals/requirements-engineering/theory.md). Dedicated package available with 14 exercises, scenarios, assessment and verified traceability fixtures.
+Most recent dedicated package: [System Design scalability](01-system-design-fundamentals/scalability/theory.md). Dedicated package available for scale-up, scale-out, state, stage limits, partition skew, elasticity and fixed-job speedup. Capacity results are a local model.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

@@ -2123,3 +2123,11 @@ Use these boxes to record your own evidence. Published content availability is i
 - [ ] [Five workplace scenarios](01-python-programming/python-fundamentals/numeric-scenarios.md)
 - [ ] [Interview questions](01-python-programming/python-fundamentals/numeric-interview-questions.md)
 - [ ] [Assessment](01-python-programming/python-fundamentals/numeric-assessment.md)
+
+## Dedicated study: Python functions, arguments and scope
+
+- [ ] [Python functions, arguments and scope](01-python-programming/python-fundamentals/chapters/04-functions-arguments-and-scope.md)
+- [ ] [Guided and independent practice](01-python-programming/python-fundamentals/practical-tasks/functions-and-scope.md)
+- [ ] [Workplace scenarios](01-python-programming/python-fundamentals/function-scenarios.md)
+- [ ] [Interview questions](01-python-programming/python-fundamentals/function-interview-questions.md)
+- [ ] [Assessment](01-python-programming/python-fundamentals/function-assessment.md)
