@@ -346,3 +346,7 @@ The 19 runtime checks passed with Debian OpenJDK 21.0.13+9 after extracting the 
 A separate local verification ran the documented Java snippets for encoding, deferred initialization, reachability, bounded stack sum, timing sample shape, cart arithmetic, clamp compatibility, inventory logging, executable JAR packaging, bounded retention and two plugin versions. JShell and record release comparison passed. The chapter's shell task variations and alternate IDE and operating system instructions had partial coverage. Java 17 class output was compiled and checked with JDK 21. Java 17 runtime execution and hosted deployment were not performed. Direct Oracle JVM specification HTML and openjdk.org project pages were inaccessible through this environment, while OpenJDK source and vendor metadata were available.
 
 See the [content status](CONTENT-GENERATION-STATUS.md) for missing topics and remaining phases.
+
+## Java Phase 3 deepening · 2026-12-08
+
+The Java exception fixture now checks that a row parsing failure remains primary when reader cleanup also fails, with the close failure retained as suppressed. The collections chapter now records JDK 21 implementation details and asymptotic costs with explicit API-versus-implementation boundaries. The current image has OpenJDK 21 runtime but no `javac`; the fixture changes were not compiled or run in this environment. No production collection benchmark is claimed.

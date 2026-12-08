@@ -23,6 +23,21 @@ HashMap uses hash codes to find candidate buckets and equality to distinguish ke
 
 Fail-fast iterators may throw ConcurrentModificationException when they detect unsupported structural changes. This is a best-effort bug signal, not a concurrency-control guarantee. Use the iterator's supported removal, explicit synchronization or an appropriate concurrent structure. ConcurrentHashMap supports thread-safe operations, but compound read/modify/write logic still needs atomic methods such as compute or a wider coordination mechanism. Weakly consistent iteration does not represent a locked snapshot.
 
+## Internal structures and operation costs
+
+| Structure | Internal shape | Typical operation cost | Space and caveat |
+|---|---|---|---|
+| ArrayList | Contiguous reference array; capacity grows when full | get/set O(1); append amortized O(1); middle insert/remove O(n) | Spare slots trade memory for fewer reallocations; growth copies references. |
+| LinkedList | Doubly linked nodes | add/remove at a known end O(1); indexed lookup O(n) | Per-element node and link overhead; iterator position matters. |
+| HashMap / HashSet | Bucket array, collision chains and tree bins for eligible heavily-collided buckets in OpenJDK | expected O(1) get/put; resize is O(n); collision cases are slower | Resizing redistributes buckets. Capacity and load factor affect memory and rehash frequency. |
+| TreeMap / TreeSet | Red-black search tree | O(log n) search/insert/remove | Comparator equality defines map key uniqueness; comparator must be consistent with intended equality. |
+| PriorityQueue | Binary heap in an array | peek O(1); offer/poll O(log n); bulk heapify O(n) | Only the head is ordered; iterator traversal is not sorted. |
+| ConcurrentHashMap | Concurrent bucket table with CAS and synchronized bin updates in OpenJDK 21 | Expected O(1) key operations; contention depends on hot keys and resize | Does not provide a whole-map transaction or locked snapshot; null keys/values are rejected. |
+
+These are asymptotic expectations, not latency guarantees. `Collections` utility algorithms and `List` default methods still inherit the cost and mutability behavior of their backing collection. `List.of` and `Map.of` reject nulls and are unmodifiable; `Collections.unmodifiableList(backing)` is an unmodifiable view, so later changes through `backing` remain visible. `CopyOnWriteArrayList` makes snapshot iterators by copying on writes, which favors read-heavy small lists. Synchronized wrappers require callers to synchronize on the wrapper while iterating.
+
+In OpenJDK 21, `ArrayList` grows its backing array by roughly half when required; this is implementation detail rather than a Java API promise. `HashMap` spreads hash bits, uses a power-of-two table and splits bins during resize; sufficiently large collision bins can treeify subject to capacity thresholds. `TreeMap` maintains red-black balance. `PriorityQueue` sifts a candidate up on insertion and the last element down after removing the head. `ConcurrentHashMap` uses CAS for uncontended updates, bin-level synchronization for contended updates and forwarding nodes during transfer; its API does not expose these implementation steps as guarantees. Always check the selected JDK source/version when relying on internals.
+
 ## Worked fixture
 
 The fixture removes duplicate values while preserving first-seen order, counts frequencies, and sorts scheduled jobs with a priority queue using a tie-breaker. A HashMap iteration order must not be used as a stable report order. The priority queue returns one minimum at a time. Include a comparator tie-breaker when deterministic results matter. `List.copyOf` returns an unmodifiable result list but doesn't deep-copy mutable elements.

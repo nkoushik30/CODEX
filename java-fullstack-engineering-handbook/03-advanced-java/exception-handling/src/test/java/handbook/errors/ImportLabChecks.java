@@ -19,6 +19,21 @@ public final class ImportLabChecks {
         };
         try { ImportLab.readValues(broken); throw new AssertionError(); }
         catch (IOException expected) { }
-        System.out.println("3 exception propagation and resource checks passed.");
+        Reader brokenClose = new Reader() {
+            private boolean read;
+            public int read(char[] c, int off, int len) {
+                if (read) return -1;
+                read = true;
+                c[off] = 'x';
+                return 1;
+            }
+            public void close() throws IOException { throw new IOException("close fixture"); }
+        };
+        try { ImportLab.readValues(brokenClose); throw new AssertionError(); }
+        catch (ImportLab.RowException primary) {
+            if (primary.getSuppressed().length != 1
+                    || !(primary.getSuppressed()[0] instanceof IOException)) throw new AssertionError();
+        }
+        System.out.println("4 exception propagation and resource checks passed.");
     }
 }
