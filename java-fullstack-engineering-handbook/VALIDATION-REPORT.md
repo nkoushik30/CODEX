@@ -1,3 +1,7 @@
+## Dedicated topic verification · Frontend Application Development Markdown link validation covered 452 Markdown files and 838 relative links with zero errors.
+
+[Frontend Application Development](12-application-development/README.md): Three Node tests passed for duplicate-submit gating, request-id matching and failure/invalid action handling. No DOM, accessibility or backend behavior was tested.
+
 ## Dedicated topic verification · React Hooks Markdown link validation covered 442 Markdown files and 825 relative links with zero errors.
 
 [React Hooks](12-react-hooks/README.md): Three Node tests passed for valid completion, stale completion rejection and invalid actions. The reducer is framework-independent; React rendering, hooks and browser accessibility were not tested.

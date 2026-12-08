@@ -1,3 +1,7 @@
+## Dedicated topic verification · Model Interpretability Markdown link validation covered 456 Markdown files and 804 relative links with zero errors.
+
+[Model Interpretability](10-model-interpretability/README.md): Two tests passed for a synthetic signal feature and invalid repeat count. No causal effect, explanation faithfulness, fairness or real-data performance was validated.
+
 ## Dedicated topic verification · Hyperparameter Optimization Markdown link validation covered 446 Markdown files and 791 relative links with zero errors.
 
 [Hyperparameter Optimization](10-hyperparameter-optimization/README.md): One test passed for bounded parameter selection, score range and refit estimator. The synthetic search is not a benchmark, nested estimate or production result.

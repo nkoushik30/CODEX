@@ -1,3 +1,7 @@
+## Dedicated topic verification · Distributed Consensus Markdown link validation covered 463 Markdown files and 847 relative links with zero errors.
+
+[Distributed Consensus](10-distributed-consensus/README.md): Three tests passed for majority threshold, one vote per voter and unknown nodes. No network, persistence, term advancement, log replication or protocol safety was exercised.
+
 ## Dedicated topic verification · Replication Markdown link validation covered 453 Markdown files and 834 relative links with zero errors.
 
 [Replication](10-replication/README.md): Three tests passed for freshest eligible replica selection, stale-replica fallback and invalid offsets. No database, durability, RPO/RTO or failover protocol was exercised.

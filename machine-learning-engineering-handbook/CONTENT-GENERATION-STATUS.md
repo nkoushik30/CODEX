@@ -1,3 +1,7 @@
+## Dedicated topic update · Model Interpretability
+
+[Model Interpretability](10-model-interpretability/README.md): Dedicated global/local explanation and method-limit lesson, permutation-importance helper, two synthetic tests, separate practical/scenario/interview/assessment materials and sources. Tests demonstrate API behavior only, not explanation fidelity or fairness.
+
 ## Dedicated topic update · Hyperparameter Optimization
 
 [Hyperparameter Optimization](10-hyperparameter-optimization/README.md): Dedicated grid/random/halving/Bayesian search and selection-bias coverage, small pipeline-based CV lab, one focused test, and separate task/scenario/interview/assessment materials. Synthetic score does not establish real model quality.

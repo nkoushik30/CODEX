@@ -1,3 +1,7 @@
+## Dedicated topic update · Frontend Application Development
+
+[Frontend Application Development](12-application-development/README.md): Dedicated application-architecture lesson, duplicate-submit and stale-response state machine with three Node tests, plus separate practical tasks/solutions, five scenarios, 25 interview Q&A and a 30-item assessment key. UI, transport and server validation are not claimed.
+
 ## Dedicated topic update · React Hooks
 
 [React Hooks](12-react-hooks/README.md): Dedicated rules/state/effect lesson, pure request-state reducer, three Node tests for active/stale completions, and separate practical/scenario/interview/assessment materials. No React component or effect lifecycle is exercised by the reducer fixture.

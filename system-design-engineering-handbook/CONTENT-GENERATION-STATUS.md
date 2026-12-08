@@ -1,3 +1,7 @@
+## Dedicated topic update · Distributed Consensus
+
+[Distributed Consensus](10-distributed-consensus/README.md): Dedicated consensus safety/liveness, Raft/quorum and membership lesson; single-term majority/vote fixture with three tests; separate practical/scenario/interview/assessment materials. The fixture is not Raft or Paxos.
+
 ## Dedicated topic update · Replication
 
 [Replication](10-replication/README.md): Dedicated replication and recovery lesson, offset-based freshness routing helper, three tests for eligible/fallback/invalid replica offsets, and separate tasks/scenarios/interview/assessment materials. The fixture is not a database replication stream.
