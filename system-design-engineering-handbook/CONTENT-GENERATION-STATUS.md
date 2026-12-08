@@ -394,3 +394,7 @@ Added a SQLite quota ledger with idempotent request decisions and a multiprocess
 ## Phase 3 · Operating systems cgroup profile
 
 Added cgroup v2 limit/current-use reader and bounded CPU/memory workload. Eight parser/helper checks pass. The current container reports 2 CPU quota cores and an 8 GiB memory cap; measured process RSS rose from about 8.96 MB to 25.76 MB during the 16 MiB workload. These are environment-specific observations.
+
+## Phase 4 · OOP lifecycle concurrency
+
+The reservation state model now synchronizes public transitions and includes a two-thread confirm/cancel race. Seven Java checks pass; exactly one terminal transition wins. Persistence and database transaction handling remain outside this in-memory example.

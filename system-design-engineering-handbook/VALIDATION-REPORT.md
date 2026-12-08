@@ -545,3 +545,13 @@ The executable examples are bounded deterministic models. They do not establish 
 | Process RSS before / during workload | 8,957,952 / 25,755,648 bytes |
 | One-run wall time | 0.137 s; environment-specific, not a benchmark |
 | Cgroup current memory / PID count | 414,445,568 bytes / 218 at observation time; shared cgroup totals |
+
+## System Design Phase 4 · OOP lifecycle · 2026-12-08
+
+| Check | Result |
+|---|---|
+| Java reservation lifecycle and two-thread transition race | 7 assertions passed |
+| Compiler | OpenJDK 21 compiler module with `-Xlint:all -Werror` |
+| Persistence / database transactions | Not implemented in this fixture |
+
+| Markdown files and relative links | 1090 files, 1596 links, 0 errors |
