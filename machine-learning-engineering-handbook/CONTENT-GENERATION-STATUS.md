@@ -1,3 +1,7 @@
+## Dedicated topic update · User Interfaces for ML
+
+[User Interfaces for ML](17-user-interfaces/README.md): Uncertainty, accessible workflow, human review, feedback and privacy with small policy fixture and separate solutions. No user study ran.
+
 ## Dedicated topic update · Containerization
 
 [Containerization](17-containerization/README.md): Supply chain, image/runtime hardening and rollout with metadata fixture and separate solutions. No image was built.

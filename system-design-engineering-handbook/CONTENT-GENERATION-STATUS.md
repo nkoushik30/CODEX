@@ -1,3 +1,7 @@
+## Dedicated topic update · Compute Architecture
+
+[Compute Architecture](17-compute-architecture/README.md): AWS compute selection, scaling, GPU, failure and cost with N+1 arithmetic and separate solutions. No infrastructure was provisioned.
+
 ## Dedicated topic update · AWS Cloud Foundations
 
 [AWS Cloud Foundations](17-aws-cloud-foundations/README.md): Governance, identity, network, data and operations with cost arithmetic fixture and separate solutions. No AWS resources were deployed.

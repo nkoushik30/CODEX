@@ -1,3 +1,7 @@
+## Dedicated topic verification · User Interfaces for ML
+
+Repository link audit covered 895 Markdown files and 1318 relative links with zero errors. Three tests passed for a toy feedback consent/sensitivity/retention predicate. No UI or user study was run.
+
 ## Dedicated topic verification · Containerization
 
 Repository link audit covered 885 Markdown files and 1306 relative links with zero errors. Three tests passed for image/runtime metadata fields. No image, registry, container engine or cluster was used.

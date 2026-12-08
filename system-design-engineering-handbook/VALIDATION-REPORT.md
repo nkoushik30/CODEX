@@ -1,3 +1,7 @@
+## Dedicated topic verification · Compute Architecture
+
+Repository link audit covered 895 Markdown files and 1354 relative links with zero errors. Three tests passed for idealized N+1 capacity arithmetic. No AWS quota, accelerator or deployment test was performed.
+
 ## Dedicated topic verification · AWS Cloud Foundations
 
 Repository link audit covered 885 Markdown files and 1342 relative links with zero errors. Three tests passed for supplied component cost arithmetic and input validation. No AWS account/API/pricing catalog was queried.
