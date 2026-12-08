@@ -4,9 +4,9 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `01-system-design-fundamentals/reliability-and-availability/theory.md`.
+**Exact next dedicated chapter:** `01-system-design-fundamentals/capacity-estimation/theory.md`.
 
-Most recent dedicated package: [System Design performance](01-system-design-fundamentals/performance/theory.md). Dedicated package available for response and service timing, network and disk boundaries, tail latency, rates, saturation, queueing and Little’s Law. The trace is modeled.
+Most recent dedicated package: [System Design reliability and availability](01-system-design-fundamentals/reliability-and-availability/theory.md). Covers the distinct service and data properties, failure domains and shared dependencies, availability arithmetic and percentages, objectives and budgets, repair measures, and separate RTO and RPO decisions. The tests verify a local model.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

@@ -4,9 +4,9 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `02-object-oriented-programming/classes-and-objects/theory.md`.
+**Exact next dedicated chapter:** `02-object-oriented-programming/inheritance-and-polymorphism/theory.md`.
 
-Most recent dedicated package: [Java strings, command line and I/O](01-core-java/java-programming-fundamentals/chapters/03-strings-command-line-and-io.md). Three dedicated chapters now cover program structure, types, operators, control flow, methods, arrays, strings, command-line arguments, Scanner and BufferedReader. OOP is the next dedicated phase.
+Most recent dedicated package: [Java classes and objects](02-object-oriented-programming/classes-and-objects/theory.md). Demonstrates class and object identity, private state ownership, constructors and delegation, class and instance initialization, and invariant checks. Inheritance, polymorphism, abstraction, interface contracts and the remaining OOP syllabus still require dedicated material.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

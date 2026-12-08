@@ -22,11 +22,17 @@ The dedicated batch link check covered 100 authored Markdown files and 282 relat
 
 The current batch link checker covered 109 authored Markdown files and 312 relative links with zero errors.
 
-## Current dedicated batch verification
+## Earlier dedicated verification · System Design performance
 
 [System Design performance](01-system-design-fundamentals/performance/theory.md). The Python 3.12 lab passed eight checks on FIFO decomposition, percentiles, window clipping, rates, timeouts, validation and exact occupancy arithmetic. The fixture produces 400 completed/s and 1.8 mean in-flight requests, with no deployed measurement.
 
 The current dedicated batch link checker covered 118 authored Markdown files and 340 relative links with zero errors.
+
+## Current dedicated batch verification
+
+[System Design reliability and availability](01-system-design-fundamentals/reliability-and-availability/theory.md). CPython 3.12.14 passed eight synthetic reliability tests. The model exercises exact request budget, zero observations and 100% objectives, clipped and overlapping time intervals, a conditional replica path, and independent RTO and RPO results. The demo reports 99.8% request availability with 2× burn and a modeled recovery that passes RTO and fails RPO. No live failure or backup restoration was exercised.
+
+Verified that the package contains 14 practical tasks, five scenarios, 25 interview questions, and 35 assessment items, with matching separate answer keys. The repository check found zero errors across 127 Markdown files and 372 relative links.
 
 ## Opening package snapshot
 

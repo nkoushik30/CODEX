@@ -10,9 +10,13 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 [System Design scalability](01-system-design-fundamentals/scalability/theory.md) adds 14 practical tasks, 5 scenarios, 25 interview questions and 35 assessment questions, with worked solutions. See the [topic audit](TOPIC-DEPTH-AUDIT.md) for the remaining depth.
 
-## Current dedicated batch
+## Earlier dedicated batch · System Design performance
 
 [System Design performance](01-system-design-fundamentals/performance/theory.md) adds 14 practical tasks, 5 scenarios, 25 interview questions and 35 assessment questions, with worked solutions. See the [topic audit](TOPIC-DEPTH-AUDIT.md) for remaining depth.
+
+## Current dedicated batch
+
+[System Design reliability and availability](01-system-design-fundamentals/reliability-and-availability/theory.md) adds 14 practical tasks, five scenarios, 25 interview questions and 35 assessment questions, with separate worked solutions. See the [topic audit](TOPIC-DEPTH-AUDIT.md) for remaining depth.
 
 ## Opening package snapshot
 

@@ -1,0 +1,17 @@
+# Reference decisions for feature import scenarios
+
+Use these after attempting the [scenarios](../import-scenarios.md).
+
+1. Validate and stage rows in a temporary sibling, close it, and replace the current name only after complete validation. Feed a broken last row and verify exit 2, preserved destination bytes and no stage residue. Verify the behavior again with an injected replace error.
+2. `bool` is a subclass of `int`, and default JSON conversion loses duplicate key observations once it builds a dictionary. Enforce exact numeric types, finiteness and bounds, reject duplicates at pair conversion, and verify late rejections retain the prior batch.
+3. Relative imports require package context. Standardize on `python -m feature_import` from the import root or install the package in the scheduler environment. Compare process outputs and working directory and verify the import alone has no side effects.
+4. Treat an agreed empty valid input as a successful zero-record publish. Strict decoding errors should exit 1 with diagnostics and preserve prior data. Assert both paths with exact fixtures and have the scheduler surface failed status independently of row-count alerts.
+5. Name replacement provides a visibility boundary under the supported local conditions. Recovery requirements also include durable data and directory metadata, sync behavior, storage filesystem characteristics, and a crash-recovery experiment. Publishing and restoring a versioned artifact may supply independently verifiable lineage.
+
+## Acceptance evidence
+
+- **ML-IMPORT-01** accepts the corrected staged dataset and stubs the trainer with an incrementing admission counter. The malformed row run must leave the prior artifact and counter untouched. To extend the stub, fit a threshold from labeled training rows only. Route-delay examples at values 2 and 4 labeled on-time and 8 and 12 labeled late give the midpoint threshold 6 between the closest opposing values. Predict held-out values 5 and 7 as on-time and late. Store labels separately from the two-field import contract and join using identifiers. This provides a traceable fixture, with no predictive quality estimate.
+- **ML-IMPORT-02** injects duplicate `"value"` keys at row 100 and checks `duplicate_field`, then uses a boolean at row 100 and checks `invalid_value`. Both fail before publication. The importer scans each row once and stages accepted values. Neither fixture establishes upstream natural distribution or prediction thresholds.
+- **ML-IMPORT-03** captures invocation and working directory from a seeded scratch run. The internal filename lacks package context. Set the import root explicitly or install into the selected virtual environment, use `python -m feature_import` and observe `published=1`, exit zero and one output row.
+- **ML-IMPORT-04** expects return 0 and an empty artifact for approved empty input, and return 1 with preserved prior bytes for invalid UTF-8. For a separate valid first row followed by an invalid feature, expect return 2. Read the files independently and enumerate the temp directory before and after.
+- **ML-IMPORT-05** stages each approved immutable revision, records its digest, dataset contract and run metadata, and updates a latest manifest conditionally. A trainer resolves the manifest once and verifies the selected digest. Reject a stale manifest generation and verify the prior revision remains selectable. Actual crash durability requires storage-specific recovery tests beyond this lab.

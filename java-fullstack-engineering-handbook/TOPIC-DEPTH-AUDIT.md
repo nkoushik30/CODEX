@@ -7,8 +7,8 @@ Source: [the original syllabus](ROADMAP.md).
 | Phase | Syllabus module | Dedicated package status |
 |---:|---|---|
 | 1 | Java ecosystem and architecture | Existing opening package. See course index for its actual scope. |
-| 1 | Java programming fundamentals | [Java strings, command line and I/O](01-core-java/java-programming-fundamentals/chapters/03-strings-command-line-and-io.md). Three dedicated chapters now cover program structure, types, operators, control flow, methods, arrays, strings, command-line arguments, Scanner and BufferedReader. OOP is the next dedicated phase. |
-| 2 | Object-Oriented Programming | Phase coverage. Dedicated package pending. |
+| 1 | Java programming fundamentals | [Java strings, command line and I/O](01-core-java/java-programming-fundamentals/chapters/03-strings-command-line-and-io.md). Three dedicated chapters now cover program structure, types, operators, control flow, methods, arrays, strings, command-line arguments, Scanner and BufferedReader. |
+| 2 | Object-Oriented Programming | [Java classes and objects](02-object-oriented-programming/classes-and-objects/theory.md). Demonstrates class and object identity, private state ownership, constructors and delegation, class and instance initialization, and invariant checks. Inheritance, polymorphism, abstraction, interface contracts and the remaining OOP syllabus still require dedicated material. |
 | 3 | Exception handling | Phase coverage. Dedicated package pending. |
 | 3 | Java Collections Framework | Phase coverage. Dedicated package pending. |
 | 3 | Generics | Phase coverage. Dedicated package pending. |

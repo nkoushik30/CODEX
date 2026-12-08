@@ -1987,3 +1987,11 @@ Use these checkboxes to record your own evidence. Material availability is in [c
 - [ ] [Workplace scenarios](01-system-design-fundamentals/performance/scenarios.md)
 - [ ] [Interview questions](01-system-design-fundamentals/performance/interview-questions.md)
 - [ ] [Assessment](01-system-design-fundamentals/performance/assessment.md)
+
+## Dedicated study · System Design reliability and availability
+
+- [ ] [System Design reliability and availability](01-system-design-fundamentals/reliability-and-availability/theory.md)
+- [ ] [Guided and independent practice](01-system-design-fundamentals/reliability-and-availability/practical-tasks.md)
+- [ ] [Workplace scenarios](01-system-design-fundamentals/reliability-and-availability/scenarios.md)
+- [ ] [Interview questions](01-system-design-fundamentals/reliability-and-availability/interview-questions.md)
+- [ ] [Assessment](01-system-design-fundamentals/reliability-and-availability/assessment.md)

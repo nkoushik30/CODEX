@@ -2139,3 +2139,11 @@ Use these boxes to record your own evidence. Published content availability is i
 - [ ] [Workplace scenarios](01-python-programming/python-fundamentals/collection-scenarios.md)
 - [ ] [Interview questions](01-python-programming/python-fundamentals/collection-interview-questions.md)
 - [ ] [Assessment](01-python-programming/python-fundamentals/collection-assessment.md)
+
+## Dedicated study · Python exceptions, files, modules and packages
+
+- [ ] [Python exceptions, files, modules and packages](01-python-programming/python-fundamentals/chapters/06-exceptions-files-modules-and-packages.md)
+- [ ] [Guided and independent practice](01-python-programming/python-fundamentals/practical-tasks/exceptions-and-packages.md)
+- [ ] [Workplace scenarios](01-python-programming/python-fundamentals/import-scenarios.md)
+- [ ] [Interview questions](01-python-programming/python-fundamentals/import-interview-questions.md)
+- [ ] [Assessment](01-python-programming/python-fundamentals/import-assessment.md)
