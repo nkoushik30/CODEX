@@ -1,3 +1,7 @@
+## Dedicated topic verification · Prompt Engineering
+
+Repository link audit covered 766 Markdown files and 1164 relative links with zero errors. Three tests passed for prompt metric aggregation by cohort, input validation and safety-score bounds. The fixture made no model calls and does not validate human labels or statistical significance.
+
 ## Dedicated topic verification · Text Generation
 
 The repository-wide link audit covered 756 Markdown files and 1152 relative links with zero errors. Three standard-library tests passed for temperature softmax, greedy selection, context-budget boundaries and invalid inputs. No language-model output, schema-constrained generation, safety behavior or provider integration was exercised.

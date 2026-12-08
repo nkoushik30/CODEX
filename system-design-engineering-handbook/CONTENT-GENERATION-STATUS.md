@@ -1,3 +1,7 @@
+## Dedicated topic update · Explain Trade-offs
+
+[Explain Trade-offs](14-explain-tradeoffs/README.md): Requirement-led comparisons, assumption sensitivity and ADR communication; includes a transparent weighted scoring fixture and separate practice/interview/assessment answers.
+
 ## Dedicated topic update · RabbitMQ
 
 [RabbitMQ](11-rabbitmq/README.md): Dedicated exchanges/delivery/confirm/prefetch/dead-letter lesson, local outstanding-delivery window with three tests and separate exercises/scenarios/interviews/assessment material. No RabbitMQ broker/client integration is included.

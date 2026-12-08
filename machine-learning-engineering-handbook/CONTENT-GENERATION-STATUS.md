@@ -1,3 +1,7 @@
+## Dedicated topic update · Prompt Engineering
+
+[Prompt Engineering](15-prompt-engineering/README.md): Task contracts, examples, tool/output safety and prompt evaluation; includes a cohort aggregation fixture with separate practical, scenario, interview and assessment answers. No model provider was called.
+
 ## Dedicated topic update · Convolutional Neural Networks
 
 [Convolutional Neural Networks](12-convolutional-neural-networks/README.md): Dedicated CNN mechanics, shapes, pooling and receptive-field lesson; PyTorch classifier and separate test source. Python syntax compilation passed; PyTorch is absent, so tensor/runtime/gradient tests were not run.

@@ -1,3 +1,7 @@
+## Dedicated topic verification · Explain Trade-offs
+
+Repository link audit covered 765 Markdown files and 1198 relative links with zero errors. Three tests passed for normalized weighted scoring and invalid criteria/weights. The scores are user-supplied judgments; no architecture workload or production system was measured.
+
 ## Dedicated topic verification · Address Security
 
 The repository-wide link audit covered 755 Markdown files and 1186 relative links with zero errors. Three tests passed for threat-register completeness and empty or missing field handling. This is a template validation only; no threat assessment, penetration test or live access-control test was performed.
