@@ -35,7 +35,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 7 | Database internals | [Database Internals](07-database-engineering/internals/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 7 | Transactions and concurrency | [Database Transactions and Concurrency](07-database-engineering/transactions-and-concurrency/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 7 | Database scaling | [Database Scaling](07-database-engineering/scaling/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
-| 7 | Database selection | Phase coverage. Dedicated package pending. |
+| 7 | Database selection | [Database Selection](07-database-engineering/selection/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 8 | Caching fundamentals | Phase coverage. Dedicated package pending. |
 | 8 | Caching strategies | Phase coverage. Dedicated package pending. |
 | 8 | Cache eviction algorithms | Phase coverage. Dedicated package pending. |

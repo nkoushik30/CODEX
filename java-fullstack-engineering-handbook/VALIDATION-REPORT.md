@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Production Spring Boot Markdown link validation covered 341 Markdown files and 693 relative links with zero errors.
+
+[Production Spring Boot](08-production-spring-boot/README.md): Five static configuration assertions passed. No Boot context, application server, security chain or endpoint behavior was executed.
+
+
 ## Dedicated topic verification · Enterprise Application Development Markdown link validation covered 332 Markdown files and 681 relative links with zero errors.
 
 [Enterprise Application Development](08-enterprise-application-development/README.md): Java 21 compile/run checks passed with -Xlint:all -Werror and three assertions for checkout commit/idempotency. No real database transaction or external adapter ran.

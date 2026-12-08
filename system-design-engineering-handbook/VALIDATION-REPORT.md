@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Database Selection Markdown link validation covered 352 Markdown files and 702 relative links with zero errors.
+
+[Database Selection](07-database-engineering/selection/README.md): Three tests passed for weighted ordering, input validation and deterministic tie-breaking. The score is a discussion aid and does not make the architecture decision.
+
+
 ## Dedicated topic verification · Database Scaling Markdown link validation covered 343 Markdown files and 690 relative links with zero errors.
 
 [Database Scaling](07-database-engineering/scaling/README.md): Three local tests passed for deterministic shard mapping, invalid-input rejection and distribution over a small synthetic key set. No distributed database or load test was run.

@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Production Spring Boot
+
+[Production Spring Boot](08-production-spring-boot/README.md): The package covers externalized configuration, health/readiness, graceful shutdown, Actuator exposure, resource budgets, migration and immutable delivery, with tasks, scenarios, interviews and assessment solutions.
+
+
 ## Dedicated topic update · Enterprise Application Development
 
 [Enterprise Application Development](08-enterprise-application-development/README.md): The package covers layered architecture, application services, transaction scope, outbox/idempotency, configuration, migrations and operations, with a Java port-based fixture plus 12 tasks, five solved scenarios, 25 interviews and assessment answers.

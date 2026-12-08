@@ -31,7 +31,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 7 | Spring MVC | [Spring MVC](07-spring-mvc/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 8 | REST API development | [REST API Development](08-rest-api-development/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 8 | Enterprise application development | [Enterprise Application Development](08-enterprise-application-development/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
-| 8 | Production Spring Boot | Phase coverage. Dedicated package pending. |
+| 8 | Production Spring Boot | [Production Spring Boot](08-production-spring-boot/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 9 | Entity relationships | Phase coverage. Dedicated package pending. |
 | 9 | Spring Data JPA | Phase coverage. Dedicated package pending. |
 | 9 | Performance and internal behavior | Phase coverage. Dedicated package pending. |

@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Decision Tree Internals
+
+[Decision Tree Internals](08-decision-tree-internals/README.md): The package covers impurity, split search, stopping/pruning, stability, missing/category behavior and importance with 12 tasks, five scenarios and separate interview/assessment answers.
+
+
 ## Dedicated topic update · Ensemble Learning
 
 [Ensemble Learning](08-ensemble-learning/README.md): The package compares bagging, forests, boosting and stacking, including leakage, calibration, importance and serving cost; it includes task/scenario/interview/assessment solution files.

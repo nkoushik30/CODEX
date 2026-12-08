@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Database Selection
+
+[Database Selection](07-database-engineering/selection/README.md): The package compares relational, document, key-value, wide-column, graph, search and time-series workloads, with an explicit weighted decision worksheet, solved cases and separate practice/assessment materials.
+
+
 ## Dedicated topic update · Database Scaling
 
 [Database Scaling](07-database-engineering/scaling/README.md): The database-scaling package covers replicas, partitioning, shard-key choices, hot spots, rebalancing, cross-shard consistency and per-shard operations, with 12 solved tasks and five scenarios.
