@@ -1,3 +1,7 @@
+## Dedicated topic update · LLM Serving and Optimization
+
+[LLM Serving and Optimization](15-llm-serving-optimization/README.md): Inference memory, batching, capacity, rollout and cost with a KV arithmetic fixture and separate exercises/solutions. No model/accelerator benchmark ran.
+
 ## Dedicated topic update · AI Agents
 
 [AI Agents](15-ai-agents/README.md): Agent boundaries, tool permissions, budgets, approvals and recovery with execution-budget fixture and separate solutions. No agent runtime was called.

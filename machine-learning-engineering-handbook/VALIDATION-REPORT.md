@@ -1,3 +1,7 @@
+## Dedicated topic verification · LLM Serving and Optimization
+
+Repository link audit covered 816 Markdown files and 1224 relative links with zero errors. Three tests passed for KV tensor byte arithmetic and dimension bounds. It is an estimate only; no runtime/model/accelerator benchmark ran.
+
 ## Dedicated topic verification · AI Agents
 
 Repository link audit covered 806 Markdown files and 1212 relative links with zero errors. Three tests passed for run budget bounds and invalid counters. No model, tool, approval flow or external side effect was executed.

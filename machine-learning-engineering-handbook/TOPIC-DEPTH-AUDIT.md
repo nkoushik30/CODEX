@@ -78,7 +78,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 15 | Embeddings and vector databases | [Embeddings and Vector Databases](15-embeddings-vector-databases/theory.md). Chunk/version contracts, similarity/ANN, retrieval metrics, isolation and migration; three cosine/recall tests pass with separate practice/scenario/interview/assessment answers. No embedding model or index ran. |
 | 15 | Retrieval-Augmented Generation | [Retrieval-Augmented Generation](15-retrieval-augmented-generation/theory.md). Ingestion, retrieval/reranking, evidence, access filters, evaluation and freshness; three citation-ID helper tests pass with separate tasks, scenarios, interviews and assessment key. No source entailment/model/index was exercised. |
 | 15 | AI agents | [AI Agents](15-ai-agents/theory.md). Tool authority, budgets, approvals, retries, memory and evaluations; three execution-budget tests pass with separate practice, scenarios, interviews and assessment key. No agent/tools were run. |
-| 15 | LLM serving and optimization | Phase coverage. Dedicated package pending. |
+| 15 | LLM serving and optimization | [LLM Serving and Optimization](15-llm-serving-optimization/theory.md). KV memory, batching, quantization, capacity, rollout and cost; three estimator checks pass with separate task/scenario/interview/assessment solutions. No model or accelerator was benchmarked. |
 | 15 | LLM evaluation | Phase coverage. Dedicated package pending. |
 | 16 | Reinforcement Learning | Phase coverage. Dedicated package pending. |
 | 17 | Machine learning software architecture | Phase coverage. Dedicated package pending. |

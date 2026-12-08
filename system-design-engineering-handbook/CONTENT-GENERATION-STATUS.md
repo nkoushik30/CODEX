@@ -1,3 +1,7 @@
+## Dedicated topic update · Application and Infrastructure Security
+
+[Application and Infrastructure Security](15-application-infrastructure-security/README.md): Application controls, cloud/IAM, CI/runtime supply chain and response with baseline fixture and separate practice/answers. No real infrastructure was checked.
+
 ## Dedicated topic update · Cryptography Fundamentals
 
 [Cryptography Fundamentals](15-cryptography-fundamentals/README.md): Encryption primitives, key lifecycle and recovery with rotation-plan fixture and separate solutions. No cryptographic operation was run.

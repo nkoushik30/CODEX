@@ -1,3 +1,7 @@
+## Dedicated topic verification · Application and Infrastructure Security
+
+Repository link audit covered 815 Markdown files and 1258 relative links with zero errors. Three tests passed for required runtime-baseline fields. The fixture did not inspect infrastructure, containers or cloud policies.
+
 ## Dedicated topic verification · Cryptography Fundamentals
 
 Repository link audit covered 805 Markdown files and 1246 relative links with zero errors. Three tests passed for a key-ID rotation plan and duplicate record rejection. No cryptographic material was processed and no encryption/key service was used.
