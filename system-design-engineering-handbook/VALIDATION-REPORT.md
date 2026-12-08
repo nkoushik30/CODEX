@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · Java concurrency
+
+[Java concurrency](03-java-concurrency/README.md) compiled on OpenJDK 21 with warnings treated as errors and passed four assertions for bounded admission, release and invalid configuration. No multi-instance behavior was exercised. Link validation covered 208 Markdown files and 520 relative links, with zero errors.
+
 ## Dedicated topic verification · Concurrency
 
 [Concurrency in system design](03-concurrency/README.md) passed three CPython unit tests for duplicate handling, 500 concurrent unique increments and invalid IDs. This is one live-process test and does not establish multi-process durability. Link validation covered 199 Markdown files and 510 relative links, with zero errors.

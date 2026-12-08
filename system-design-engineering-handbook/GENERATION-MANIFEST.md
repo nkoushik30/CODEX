@@ -4,7 +4,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `03-java-concurrency/theory.md`.
+**Exact next dedicated chapter:** `03-practical-concurrency-engineering/theory.md`.
 
 Most recent dedicated package: [DNS](02-networking-communication/dns/theory.md). Practice, scenario, interview, assessment and validation records accompany the topic.
 
@@ -15,6 +15,8 @@ Communication architectures now has a dedicated messaging and RPC package with a
 Operating systems now has an explicit capacity-bound fixture. It does not emulate kernel scheduling or container runtime behavior.
 
 Concurrency now has an in-process idempotent ledger fixture and recovery scenarios. No distributed transaction or process-crash guarantee is claimed.
+
+Java concurrency now includes a semaphore gate with scope-safe permits. The limit is per JVM and is not a cluster-wide quota.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

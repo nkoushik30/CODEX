@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · Optimization
+
+[Optimization for Machine Learning](02-mathematics-for-machine-learning/optimization/README.md) covers gradient methods, momentum, adaptive optimizers, schedules, regularization and diagnostics, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. The tested functions use one deterministic quadratic only.
+
 ## Dedicated topic update · Statistics
 
 [Statistics for Machine Learning](02-mathematics-for-machine-learning/statistics/README.md) covers sampling, uncertainty, inference, testing and evaluation design, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Three tests verify small descriptive calculations, not general inferential validity.

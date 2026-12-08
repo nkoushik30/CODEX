@@ -15,7 +15,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 3 | Functional programming | [Functional programming in Java](03-advanced-java/functional-programming/theory.md). Dedicated lesson, Java 21 stream/collector lab, 12 tasks, five scenarios, 25 interview questions and 30 assessment items with separate solutions. Benchmarking and production parallelism evidence remain pending. |
 | 3 | Multithreading and concurrency | [Multithreading and concurrency](03-advanced-java/multithreading-concurrency/theory.md). Dedicated Java 21 lesson and bounded executor fixture, 12 tasks, five scenarios, 25 interviews and 30 assessment items with separate answers. Broader memory-model litmus and production stress tests remain pending. |
 | 3 | Java I/O and additional APIs | [Java I/O and APIs](03-advanced-java/java-io-and-apis/theory.md). Dedicated Java 21 lesson and bounded UTF-8 reader, 12 tasks, five scenarios, 25 interviews and 30 assessment items with separate solutions. Disk, symlink and durability integration remain pending. |
-| 3 | JVM and performance engineering | Phase coverage. Dedicated package pending. |
+| 3 | JVM and performance engineering | [JVM performance engineering](03-advanced-java/jvm-performance-engineering/theory.md). Dedicated profiling and runtime lesson, percentile fixture, 12 tasks, five scenarios, 25 interviews and 30 assessment items with separate solutions. JFR profiling and representative benchmarks remain to be run for production claims. |
 | 4 | Data Structures and Algorithms Using Java | Phase coverage. Dedicated package pending. |
 | 5 | Relational database fundamentals | Phase coverage. Dedicated package pending. |
 | 5 | SQL | Phase coverage. Dedicated package pending. |

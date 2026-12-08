@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · JVM performance engineering
+
+[JVM performance engineering](03-advanced-java/jvm-performance-engineering/README.md) compiled with Java 21 `--release 21 -Xlint:all -Werror`; four assertions passed for nearest-rank selection, input preservation and empty-input rejection. This is not a JVM benchmark. Link validation covered 198 Markdown files and 516 relative links, with zero errors.
+
 ## Dedicated topic verification · Java I/O
 
 [Java I/O and APIs](03-advanced-java/java-io-and-apis/README.md) compiled on OpenJDK 21 using `--release 21 -Xlint:all -Werror`; three assertions passed for UTF-8, empty input and byte-limit rejection. No filesystem, symlink or crash-durability behavior was tested. Link validation covered 189 Markdown files and 506 relative links, with zero errors.

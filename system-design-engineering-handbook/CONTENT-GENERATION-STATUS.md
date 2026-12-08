@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · Java concurrency
+
+[Java concurrency](03-java-concurrency/README.md) covers bounded admission, executor/future behavior, deadlines, cancellation and virtual threads, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. The Java semaphore model is limited to one process.
+
 ## Dedicated topic update · Concurrency
 
 [Concurrency in system design](03-concurrency/README.md) covers atomicity, idempotency, isolation, queueing and distributed coordination, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Its local mutex does not model durability or distributed coordination.

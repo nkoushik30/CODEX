@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · JVM performance engineering
+
+[JVM performance engineering](03-advanced-java/jvm-performance-engineering/README.md) covers memory, GC, JIT, profiling and benchmark practice, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. The helper validates nearest-rank arithmetic; no JVM benchmark was run.
+
 ## Dedicated topic update · Java I/O and APIs
 
 [Java I/O and APIs](03-advanced-java/java-io-and-apis/README.md) covers streams, encodings, NIO, ownership, bounds and serialization risks, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. The Java 21 in-memory reader fixture checks UTF-8 and size bounds only.

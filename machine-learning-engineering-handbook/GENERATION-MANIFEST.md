@@ -4,7 +4,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `02-mathematics-for-machine-learning/optimization/theory.md`.
+**Exact next dedicated chapter:** `02-mathematics-for-machine-learning/information-theory/theory.md`.
 
 Most recent dedicated package: [Linear algebra for Machine Learning](02-mathematics-for-machine-learning/linear-algebra/theory.md). Practice, scenario, interview, assessment and validation records accompany the topic.
 
@@ -15,6 +15,8 @@ Probability now has a verified finite-PMF package with expectation, variance, en
 Probability distributions now has scalar Binomial/Normal calculations and boundary tests. It does not establish fit to any empirical dataset.
 
 Statistics now has explicit sample assumptions and tests for mean, variance and a normal-approximation interval. It does not validate grouped or temporal inference.
+
+Optimization now compares plain gradient descent and momentum on a known quadratic. No neural training or generalization evidence is implied.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · Optimization
+
+[Optimization for Machine Learning](02-mathematics-for-machine-learning/optimization/README.md) passed three CPython tests for gradient-descent/momentum behavior on a quadratic and invalid arguments. No model or data set was trained. Link validation covered 203 Markdown files and 487 relative links, with zero errors.
+
 ## Dedicated topic verification · Statistics
 
 [Statistics for Machine Learning](02-mathematics-for-machine-learning/statistics/README.md) passed three CPython unit tests for sample mean, sample variance, interval containment and invalid inputs. The normal-approximation interval was not tested on dependent or non-normal samples. Link validation covered 194 Markdown files and 478 relative links, with zero errors.
