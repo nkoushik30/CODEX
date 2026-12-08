@@ -72,3 +72,6 @@ For name resolution and request-layer debugging, read [DNS, TCP, HTTP and TLS](c
 
 
 Use the [network diagnostic tools chapter](chapters/03-network-diagnostic-tools.md) for a question-driven command workflow.
+
+
+Practice address allocation with the [CIDR challenge](practical-tasks/task-04-cidr-subnetting.md) and separate [solution notes](solutions/task-04-cidr-subnetting.md).
