@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Transformer-Based NLP Models](13-transformer-based-nlp-models/theory.md) now covers fine-tuning and NLP task alignment, serving and safety; label/mask examples pass and practice solutions are separate.
+[NLP Engineering Projects](13-nlp-projects/theory.md) now gives an end-to-end ticket triage project plan, split/evaluation/safety/deployment criteria and tested cost arithmetic with separate practice solutions.
 
 ## Opening package snapshot
 

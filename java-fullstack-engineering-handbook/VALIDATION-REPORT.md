@@ -1,3 +1,7 @@
+## Dedicated topic verification · Design Patterns
+
+Markdown link validation covered 662 files and 1087 relative links with zero errors. Two tests passed for Strategy output and invalid input rejection. The fixture is pedagogical and does not test Java classes or framework integration.
+
 ## Dedicated topic verification · Low-Level Design
 
 Markdown link validation covered 652 files and 1076 relative links with zero errors. Two local tests passed for valid and invalid state transitions. No Java concurrency, persistence transaction or race was tested.

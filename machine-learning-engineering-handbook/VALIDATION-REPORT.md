@@ -1,3 +1,7 @@
+## Dedicated topic verification · NLP Engineering Projects
+
+Markdown link validation covered 666 files and 1053 relative links with zero errors. Two tests passed for threshold confusion counts and cost arithmetic. No real ticket dataset, trained model, deployment or privacy review was performed.
+
 ## Dedicated topic verification · Transformer-Based NLP Models
 
 Markdown link validation covered 656 files and 1042 relative links with zero errors. Three tests passed for toy subword label alignment, masked loss arithmetic and invalid indices. No pretrained model, tokenizer, GPU or quality result is claimed.

@@ -229,7 +229,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated batch
 
-[Low-Level Design](17-low-level-design/theory.md) now covers object modeling, SOLID, state, concurrency and test design, with a passing state fixture and separate practice/assessment solutions.
+[Design Patterns](17-design-patterns/theory.md) now covers creational, structural and behavioral choices with Java-specific tradeoffs and a passing Strategy fixture; exercises and separate solutions are included.
 
 ## Opening package snapshot
 

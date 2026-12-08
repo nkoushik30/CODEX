@@ -1,3 +1,7 @@
+## Dedicated topic verification · Clarify the Problem
+
+Markdown link validation covered 675 files and 1098 relative links with zero errors. Three tests passed for required fields, numeric objective bounds and valid requirements. The fixture cannot establish requirements without stakeholder input.
+
 ## Dedicated topic verification · Data Processing
 
 Markdown link validation covered 665 files and 1087 relative links with zero errors. Two tests passed for synthetic tumbling-window counts, watermark exclusion and invalid window size. No distributed state, checkpoint, backpressure or exactly-once behavior was exercised.

@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Data Processing](14-data-processing/theory.md) now covers batch/stream semantics, event time, delivery, data quality and recovery, with passing synthetic window tests and separate answer sets.
+[Clarify the Problem](14-clarify-the-problem/theory.md) now provides a requirements discovery framework and interview workflow, with a passing requirement contract fixture and separate practice answers.
 
 ## Opening package snapshot
 
