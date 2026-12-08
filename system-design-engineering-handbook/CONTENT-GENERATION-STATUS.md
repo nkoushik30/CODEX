@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Distributed Caching
+
+[Distributed Caching](08-distributed-caching/README.md): The distributed cache package covers consistent hashing, replication, lag, failover, hot keys, client retry/fallback, security and per-node operations, with a tested hash-ring fixture and separate practice materials.
+
+
 ## Dedicated topic update · Cache Eviction Algorithms
 
 [Cache Eviction Algorithms](08-cache-eviction-algorithms/README.md): The package compares LRU/LFU/FIFO/random, TTL and admission policies, plus a tested deterministic LRU fixture, 12 tasks, five scenarios and separate interview/assessment keys.

@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · JWT and Token Security
+
+[JWT and Token Security](10-jwt-token-security/README.md): The package covers signature/claim validation, key rotation, expiry, revocation, replay, browser storage and authorization with 12 tasks, five scenarios, interviews and separate assessment answers.
+
+
 ## Dedicated topic update · Persistence Performance and Internal Behavior
 
 [Persistence Performance and Internal Behavior](09-performance-and-internal-behavior/README.md): The package covers persistence-context sizing, dirty checking/flush, N+1, fetch pagination, batching, caches and SQL measurement with 12 tasks, five scenarios, interviews and separate assessment answers.

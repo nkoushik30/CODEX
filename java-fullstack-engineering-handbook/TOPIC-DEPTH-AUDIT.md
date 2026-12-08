@@ -35,7 +35,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 9 | Entity relationships | [JPA Entity Relationships](09-entity-relationships/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 9 | Spring Data JPA | [Spring Data JPA](09-spring-data-jpa/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 9 | Performance and internal behavior | [Persistence Performance and Internal Behavior](09-performance-and-internal-behavior/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
-| 10 | JWT and token security | Phase coverage. Dedicated package pending. |
+| 10 | JWT and token security | [JWT and Token Security](10-jwt-token-security/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 10 | OAuth and OpenID Connect | Phase coverage. Dedicated package pending. |
 | 10 | Web application security | Phase coverage. Dedicated package pending. |
 | 11 | HTML5 | Phase coverage. Dedicated package pending. |

@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Dimensionality Reduction
+
+[Dimensionality Reduction](09-dimensionality-reduction/README.md): The package compares PCA/SVD and nonlinear embeddings, covering fit boundaries, variance, visualization distortions and stability, with separate tasks, scenarios, interviews and assessment solutions.
+
+
 ## Dedicated topic update · Clustering
 
 [Clustering](09-clustering/README.md): The clustering package compares k-means, hierarchical, DBSCAN and mixture models, covering geometry, scaling, stability and limits of internal metrics, with separate practice/scenario/interview/assessment materials.

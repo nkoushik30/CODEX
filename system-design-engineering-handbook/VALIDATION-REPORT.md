@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Distributed Caching Markdown link validation covered 388 Markdown files and 748 relative links with zero errors.
+
+[Distributed Caching](08-distributed-caching/README.md): Three local tests passed for deterministic routing, input validation and partial remapping after node addition. No cluster, replication or failover was exercised.
+
+
 ## Dedicated topic verification · Cache Eviction Algorithms Markdown link validation covered 379 Markdown files and 737 relative links with zero errors.
 
 [Cache Eviction Algorithms](08-cache-eviction-algorithms/README.md): Three tests passed for recency eviction, update behavior and capacity validation. No Redis policy, byte-accounting, concurrency or workload-trace benchmark was run.

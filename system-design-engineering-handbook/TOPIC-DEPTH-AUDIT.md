@@ -39,7 +39,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 8 | Caching fundamentals | [Caching Fundamentals](08-caching-fundamentals/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 8 | Caching strategies | [Caching Strategies](08-caching-strategies/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 8 | Cache eviction algorithms | [Cache Eviction Algorithms](08-cache-eviction-algorithms/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
-| 8 | Distributed caching | Phase coverage. Dedicated package pending. |
+| 8 | Distributed caching | [Distributed Caching](08-distributed-caching/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 9 | Load balancing | Phase coverage. Dedicated package pending. |
 | 9 | API architecture | Phase coverage. Dedicated package pending. |
 | 9 | Rate limiting | Phase coverage. Dedicated package pending. |
