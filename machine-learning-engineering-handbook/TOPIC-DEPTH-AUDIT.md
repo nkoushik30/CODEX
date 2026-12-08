@@ -71,7 +71,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 14 | Deep learning forecasting | [Deep Learning Forecasting](14-deep-learning-forecasting/theory.md). Dedicated DeepAR/N-BEATS/TFT/recurrent, origin windows, probabilistic loss, backtesting and deployment lesson; three loss arithmetic tests pass with separate practice/scenario/interview/assessment. No neural model was trained. |
 | 14 | Recommendation systems | [Recommendation Systems](14-recommendation-systems/theory.md). Dedicated candidate/ranker, collaborative/content-based, cold-start, exposure bias, offline/online evaluation, serving and feedback loop lesson; three cosine/filter tests pass with separate practice, scenario, interview and assessment solutions. No real interactions/model were used. |
 | 15 | Generative AI fundamentals | [Generative AI Fundamentals](15-generative-ai-fundamentals/theory.md). Dedicated model lifecycle, generation controls, safety, cost, evaluation and operations lesson; three context/cost helper tests pass with separate exercises, scenarios, interviews and assessment solutions. No model API was called. |
-| 15 | LLM internals | Phase coverage. Dedicated package pending. |
+| 15 | LLM internals | [LLM Internals](15-llm-internals/theory.md). Dedicated tokenization, Transformer/GQA/MoE, prefill/decode, KV cache, quantization and inference evaluation; three memory estimator tests pass with separate tasks, scenarios, interviews and assessment solutions. No provider/model was run. |
 | 15 | Text generation | Phase coverage. Dedicated package pending. |
 | 15 | Prompt engineering | Phase coverage. Dedicated package pending. |
 | 15 | LLM fine-tuning | Phase coverage. Dedicated package pending. |

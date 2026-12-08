@@ -1,3 +1,7 @@
+## Dedicated topic verification · Address Reliability
+
+Markdown link validation covered 745 files and 1175 relative links with zero errors. Three tests passed for independent-series availability arithmetic, RTO/RPO representation and invalid targets. Independence assumptions are illustrative; no real failure/restore drill ran.
+
 ## Dedicated topic verification · Scale the Design
 
 Markdown link validation covered 735 files and 1164 relative links with zero errors. Two tests passed for replica capacity/efficiency arithmetic and invalid scale inputs. This does not measure a live deployment or bottleneck migration.

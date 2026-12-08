@@ -1,3 +1,7 @@
+## Dedicated topic verification · LLM Internals
+
+Markdown link validation covered 746 files and 1141 relative links with zero errors. Three standard-library tests passed for model weight/KV cache memory arithmetic and invalid configuration. Estimates exclude allocator/runtime overhead; no LLM runtime/provider was invoked.
+
 ## Supplemental verification · Deep Learning Fundamentals
 
 Two standard-library tests passed for scalar linear-neuron gradient arithmetic, one gradient step and invalid inputs. This supplements the Phase 11 neural-network package; it does not validate deep-network backpropagation or framework training.

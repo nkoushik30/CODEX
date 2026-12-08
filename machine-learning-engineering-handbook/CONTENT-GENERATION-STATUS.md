@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Generative AI Fundamentals](15-generative-ai-fundamentals/theory.md) now covers model lifecycle, generation controls, cost, safety and evaluation; context/cost helpers pass three tests and the package includes separate practice and assessment solutions.
+[LLM Internals](15-llm-internals/theory.md) now explains tokenizer/model coupling, Transformer internals, KV cache, inference stages and cost; the memory estimator passes and separate practice answers are included.
 
 ## Opening package snapshot
 

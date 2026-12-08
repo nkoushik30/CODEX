@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Scale the Design](14-scale-the-design/theory.md) now covers horizontal/vertical scale, data partitioning, caching, overload and validation, with passing replica-capacity checks and separate practice answers.
+[Address Reliability](14-address-reliability/theory.md) now covers SLOs, failure analysis, redundancy, recovery and restore drills; availability/objective fixtures pass with separate practice and assessment solutions.
 
 ## Opening package snapshot
 
