@@ -31,3 +31,5 @@ Health probes need bounded timeouts and should not create load spikes. A process
 HTTP semantics, RFC 9110: <https://www.rfc-editor.org/rfc/rfc9110> · OWASP API Security: <https://owasp.org/www-project-api-security/>
 
 See [HTTP API contracts and service behavior](chapters/01-http-api-contracts.md) for request, error and compatibility design.
+
+See [health checks and runtime configuration](chapters/02-health-checks-and-runtime-configuration.md) for readiness and safe config rollout.

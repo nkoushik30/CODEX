@@ -2,10 +2,10 @@
 
 Snapshot: 2026-12-08.
 
-- AI chapters now include fine-tuning/PEFT decisions and safeguards.
+- Inference content includes model selection and serving/capacity planning; earlier chapters cover data, model training and evaluation.
 - Status ledger: [CONTENT-GENERATION-STATUS.md](CONTENT-GENERATION-STATUS.md).
-- Next file: `11-inference-and-ai-platforms/chapters/01-serving-patterns-and-capacity.md`.
-- Research: external documentation remains unverified due HTTP tunnel 403.
-- Validation: 14 Python tests pass; relative links checked. No model training or API calls.
+- Next file: `12-mlops-and-llmops/chapters/01-lineage-and-model-release.md`.
+- Research: external pages remain unverified due HTTP tunnel 403.
+- Validation: 14 Python tests pass; relative links checked. No inference load test/model API call.
 
 All phases remain incomplete.

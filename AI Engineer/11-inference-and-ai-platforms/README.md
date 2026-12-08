@@ -22,3 +22,5 @@ Deploy a model behind an API, load test it, set capacity limits, observe latency
 ## Completion evidence
 
 Submit source and setup instructions, a test or evaluation report, error analysis, known limitations, and a short explanation of trade-offs. Reading alone does not complete this phase.
+
+See [serving patterns and capacity planning](chapters/01-serving-patterns-and-capacity.md) for deployment and scaling choices.
