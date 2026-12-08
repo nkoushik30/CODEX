@@ -29,3 +29,5 @@ Submit source and setup instructions, a test or evaluation report, error analysi
 
 
 See [data quality, provenance and leakage control](chapters/01-data-quality-and-leakage.md) for split design, lineage and privacy practice.
+
+Dataset run/version contracts are in [chapter 02: dataset versioning and pipelines](chapters/02-dataset-versioning-and-pipelines.md).

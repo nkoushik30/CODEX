@@ -107,3 +107,5 @@ Identity lifecycle and workload credentials are covered in [users, groups and se
 
 
 See [filesystems, mounts and storage](chapters/07-filesystems-and-storage.md) for capacity, mount and safe troubleshooting workflows.
+
+For incident log collection and retention, read [Linux logging and journald](chapters/08-logging-and-journald.md).

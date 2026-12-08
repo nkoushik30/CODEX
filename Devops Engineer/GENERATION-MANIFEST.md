@@ -2,10 +2,10 @@
 
 Snapshot: 2026-12-08.
 
-- Substantive Linux chapters: process/signals/systemd, file permissions/ACLs, users/groups/service accounts, and filesystems/storage.
+- Substantive Linux chapters now include processes/systemd, permissions/ACLs, users/groups, filesystems/storage, and logging/journald.
 - Status ledger: [CONTENT-GENERATION-STATUS.md](CONTENT-GENERATION-STATUS.md).
-- Next planned file: `01-engineering-foundations/linux-administration/chapters/08-logging-and-journald.md`.
-- Research: official sources remain unverified because requests return HTTP tunnel 403.
-- Validation: Bash inventory syntax check passed; system administration labs remain unexecuted.
+- Next planned file: `01-engineering-foundations/networking/chapters/01-ip-routing-and-subnetting.md`.
+- Research: official source pages remain unverified due HTTP tunnel 403.
+- Validation: Markdown links passed; host inventory passed `bash -n`; no system logs/services were queried or changed.
 
-All phases remain incomplete at detailed topic-package level. No AWS resources were provisioned.
+All phases remain incomplete at detailed topic-package level; no AWS resources were provisioned.
