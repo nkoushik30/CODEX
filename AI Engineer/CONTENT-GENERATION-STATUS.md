@@ -32,6 +32,10 @@ Status is file-based for 2026-12-08. `Partial` means content exists but does not
 | Model delivery/monitoring | `12-mlops-and-llmops/model-delivery-and-monitoring/` | Partial | Partial | No | No | No | No | No | Not run |
 | Other phase topics/subtopics | Phase guides 1–14 | Outline only | No | No | No | No | No | No | Not applicable |
 
+| AI threat modeling and prompt injection | `13-ai-security-safety-and-governance/chapters/01-ai-threat-modeling-and-prompt-injection.md` | Partial | Partial | threat model/controls | tasks and incident cases | 4 scenarios | Review questions | No (network 403) | Link check passed |
+| Privacy, data handling and governance | `13-ai-security-safety-and-governance/chapters/02-privacy-and-governance.md` | Partial | Data-flow lifecycle | worked support-assistant example | exercise and solution outline | 4 cases | Review questions | No (network 403) | Link check passed |
+
+| Model supply chains and AI red teaming | `13-ai-security-safety-and-governance/chapters/03-model-supply-chain-and-red-teaming.md` | Partial | Release chain | test matrix and release gate outline | release-gate lab and incident workflow | 6 threat classes | Review questions | No (network 403) | Link check passed |
 Network source requests for Python, pytest and Linux documentation returned HTTP tunnel 403; no external-source content was fetched in this batch. Official links remain citations to verify later. Do not mark references verified until actual source pages are accessed and checked.
 
-## Next file: `13-ai-security-safety-and-governance/chapters/01-ai-threat-modeling-and-prompt-injection.md`. Continue the remaining topics phase-by-phase; split large topics into chapters.
+## Next file: `13-ai-security-safety-and-governance/chapters/04-abuse-monitoring-and-incident-response.md`. Continue the remaining topics phase-by-phase; split large topics into chapters.

@@ -17,3 +17,7 @@ Design failure budgets and graceful degradation around user value. Prefer explic
 ## References
 
 AWS Well-Architected Reliability Pillar: <https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/welcome.html> · Google SRE book: <https://sre.google/sre-book/table-of-contents/>
+
+## Detailed chapters
+
+- [Timeouts, retries and idempotency](chapters/01-timeouts-retries-and-idempotency.md)

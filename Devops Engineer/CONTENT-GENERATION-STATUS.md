@@ -29,6 +29,10 @@ Status is file-based for 2026-12-08. `Partial` means material exists but does no
 | AWS foundations | Phase 3 | Outline/partial | No | No | No AWS lab authorization used | No | No | No | Not applicable |
 | Containerization through interview phase | Phases 4–14 | Phase overviews | No | No | No complete task packages | No | No | No | Not applicable |
 
+| Reverse proxies and data stores | `02-application-fundamentals/web-data-and-caching/chapters/01-reverse-proxies-and-data-stores.md` | Partial | Request/data path | Proxy, SQL, NoSQL and cache examples | 3 practical tasks | Operational cases | Review questions | No (network 403) | Link check passed |
+| Transactions, caching and migrations | `02-application-fundamentals/web-data-and-caching/chapters/02-transactions-caching-and-data-migrations.md` | Partial | Data/migration flows | Transaction and cache patterns | 2 exercises with worked outlines | 4 operational cases | Review questions | No (network 403) | Link check passed |
+
+| Timeouts, retries and idempotency | `02-application-fundamentals/distributed-systems-and-resilience/chapters/01-timeouts-retries-and-idempotency.md` | Partial | Request/failure flow | timeout and retry patterns | checkout exercise with worked approach | 4 failure cases | Review questions | No (network 403) | Link check passed |
 Network requests to systemd and Linux manual pages returned HTTP tunnel 403 in this batch. Source URLs are present in the chapter but have not been fetched or cross-checked for current version-specific behavior. No AWS resources were provisioned.
 
-## Next file: `02-application-fundamentals/web-data-and-caching/chapters/01-reverse-proxies-and-data-stores.md`. Continue with web/application fundamentals; do not mark a phase complete based on its overview.
+## Next file: `02-application-fundamentals/distributed-systems-and-resilience/chapters/02-circuit-breakers-and-bulkheads.md`. Continue with web/application fundamentals; do not mark a phase complete based on its overview.

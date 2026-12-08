@@ -22,3 +22,9 @@ Threat-model an AI feature, implement mitigations and test with benign adversari
 ## Completion evidence
 
 Submit source and setup instructions, a test or evaluation report, error analysis, known limitations, and a short explanation of trade-offs. Reading alone does not complete this phase.
+
+## Detailed chapters
+
+- [Threat modeling and prompt injection](chapters/01-ai-threat-modeling-and-prompt-injection.md)
+- [Privacy, data handling and governance](chapters/02-privacy-and-governance.md)
+- [Model supply chains and red teaming](chapters/03-model-supply-chain-and-red-teaming.md)

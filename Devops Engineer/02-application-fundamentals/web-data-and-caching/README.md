@@ -17,3 +17,8 @@ A cache reduces repeated work but introduces freshness, invalidation, eviction a
 ## References
 
 Nginx docs: <https://nginx.org/en/docs/> · PostgreSQL docs: <https://www.postgresql.org/docs/> · MySQL docs: <https://dev.mysql.com/doc/> · Redis docs: <https://redis.io/docs/latest/>
+
+## Detailed chapters
+
+- [Reverse proxies and data stores](chapters/01-reverse-proxies-and-data-stores.md)
+- [Transactions, caching and data migrations](chapters/02-transactions-caching-and-data-migrations.md)
