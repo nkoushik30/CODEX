@@ -246,3 +246,7 @@ Recorded on 2026-12-08. The opening topic is developed and validated within the 
 ## Phase 3 · Exception handling and Java collections
 
 Expanded exception resource-cleanup coverage to include primary and suppressed close failures. Added JDK 21 implementation and complexity notes for major collection families, immutable views, and concurrent iteration. The supplied runtime has Java 21 runtime only; `javac` is absent, so the updated Java fixtures could not be compiled here.
+
+## Phase 3 · Java compiler fallback
+
+Updated the Exception Handling and Collections verification scripts to use `javac` when available or the JDK compiler module otherwise. Four exception checks and three collection checks now compile with warning-as-error settings and pass on this OpenJDK 21 runtime despite no `javac` executable in PATH.

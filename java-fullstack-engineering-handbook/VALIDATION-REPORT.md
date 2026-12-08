@@ -350,3 +350,7 @@ See the [content status](CONTENT-GENERATION-STATUS.md) for missing topics and re
 ## Java Phase 3 deepening · 2026-12-08
 
 The Java exception fixture now checks that a row parsing failure remains primary when reader cleanup also fails, with the close failure retained as suppressed. The collections chapter now records JDK 21 implementation details and asymptotic costs with explicit API-versus-implementation boundaries. The current image has OpenJDK 21 runtime but no `javac`; the fixture changes were not compiled or run in this environment. No production collection benchmark is claimed.
+
+## Java Phase 3 compiler fallback update · 2026-12-08
+
+The initial compiler check used `--release 21`, which the stripped JDK image does not support because its release signature archive is absent. Both labs now fall back to `java -m jdk.compiler/com.sun.tools.javac.Main` without the `--release` flag, using the JDK 21 default language/API level. `bash 03-advanced-java/exception-handling/verify.sh` passed 4 checks; `bash 03-advanced-java/java-collections-framework/verify.sh` passed 3 checks under `-Xlint:all -Werror`.
