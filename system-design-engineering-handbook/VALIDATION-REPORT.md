@@ -1,3 +1,7 @@
+## Dedicated topic verification · Networking and Edge Delivery
+
+Repository link audit covered 915 Markdown files and 1378 relative links with zero errors. Three tests passed for required edge-cache policy fields. No AWS networking, CDN, DNS or TLS configuration was inspected.
+
 ## Dedicated topic verification · Storage and Database Architecture
 
 Repository link audit covered 905 Markdown files and 1366 relative links with zero errors. Three tests passed for simple raw/index/replica arithmetic. No engine, migration, query or restore was exercised.

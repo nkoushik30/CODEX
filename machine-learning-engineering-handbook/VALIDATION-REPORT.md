@@ -1,3 +1,7 @@
+## Dedicated topic verification · Experiment Tracking
+
+Repository link audit covered 915 Markdown files and 1342 relative links with zero errors. Three tests passed for selected run metadata fields. No tracking server, artifact store or reproducibility run was used.
+
 ## Dedicated topic verification · MLOps Fundamentals
 
 Repository link audit covered 905 Markdown files and 1330 relative links with zero errors. Three tests passed for run lineage field/digest-prefix checks. No orchestrator or pipeline was executed.

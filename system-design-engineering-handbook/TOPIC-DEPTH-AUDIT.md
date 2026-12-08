@@ -92,7 +92,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 17 | AWS Cloud Foundations | [AWS Cloud Foundations](17-aws-cloud-foundations/theory.md). Accounts/IAM/VPC, storage/compute, audit/cost/recovery; three cost arithmetic tests pass with separate tasks/scenarios/interview/assessment key. No AWS resources were deployed. |
 | 17 | Compute Architecture | [Compute Architecture](17-compute-architecture/theory.md). AWS compute choices, capacity/autoscaling, GPU, quotas, failure domains and cost; three N+1 arithmetic tests pass with separate exercises/answers. No infrastructure was provisioned. |
 | 17 | Storage and Database Architecture | [Storage and Database Architecture](17-storage-database-architecture/theory.md). Access patterns, transactions, partitioning, migration, cache, recovery and privacy; three sizing arithmetic tests pass with separate practice and solutions. No DB was deployed. |
-| 17 | Networking and edge delivery | Phase coverage. Dedicated package pending. |
+| 17 | Networking and Edge Delivery | [Networking and Edge Delivery](17-networking-edge-delivery/theory.md). VPC/routes, load balancers, CDN/cache, DNS, WAF/TLS and failure tests; three cache policy tests pass with separate practice and solutions. No network was configured. |
 | 17 | AWS observability and security | Phase coverage. Dedicated package pending. |
 | 17 | AWS architecture case studies | Phase coverage. Dedicated package pending. |
 | 18 | Observability | Phase coverage. Dedicated package pending. |

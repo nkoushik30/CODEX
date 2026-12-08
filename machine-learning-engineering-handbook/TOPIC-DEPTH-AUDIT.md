@@ -88,7 +88,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 17 | Containerization | [Containerization](17-containerization/theory.md). Reproducible images, model artifact separation, runtime hardening, probes and rollout; three metadata validator tests pass with separate practice/scenario/interview/assessment answers. No image was built. |
 | 17 | User interfaces | [User Interfaces for ML](17-user-interfaces/theory.md). Uncertainty, human review, accessibility, privacy and feedback loops; three feedback-policy fixture tests pass with separate tasks/scenarios/interviews/assessment key. No user study ran. |
 | 18 | MLOps fundamentals | [MLOps Fundamentals](18-mlops-fundamentals/theory.md). Lifecycle, reproducible pipelines, promotion, security and monitoring; three run metadata tests pass with separate practice/scenario/interview/assessment materials. No pipeline ran. |
-| 18 | Experiment tracking | Phase coverage. Dedicated package pending. |
+| 18 | Experiment tracking | [Experiment Tracking](18-experiment-tracking/theory.md). Run lineage, metrics, artifacts, leakage/access and audit; three metadata validation tests pass with separate practice, scenarios, interviews and assessment key. No tracker was run. |
 | 18 | Data and model versioning | Phase coverage. Dedicated package pending. |
 | 18 | Pipeline orchestration | Phase coverage. Dedicated package pending. |
 | 18 | Feature stores | Phase coverage. Dedicated package pending. |

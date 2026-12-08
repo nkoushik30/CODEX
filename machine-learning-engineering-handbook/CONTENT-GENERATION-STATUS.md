@@ -1,3 +1,7 @@
+## Dedicated topic update · Experiment Tracking
+
+[Experiment Tracking](18-experiment-tracking/README.md): Run provenance, metrics, artifacts, comparison and access with metadata fixture and separate solutions. No tracker was deployed.
+
 ## Dedicated topic update · MLOps Fundamentals
 
 [MLOps Fundamentals](18-mlops-fundamentals/README.md): Lifecycle, lineage, CI/CD, governance and monitoring with run metadata fixture and separate solutions. No pipeline ran.

@@ -1,3 +1,7 @@
+## Dedicated topic update · Networking and Edge Delivery
+
+[Networking and Edge Delivery](17-networking-edge-delivery/README.md): VPC, egress, global routing, CDN/cache and security with cache-policy fixture and separate solutions. No AWS network was deployed.
+
 ## Dedicated topic update · Storage and Database Architecture
 
 [Storage and Database Architecture](17-storage-database-architecture/README.md): Storage selection, consistency, migration, recovery and security with sizing fixture and separate solutions. No database was deployed.
