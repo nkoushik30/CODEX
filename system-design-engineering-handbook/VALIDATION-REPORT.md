@@ -1,3 +1,11 @@
+## Dedicated topic verification · Interview Methodology
+
+Repository link audit covered 1065 Markdown files and 1558 relative links with zero errors. Three tests passed for scorecard criteria/range and arithmetic. No person was scored.
+
+## Dedicated topic verification · High-Level Design Interview Preparation
+
+The same repository link audit found zero errors. Three tests passed for sample time allocation and invalid overflow. No mock interview was conducted.
+
 ## Dedicated topic verification · Low-Level Design Interview Preparation
 
 Repository link audit covered 1045 Markdown files and 1534 relative links with zero errors. Three tests passed for sequential reservation capacity. The fixture is not thread-safe and no production LLD implementation was tested.

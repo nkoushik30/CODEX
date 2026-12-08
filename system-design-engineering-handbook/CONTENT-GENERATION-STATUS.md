@@ -1,3 +1,11 @@
+## Dedicated topic update · Interview Methodology
+
+[Interview Methodology](20-interview-methodology/README.md): Structured rounds, communication, behavioral examples and review rubric with scorecard fixture and separate solutions. No candidate was evaluated.
+
+## Dedicated topic update · High-Level Design Interview Preparation
+
+[High-Level Design Interview Preparation](20-hld-interview-preparation/README.md): Timed HLD method and nine system prompts with separate tasks/solutions. No mock interview was conducted.
+
 ## Dedicated topic update · Low-Level Design Interview Preparation
 
 [Low-Level Design Interview Preparation](20-lld-interview-preparation/README.md): LLD method, objects, invariants, concurrency and sample exercises with separate solutions. Local reservation fixture is sequential only.

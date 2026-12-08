@@ -105,9 +105,9 @@ Source: [the original syllabus](ROADMAP.md).
 | 19 | Advanced-level systems | [Advanced-Level Systems](19-advanced-systems/theory.md). Global payments, feeds, storage, auctions and workflow with partition/quorum/failure analysis; three review template tests pass with separate practice and answers. Designs are illustrative. |
 | 19 | Mandatory structure for every HLD case study | [Mandatory Structure](19-hld-case-study-structure/theory.md). Eleven required sections from scope/estimates through security/validation, plus communication method; three template tests pass with separate exercises/solutions. No architecture was validated. |
 | 19 | Real-world architecture accuracy | [Real-World Architecture Accuracy](19-real-world-architecture-accuracy/theory.md). Evidence hierarchy, source/date, units, region/limits, failure and cost validation; three claim metadata tests pass with separate practice and answers. Sources are not automatically verified. |
-| 20 | Interview methodology | Phase coverage. Dedicated package pending. |
+| 20 | Interview methodology | [Interview Methodology](20-interview-methodology/theory.md). Clarification, timebox, assumptions, diagram narration, hints, behavior and mock feedback; three rubric helper tests pass with separate tasks/scenarios/interviews/assessment key. No candidate was evaluated. |
 | 20 | Low-Level Design interview preparation | [Low-Level Design Interview Preparation](20-lld-interview-preparation/theory.md). Requirement-to-class method, invariants, concurrency, patterns, error handling and sample systems; three reservation fixture tests pass with separate interview/practice solutions. No concurrent service was implemented. |
-| 20 | High-Level Design interview preparation | Phase coverage. Dedicated package pending. |
+| 20 | High-Level Design interview preparation | [High-Level Design Interview Preparation](20-hld-interview-preparation/theory.md). Timed process and nine system prompts with estimates, deep dives and uncertainty handling; three timebox tests pass with separate practice and solutions. No mock round was conducted. |
 | 20 | Distributed systems interview preparation | Phase coverage. Dedicated package pending. |
 | 20 | Mock interviews | Phase coverage. Dedicated package pending. |
 
