@@ -2,10 +2,10 @@
 
 Snapshot: 2026-12-08.
 
-- Current topics: Python engineering and linear algebra for ML are partial; both now include substantive chapters and local examples/tests (Python: 5 tests; linear algebra: 5 tests).
+- Current topics: Python engineering and the first two math topics have substantive chapters; Python and vector/statistics examples have 14 unit tests total.
 - Status ledger: [CONTENT-GENERATION-STATUS.md](CONTENT-GENERATION-STATUS.md).
-- Next planned file: `02-mathematics-and-data-literacy/chapters/02-probability-and-statistics.md`.
-- Research: official pages remain unverified because network requests return HTTP tunnel 403.
-- Validation: 10 Python unit tests passed across two modules; Markdown links passed; source limitations are in the status ledger.
+- Next planned file: `03-data-engineering-for-ai/chapters/01-data-quality-and-leakage.md`.
+- Research: official pages could not be fetched due HTTP tunnel 403; citations are unverified.
+- Validation: Python unit tests and Markdown links are checked in `VALIDATION-REPORT.md`. No model/API or cloud calls.
 
-All phases remain incomplete at topic-package level. No model/API calls or cloud resources were used.
+All phases remain incomplete at topic-package level.

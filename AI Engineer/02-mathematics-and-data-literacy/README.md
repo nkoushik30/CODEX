@@ -25,3 +25,5 @@ Submit source and setup instructions, a test or evaluation report, error analysi
 
 
 Start with [linear algebra for machine learning](chapters/01-linear-algebra-for-ml.md) and the [vector operations example](examples/vector_ops.py).
+
+Probability, uncertainty and experiment interpretation are covered in [chapter 02](chapters/02-probability-and-statistics.md) and the `examples/` directory.

@@ -5,9 +5,10 @@ Batch validated on 2026-12-08.
 | Check | Result |
 |---|---:|
 | Roadmap phase guides | 14 |
-| Markdown files | 80 |
+| Markdown files | 82 |
 | Substantive Linux process/service chapter | 1 |
 | Substantive Linux permissions/ACL chapter | 1 |
+| Linux identity/service-account chapter | 1 |
 | Linux labs with solution notes | 3 each |
 | Linux interview questions | 20 |
 | Broken relative Markdown links | 0 |

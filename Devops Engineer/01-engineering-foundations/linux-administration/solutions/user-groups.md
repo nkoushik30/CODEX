@@ -1,0 +1,5 @@
+# User and group task solution notes
+
+Create a dedicated system identity and group using distribution-supported account tools. Set a noninteractive shell that exists on the host, a controlled home/state directory, and exact ownership/mode required by the process. Verify with `getent`, `id`, and a harmless command executed as the service user. Check both allowed and denied file access, including parent path traversal and ACLs. Remove the test account/group only after identifying files still owned by its UID/GID and confirming they are disposable.
+
+For the incident case, compare the service's current `/proc/PID/status` UID/GID/groups with `id SERVICE_USER` and NSS results. If the user was added to a group after the process started, restart/re-exec it through its manager after a reviewed change. If credentials already match, inspect path permissions, ACL mask, mount UID mapping, container user namespace and mandatory access controls. Restore the minimal membership or path permission, not broad sudo/world access, then verify under the actual service identity.

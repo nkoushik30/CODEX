@@ -9,9 +9,9 @@ Batch validated on 2026-12-08.
 | Additional detailed chapters | 3 |
 | Lab guides and separate solution notes | 4 each |
 | Scenario briefs with solution notes | 5 |
-| Python unit tests | 10 passed across two example modules |
+| Python unit tests | 14 passed across three example modules |
 | Python compile checks | 2 passed |
-| Markdown files | 51 |
+| Markdown files | 52 |
 | Broken relative Markdown links | 0 |
 | External source pages fetched | 0 (HTTP tunnel 403) |
 | Model/API calls or training runs | 0 |

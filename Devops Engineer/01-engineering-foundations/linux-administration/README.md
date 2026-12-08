@@ -101,3 +101,6 @@ The independent [process-triage task](practical-tasks/task-03-process-triage.md)
 
 
 File authorization is covered in [permissions, ownership and ACLs](chapters/05-file-permissions-and-acls.md), with a separate [solution note](solutions/file-permissions.md).
+
+
+Identity lifecycle and workload credentials are covered in [users, groups and service accounts](chapters/06-users-groups-and-accounts.md) with separate [solution notes](solutions/user-groups.md).
