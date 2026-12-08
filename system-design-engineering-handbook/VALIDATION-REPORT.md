@@ -534,3 +534,14 @@ The executable examples are bounded deterministic models. They do not establish 
 | Capacity shrink, rejected replay and unknown tenant validation | Passed |
 | Network partitions, multi-host coordination, production load | Not tested |
 | Markdown files and relative links | 1090 files, 1594 links, 0 errors |
+
+## System Design Phase 3 · OS cgroup profile · 2026-12-08
+
+| Check | Result |
+|---|---|
+| Resource-budget and cgroup profile fixture | 8 tests passed |
+| Current cgroup v2 CPU quota / memory cap | 2 cores / 8 GiB |
+| Workload | 1,000,000 loop iterations and 16 MiB page-touched allocation |
+| Process RSS before / during workload | 8,957,952 / 25,755,648 bytes |
+| One-run wall time | 0.137 s; environment-specific, not a benchmark |
+| Cgroup current memory / PID count | 414,445,568 bytes / 218 at observation time; shared cgroup totals |

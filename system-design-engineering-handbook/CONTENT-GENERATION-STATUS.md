@@ -390,3 +390,7 @@ Added a SQLite order/outbox transaction with idempotent inbox projection. Five t
 ## Phase 3 · Durable concurrency
 
 Added a SQLite quota ledger with idempotent request decisions and a multiprocessing contention fixture. Five tests, including eight competing worker processes, pass. Scope is one local SQLite file; network partitions and cross-host coordination are not tested.
+
+## Phase 3 · Operating systems cgroup profile
+
+Added cgroup v2 limit/current-use reader and bounded CPU/memory workload. Eight parser/helper checks pass. The current container reports 2 CPU quota cores and an 8 GiB memory cap; measured process RSS rose from about 8.96 MB to 25.76 MB during the 16 MiB workload. These are environment-specific observations.
