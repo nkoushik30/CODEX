@@ -1,3 +1,7 @@
+## Dedicated topic update · Machine Learning Software Architecture
+
+[Machine Learning Software Architecture](17-ml-software-architecture/README.md): Model contracts, registry, parity and rollout with schema fixture and separate solutions. No pipeline deployment was tested.
+
 ## Dedicated topic update · Reinforcement Learning
 
 [Reinforcement Learning](16-reinforcement-learning/README.md): MDP, value methods, evaluation, safety and offline risks with return arithmetic fixture and separate solutions. No policy was trained.

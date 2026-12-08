@@ -1,3 +1,7 @@
+## Dedicated topic verification · Failure Handling
+
+Repository link audit covered 845 Markdown files and 1294 relative links with zero errors. Three tests passed for capped delay arithmetic and retry policy. The fixture does not implement jitter, network behavior or fault recovery.
+
 ## Dedicated topic verification · Reliability Fundamentals
 
 Repository link audit covered 835 Markdown files and 1282 relative links with zero errors. Three tests passed for toy availability/series arithmetic and invalid counts. Independence is illustrative; no deployment or failure drill was measured.

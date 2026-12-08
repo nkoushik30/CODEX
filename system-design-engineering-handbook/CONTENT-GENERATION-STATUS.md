@@ -1,3 +1,7 @@
+## Dedicated topic update · Failure Handling
+
+[Failure Handling](16-failure-handling/README.md): Timeouts, retry policy, idempotency and failover with retry fixture and separate solutions. No distributed failure was exercised.
+
 ## Dedicated topic update · Reliability Fundamentals
 
 [Reliability Fundamentals](16-reliability-fundamentals/README.md): Objectives, failures, resilience and recovery with arithmetic fixture and separate solutions. No live reliability was measured.

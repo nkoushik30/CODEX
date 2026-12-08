@@ -1,3 +1,7 @@
+## Dedicated topic verification · Machine Learning Software Architecture
+
+Repository link audit covered 845 Markdown files and 1258 relative links with zero errors. Three tests passed for feature name/type contract checks. No training/serving pipeline was deployed or parity measured.
+
 ## Dedicated topic verification · Reinforcement Learning
 
 Repository link audit covered 835 Markdown files and 1246 relative links with zero errors. Three tests passed for discounted returns and terminal Q-learning target. No policy, environment or safety constraint was executed.

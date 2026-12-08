@@ -81,7 +81,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 15 | LLM serving and optimization | [LLM Serving and Optimization](15-llm-serving-optimization/theory.md). KV memory, batching, quantization, capacity, rollout and cost; three estimator checks pass with separate task/scenario/interview/assessment solutions. No model or accelerator was benchmarked. |
 | 15 | LLM evaluation | [LLM Evaluation](15-llm-evaluation/theory.md). Task metrics, test design, human/LLM judges, safety and online monitoring; three toy metric/gate tests pass with separate tasks, scenarios, interviews and assessment key. No model/benchmark was evaluated. |
 | 16 | Reinforcement Learning | [Reinforcement Learning](16-reinforcement-learning/theory.md). MDPs, values, TD/Q-learning, exploration, offline RL and safety; three return-target tests pass with separate practical/scenario/interview/assessment solutions. No environment or policy was trained. |
-| 17 | Machine learning software architecture | Phase coverage. Dedicated package pending. |
+| 17 | Machine learning software architecture | [Machine Learning Software Architecture](17-ml-software-architecture/theory.md). Contracts, artifacts, registry, parity, serving and lineage; three schema fixture tests pass with separate task/scenario/interview/assessment answers. No pipeline was deployed. |
 | 17 | Model serialization | Phase coverage. Dedicated package pending. |
 | 17 | API development | Phase coverage. Dedicated package pending. |
 | 17 | Model-serving patterns | Phase coverage. Dedicated package pending. |
