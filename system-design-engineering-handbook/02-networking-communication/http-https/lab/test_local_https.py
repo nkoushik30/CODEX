@@ -63,11 +63,16 @@ class LocalHttpsTests(unittest.TestCase):
         client_context = ssl.create_default_context(cafile=str(self.cert))
         connection = http.client.HTTPSConnection("localhost", self.server.server_port, context=client_context, timeout=2)
         try:
-            for _ in range(2):
+            first_socket = None
+            for request_number in range(2):
                 connection.request("GET", "/health")
                 response = connection.getresponse()
                 self.assertEqual(response.status, 200)
                 self.assertEqual(response.read(), b"local tls fixture")
+                if request_number == 0:
+                    first_socket = connection.sock
+                else:
+                    self.assertIs(connection.sock, first_socket)
             self.assertEqual(_Handler.requests_seen, 2)
         finally:
             connection.close()
