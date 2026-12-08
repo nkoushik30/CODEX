@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Classical Forecasting](14-classical-forecasting/theory.md) now covers smoothing/ARIMA choices and diagnostics, with a tested seasonal-naive baseline and separate answer sets.
+[Machine Learning Forecasting](14-machine-learning-forecasting/theory.md) now covers origin-safe features, model strategies, backtesting and uncertainty; temporal feature checks pass and separate exercise solutions are included.
 
 ## Opening package snapshot
 

@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Design APIs](14-design-apis/theory.md) now covers resource contracts, idempotency, concurrency and pagination; retry/cursor helpers pass local tests and separate practice solutions are included.
+[Design Data Models](14-design-data-models/theory.md) now covers keys, partitioning, consistency and migrations, with passing invariant examples and separate practice/scenario/assessment answers.
 
 ## Opening package snapshot
 

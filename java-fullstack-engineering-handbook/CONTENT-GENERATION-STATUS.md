@@ -229,7 +229,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated batch
 
-[High-Level System Design](17-high-level-system-design/theory.md) now gives an end-to-end design method and case exercises; its fanout calculator passes, with separate scenario and assessment solutions.
+[System Design Case Studies](17-system-design-case-studies/theory.md) now develops checkout, collaboration and media systems from requirements through recovery; reservation fixture tests pass and answer sets are separate.
 
 ## Opening package snapshot
 

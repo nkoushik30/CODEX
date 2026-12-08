@@ -1,3 +1,7 @@
+## Dedicated topic verification · Design Data Models
+
+Markdown link validation covered 705 files and 1131 relative links with zero errors. Two tests passed for idempotent key reuse and positive quantity constraint in a local model. No database, concurrency or migration was exercised.
+
 ## Dedicated topic verification · Design APIs
 
 Markdown link validation covered 695 files and 1120 relative links with zero errors. Three tests passed for payload-bound idempotency, conflict rejection and cursor round-trip. The fixture is in-memory and its cursor is not authenticated or connected to an API.

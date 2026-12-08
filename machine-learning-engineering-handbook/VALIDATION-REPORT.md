@@ -1,3 +1,7 @@
+## Dedicated topic verification · Machine Learning Forecasting
+
+Markdown link validation covered 696 files and 1086 relative links with zero errors. Three tests passed for origin-safe lag selection, known-future covariate availability and invalid lag. No trained forecast model or rolling backtest ran.
+
 ## Dedicated topic verification · Classical Forecasting
 
 Markdown link validation covered 686 files and 1075 relative links with zero errors. Two tests passed for seasonal-naive repetition and insufficient history handling. No ARIMA/exponential-smoothing fit or backtest ran.

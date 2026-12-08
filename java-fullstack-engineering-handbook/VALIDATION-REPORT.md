@@ -1,3 +1,7 @@
+## Dedicated topic verification · System Design Case Studies
+
+Markdown link validation covered 692 files and 1120 relative links with zero errors. Two tests passed for inventory capacity and duplicate reservation idempotency. The local model is not transactionally safe under concurrent requests.
+
 ## Dedicated topic verification · High-Level System Design
 
 Markdown link validation covered 682 files and 1109 relative links with zero errors. Two tests passed for downstream fanout arithmetic and invalid retry factor. No service capacity or system throughput was benchmarked.

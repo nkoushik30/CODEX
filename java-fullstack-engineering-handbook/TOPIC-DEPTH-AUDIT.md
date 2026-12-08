@@ -67,7 +67,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 17 | Design patterns | [Design Patterns](17-design-patterns/theory.md). Dedicated creational/structural/behavioral patterns, Java implementation guidance and selection tradeoffs; two local Strategy checks pass with separate practice, scenarios, interviews and assessment solutions. |
 | 17 | Software architecture | [Software Architecture](17-software-architecture/theory.md). Dedicated structures, quality attributes, Java boundaries, evolution and review lesson; two module-cycle fixture tests pass, with separate tasks, scenarios, interviews and assessment answers. The fixture does not inspect Java source. |
 | 17 | High-level system design | [High-Level System Design](17-high-level-system-design/theory.md). Dedicated design sequence, component/data choices, reliability, security and system case practice; two fanout estimate checks pass with separate practice, scenario, interview and assessment materials. |
-| 17 | System design case studies | Phase coverage. Dedicated package pending. |
+| 17 | System design case studies | [System Design Case Studies](17-system-design-case-studies/theory.md). Dedicated checkout/order, collaboration/chat and media pipeline cases; reservation capacity/idempotency checks pass with separate practice, scenarios, interview and assessment solutions. |
 | 18 | Capstone Projects and Interview Preparation | Phase coverage. Dedicated package pending. |
 
 ## Dedicated package acceptance
