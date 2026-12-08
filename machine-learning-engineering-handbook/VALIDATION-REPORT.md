@@ -1,3 +1,11 @@
+## Dedicated topic verification · Beginner Projects
+
+Repository link audit covered 1055 Markdown files and 1510 relative links with zero errors. Three tests passed for project README evidence fields/tier. No model deployment or dataset license was validated.
+
+## Dedicated topic verification · Intermediate Projects
+
+The same repository link audit found zero errors. Three tests passed for lineage/release evidence completeness. No production tests, monitoring or rollback were performed.
+
 ## Dedicated topic verification · Responsible AI
 
 Repository link audit covered 1035 Markdown files and 1486 relative links with zero errors. Three tests passed for review checklist completeness. No fairness, privacy or impact assessment was conducted.

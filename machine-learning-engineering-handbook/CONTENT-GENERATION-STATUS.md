@@ -1,3 +1,11 @@
+## Dedicated topic update · Beginner Projects
+
+[Beginner Projects](20-beginner-projects/README.md): Tabular, NLP, vision, recommendation, forecast and API project patterns with evidence checklist and separate solutions.
+
+## Dedicated topic update · Intermediate Projects
+
+[Intermediate Projects](20-intermediate-projects/README.md): Integrated churn, RAG, edge, feature and release projects with evidence checklist and separate solutions. No production outcomes claimed.
+
 ## Dedicated topic update · Responsible AI
 
 [Responsible AI](19-responsible-ai/README.md): Intended use, harm, fairness, privacy, oversight and lifecycle with review checklist and separate solutions. No fairness audit was performed.
