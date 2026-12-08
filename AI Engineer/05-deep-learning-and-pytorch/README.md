@@ -25,3 +25,5 @@ Submit source and setup instructions, a test or evaluation report, error analysi
 
 
 Begin with [neural network fundamentals](chapters/01-neural-network-basics.md).
+
+Read [optimization and regularization](chapters/02-optimization-and-regularization.md) for training stability and checkpoint guidance.
