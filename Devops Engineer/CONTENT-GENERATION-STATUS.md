@@ -23,11 +23,11 @@ Status is file-based for 2026-12-08. `Partial` means material exists but does no
 | Git/GitHub | `01-engineering-foundations/git-and-github/` | Partial | No | Commands | 1 lab | 5 briefs | Generic | No | Link check passed |
 | Safe Bash scripting | `01-engineering-foundations/scripting-and-configuration/chapters/01-bash-safe-scripting.md` | Partial | shell expansion model | script/example | 3 tasks | 5 troubleshooting cases | Generic module Q&A | No (network 403) | `bash -n` and safe temp-dir run passed |
 | Python automation | `01-engineering-foundations/scripting-and-configuration/chapters/02-python-automation.md` | Partial | workflow in text | command/API/Boto3 practices | 4 tasks | troubleshooting cases | Generic module Q&A | No (network 403) | Not run |
-| Scripting/configuration | `01-engineering-foundations/scripting-and-configuration/` | Partial | No | Examples | 1 lab | 5 briefs | Generic | No | Link check passed |
+| YAML, JSON and configuration | `01-engineering-foundations/scripting-and-configuration/chapters/03-yaml-json-and-configuration.md` | Partial | configuration lifecycle | schema/tasks | 4 tasks | 5 failures | Generic module Q&A | No (network 403) | Not run | `01-engineering-foundations/scripting-and-configuration/` | Partial | No | Examples | 1 lab | 5 briefs | Generic | No | Link check passed |
 | Application foundations | Phase 2 | Outline/partial | No | No | No separate solutions | No | No | No | Not applicable |
 | AWS foundations | Phase 3 | Outline/partial | No | No | No AWS lab authorization used | No | No | No | Not applicable |
 | Containerization through interview phase | Phases 4–14 | Phase overviews | No | No | No complete task packages | No | No | No | Not applicable |
 
 Network requests to systemd and Linux manual pages returned HTTP tunnel 403 in this batch. Source URLs are present in the chapter but have not been fetched or cross-checked for current version-specific behavior. No AWS resources were provisioned.
 
-## Next file: `01-engineering-foundations/scripting-and-configuration/chapters/03-yaml-json-and-configuration.md`. Continue with configuration formats; do not mark a phase complete based on its overview.
+## Next file: `02-application-fundamentals/application-lifecycle-and-architecture/chapters/01-sdlc-and-devops-workflow.md`. Continue with application fundamentals; do not mark a phase complete based on its overview.

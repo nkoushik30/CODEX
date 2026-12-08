@@ -70,3 +70,5 @@ Complete the five cases in [scenario practice](scenarios/README.md); compare you
 See [safe Bash scripting](chapters/01-bash-safe-scripting.md) and the [inventory example](examples/safe_inventory.sh).
 
 For Python operations automation and safe subprocess/API patterns, read [Python automation](chapters/02-python-automation.md).
+
+See [YAML, JSON and configuration engineering](chapters/03-yaml-json-and-configuration.md) for parsing and secret-handling guidance.

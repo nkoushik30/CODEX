@@ -22,6 +22,7 @@ Status is file-based for 2026-12-08. `Partial` means content exists but does not
 | Tokenization and attention | `06-transformers-and-foundation-models/chapters/01-tokenization-and-attention.md` | Partial | Mermaid architecture | concepts/tasks | 4 tasks | No scenario bank | No | No (network 403) | Not run |
 | Foundation-model inference and selection | `06-transformers-and-foundation-models/chapters/02-inference-and-model-selection.md` | Partial | inference lifecycle | 4 tasks | No scenario bank | No | No (network 403) | Not run; no model/API call |
 | Transformer fundamentals | `06-transformers-and-foundation-models/transformer-fundamentals/` | Partial | No | No | No | No | No | No | Not run |
+| Retrieval pipeline and evaluation | `08-retrieval-and-rag-systems/chapters/01-retrieval-pipeline-and-evaluation.md` | Partial | retrieval diagram in earlier module | 4 tasks | No separate bank | No | No (network 403) | Not run; no vector DB call |
 | RAG engineering | `08-retrieval-and-rag-systems/rag-engineering/` | Partial | Partial | Conceptual | 1 lab/solution | No | No | No | Link check only |
 | Tool calling and agent workflows | `07-llm-application-engineering/chapters/02-tool-calling-and-agent-workflows.md` | Partial | sequence diagram | 4 tasks | injection/loop cases | No | No (network 403) | Not run; no provider call |
 | Prompt design and structured output | `07-llm-application-engineering/chapters/01-prompt-design-and-structured-output.md` | Partial | workflow in text | 4 tasks | injection cases | No | No (network 403) | Not run; no provider call |
@@ -31,4 +32,4 @@ Status is file-based for 2026-12-08. `Partial` means content exists but does not
 
 Network source requests for Python, pytest and Linux documentation returned HTTP tunnel 403; no external-source content was fetched in this batch. Official links remain citations to verify later. Do not mark references verified until actual source pages are accessed and checked.
 
-## Next file: `08-retrieval-and-rag-systems/chapters/01-retrieval-pipeline-and-evaluation.md`. Continue the remaining topics phase-by-phase; split large topics into chapters.
+## Next file: `09-evaluation-and-experimentation/chapters/01-evaluation-dataset-and-metrics.md`. Continue the remaining topics phase-by-phase; split large topics into chapters.

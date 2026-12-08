@@ -26,3 +26,5 @@ Submit source and setup instructions, a test or evaluation report, error analysi
 ## Topic guide
 
 [Grounded corpus question answering](../08-retrieval-and-rag-systems/rag-engineering/README.md) · [Lab 01](../08-retrieval-and-rag-systems/rag-engineering/labs/lab-01/README.md)
+
+For retrieval stages, access filtering and recall evaluation, see [retrieval pipeline chapter](chapters/01-retrieval-pipeline-and-evaluation.md).
