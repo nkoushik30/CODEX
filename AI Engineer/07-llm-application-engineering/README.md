@@ -24,3 +24,5 @@ Build a typed application workflow with explicit tool schemas, timeout budgets a
 Submit source and setup instructions, a test or evaluation report, error analysis, known limitations, and a short explanation of trade-offs. Reading alone does not complete this phase.
 
 See [prompt design and structured output](chapters/01-prompt-design-and-structured-output.md) for prompt contracts, validation and injection controls.
+
+See [tool calling and agent workflows](chapters/02-tool-calling-and-agent-workflows.md) for constrained action design.
