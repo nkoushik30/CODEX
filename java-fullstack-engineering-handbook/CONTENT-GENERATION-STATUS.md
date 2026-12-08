@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Servlets and JSP
+
+[Servlets and JSP](06-web-development/servlet-jsp/README.md): The Servlets/JSP package covers container lifecycle, concurrency, filters, sessions, CSRF, escaping, errors and deployment, with 12 practical tasks, five solved scenarios, 25 interview Q&A and 30 assessment prompts/key.
+
+
 ## Dedicated topic update · Gradle
 
 [Gradle](06-build-tools/gradle/README.md): Gradle theory, a Kotlin DSL build, 12 task/solution pairs, five scenario responses, 25 interview prompts/model answers and 30 assessment items with a separate key are included.

@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Data Preprocessing and Feature Engineering Markdown link validation covered 301 Markdown files and 601 relative links with zero errors.
+
+[Data Preprocessing and Feature Engineering](06-data-preprocessing-feature-engineering/README.md): Three CPython tests passed: missing/unseen handling, train-only median fit, and schema mismatch rejection. Synthetic data does not establish model performance or production parity.
+
+
 ## Dedicated topic verification · AWS Data Engineering Integration
 
 [AWS Data Engineering Integration](05-aws-data-engineering-integration/README.md): Only pure local path validation ran. No AWS account/API, IAM, Glue, Athena or KMS behavior was executed.

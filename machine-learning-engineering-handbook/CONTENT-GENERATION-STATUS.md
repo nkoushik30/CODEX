@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Data Preprocessing and Feature Engineering
+
+[Data Preprocessing and Feature Engineering](06-data-preprocessing-feature-engineering/README.md): The package uses a scikit-learn Pipeline for training-only imputation/scaling and categorical encoding, and provides leakage, parity, split and missingness material with separate practice/scenario/interview/assessment answers.
+
+
 ## Dedicated topic update · AWS Data Engineering Integration
 
 [AWS Data Engineering Integration](05-aws-data-engineering-integration/README.md): The AWS integration package covers S3 layout, Glue Catalog/jobs, Athena cost, IAM/Lake Formation boundaries, data versioning and operations; three local tests passed for path safety and calendar constraints, with separate tasks/scenarios/interviews/assessment answers.

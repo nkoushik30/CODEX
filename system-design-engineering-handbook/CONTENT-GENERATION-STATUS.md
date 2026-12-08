@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Low-Level Design Case Studies: Parking Lot
+
+[Low-Level Design Case Studies: Parking Lot](06-low-level-design/case-studies/README.md): The parking-lot case study documents requirements, entities, API, state, concurrency and failure extensions, with a Java 21 local fixture, 12 tasks, five scenarios, 25 interview Q&A and a separate 30-item assessment key.
+
+
 ## Dedicated topic update · Low-Level Design Methodology
 
 [Low-Level Design Methodology](06-low-level-design/methodology/README.md): The LLD methodology package covers requirements, invariants, APIs, collaboration, persistence, concurrency and tests; Java 21 fixture passed three transition assertions, plus 12 solved tasks, five scenario notes, 25 interviews and a 30-item assessment with separate answers.

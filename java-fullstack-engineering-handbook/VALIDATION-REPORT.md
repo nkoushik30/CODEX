@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Servlets and JSP Markdown link validation covered 296 Markdown files and 633 relative links with zero errors.
+
+[Servlets and JSP](06-web-development/servlet-jsp/README.md): Static XML/JSP checks passed for descriptor version, secure cookie configuration and escaping convention. No servlet container was installed; Java example was not run as a servlet.
+
+
 ## Dedicated topic verification · Gradle
 
 [Gradle](06-build-tools/gradle/README.md): Gradle itself and its DSL were not executed because no Gradle executable/wrapper is available. The JDK 21 fallback compiled with warnings as errors, packaged a JAR and checked output.
