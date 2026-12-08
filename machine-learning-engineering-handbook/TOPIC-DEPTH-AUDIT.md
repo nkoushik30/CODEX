@@ -48,7 +48,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 11 | Activation functions | [Activation Functions](11-activation-functions/theory.md). Dedicated activation/derivative, initialization and output/loss lesson; NumPy functions and three numerical tests including stable softmax; separate tasks/scenarios/interview/assessment material and references are present. No network training comparison is claimed. |
 | 11 | Loss functions | [Loss Functions](11-loss-functions/theory.md). Dedicated regression/classification objective and reduction lesson; stable BCE-with-logits and Huber NumPy helpers with three tests; separate tasks/scenarios/interview/assessment package and references are present. No training or calibration quality is claimed. |
 | 11 | Neural network optimization | [Neural Network Optimization](11-neural-network-optimization/theory.md). Dedicated SGD/momentum/Adam/AdamW, schedules, clipping and checkpoint lesson; NumPy momentum update with two tests; separate tasks/scenarios/interview/assessment package and sources are present. It does not demonstrate training convergence. |
-| 11 | PyTorch | Phase coverage. Dedicated package pending. |
+| 11 | PyTorch | [PyTorch](11-pytorch/theory.md). Dedicated tensor/autograd, train/eval, data, device and checkpoint lesson with classifier/training-step source and a separate runtime test source. Both Python files pass syntax compilation. PyTorch is absent, so framework execution and gradient behavior are unverified. |
 | 11 | TensorFlow and Keras | Phase coverage. Dedicated package pending. |
 | 11 | Advanced deep learning | Phase coverage. Dedicated package pending. |
 | 12 | Image processing fundamentals | Phase coverage. Dedicated package pending. |

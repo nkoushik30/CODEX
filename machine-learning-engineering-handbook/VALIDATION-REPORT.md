@@ -1,3 +1,7 @@
+## Dedicated topic verification · PyTorch Markdown link validation covered 506 Markdown files and 869 relative links with zero errors.
+
+[PyTorch](11-pytorch/README.md): `py_compile` passed for the model and test source. PyTorch is absent from the environment; no runtime or gradient tests ran.
+
 ## Dedicated topic verification · Neural Network Optimization Markdown link validation covered 496 Markdown files and 856 relative links with zero errors.
 
 [Neural Network Optimization](11-neural-network-optimization/README.md): Two tests passed for first/second momentum steps and invalid shapes/configuration. No framework optimizer, training convergence or generalization was tested.

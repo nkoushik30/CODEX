@@ -1,3 +1,7 @@
+## Dedicated topic verification · Java and Spring Boot Testing Markdown link validation covered 502 Markdown files and 903 relative links with zero errors.
+
+[Java and Spring Boot Testing](14-java-and-spring-boot-testing/README.md): Two JUnit 5 tests passed through JUnit Platform with JDK 21 and cached dependencies. They test a service contract only; no Spring Boot context, MVC, JPA or database is exercised.
+
 ## Dedicated topic verification · Software Testing Fundamentals Markdown link validation covered 492 Markdown files and 890 relative links with zero errors.
 
 [Software Testing Fundamentals](14-testing-fundamentals/README.md): JDK 21 compilation and assertion runner completed successfully. It checks one deterministic policy function only; framework wiring and integration were not tested.

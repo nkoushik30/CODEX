@@ -1,3 +1,7 @@
+## Dedicated topic verification · Distributed Transactions Markdown link validation covered 513 Markdown files and 912 relative links with zero errors.
+
+[Distributed Transactions](10-distributed-transactions/README.md): Three tests passed for successful saga, reverse compensation and recorded compensation failure. The fixture has no durable journal, crash recovery or network.
+
 ## Dedicated topic verification · Distributed Identifiers Markdown link validation covered 503 Markdown files and 899 relative links with zero errors.
 
 [Distributed Identifiers](10-distributed-identifiers/README.md): Three tests passed for within-generator uniqueness/order, sequence overflow, clock rollback and worker bounds. No multi-worker allocation or crash/restart uniqueness was tested.

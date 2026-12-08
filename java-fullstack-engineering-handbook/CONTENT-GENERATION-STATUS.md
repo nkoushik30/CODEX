@@ -1,3 +1,7 @@
+## Dedicated topic update · Java and Spring Boot Testing
+
+[Java and Spring Boot Testing](14-java-and-spring-boot-testing/README.md): Dedicated JUnit 5 and Spring slice guidance, fake-repository service test, and separate tasks/scenarios/interview/assessment materials. Two JUnit tests passed; Spring context/MVC/JPA are not run by this fixture.
+
 ## Dedicated topic update · Software Testing Fundamentals
 
 [Software Testing Fundamentals](14-testing-fundamentals/README.md): Dedicated test design/isolation/coverage lesson, dependency-free Java assertions for an order policy, 12 practical tasks/solutions, five scenarios, 25 interview Q&A and assessment key. It does not exercise JUnit, Spring or persistence integration.

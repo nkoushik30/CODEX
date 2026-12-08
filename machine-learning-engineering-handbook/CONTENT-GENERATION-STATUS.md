@@ -1,3 +1,7 @@
+## Dedicated topic update · PyTorch
+
+[PyTorch](11-pytorch/README.md): Dedicated tensor/autograd/training/evaluation/checkpoint lesson and tiny classifier/training-step example with separate test source. Python syntax compilation passed; PyTorch is not installed, so model execution, framework API compatibility and gradient behavior were not validated.
+
 ## Dedicated topic update · Neural Network Optimization
 
 [Neural Network Optimization](11-neural-network-optimization/README.md): Dedicated optimizer/schedule/gradient stability lesson, NumPy momentum helper with two tests for exact updates and invalid inputs, plus separate practice/scenario/interview/assessment materials. No neural training or convergence claim.

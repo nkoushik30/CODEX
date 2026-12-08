@@ -1,3 +1,7 @@
+## Dedicated topic update · Distributed Transactions
+
+[Distributed Transactions](10-distributed-transactions/README.md): Dedicated 2PC/saga/outbox/idempotency lesson, in-memory reverse-compensation runner with three tests, and separate practical/scenario/interview/assessment materials. No durable recovery or distributed atomic commit is claimed.
+
 ## Dedicated topic update · Distributed Identifiers
 
 [Distributed Identifiers](10-distributed-identifiers/README.md): Dedicated UUID/ULID/Snowflake guarantees lesson, injected-time generator with worker/sequence/rollback checks, three passing tests and separate task/scenario/interview/assessment materials. It does not coordinate workers or persist state.
