@@ -254,3 +254,7 @@ Updated the Exception Handling and Collections verification scripts to use `java
 ## Phase 3 · Java depth validation
 
 Four Java topic verify scripts now compile via JDK compiler-module fallback and pass with `-Xlint:all -Werror`: Generics (6), Functional Programming (5), Multithreading/Concurrency (3), and Java I/O (7). Exception Handling (4) and Collections (3) were also compiled and passed. I/O adds temporary-file, no-follow symlink, atomic replacement and file-sync behavior with explicit crash-durability limits.
+
+## Phase 4 · Java DSA pattern expansion
+
+Added 39 checked implementations spanning array/prefix, search, stack/window, heap, interval, graph, DP, backtracking, linked-list, tree, trie, bit and range-query patterns. Added 40 coding problems in eight groups and separate worked answers. `./verify.sh` passes core differential checks plus the expanded pattern suite. Specialized Bellman-Ford/Floyd-Warshall/MST and lazy range structures remain extension topics.

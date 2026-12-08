@@ -368,3 +368,14 @@ The initial compiler check used `--release 21`, which the stripped JDK image doe
 | Compiler settings | JDK 21 compiler module, `-Xlint:all -Werror`; the runtime image lacks the `--release` signature archive |
 
 The I/O lab atomically replaces a file and forces file content, but does not sync the parent directory. No complete crash-durability or cross-platform filesystem guarantee is claimed.
+
+## Java Phase 4 · DSA pattern expansion · 2026-12-08
+
+| Check | Result |
+|---|---|
+| Core algorithm differential checks | 104 passed |
+| Pattern implementation assertions | 39 passed |
+| Compiler | OpenJDK 21 compiler module, `-Xlint:all -Werror` |
+| Problem bank | 40 coding problems in 8 groups, separate worked answer file |
+| Specialized algorithms outside implementation catalog | Bellman-Ford, Floyd-Warshall, MST, monotonic queues, lazy segment tree |
+| Markdown files and relative links | 706 files, 1146 links, 0 errors |
