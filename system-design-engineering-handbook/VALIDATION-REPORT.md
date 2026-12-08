@@ -1,3 +1,7 @@
+## Dedicated topic verification · Distributed Identifiers Markdown link validation covered 503 Markdown files and 899 relative links with zero errors.
+
+[Distributed Identifiers](10-distributed-identifiers/README.md): Three tests passed for within-generator uniqueness/order, sequence overflow, clock rollback and worker bounds. No multi-worker allocation or crash/restart uniqueness was tested.
+
 ## Dedicated topic verification · Data Distribution Markdown link validation covered 493 Markdown files and 886 relative links with zero errors.
 
 [Data Distribution](10-data-distribution/README.md): Three tests passed for deterministic assignment, invalid nodes and membership behavior where reassigned keys move to the added node. No real traffic balance or data migration was tested.

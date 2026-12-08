@@ -1,3 +1,7 @@
+## Dedicated topic verification · Software Testing Fundamentals Markdown link validation covered 492 Markdown files and 890 relative links with zero errors.
+
+[Software Testing Fundamentals](14-testing-fundamentals/README.md): JDK 21 compilation and assertion runner completed successfully. It checks one deterministic policy function only; framework wiring and integration were not tested.
+
 ## Dedicated topic verification · Full Stack Application Integration Markdown link validation covered 482 Markdown files and 877 relative links with zero errors.
 
 [Full Stack Application Integration](13-full-stack-application-integration/README.md): Three Node tests passed for JSON/204 handling, HTTP/malformed response classification and invalid status. No network, auth, CORS, DB or server integration was tested.

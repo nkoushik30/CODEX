@@ -1,3 +1,7 @@
+## Dedicated topic update · Neural Network Optimization
+
+[Neural Network Optimization](11-neural-network-optimization/README.md): Dedicated optimizer/schedule/gradient stability lesson, NumPy momentum helper with two tests for exact updates and invalid inputs, plus separate practice/scenario/interview/assessment materials. No neural training or convergence claim.
+
 ## Dedicated topic update · Loss Functions
 
 [Loss Functions](11-loss-functions/README.md): Dedicated regression/classification loss and reduction lesson, stable BCE-with-logits and Huber helpers, three tests for known values/extremes/invalid input, and separate tasks/scenario/interview/assessment materials. No optimization or generalization outcome is implied.

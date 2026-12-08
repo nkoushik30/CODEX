@@ -1,3 +1,7 @@
+## Dedicated topic update · Software Testing Fundamentals
+
+[Software Testing Fundamentals](14-testing-fundamentals/README.md): Dedicated test design/isolation/coverage lesson, dependency-free Java assertions for an order policy, 12 practical tasks/solutions, five scenarios, 25 interview Q&A and assessment key. It does not exercise JUnit, Spring or persistence integration.
+
 ## Dedicated topic update · Full Stack Application Integration
 
 [Full Stack Application Integration](13-full-stack-application-integration/README.md): Dedicated cross-layer contract/security/failure lesson, pure HTTP response classifier with three Node tests, and separate practical tasks/solutions, scenario responses, 25 interview Q&A and assessment key. No API server or end-to-end environment is claimed.

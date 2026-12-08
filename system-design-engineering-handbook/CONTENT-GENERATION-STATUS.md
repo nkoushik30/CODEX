@@ -1,3 +1,7 @@
+## Dedicated topic update · Distributed Identifiers
+
+[Distributed Identifiers](10-distributed-identifiers/README.md): Dedicated UUID/ULID/Snowflake guarantees lesson, injected-time generator with worker/sequence/rollback checks, three passing tests and separate task/scenario/interview/assessment materials. It does not coordinate workers or persist state.
+
 ## Dedicated topic update · Data Distribution
 
 [Data Distribution](10-data-distribution/README.md): Dedicated partition strategy, hot-key and migration lesson, deterministic rendezvous-hash ownership helper with three tests, plus separate tasks/scenario/interview/assessment materials. It assigns owners only; it does not migrate data.
