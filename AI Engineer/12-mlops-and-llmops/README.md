@@ -22,3 +22,5 @@ Build a release pipeline that validates data/model/prompt changes and records li
 ## Completion evidence
 
 Submit source and setup instructions, a test or evaluation report, error analysis, known limitations, and a short explanation of trade-offs. Reading alone does not complete this phase.
+
+See [model lineage and release workflow](chapters/01-lineage-and-model-release.md) for gated promotion and rollback.

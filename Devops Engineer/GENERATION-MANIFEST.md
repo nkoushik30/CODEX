@@ -2,10 +2,10 @@
 
 Snapshot: 2026-12-08.
 
-- Phase 2 now contains SDLC, service architecture, API contracts and health/configuration chapters.
+- Application chapters now cover lifecycle, architecture, API contracts, health/config and artifact build/release fundamentals.
 - Status ledger: [CONTENT-GENERATION-STATUS.md](CONTENT-GENERATION-STATUS.md).
-- Next file: `02-application-fundamentals/builds-dependencies-and-artifacts/chapters/01-artifact-builds-and-semver.md`.
-- Research: official references remain unverified due HTTP tunnel 403.
-- Validation: Markdown links checked; Bash inventory example syntax/runtime passed. No live service/AWS resources.
+- Next file: `02-application-fundamentals/web-data-and-caching/chapters/01-reverse-proxies-and-data-stores.md`.
+- Research: external sources remain unverified due HTTP tunnel 403.
+- Validation: Markdown links checked; Bash sample syntax/runtime passed. No builds/AWS resources were run.
 
 All phases remain incomplete.

@@ -17,3 +17,5 @@ A software bill of materials (SBOM) records included components. Provenance reco
 ## References
 
 Maven: <https://maven.apache.org/guides/> · Gradle: <https://docs.gradle.org/current/userguide/userguide.html> · npm: <https://docs.npmjs.com/> · SPDX: <https://spdx.dev/>
+
+For immutable builds and versioning, see [artifact builds and SemVer](chapters/01-artifact-builds-and-semver.md).
