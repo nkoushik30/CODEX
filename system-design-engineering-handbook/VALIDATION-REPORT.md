@@ -504,3 +504,13 @@ The executable examples are bounded deterministic models. They do not establish 
 | DNS TTL model | 3 tests passed |
 | Public DNS, recursion, DNSSEC, transport loss/congestion, WAN | Not tested |
 | Markdown files and relative links | 1087 files, 1588 links, 0 errors |
+
+## System Design Phase 2 · HTTP/TLS · 2026-12-08
+
+| Check | Result |
+|---|---|
+| HTTP/1.1 over loopback TLS | 2 tests passed |
+| Explicit local certificate trust and wrong-hostname rejection | Passed |
+| Reused HTTPS connection across two requests | Passed |
+| HTTP/2, HTTP/3, reverse proxy, public CA, cache, production TLS policy | Not tested |
+| Markdown files and relative links | 1088 files, 1590 links, 0 errors |

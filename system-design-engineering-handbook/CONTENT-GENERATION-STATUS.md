@@ -378,3 +378,7 @@ Snapshot on 2026-12-08. The introductory package is drafted, sourced and validat
 ## Phase 2 · Transport and DNS integration
 
 Transport theory now covers TCP flow/congestion details, QUIC 0-RTT risks and RFC references; five Java model checks and two local TCP/UDP socket tests pass. DNS now has a wire-format encoder/parser and loopback A/AAAA responder; six wire checks and three TTL model checks pass. Neither package claims WAN, resolver-recursion, DNSSEC or public propagation testing.
+
+## Phase 2 · HTTP and HTTPS validation
+
+Added a localhost HTTP/1.1-over-TLS fixture. Two tests pass for an explicitly trusted ephemeral certificate, rejection of a trusted certificate with the wrong hostname, and reuse across requests. HTTP/2/3, proxy and public CA behavior were not run.
