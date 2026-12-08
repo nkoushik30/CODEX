@@ -1,6 +1,7 @@
 ## Dedicated topic verification · Java Capstone booking slice
 
-Markdown link validation covered 703 files and 1133 relative links with zero errors. The existing three Python interval tests pass. Java 21 source for booking overlap, cancellation, key-bound idempotency and a check runner is included, but this image has Java runtime only and no `javac`; compilation/runtime validation remains pending. The Java slice uses synchronized in-memory state, not a database/full stack.
+Markdown link validation covered 704 files and 1138 relative links with zero errors. OpenAPI YAML parsing succeeded and the booking paths are present. Java 21 source compilation and `BookingServiceCheck` passed through the Java source launcher using `ToolProvider`; the `javac` executable is absent from PATH. Three Python overlap tests also pass. The SQL migration was not run against PostgreSQL. The Java domain slice uses synchronized in-memory state and is not a full Spring/web application.
+
 
 ## Dedicated topic verification · Java Full Stack Capstone
 

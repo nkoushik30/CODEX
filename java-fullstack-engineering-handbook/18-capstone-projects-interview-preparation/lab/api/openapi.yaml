@@ -1,0 +1,144 @@
+openapi: 3.1.0
+info:
+  title: Booking Capstone API
+  version: 1.0.0
+  description: Teaching contract; authentication provider and payment integration are deployment-specific.
+servers:
+  - url: https://api.example.invalid/v1
+security:
+  - bearerAuth: []
+paths:
+  /providers/{providerId}/availability:
+    get:
+      operationId: getAvailability
+      parameters:
+        - in: path
+          name: providerId
+          required: true
+          schema: { type: string, format: uuid }
+        - in: query
+          name: from
+          required: true
+          schema: { type: string, format: date-time }
+        - in: query
+          name: to
+          required: true
+          schema: { type: string, format: date-time }
+        - in: query
+          name: cursor
+          schema: { type: string }
+      responses:
+        '200':
+          description: Available intervals; booking transaction remains authoritative.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [slots]
+                properties:
+                  slots:
+                    type: array
+                    items: { $ref: '#/components/schemas/Slot' }
+                  nextCursor: { type: [string, 'null'] }
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+  /bookings:
+    post:
+      operationId: createBooking
+      parameters:
+        - in: header
+          name: Idempotency-Key
+          required: true
+          schema: { type: string, minLength: 1, maxLength: 128 }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/CreateBooking' }
+      responses:
+        '201':
+          description: Booking created.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Booking' }
+        '200': { description: Idempotent replay of the original response. }
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+        '409': { description: Slot conflict or idempotency key payload mismatch. }
+        '429': { description: Rate limit exceeded. }
+  /bookings/{bookingId}:
+    get:
+      operationId: getBooking
+      parameters:
+        - in: path
+          name: bookingId
+          required: true
+          schema: { type: string, format: uuid }
+      responses:
+        '200':
+          description: Booking visible to authorized tenant member.
+          headers:
+            ETag:
+              schema: { type: string }
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Booking' }
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+        '404': { description: Not found in caller's tenant scope. }
+    delete:
+      operationId: cancelBooking
+      parameters:
+        - in: path
+          name: bookingId
+          required: true
+          schema: { type: string, format: uuid }
+        - in: header
+          name: If-Match
+          required: true
+          schema: { type: string }
+      responses:
+        '204': { description: Booking cancelled. }
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '403': { $ref: '#/components/responses/Forbidden' }
+        '404': { description: Not found in caller's tenant scope. }
+        '409': { description: Booking is no longer cancellable. }
+        '412': { description: ETag version is stale. }
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+  schemas:
+    Slot:
+      type: object
+      required: [start, end]
+      properties:
+        start: { type: string, format: date-time }
+        end: { type: string, format: date-time }
+    CreateBooking:
+      type: object
+      required: [providerId, start, end]
+      properties:
+        providerId: { type: string, format: uuid }
+        start: { type: string, format: date-time }
+        end: { type: string, format: date-time }
+    Booking:
+      type: object
+      required: [id, providerId, start, end, status, version]
+      properties:
+        id: { type: string, format: uuid }
+        providerId: { type: string, format: uuid }
+        start: { type: string, format: date-time }
+        end: { type: string, format: date-time }
+        status: { type: string, enum: [CONFIRMED, CANCELLED, COMPLETED] }
+        version: { type: integer, minimum: 0 }
+  responses:
+    BadRequest:
+      description: Invalid request.
+    Unauthorized:
+      description: Authentication required.
+    Forbidden:
+      description: Caller lacks permission.

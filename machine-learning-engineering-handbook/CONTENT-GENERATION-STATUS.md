@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Recommendation Systems](14-recommendation-systems/theory.md) now covers candidate/ranker architecture, collaborative/content methods, cold start and biased evaluation; the toy similarity/filter fixture passes and answer sets are separate.
+[Generative AI Fundamentals](15-generative-ai-fundamentals/theory.md) now covers model lifecycle, generation controls, cost, safety and evaluation; context/cost helpers pass three tests and the package includes separate practice and assessment solutions.
 
 ## Opening package snapshot
 

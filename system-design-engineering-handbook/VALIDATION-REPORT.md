@@ -1,3 +1,7 @@
+## Dedicated topic verification · Scale the Design
+
+Markdown link validation covered 735 files and 1164 relative links with zero errors. Two tests passed for replica capacity/efficiency arithmetic and invalid scale inputs. This does not measure a live deployment or bottleneck migration.
+
 ## Dedicated topic verification · Identify Bottlenecks
 
 Markdown link validation covered 725 files and 1153 relative links with zero errors. Two tests passed for backlog growth and constant-rate drain arithmetic. No queueing simulation, distributed trace or service profile was executed.

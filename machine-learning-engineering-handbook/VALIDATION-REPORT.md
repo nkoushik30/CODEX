@@ -1,3 +1,11 @@
+## Supplemental verification · Deep Learning Fundamentals
+
+Two standard-library tests passed for scalar linear-neuron gradient arithmetic, one gradient step and invalid inputs. This supplements the Phase 11 neural-network package; it does not validate deep-network backpropagation or framework training.
+
+## Dedicated topic verification · Generative AI Fundamentals
+
+Markdown link validation covered 736 files and 1130 relative links with zero errors. Three tests passed for context budget boundaries, token-cost arithmetic and invalid values. Tokenization was not performed and no model provider/API was called.
+
 ## Dedicated topic verification · Recommendation Systems
 
 Markdown link validation covered 716 files and 1108 relative links with zero errors. Three standard-library tests passed for vector cosine, seen-item filtering and shape validation. No recommender training, interaction dataset, bias correction or online evaluation was run.

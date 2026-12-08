@@ -74,7 +74,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 14 | Step 4 — Design data models | [Design Data Models](14-design-data-models/theory.md). Dedicated relational/document/key-value, index/partition, ownership and evolution choices; two idempotency/invariant checks pass with separate practice, scenarios, interviews and assessment key. No concurrent database test ran. |
 | 14 | Step 5 — Create the baseline architecture | [Create the Baseline Architecture](14-baseline-architecture/theory.md). Dedicated baseline workflow, component/flow/trust/recovery requirements and validation; two component completeness checks pass with separate tasks, scenarios, interviews and assessment key. |
 | 14 | Step 6 — Identify bottlenecks | [Identify Bottlenecks](14-identify-bottlenecks/theory.md). Dedicated tracing, profiling, USE/RED, resource limits and experiment method; two queue saturation/drain checks pass with separate tasks, scenarios, interviews and assessment key. |
-| 14 | Step 7 — Scale the design | Phase coverage. Dedicated package pending. |
+| 14 | Step 7 — Scale the design | [Scale the Design](14-scale-the-design/theory.md). Dedicated compute/data scaling, queues/caches, partitioning and validation tradeoffs; two replica capacity tests pass with separate practice, scenarios, interviews and assessment answers. No infrastructure was scaled. |
 | 14 | Step 8 — Address reliability | Phase coverage. Dedicated package pending. |
 | 14 | Step 9 — Address security | Phase coverage. Dedicated package pending. |
 | 14 | Step 10 — Explain trade-offs | Phase coverage. Dedicated package pending. |

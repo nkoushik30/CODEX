@@ -229,7 +229,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated batch
 
-[Java Full Stack Capstone](18-capstone-projects-interview-preparation/theory.md) now includes a standard-library Java booking domain slice for overlap, idempotency and cancellation, in addition to project milestones and interview materials. It is not compiled here because `javac` is absent.
+[Java Full Stack Capstone](18-capstone-projects-interview-preparation/theory.md) now includes a booking domain slice, tenant-aware PostgreSQL schema with slot exclusion/idempotency/outbox tables, and an OpenAPI contract. The Java source compiled and its check runner passed via the source launcher; the schema was not run against a database.
 
 ## Opening package snapshot
 
