@@ -229,7 +229,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated batch
 
-[AWS Fundamentals](16-aws-fundamentals/theory.md) now covers IAM, VPC, compute, storage, reliability and cost; its policy-shape fixture passes and separate practice/assessment answers are included.
+[Deployment Architectures](16-deployment-architectures/theory.md) now compares topology and release strategies, resilience, state recovery and cost, with local canary guard tests and separate practice answers.
 
 ## Opening package snapshot
 

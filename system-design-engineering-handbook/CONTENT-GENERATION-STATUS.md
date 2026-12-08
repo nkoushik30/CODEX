@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Storage Systems](13-storage-systems/theory.md) now compares storage models, capacity, durability and recovery, with a tested capacity/restore calculator and separate practice materials.
+[Search Systems](13-search-systems/theory.md) now covers indexing, ranking, vector retrieval, freshness and operations; local lag tests pass and separate scenarios/assessment solutions are included.
 
 ## Opening package snapshot
 

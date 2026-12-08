@@ -1,3 +1,7 @@
+## Dedicated topic verification · Sequence Modeling
+
+Markdown link validation covered 636 files and 1020 relative links with zero errors. Three tests passed for masked token accuracy, padding and empty-mask validation. No RNN/HMM/CRF model was trained.
+
 ## Dedicated topic verification · Word Embeddings
 
 Markdown link validation covered 626 files and 1009 relative links with zero errors. Three standard-library tests passed for cosine similarity, zero-vector validation and table memory arithmetic. No corpus or embedding model was trained.

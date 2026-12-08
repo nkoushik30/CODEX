@@ -61,7 +61,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 13 | Text processing fundamentals | [Text Processing Fundamentals](13-text-processing-fundamentals/theory.md). Dedicated Unicode, tokenization, vectorization, leakage and text safety lesson; three standard-library normalization/token tests pass, with separate practice and assessment solutions. The fixture is not a multilingual tokenizer. |
 | 13 | Traditional NLP | [Traditional NLP](13-traditional-nlp/theory.md). Dedicated sparse features, NB/linear/sequence models, leakage-safe evaluation and operations; two tiny-corpus NB tests pass, with separate practice, scenarios, interviews and assessment key. No generalization claim from the toy corpus. |
 | 13 | Word embeddings | [Word Embeddings](13-word-embeddings/theory.md). Dedicated skip-gram/CBOW/GloVe, geometry, evaluation, bias and deployment lesson; cosine/memory arithmetic has three passing tests and separate practice, scenarios, interview and assessment materials. No embedding model was trained. |
-| 13 | Sequence modeling | Phase coverage. Dedicated package pending. |
+| 13 | Sequence modeling | [Sequence Modeling](13-sequence-modeling/theory.md). Dedicated HMM/CRF/RNN/LSTM/GRU, masking, leakage and streaming lesson; three synthetic mask/padding tests pass, with separate practical/scenario/interview/assessment materials. No sequence model was trained. |
 | 13 | Attention and Transformers | Phase coverage. Dedicated package pending. |
 | 13 | Transformer-based NLP models | Phase coverage. Dedicated package pending. |
 | 13 | NLP projects | Phase coverage. Dedicated package pending. |

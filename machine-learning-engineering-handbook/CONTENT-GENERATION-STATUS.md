@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Word Embeddings](13-word-embeddings/theory.md) now covers static embedding methods, geometry, evaluation, bias and OOV handling, with tested cosine/memory helpers and separate practice solutions.
+[Sequence Modeling](13-sequence-modeling/theory.md) now covers classical/neural sequence models, masks, splits and streaming; synthetic mask/padding tests pass and practice materials have separate solutions.
 
 ## Opening package snapshot
 

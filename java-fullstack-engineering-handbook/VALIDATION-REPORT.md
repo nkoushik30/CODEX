@@ -1,3 +1,7 @@
+## Dedicated topic verification · Deployment Architectures
+
+Markdown link validation covered 632 files and 1054 relative links with zero errors. Three tests passed for canary threshold decisions and invalid bounds. No deployment platform, traffic cohort or statistical confidence analysis was exercised.
+
 ## Dedicated topic verification · AWS Fundamentals
 
 Markdown link validation covered 622 files and 1043 relative links with zero errors. Two local tests passed for narrowly defined wildcard action/public principal checks. It is not an IAM policy simulator, and no AWS resource or account was accessed.

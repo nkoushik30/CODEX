@@ -65,7 +65,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 12 | Advanced architectural patterns | [Advanced Architectural Patterns](12-advanced-architectural-patterns/theory.md). Dedicated CQRS/event sourcing, cells, sharding, cache, multi-region and control patterns; shard/cache helper has three passing tests and separate practice/scenario/interview/assessment material. |
 | 12 | Spring Cloud implementation | [Spring Cloud Implementation](12-spring-cloud-implementation/theory.md). Dedicated config, discovery, gateway, client, resilience, security and testing lesson; three timeout-budget policy tests pass. Spring/registry/network dependencies were not run. |
 | 13 | Storage systems | [Storage Systems](13-storage-systems/theory.md). Dedicated block/file/object/database, capacity, durability, operations and recovery tradeoffs; three capacity/restore tests pass, with separate practice, scenario, interview and assessment solutions. |
-| 13 | Search systems | Phase coverage. Dedicated package pending. |
+| 13 | Search systems | [Search Systems](13-search-systems/theory.md). Dedicated analyzers, inverted/vector/hybrid retrieval, indexing, consistency, authorization and operations; three freshness helper tests pass, with separate practice/scenarios/interviews/assessment. No search engine or relevance benchmark was run. |
 | 13 | Probabilistic data structures | Phase coverage. Dedicated package pending. |
 | 13 | Data processing | Phase coverage. Dedicated package pending. |
 | 14 | Step 1 — Clarify the problem | Phase coverage. Dedicated package pending. |
