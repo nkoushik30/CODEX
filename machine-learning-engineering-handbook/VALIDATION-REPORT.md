@@ -1,3 +1,7 @@
+## Dedicated topic verification · Classical Forecasting
+
+Markdown link validation covered 686 files and 1075 relative links with zero errors. Two tests passed for seasonal-naive repetition and insufficient history handling. No ARIMA/exponential-smoothing fit or backtest ran.
+
 ## Dedicated topic verification · Time Series Fundamentals
 
 Markdown link validation covered 676 files and 1064 relative links with zero errors. Three tests passed for chronological split, MAE arithmetic and invalid cutoff. No statistical diagnostic or forecasting fit was executed.

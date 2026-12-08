@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Time Series Fundamentals](14-time-series-fundamentals/theory.md) now covers decomposition, leakage-safe features, rolling validation and metrics; chronological split/MAE fixtures pass and answer files are separate.
+[Classical Forecasting](14-classical-forecasting/theory.md) now covers smoothing/ARIMA choices and diagnostics, with a tested seasonal-naive baseline and separate answer sets.
 
 ## Opening package snapshot
 

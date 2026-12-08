@@ -1,3 +1,7 @@
+## Dedicated topic verification · High-Level System Design
+
+Markdown link validation covered 682 files and 1109 relative links with zero errors. Two tests passed for downstream fanout arithmetic and invalid retry factor. No service capacity or system throughput was benchmarked.
+
 ## Dedicated topic verification · Software Architecture
 
 Markdown link validation covered 672 files and 1098 relative links with zero errors. Two tests passed for acyclic and cyclic declared module graphs. This does not analyze Java bytecode or runtime dependency behavior.

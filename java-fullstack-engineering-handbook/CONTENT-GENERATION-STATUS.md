@@ -229,7 +229,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated batch
 
-[Software Architecture](17-software-architecture/theory.md) now covers structures, quality attributes, Java dependency boundaries and architecture fitness, with tested cycle detection and separate practice answers.
+[High-Level System Design](17-high-level-system-design/theory.md) now gives an end-to-end design method and case exercises; its fanout calculator passes, with separate scenario and assessment solutions.
 
 ## Opening package snapshot
 

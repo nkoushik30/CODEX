@@ -1,3 +1,7 @@
+## Dedicated topic verification · Design APIs
+
+Markdown link validation covered 695 files and 1120 relative links with zero errors. Three tests passed for payload-bound idempotency, conflict rejection and cursor round-trip. The fixture is in-memory and its cursor is not authenticated or connected to an API.
+
 ## Dedicated topic verification · Estimate Scale
 
 Markdown link validation covered 685 files and 1109 relative links with zero errors. Three tests passed for requests/day conversion, Little’s Law concurrency, replicated storage arithmetic and invalid input. These calculations do not validate workload assumptions.

@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Estimate Scale](14-estimate-scale/theory.md) now covers traffic, concurrency, storage, bandwidth, uncertainty and headroom with tested unit-aware helpers and separate practice solutions.
+[Design APIs](14-design-apis/theory.md) now covers resource contracts, idempotency, concurrency and pagination; retry/cursor helpers pass local tests and separate practice solutions are included.
 
 ## Opening package snapshot
 
