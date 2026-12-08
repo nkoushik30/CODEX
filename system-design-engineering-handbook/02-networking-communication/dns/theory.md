@@ -1,0 +1,9 @@
+# DNS architecture and caching
+
+DNS maps names to typed records through a distributed hierarchy. A stub resolver asks a recursive resolver. The resolver can query root, top-level-domain and authoritative servers, following referrals until it obtains an answer or negative result. Caches reduce repeated work and latency. A cached response can be stale until TTL expiration, while local resolver state adds another diagnostic layer.
+
+A records map names to IPv4 addresses. AAAA records map names to IPv6 addresses. CNAME aliases one name to another. MX identifies mail exchangers with preference ordering. TXT carries text used by several protocols. Delegation assigns authority for child zones. Recursive resolver configuration and root hints affect the lookup path.
+
+A recursive resolver returns cached data while fresh or obtains authoritative data through delegation. TTL bounds the cache lifetime of an answer under DNS rules, though clients can have additional caching and established connections may outlive a lookup. Negative answers can also be cached. Changing authoritative data does not erase existing caches. Plan record changes around the prior TTL and resolver populations. DNS failover depends on health detection, update propagation, cache expiration and client behavior. It is not an instantaneous switch.
+
+DNS based load distribution does not replace application health checks, connection draining or capacity planning. Observe name, record type, response, TTL, resolver and timestamp. The lab only models TTL expiration and a synthetic upstream-expiry cap. It sends no queries and does not implement recursion, CNAME chains, DNSSEC or negative caching. Three local tests pass. [RFC 1034](https://www.rfc-editor.org/rfc/rfc1034) · [RFC 1035](https://www.rfc-editor.org/rfc/rfc1035) · [IANA DNS parameters](https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml)

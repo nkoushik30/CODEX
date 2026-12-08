@@ -26,9 +26,13 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 [Advanced Python](01-python-programming/advanced-python/theory.md) includes 16 practical tasks, five practical scenarios, 25 interview questions and 35 assessment questions, with separate solution files.
 
-## Current dedicated batch
+## Earlier dedicated batch
 
 [Professional Python development](01-python-programming/professional-python/theory.md) has practical exercises, five scenarios, 25 interview questions and 35 assessment items with separate solutions.
+
+## Current dedicated batch
+
+[Linear algebra for Machine Learning](02-mathematics-for-machine-learning/linear-algebra/theory.md) has practical exercises, five scenarios, 25 interview questions and 35 assessment questions, with separate solutions. See the depth audit for remaining syllabus coverage.
 
 ## Opening package snapshot
 

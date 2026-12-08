@@ -44,9 +44,13 @@ Verified that the package contains 16 practical tasks, five scenarios, 25 interv
 
 [Networking foundations](02-networking-communication/networking-foundations/theory.md). Seven CPython 3.12 tests pass on longest-prefix route selection, IPv4/IPv6, port policy, address scope and mixed-family rejection. The lab sends no packets and does not verify live routes or firewalls.
 
-## Current dedicated batch verification
+## Earlier dedicated batch
 
 [Transport protocols](02-networking-communication/transport-protocols/theory.md). Java 21 bounded model verifier passed five checks over symbolic handshake, capped retry interval and window minimum. No sockets or network packets were used. It does not exercise real TCP/UDP/QUIC, congestion control or loss recovery.
+
+## Current dedicated batch verification
+
+[DNS](02-networking-communication/dns/theory.md) has practical exercises, five scenarios, 25 interview questions and 35 assessment questions, with separate solutions. Three CPython 3.12 tests pass for synthetic TTL expiry, upstream expiry cap and invalid times. The lab sends no query and does not exercise recursion, DNSSEC or resolver propagation.
 
 ## Opening package snapshot
 

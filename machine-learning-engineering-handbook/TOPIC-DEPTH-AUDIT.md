@@ -10,7 +10,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 1 | Object-oriented programming | [Object-oriented Python](01-python-programming/object-oriented-programming/theory.md). Covers classes and instances, attribute ownership and binding, special methods and dataclasses, abstraction, multiple inheritance and C3, composition, polymorphism and the SOLID principles in a verified feature pipeline. |
 | 1 | Advanced Python | [Advanced Python](01-python-programming/advanced-python/theory.md). Dedicated material includes the runnable lab, practical tasks, five scenarios, 25 interviews and separate assessment solutions. The syllabus contains additional subtopics to continue. |
 | 1 | Professional Python development | [Professional Python development](01-python-programming/professional-python/theory.md). Dedicated topic package includes code, practical tasks, scenarios, interviews and a separate assessment key. Further syllabus depth and integration remain pending. |
-| 2 | Linear algebra | Phase coverage. Dedicated package pending. |
+| 2 | Linear algebra | [Linear algebra for Machine Learning](02-mathematics-for-machine-learning/linear-algebra/theory.md). Dedicated package includes a lab, practice, five scenarios, 25 interviews and separate assessment solutions. Further syllabus depth remains pending. |
 | 2 | Calculus | Phase coverage. Dedicated package pending. |
 | 2 | Probability | Phase coverage. Dedicated package pending. |
 | 2 | Probability distributions | Phase coverage. Dedicated package pending. |

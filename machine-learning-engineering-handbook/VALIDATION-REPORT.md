@@ -44,9 +44,13 @@ Verified that the package contains 16 practical tasks, five scenarios, 25 interv
 
 [Advanced Python](01-python-programming/advanced-python/theory.md). Seven CPython 3.12 tests pass on lazy transforms, generator return values, closure/decorator metadata, staged rollback, regex validation and async tasks. No model or production throughput was measured.
 
-## Current dedicated batch verification
+## Earlier dedicated batch
 
 [Professional Python development](01-python-programming/professional-python/theory.md). The adjacent CPython 3.12 exception-boundary lab passed four tests. The package topic discusses virtual environments, packaging, test boundaries, config and experiment metadata. Clean artifact install, pytest/Ruff toolchain, Conda environment and multi-platform reproducibility were not executed.
+
+## Current dedicated batch verification
+
+[Linear algebra for Machine Learning](02-mathematics-for-machine-learning/linear-algebra/theory.md) has practical exercises, five scenarios, 25 interview questions and 35 assessment questions, with separate solutions. Four CPython 3.12 tests pass for dot product, matrix-vector values and shape, transpose and incompatible dimensions. No optimized numerical library or conditioning benchmark was evaluated.
 
 ## Opening package snapshot
 

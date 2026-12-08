@@ -26,9 +26,13 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 [Networking foundations](02-networking-communication/networking-foundations/theory.md) includes 16 practical tasks, five practical scenarios, 25 interview questions and 35 assessment questions, with separate solution files.
 
-## Current dedicated batch
+## Earlier dedicated batch
 
 [Transport protocols](02-networking-communication/transport-protocols/theory.md) has practical exercises, five scenarios, 25 interview questions and 35 assessment items with separate solutions.
+
+## Current dedicated batch
+
+[DNS](02-networking-communication/dns/theory.md) has practical exercises, five scenarios, 25 interview questions and 35 assessment questions, with separate solutions. See the depth audit for remaining syllabus coverage.
 
 ## Opening package snapshot
 

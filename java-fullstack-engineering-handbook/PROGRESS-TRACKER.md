@@ -1721,3 +1721,12 @@ Use these boxes to record your own work. Availability lives in [content status](
 - [ ] [Scenarios](03-advanced-java/exception-handling/scenarios.md)
 - [ ] [Interview questions](03-advanced-java/exception-handling/interview-questions.md)
 - [ ] [Assessment](03-advanced-java/exception-handling/assessment.md)
+
+## Dedicated study · Java Collections Framework
+
+- [ ] [Java Collections Framework](03-advanced-java/java-collections-framework/theory.md)
+- [ ] [Practice](03-advanced-java/java-collections-framework/practical-tasks.md)
+- [ ] [Scenarios](03-advanced-java/java-collections-framework/scenarios.md)
+- [ ] [Interview questions](03-advanced-java/java-collections-framework/interview-questions.md)
+- [ ] [Assessment](03-advanced-java/java-collections-framework/assessment.md)
+- [Java Collections Framework](03-advanced-java/java-collections-framework/theory.md) with [practice](03-advanced-java/java-collections-framework/practical-tasks.md) and [assessment](03-advanced-java/java-collections-framework/assessment.md).

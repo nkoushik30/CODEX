@@ -2019,3 +2019,4 @@ Use these checkboxes to record your own evidence. Material availability is in [c
 - [ ] [Scenarios](02-networking-communication/transport-protocols/scenarios.md)
 - [ ] [Interview questions](02-networking-communication/transport-protocols/interview-questions.md)
 - [ ] [Assessment](02-networking-communication/transport-protocols/assessment.md)
+- [DNS](02-networking-communication/dns/theory.md) with [practice](02-networking-communication/dns/practical-tasks.md) and [assessment](02-networking-communication/dns/assessment.md).

@@ -4,9 +4,9 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `02-mathematics-for-machine-learning/linear-algebra/theory.md`.
+**Exact next dedicated chapter:** `02-mathematics-for-machine-learning/calculus/theory.md`.
 
-Most recent dedicated package: [Professional Python development](01-python-programming/professional-python/theory.md). It has a local verified fixture and separate practice, scenario, interview and assessment material.
+Most recent dedicated package: [Linear algebra for Machine Learning](02-mathematics-for-machine-learning/linear-algebra/theory.md). Practice, scenario, interview, assessment and validation records accompany the topic.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

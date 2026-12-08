@@ -1,0 +1,11 @@
+# Linear algebra for Machine Learning
+
+Linear algebra describes scalars, vectors, matrices and higher-rank tensors. It supplies the language for features, parameters, embeddings, batches and model transformations. This chapter uses small pure Python examples to expose shape and arithmetic. Large arrays typically use optimized numerical libraries, but the same dimension reasoning applies.
+
+A scalar is one value, a vector is an ordered coordinate sequence, a matrix is a rectangular array and a tensor generalizes to multiple axes. Shape carries meaning. A batch of 32 examples with 10 features might be (32,10). A weight matrix of shape (4,10) maps each row to four outputs under a row-vector convention. State the convention before multiplying.
+
+A dot product sums pairwise products of equal-length vectors. For x=(1,2) and w=(3,4), w·x=11. A matrix-vector product computes a dot product between each matrix row and the vector. For W=((1,3),(2,-2)) and x=(2,-1), Wx=(-1,6). A transpose swaps axes. Matrix multiplication composes transformations and is generally not commutative.
+
+A vector space supports addition and scalar multiplication under axioms including closure. A basis is independent and spans the space. A change of basis changes coordinates. Rank gives the dimension of the matrix column space. A square full-rank matrix is invertible. For numerical work, solve systems with a suitable factorization rather than explicitly forming the inverse. Eigenvectors preserve direction under a square transformation. Singular value decomposition applies to rectangular matrices and exposes ranked directions and scales. Conditioning and rounding matter beyond these small examples.
+
+A linear model computes weighted feature sums, optionally with bias. Preserve batch and feature axes and ordered schemas. Dot-product attention and dimensionality reduction use matrix operations, but their training and numerical behavior require further study. The four lab tests cover dot product, matrix-vector multiplication, transpose and shape errors on exact-valued small fixtures. They do not establish model quality or numerical stability. [NumPy array concepts](https://numpy.org/doc/stable/user/basics.creation.html) · [NumPy linear algebra](https://numpy.org/doc/stable/reference/routines.linalg.html)

@@ -10,7 +10,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 1 | Java programming fundamentals | [Java strings, command line and I/O](01-core-java/java-programming-fundamentals/chapters/03-strings-command-line-and-io.md). Three dedicated chapters now cover program structure, types, operators, control flow, methods, arrays, strings, command-line arguments, Scanner and BufferedReader. |
 | 2 | Object-Oriented Programming | [Abstraction and interfaces](02-object-oriented-programming/abstraction-and-interfaces/theory.md). Dedicated material includes the runnable lab, practical tasks, five scenarios, 25 interviews and separate assessment solutions. The syllabus contains additional subtopics to continue. |
 | 3 | Exception handling | [Exception handling](03-advanced-java/exception-handling/theory.md). Dedicated topic package includes code, practical tasks, scenarios, interviews and a separate assessment key. Further syllabus depth and integration remain pending. |
-| 3 | Java Collections Framework | Phase coverage. Dedicated package pending. |
+| 3 | Java Collections Framework | [Java Collections Framework](03-advanced-java/java-collections-framework/theory.md). Dedicated package includes a lab, practice, five scenarios, 25 interviews and separate assessment solutions. Further syllabus depth remains pending. |
 | 3 | Generics | Phase coverage. Dedicated package pending. |
 | 3 | Functional programming | Phase coverage. Dedicated package pending. |
 | 3 | Multithreading and concurrency | Phase coverage. Dedicated package pending. |

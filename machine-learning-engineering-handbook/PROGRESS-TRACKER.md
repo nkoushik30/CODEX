@@ -2171,3 +2171,4 @@ Use these boxes to record your own evidence. Published content availability is i
 - [ ] [Scenarios](01-python-programming/professional-python/scenarios.md)
 - [ ] [Interview questions](01-python-programming/professional-python/interview-questions.md)
 - [ ] [Assessment](01-python-programming/professional-python/assessment.md)
+- [Linear algebra for Machine Learning](02-mathematics-for-machine-learning/linear-algebra/theory.md) with [practice](02-mathematics-for-machine-learning/linear-algebra/practical-tasks.md) and [assessment](02-mathematics-for-machine-learning/linear-algebra/assessment.md).

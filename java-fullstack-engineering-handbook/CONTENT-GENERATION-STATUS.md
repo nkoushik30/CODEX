@@ -30,9 +30,17 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 [Abstraction and interfaces](02-object-oriented-programming/abstraction-and-interfaces/theory.md) includes 12 practical tasks, five practical scenarios, 25 interview questions and 30 assessment questions, with separate solution files.
 
-## Current dedicated batch
+## Earlier dedicated batch
 
 [Exception handling](03-advanced-java/exception-handling/theory.md) has practical exercises, five scenarios, 25 interview questions and 30 assessment items with separate solutions.
+
+## Earlier dedicated batch
+
+[Java Collections Framework](03-advanced-java/java-collections-framework/theory.md) has practical exercises, five scenarios, 25 interview questions and 30 assessment questions with separate solutions.
+
+## Current dedicated batch
+
+[Java Collections Framework](03-advanced-java/java-collections-framework/theory.md) has practical exercises, five scenarios, 25 interview questions and 30 assessment questions, with separate solutions. See the depth audit for remaining syllabus coverage.
 
 ## Opening package snapshot
 

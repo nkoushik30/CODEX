@@ -49,9 +49,17 @@ Verified that the package contains 12 practical tasks, five scenarios, 25 interv
 
 [Abstraction and interfaces](02-object-oriented-programming/abstraction-and-interfaces/theory.md). The Java 21 lab compiles with --release 21 -Xlint:all -Werror and passes five checks over accepted/declined results, validation mismatch, interface default behavior and invalid request inputs. The implementation is local and does not call a payment provider.
 
-## Current dedicated batch verification
+## Earlier dedicated verification
 
 [Exception handling](03-advanced-java/exception-handling/theory.md). Java 21 verifier passed three focused checks on valid input, chained row parse error and propagated I/O failure. Try-with-resources is present in the implementation; primary/suppressed dual failure was not executed in the fixture.
+
+## Earlier dedicated batch
+
+[Java Collections Framework](03-advanced-java/java-collections-framework/theory.md). Java 21 verifier compiled the JDK 21 Collections Framework fixture with `-Xlint:all -Werror` and passed three behavior checks for first-seen distinct order, keyed frequency counts and comparator-based priority removal. It does not measure performance or test concurrent maps.
+
+## Current dedicated batch verification
+
+[Java Collections Framework](03-advanced-java/java-collections-framework/theory.md) has practical exercises, five scenarios, 25 interview questions and 30 assessment questions, with separate solutions. Java 21 verifier compiled with `-Xlint:all -Werror` and passed three checks for stable distinct order, frequency counts and comparator priority removal. It does not measure performance or concurrent maps.
 
 ## Opening package snapshot
 
