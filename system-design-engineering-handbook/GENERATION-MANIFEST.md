@@ -4,9 +4,9 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `02-networking-communication/networking-foundations/theory.md`.
+**Exact next dedicated chapter:** `02-networking-communication/transport-protocols/theory.md`.
 
-Most recent dedicated package: [System Design capacity estimation](01-system-design-fundamentals/capacity-estimation/theory.md). Models active users and concurrency, request rates and mix, retention and replicas, bandwidth, cache, process memory, compute, database connection limits, growth and headroom. The local tests verify estimates under the stated assumptions.
+Most recent dedicated package: [Networking foundations](02-networking-communication/networking-foundations/theory.md). Covers the syllabus scope enumerated in the topic audit, with the executed lab and separate learning materials.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

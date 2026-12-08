@@ -2003,3 +2003,11 @@ Use these checkboxes to record your own evidence. Material availability is in [c
 - [ ] [Workplace scenarios](01-system-design-fundamentals/capacity-estimation/scenarios.md)
 - [ ] [Interview questions](01-system-design-fundamentals/capacity-estimation/interview-questions.md)
 - [ ] [Assessment](01-system-design-fundamentals/capacity-estimation/assessment.md)
+
+## Dedicated study · Networking foundations
+
+- [ ] [Networking foundations](02-networking-communication/networking-foundations/theory.md)
+- [ ] [Practical tasks](02-networking-communication/networking-foundations/practical-tasks.md)
+- [ ] [Scenarios](02-networking-communication/networking-foundations/scenarios.md)
+- [ ] [Interview questions](02-networking-communication/networking-foundations/interview-questions.md)
+- [ ] [Assessment](02-networking-communication/networking-foundations/assessment.md)

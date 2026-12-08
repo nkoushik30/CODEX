@@ -35,11 +35,19 @@ The current dedicated batch link checker covered 108 authored Markdown files and
 
 Verified that the package contains 12 practical tasks, five scenarios, 25 interview questions, and 30 assessment items, with matching separate answer keys. The repository check found zero errors across 117 Markdown files and 346 relative links.
 
-## Current dedicated batch verification
+## Earlier dedicated verification
 
 [Java inheritance and polymorphism](02-object-oriented-programming/inheritance-and-polymorphism/theory.md). Java 21 compilation with `--release 21 -Xlint:all -Werror` passed. The verifier checked nine targeted cases and 6,316 bounded nonnegative quote cases, and matched the exact overload-selection and dynamic-dispatch output. No remote tariff or currency integration was executed.
 
 Verified that the package contains 12 practical tasks, five scenarios, 25 interview questions, and 30 assessment items, with matching separate answer keys. The repository check found zero errors across 126 Markdown files and 374 relative links.
+
+## Earlier dedicated verification
+
+[Abstraction and interfaces](02-object-oriented-programming/abstraction-and-interfaces/theory.md). The Java 21 lab compiles with --release 21 -Xlint:all -Werror and passes five checks over accepted/declined results, validation mismatch, interface default behavior and invalid request inputs. The implementation is local and does not call a payment provider.
+
+## Current dedicated batch verification
+
+[Abstraction and interfaces](02-object-oriented-programming/abstraction-and-interfaces/theory.md). The Java 21 lab compiles with --release 21 -Xlint:all -Werror and passes five checks over accepted/declined results, validation mismatch, interface default behavior and invalid request inputs. The implementation is local and does not call a payment provider.
 
 ## Opening package snapshot
 

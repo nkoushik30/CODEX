@@ -2155,3 +2155,11 @@ Use these boxes to record your own evidence. Published content availability is i
 - [ ] [Workplace scenarios](01-python-programming/object-oriented-programming/scenarios.md)
 - [ ] [Interview questions](01-python-programming/object-oriented-programming/interview-questions.md)
 - [ ] [Assessment](01-python-programming/object-oriented-programming/assessment.md)
+
+## Dedicated study · Advanced Python
+
+- [ ] [Advanced Python](01-python-programming/advanced-python/theory.md)
+- [ ] [Practical tasks](01-python-programming/advanced-python/practical-tasks.md)
+- [ ] [Scenarios](01-python-programming/advanced-python/scenarios.md)
+- [ ] [Interview questions](01-python-programming/advanced-python/interview-questions.md)
+- [ ] [Assessment](01-python-programming/advanced-python/assessment.md)

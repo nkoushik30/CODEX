@@ -24,3 +24,5 @@ Supporting source locations accessed on 2026-12-08. Reference versions support t
 
 - [OpenJDK ArrayList API and implementation](https://raw.githubusercontent.com/openjdk/jdk21u/master/src/java.base/share/classes/java/util/ArrayList.java)
 - [Spring 6.2.15 IoC introduction](https://raw.githubusercontent.com/spring-projects/spring-framework/v6.2.15/framework-docs/modules/ROOT/pages/core/beans/introduction.adoc)
+
+[Abstraction and interfaces](abstraction-and-interfaces/README.md) adds a Java 21 payment contract example, interface and abstract-class comparisons, and separate assessments.

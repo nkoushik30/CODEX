@@ -34,11 +34,15 @@ The current dedicated batch link checker covered 118 authored Markdown files and
 
 Verified that the package contains 14 practical tasks, five scenarios, 25 interview questions, and 35 assessment items, with matching separate answer keys. The repository check found zero errors across 127 Markdown files and 372 relative links.
 
-## Current dedicated batch verification
+## Earlier dedicated verification
 
 [System Design capacity estimation](01-system-design-fundamentals/capacity-estimation/theory.md). Eight CPython 3.12.14 tests passed on synthetic rates, storage and retention, cache and network, compute sizing, connection budgeting and input validation. The local fixture provides a 50 requests/s modeled edge peak and a 28.8 requests/s forecast origin peak under its declared assumptions. Capacity values are estimates and no serving throughput was measured.
 
 Verified that the package contains 16 practical tasks, five scenarios, 25 interview questions, and 35 assessment items, with matching separate answer keys. The repository check found zero errors across 136 Markdown files and 400 relative links.
+
+## Current dedicated batch verification
+
+[Networking foundations](02-networking-communication/networking-foundations/theory.md). Seven CPython 3.12 tests pass on longest-prefix route selection, IPv4/IPv6, port policy, address scope and mixed-family rejection. The lab sends no packets and does not verify live routes or firewalls.
 
 ## Opening package snapshot
 

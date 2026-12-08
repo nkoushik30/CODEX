@@ -18,9 +18,13 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 [Python exceptions, files, modules and packages](01-python-programming/python-fundamentals/chapters/06-exceptions-files-modules-and-packages.md) adds 12 practical tasks, five scenarios, 25 interview questions and 35 assessment questions, with separate worked solutions. See the [topic audit](TOPIC-DEPTH-AUDIT.md) for remaining depth.
 
-## Current dedicated batch
+## Earlier dedicated batch
 
 [Object-oriented Python](01-python-programming/object-oriented-programming/theory.md) adds 16 practical tasks, five scenarios, 25 interview questions and 35 assessment questions, with separate worked solutions. See the [topic audit](TOPIC-DEPTH-AUDIT.md) for remaining depth.
+
+## Current dedicated batch
+
+[Advanced Python](01-python-programming/advanced-python/theory.md) includes 16 practical tasks, five practical scenarios, 25 interview questions and 35 assessment questions, with separate solution files.
 
 ## Opening package snapshot
 

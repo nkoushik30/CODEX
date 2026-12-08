@@ -8,7 +8,7 @@ Source: [the original syllabus](ROADMAP.md).
 |---:|---|---|
 | 1 | Python fundamentals | [Python exceptions, files, modules and packages](01-python-programming/python-fundamentals/chapters/06-exceptions-files-modules-and-packages.md). Adds streaming UTF-8 JSON Lines validation, typed and chained failures, scoped file I/O, staged local publication and package invocation to the earlier runtime, control flow, functions and collections lessons. OOP, Advanced Python and Professional Python development remain separate syllabus modules. |
 | 1 | Object-oriented programming | [Object-oriented Python](01-python-programming/object-oriented-programming/theory.md). Covers classes and instances, attribute ownership and binding, special methods and dataclasses, abstraction, multiple inheritance and C3, composition, polymorphism and the SOLID principles in a verified feature pipeline. |
-| 1 | Advanced Python | Phase coverage. Dedicated package pending. |
+| 1 | Advanced Python | [Advanced Python](01-python-programming/advanced-python/theory.md). Dedicated material includes the runnable lab, practical tasks, five scenarios, 25 interviews and separate assessment solutions. The syllabus contains additional subtopics to continue. |
 | 1 | Professional Python development | Phase coverage. Dedicated package pending. |
 | 2 | Linear algebra | Phase coverage. Dedicated package pending. |
 | 2 | Calculus | Phase coverage. Dedicated package pending. |

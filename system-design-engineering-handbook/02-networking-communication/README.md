@@ -19,3 +19,5 @@ Complete the [guided and independent exercises](PRACTICE.md), then compare with 
 Supporting source locations accessed on 2026-12-08. Reference versions support the cited mechanism areas and do not constitute a verified compatibility matrix for later integration exercises.
 
 - [HTTP Semantics specification source](https://raw.githubusercontent.com/httpwg/http-core/main/rfc9110.xml)
+
+Begin with [networking foundations](networking-foundations/README.md) for subnet, address and packet-path concepts.

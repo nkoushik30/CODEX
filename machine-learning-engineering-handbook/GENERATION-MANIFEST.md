@@ -4,9 +4,9 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `01-python-programming/advanced-python/theory.md`.
+**Exact next dedicated chapter:** `01-python-programming/professional-python/theory.md`.
 
-Most recent dedicated package: [Object-oriented Python](01-python-programming/object-oriented-programming/theory.md). Covers classes and instances, attribute ownership and binding, special methods and dataclasses, abstraction, multiple inheritance and C3, composition, polymorphism and the SOLID principles in a verified feature pipeline.
+Most recent dedicated package: [Advanced Python](01-python-programming/advanced-python/theory.md). Covers the syllabus scope enumerated in the topic audit, with the executed lab and separate learning materials.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

@@ -8,7 +8,7 @@ Source: [the original syllabus](ROADMAP.md).
 |---:|---|---|
 | 1 | Java ecosystem and architecture | Existing opening package. See course index for its actual scope. |
 | 1 | Java programming fundamentals | [Java strings, command line and I/O](01-core-java/java-programming-fundamentals/chapters/03-strings-command-line-and-io.md). Three dedicated chapters now cover program structure, types, operators, control flow, methods, arrays, strings, command-line arguments, Scanner and BufferedReader. |
-| 2 | Object-Oriented Programming | [Classes and objects](02-object-oriented-programming/classes-and-objects/theory.md) and [Java inheritance and polymorphism](02-object-oriented-programming/inheritance-and-polymorphism/theory.md). Adds Java subtype and inheritance patterns, overloading and overriding, dynamic dispatch, static and private method distinctions, and common pricing contract tests. Interface and abstraction depth and the remaining OOP syllabus are still pending. |
+| 2 | Object-Oriented Programming | [Abstraction and interfaces](02-object-oriented-programming/abstraction-and-interfaces/theory.md). Dedicated material includes the runnable lab, practical tasks, five scenarios, 25 interviews and separate assessment solutions. The syllabus contains additional subtopics to continue. |
 | 3 | Exception handling | Phase coverage. Dedicated package pending. |
 | 3 | Java Collections Framework | Phase coverage. Dedicated package pending. |
 | 3 | Generics | Phase coverage. Dedicated package pending. |

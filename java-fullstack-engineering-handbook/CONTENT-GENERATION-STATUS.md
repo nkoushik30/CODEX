@@ -18,9 +18,17 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 [Java classes and objects](02-object-oriented-programming/classes-and-objects/theory.md) adds 12 practical tasks, five scenarios, 25 interview questions and 30 assessment questions, with separate worked solutions. See the [topic audit](TOPIC-DEPTH-AUDIT.md) for remaining depth.
 
-## Current dedicated batch
+## Earlier dedicated batch
 
 [Java inheritance and polymorphism](02-object-oriented-programming/inheritance-and-polymorphism/theory.md) adds 12 practical tasks, five scenarios, 25 interview questions and 30 assessment questions, with separate worked solutions. See the [topic audit](TOPIC-DEPTH-AUDIT.md) for remaining depth.
+
+## Earlier dedicated batch
+
+[Abstraction and interfaces](02-object-oriented-programming/abstraction-and-interfaces/theory.md) includes 12 practical tasks, five practical scenarios, 25 interview questions and 30 assessment questions, with separate solution files.
+
+## Current dedicated batch
+
+[Abstraction and interfaces](02-object-oriented-programming/abstraction-and-interfaces/theory.md) includes 12 practical tasks, five practical scenarios, 25 interview questions and 30 assessment questions, with separate solution files.
 
 ## Opening package snapshot
 

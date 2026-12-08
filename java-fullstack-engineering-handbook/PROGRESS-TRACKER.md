@@ -1705,3 +1705,11 @@ Use these boxes to record your own work. Availability lives in [content status](
 - [ ] [Workplace scenarios](02-object-oriented-programming/inheritance-and-polymorphism/scenarios.md)
 - [ ] [Interview questions](02-object-oriented-programming/inheritance-and-polymorphism/interview-questions.md)
 - [ ] [Assessment](02-object-oriented-programming/inheritance-and-polymorphism/assessment.md)
+
+## Dedicated study · Abstraction and interfaces
+
+- [ ] [Abstraction and interfaces](02-object-oriented-programming/abstraction-and-interfaces/theory.md)
+- [ ] [Practical tasks](02-object-oriented-programming/abstraction-and-interfaces/practical-tasks.md)
+- [ ] [Scenarios](02-object-oriented-programming/abstraction-and-interfaces/scenarios.md)
+- [ ] [Interview questions](02-object-oriented-programming/abstraction-and-interfaces/interview-questions.md)
+- [ ] [Assessment](02-object-oriented-programming/abstraction-and-interfaces/assessment.md)

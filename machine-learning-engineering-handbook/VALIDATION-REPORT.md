@@ -34,11 +34,15 @@ The current dedicated batch link checker covered 114 authored Markdown files and
 
 Verified that the package contains 12 practical tasks, five scenarios, 25 interview questions, and 35 assessment items, with matching separate answer keys. The repository check found zero errors across 122 Markdown files and 339 relative links.
 
-## Current dedicated batch verification
+## Earlier dedicated verification
 
 [Object-oriented Python](01-python-programming/object-oriented-programming/theory.md). Eight CPython 3.12.14 tests passed. They verify checked immutable feature values, subclass-aware factories, composition order, compatible stage output, rejection paths and the cooperative diamond MRO. The fixture uses deterministic synthetic inputs and produces no trained or deployed model metrics.
 
 Verified that the package contains 16 practical tasks, five scenarios, 25 interview questions, and 35 assessment items, with matching separate answer keys. The repository check found zero errors across 131 Markdown files and 367 relative links.
+
+## Current dedicated batch verification
+
+[Advanced Python](01-python-programming/advanced-python/theory.md). Seven CPython 3.12 tests pass on lazy transforms, generator return values, closure/decorator metadata, staged rollback, regex validation and async tasks. No model or production throughput was measured.
 
 ## Opening package snapshot
 
