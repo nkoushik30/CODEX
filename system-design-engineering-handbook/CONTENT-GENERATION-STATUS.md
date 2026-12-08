@@ -1,3 +1,7 @@
+## Dedicated topic update · Site Reliability Engineering
+
+[Site Reliability Engineering](18-site-reliability-engineering/README.md): Error budgets, on-call, toil, incidents and learning with arithmetic fixture and separate solutions. No operational team data was inspected.
+
 ## Dedicated topic update · Load Testing
 
 [Load Testing](18-load-testing/README.md): Open/closed load, tail metrics, overload, safety and analysis with workload arithmetic fixture and separate solutions. No traffic was generated.

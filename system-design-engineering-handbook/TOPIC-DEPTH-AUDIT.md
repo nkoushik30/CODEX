@@ -99,7 +99,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 18 | Metrics and monitoring | [Metrics and Monitoring](18-metrics-monitoring/theory.md). RED/USE, counters/histograms, SLI denominators, cardinality, telemetry gaps and alerts; three arithmetic tests pass with separate tasks and solutions. No metrics backend was used. |
 | 18 | Performance Engineering | [Performance Engineering](18-performance-engineering/theory.md). Workload modeling, RED/USE, tail latency, load methods, queues and optimization; three queue arithmetic tests pass with separate practice and solutions. No load test ran. |
 | 18 | Load Testing | [Load Testing](18-load-testing/theory.md). Workload models, coordinated omission, percentile/saturation measures, safe testing and analysis; three workload helper tests pass with separate tasks and answers. No traffic was generated. |
-| 18 | Site Reliability Engineering | Phase coverage. Dedicated package pending. |
+| 18 | Site Reliability Engineering | [Site Reliability Engineering](18-site-reliability-engineering/theory.md). SLO/error budgets, toil, on-call, incident command and learning; three toil arithmetic tests pass with separate exercises and solutions. No team operations were observed. |
 | 19 | Beginner-level systems | Phase coverage. Dedicated package pending. |
 | 19 | Intermediate-level systems | Phase coverage. Dedicated package pending. |
 | 19 | Advanced-level systems | Phase coverage. Dedicated package pending. |

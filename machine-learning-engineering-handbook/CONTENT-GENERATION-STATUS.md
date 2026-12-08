@@ -1,3 +1,7 @@
+## Dedicated topic update · Amazon Bedrock
+
+[Amazon Bedrock](18-amazon-bedrock/README.md): Foundation model inference, RAG, guardrails, agents, IAM and cost with toy token cost fixture and separate solutions. No AWS API was used.
+
 ## Dedicated topic update · Amazon SageMaker AI
 
 [Amazon SageMaker AI](18-sagemaker-ai/README.md): Managed ML jobs, pipeline, registry, features, hosting and cost with job manifest fixture and separate solutions. No AWS API was used.

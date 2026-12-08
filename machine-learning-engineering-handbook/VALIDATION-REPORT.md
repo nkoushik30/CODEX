@@ -1,3 +1,7 @@
+## Dedicated topic verification · Amazon Bedrock
+
+Repository link audit covered 985 Markdown files and 1426 relative links with zero errors. Three tests passed for toy input/output token cost arithmetic. No AWS price list or model invocation was used.
+
 ## Dedicated topic verification · Amazon SageMaker AI
 
 Repository link audit covered 975 Markdown files and 1414 relative links with zero errors. Three tests passed for toy job manifest fields and immutable image digest prefix. No SageMaker API or model job was run.

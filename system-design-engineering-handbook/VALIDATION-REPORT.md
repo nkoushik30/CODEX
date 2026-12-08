@@ -1,3 +1,7 @@
+## Dedicated topic verification · Site Reliability Engineering
+
+Repository link audit covered 985 Markdown files and 1462 relative links with zero errors. Three tests passed for manual-work annualization arithmetic. No team toil/on-call data or incident process was observed.
+
 ## Dedicated topic verification · Load Testing
 
 Repository link audit covered 975 Markdown files and 1450 relative links with zero errors. Three tests passed for offered request and success-rate arithmetic. No load generator or target system was run.
