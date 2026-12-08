@@ -386,3 +386,7 @@ Added a localhost HTTP/1.1-over-TLS fixture. Two tests pass for an explicitly tr
 ## Phase 2 · Communication architecture outbox
 
 Added a SQLite order/outbox transaction with idempotent inbox projection. Five tests cover atomic rollback, consumer failure rollback, duplicate delivery and the commit-before-ack crash window; three earlier in-memory consumer checks also pass. No broker or multi-host publisher was run.
+
+## Phase 3 · Durable concurrency
+
+Added a SQLite quota ledger with idempotent request decisions and a multiprocessing contention fixture. Five tests, including eight competing worker processes, pass. Scope is one local SQLite file; network partitions and cross-host coordination are not tested.

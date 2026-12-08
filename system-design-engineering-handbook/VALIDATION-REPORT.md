@@ -524,3 +524,13 @@ The executable examples are bounded deterministic models. They do not establish 
 | Atomic write rollback, redelivery, dedupe and consumer transaction rollback | Passed |
 | Broker, multi-host event claiming, distributed effects or production load | Not tested |
 | Markdown files and relative links | 1089 files, 1592 links, 0 errors |
+
+## System Design Phase 3 · Durable concurrency · 2026-12-08
+
+| Check | Result |
+|---|---|
+| SQLite quota admission and replay | 5 tests passed |
+| Eight worker processes competing for capacity 5 | Exactly 5 unique admissions; invariant held |
+| Capacity shrink, rejected replay and unknown tenant validation | Passed |
+| Network partitions, multi-host coordination, production load | Not tested |
+| Markdown files and relative links | 1090 files, 1594 links, 0 errors |
