@@ -40,9 +40,13 @@ Verified that the package contains 12 practical tasks, five scenarios, 25 interv
 
 Verified that the package contains 16 practical tasks, five scenarios, 25 interview questions, and 35 assessment items, with matching separate answer keys. The repository check found zero errors across 131 Markdown files and 367 relative links.
 
-## Current dedicated batch verification
+## Earlier dedicated verification
 
 [Advanced Python](01-python-programming/advanced-python/theory.md). Seven CPython 3.12 tests pass on lazy transforms, generator return values, closure/decorator metadata, staged rollback, regex validation and async tasks. No model or production throughput was measured.
+
+## Current dedicated batch verification
+
+[Professional Python development](01-python-programming/professional-python/theory.md). The adjacent CPython 3.12 exception-boundary lab passed four tests. The package topic discusses virtual environments, packaging, test boundaries, config and experiment metadata. Clean artifact install, pytest/Ruff toolchain, Conda environment and multi-platform reproducibility were not executed.
 
 ## Opening package snapshot
 

@@ -2163,3 +2163,11 @@ Use these boxes to record your own evidence. Published content availability is i
 - [ ] [Scenarios](01-python-programming/advanced-python/scenarios.md)
 - [ ] [Interview questions](01-python-programming/advanced-python/interview-questions.md)
 - [ ] [Assessment](01-python-programming/advanced-python/assessment.md)
+
+## Dedicated study · Professional Python development
+
+- [ ] [Professional Python development](01-python-programming/professional-python/theory.md)
+- [ ] [Practice](01-python-programming/professional-python/practical-tasks.md)
+- [ ] [Scenarios](01-python-programming/professional-python/scenarios.md)
+- [ ] [Interview questions](01-python-programming/professional-python/interview-questions.md)
+- [ ] [Assessment](01-python-programming/professional-python/assessment.md)

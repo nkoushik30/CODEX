@@ -1713,3 +1713,11 @@ Use these boxes to record your own work. Availability lives in [content status](
 - [ ] [Scenarios](02-object-oriented-programming/abstraction-and-interfaces/scenarios.md)
 - [ ] [Interview questions](02-object-oriented-programming/abstraction-and-interfaces/interview-questions.md)
 - [ ] [Assessment](02-object-oriented-programming/abstraction-and-interfaces/assessment.md)
+
+## Dedicated study · Exception handling
+
+- [ ] [Exception handling](03-advanced-java/exception-handling/theory.md)
+- [ ] [Practice](03-advanced-java/exception-handling/practical-tasks.md)
+- [ ] [Scenarios](03-advanced-java/exception-handling/scenarios.md)
+- [ ] [Interview questions](03-advanced-java/exception-handling/interview-questions.md)
+- [ ] [Assessment](03-advanced-java/exception-handling/assessment.md)

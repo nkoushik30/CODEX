@@ -4,9 +4,9 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `03-exception-handling/theory.md`.
+**Exact next dedicated chapter:** `03-advanced-java/java-collections-framework/theory.md`.
 
-Most recent dedicated package: [Abstraction and interfaces](02-object-oriented-programming/abstraction-and-interfaces/theory.md). Covers the syllabus scope enumerated in the topic audit, with the executed lab and separate learning materials.
+Most recent dedicated package: [Exception handling](03-advanced-java/exception-handling/theory.md). It has a local verified fixture and separate practice, scenario, interview and assessment material.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

@@ -45,9 +45,13 @@ Verified that the package contains 12 practical tasks, five scenarios, 25 interv
 
 [Abstraction and interfaces](02-object-oriented-programming/abstraction-and-interfaces/theory.md). The Java 21 lab compiles with --release 21 -Xlint:all -Werror and passes five checks over accepted/declined results, validation mismatch, interface default behavior and invalid request inputs. The implementation is local and does not call a payment provider.
 
-## Current dedicated batch verification
+## Earlier dedicated verification
 
 [Abstraction and interfaces](02-object-oriented-programming/abstraction-and-interfaces/theory.md). The Java 21 lab compiles with --release 21 -Xlint:all -Werror and passes five checks over accepted/declined results, validation mismatch, interface default behavior and invalid request inputs. The implementation is local and does not call a payment provider.
+
+## Current dedicated batch verification
+
+[Exception handling](03-advanced-java/exception-handling/theory.md). Java 21 verifier passed three focused checks on valid input, chained row parse error and propagated I/O failure. Try-with-resources is present in the implementation; primary/suppressed dual failure was not executed in the fixture.
 
 ## Opening package snapshot
 

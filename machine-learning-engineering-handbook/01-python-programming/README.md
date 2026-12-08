@@ -13,3 +13,4 @@ Phase evidence starts with a fresh process running a deterministic profile and r
 
 Continue with the [Phase 1 companion chapter](phase-study.md), [practice](PRACTICE.md) and [worked solution](SOLUTIONS.md).
 - [Advanced Python](advanced-python/README.md) includes generators, decorators, context managers, concurrency and memory-management examples with a tested Python 3.12 lab.
+- [Professional Python development](professional-python/README.md) covers isolated dependencies, packaging, tests, secure configuration and reproducible experiments.

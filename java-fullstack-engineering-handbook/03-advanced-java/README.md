@@ -18,3 +18,5 @@ Supporting source locations accessed on 2026-12-08. Reference versions support t
 
 - [OpenJDK ArrayList API and implementation](https://raw.githubusercontent.com/openjdk/jdk21u/master/src/java.base/share/classes/java/util/ArrayList.java)
 - [OpenJDK ConcurrentHashMap concurrency contract](https://raw.githubusercontent.com/openjdk/jdk21u/master/src/java.base/share/classes/java/util/concurrent/ConcurrentHashMap.java)
+
+Start with [exception handling](exception-handling/README.md) and its executable failure-boundary fixture.

@@ -13,7 +13,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 1 | Reliability and availability | [System Design reliability and availability](01-system-design-fundamentals/reliability-and-availability/theory.md). Covers the distinct service and data properties, failure domains and shared dependencies, availability arithmetic and percentages, objectives and budgets, repair measures, and separate RTO and RPO decisions. The tests verify a local model. |
 | 1 | Capacity estimation | [System Design capacity estimation](01-system-design-fundamentals/capacity-estimation/theory.md). Models active users and concurrency, request rates and mix, retention and replicas, bandwidth, cache, process memory, compute, database connection limits, growth and headroom. The local tests verify estimates under the stated assumptions. |
 | 2 | Networking foundations | [Networking foundations](02-networking-communication/networking-foundations/theory.md). Dedicated material includes the runnable lab, practical tasks, five scenarios, 25 interviews and separate assessment solutions. The syllabus contains additional subtopics to continue. |
-| 2 | Transport protocols | Phase coverage. Dedicated package pending. |
+| 2 | Transport protocols | [Transport protocols](02-networking-communication/transport-protocols/theory.md). Dedicated topic package includes code, practical tasks, scenarios, interviews and a separate assessment key. Further syllabus depth and integration remain pending. |
 | 2 | DNS | Phase coverage. Dedicated package pending. |
 | 2 | HTTP and HTTPS | Phase coverage. Dedicated package pending. |
 | 2 | Communication architectures | Phase coverage. Dedicated package pending. |

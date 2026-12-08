@@ -40,9 +40,13 @@ Verified that the package contains 14 practical tasks, five scenarios, 25 interv
 
 Verified that the package contains 16 practical tasks, five scenarios, 25 interview questions, and 35 assessment items, with matching separate answer keys. The repository check found zero errors across 136 Markdown files and 400 relative links.
 
-## Current dedicated batch verification
+## Earlier dedicated verification
 
 [Networking foundations](02-networking-communication/networking-foundations/theory.md). Seven CPython 3.12 tests pass on longest-prefix route selection, IPv4/IPv6, port policy, address scope and mixed-family rejection. The lab sends no packets and does not verify live routes or firewalls.
+
+## Current dedicated batch verification
+
+[Transport protocols](02-networking-communication/transport-protocols/theory.md). Java 21 bounded model verifier passed five checks over symbolic handshake, capped retry interval and window minimum. No sockets or network packets were used. It does not exercise real TCP/UDP/QUIC, congestion control or loss recovery.
 
 ## Opening package snapshot
 

@@ -21,3 +21,5 @@ Supporting source locations accessed on 2026-12-08. Reference versions support t
 - [HTTP Semantics specification source](https://raw.githubusercontent.com/httpwg/http-core/main/rfc9110.xml)
 
 Begin with [networking foundations](networking-foundations/README.md) for subnet, address and packet-path concepts.
+
+After the address and route layer, study [transport protocols](transport-protocols/README.md). Its TCP/UDP/QUIC comparison includes a bounded symbolic lab.

@@ -2011,3 +2011,11 @@ Use these checkboxes to record your own evidence. Material availability is in [c
 - [ ] [Scenarios](02-networking-communication/networking-foundations/scenarios.md)
 - [ ] [Interview questions](02-networking-communication/networking-foundations/interview-questions.md)
 - [ ] [Assessment](02-networking-communication/networking-foundations/assessment.md)
+
+## Dedicated study · Transport protocols
+
+- [ ] [Transport protocols](02-networking-communication/transport-protocols/theory.md)
+- [ ] [Practice](02-networking-communication/transport-protocols/practical-tasks.md)
+- [ ] [Scenarios](02-networking-communication/transport-protocols/scenarios.md)
+- [ ] [Interview questions](02-networking-communication/transport-protocols/interview-questions.md)
+- [ ] [Assessment](02-networking-communication/transport-protocols/assessment.md)
