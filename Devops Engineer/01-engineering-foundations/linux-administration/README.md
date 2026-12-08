@@ -104,3 +104,6 @@ File authorization is covered in [permissions, ownership and ACLs](chapters/05-f
 
 
 Identity lifecycle and workload credentials are covered in [users, groups and service accounts](chapters/06-users-groups-and-accounts.md) with separate [solution notes](solutions/user-groups.md).
+
+
+See [filesystems, mounts and storage](chapters/07-filesystems-and-storage.md) for capacity, mount and safe troubleshooting workflows.

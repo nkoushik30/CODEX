@@ -26,3 +26,6 @@ Submit source and setup instructions, a test or evaluation report, error analysi
 ## Topic guide
 
 [Leakage-safe dataset build](../03-data-engineering-for-ai/data-quality-and-lineage/README.md) · [Lab 01](../03-data-engineering-for-ai/data-quality-and-lineage/labs/lab-01/README.md)
+
+
+See [data quality, provenance and leakage control](chapters/01-data-quality-and-leakage.md) for split design, lineage and privacy practice.

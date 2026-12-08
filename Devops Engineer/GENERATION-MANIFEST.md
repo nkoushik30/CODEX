@@ -2,10 +2,10 @@
 
 Snapshot: 2026-12-08.
 
-- Current Linux topics: processes/signals/systemd, file permissions/ACLs, and user/group/service accounts now have substantive chapters. Process lab 03, assessment, solutions and Linux interview Q&A exist.
+- Substantive Linux chapters: process/signals/systemd, file permissions/ACLs, users/groups/service accounts, and filesystems/storage.
 - Status ledger: [CONTENT-GENERATION-STATUS.md](CONTENT-GENERATION-STATUS.md).
-- Next planned file: `01-engineering-foundations/linux-administration/chapters/07-filesystems-and-storage.md`.
-- Research: official Linux/systemd pages could not be fetched due HTTP tunnel 403; source claims remain unverified.
-- Validation: link checks and the Bash inventory syntax check are recorded in `VALIDATION-REPORT.md`. No AWS resources or system account changes were made.
+- Next planned file: `01-engineering-foundations/linux-administration/chapters/08-logging-and-journald.md`.
+- Research: official sources remain unverified because requests return HTTP tunnel 403.
+- Validation: Bash inventory syntax check passed; system administration labs remain unexecuted.
 
-All phases remain incomplete at detailed topic-package level.
+All phases remain incomplete at detailed topic-package level. No AWS resources were provisioned.
