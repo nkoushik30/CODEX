@@ -1,3 +1,7 @@
+## Dedicated topic update · Beginner-Level Systems
+
+[Beginner-Level Systems](19-beginner-systems/README.md): Five foundational HLD patterns and interview structure with sizing fixture and separate solutions. No system was deployed.
+
 ## Dedicated topic update · Site Reliability Engineering
 
 [Site Reliability Engineering](18-site-reliability-engineering/README.md): Error budgets, on-call, toil, incidents and learning with arithmetic fixture and separate solutions. No operational team data was inspected.

@@ -96,7 +96,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 18 | AWS fundamentals | [AWS Fundamentals for ML](18-aws-fundamentals/theory.md). S3/IAM/VPC/Glue/Athena/ECR/SageMaker, observability and cost; three toy IAM scope tests pass with separate task/scenario/interview/assessment answers. No AWS API was called. |
 | 18 | Amazon SageMaker AI | [Amazon SageMaker AI](18-sagemaker-ai/theory.md). Processing/training/pipelines/registry/features/hosting, network, monitoring and cost; three job manifest tests pass with separate practice, scenarios, interviews and assessment key. No AWS service was used. |
 | 18 | Amazon Bedrock | [Amazon Bedrock](18-amazon-bedrock/theory.md). Model access, guardrails, knowledge bases, agents, IAM, cost and rollout; three token arithmetic tests pass with separate practice/scenario/interview/assessment materials. No AWS API was called. |
-| 18 | Production MLOps projects | Phase coverage. Dedicated package pending. |
+| 18 | Production MLOps projects | [Production MLOps Projects](18-production-mlops-projects/theory.md). Five end-to-end project patterns plus required evidence, governance and limits; three readiness fixture tests pass with separate tasks/scenarios/interviews/assessment. No production outcome is claimed. |
 | 19 | ML system design fundamentals | Phase coverage. Dedicated package pending. |
 | 19 | Scalable ML architecture | Phase coverage. Dedicated package pending. |
 | 19 | System design case studies | Phase coverage. Dedicated package pending. |

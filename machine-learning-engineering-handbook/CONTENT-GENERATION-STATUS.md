@@ -1,3 +1,7 @@
+## Dedicated topic update · Production MLOps Projects
+
+[Production MLOps Projects](18-production-mlops-projects/README.md): End-to-end batch, fraud, document, RAG and vision projects with readiness checklist and separate solutions. No production results are claimed.
+
 ## Dedicated topic update · Amazon Bedrock
 
 [Amazon Bedrock](18-amazon-bedrock/README.md): Foundation model inference, RAG, guardrails, agents, IAM and cost with toy token cost fixture and separate solutions. No AWS API was used.

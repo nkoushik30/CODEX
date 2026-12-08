@@ -100,7 +100,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 18 | Performance Engineering | [Performance Engineering](18-performance-engineering/theory.md). Workload modeling, RED/USE, tail latency, load methods, queues and optimization; three queue arithmetic tests pass with separate practice and solutions. No load test ran. |
 | 18 | Load Testing | [Load Testing](18-load-testing/theory.md). Workload models, coordinated omission, percentile/saturation measures, safe testing and analysis; three workload helper tests pass with separate tasks and answers. No traffic was generated. |
 | 18 | Site Reliability Engineering | [Site Reliability Engineering](18-site-reliability-engineering/theory.md). SLO/error budgets, toil, on-call, incident command and learning; three toil arithmetic tests pass with separate exercises and solutions. No team operations were observed. |
-| 19 | Beginner-level systems | Phase coverage. Dedicated package pending. |
+| 19 | Beginner-level systems | [Beginner-Level Systems](19-beginner-systems/theory.md). URL shortener, pastebin, rate limiter, notifications and upload HLDs; three sizing helper tests pass with separate practice and solutions. Designs are instructional, not deployed. |
 | 19 | Intermediate-level systems | Phase coverage. Dedicated package pending. |
 | 19 | Advanced-level systems | Phase coverage. Dedicated package pending. |
 | 19 | Mandatory structure for every HLD case study | Phase coverage. Dedicated package pending. |
