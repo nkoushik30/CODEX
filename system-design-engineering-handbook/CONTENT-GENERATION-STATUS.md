@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Caching Fundamentals
+
+[Caching Fundamentals](08-caching-fundamentals/README.md): The caching package covers cache patterns, invalidation, TTL, stampede, consistency, security and operational signals, plus a local deterministic TTL model with separate practice/scenario/interview/assessment answers.
+
+
 ## Dedicated topic update · Database Selection
 
 [Database Selection](07-database-engineering/selection/README.md): The package compares relational, document, key-value, wide-column, graph, search and time-series workloads, with an explicit weighted decision worksheet, solved cases and separate practice/assessment materials.

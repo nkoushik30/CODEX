@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Caching Fundamentals Markdown link validation covered 361 Markdown files and 714 relative links with zero errors.
+
+[Caching Fundamentals](08-caching-fundamentals/README.md): Three local tests passed for value lookup, expiry boundary, overwrite and invalid TTL. The helper has no distributed consistency/eviction/concurrency guarantees.
+
+
 ## Dedicated topic verification · Database Selection Markdown link validation covered 352 Markdown files and 702 relative links with zero errors.
 
 [Database Selection](07-database-engineering/selection/README.md): Three tests passed for weighted ordering, input validation and deterministic tie-breaking. The score is a discussion aid and does not make the architecture decision.

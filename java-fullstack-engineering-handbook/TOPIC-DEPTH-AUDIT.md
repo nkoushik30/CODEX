@@ -32,7 +32,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 8 | REST API development | [REST API Development](08-rest-api-development/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 8 | Enterprise application development | [Enterprise Application Development](08-enterprise-application-development/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 8 | Production Spring Boot | [Production Spring Boot](08-production-spring-boot/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
-| 9 | Entity relationships | Phase coverage. Dedicated package pending. |
+| 9 | Entity relationships | [JPA Entity Relationships](09-entity-relationships/theory.md). Dedicated theory, lab and separate practice/scenario/interview/assessment files are present; see validation for tested scope and remaining integration limits. |
 | 9 | Spring Data JPA | Phase coverage. Dedicated package pending. |
 | 9 | Performance and internal behavior | Phase coverage. Dedicated package pending. |
 | 10 | JWT and token security | Phase coverage. Dedicated package pending. |

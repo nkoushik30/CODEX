@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · JPA Entity Relationships Markdown link validation covered 350 Markdown files and 705 relative links with zero errors.
+
+[JPA Entity Relationships](09-entity-relationships/README.md): Three SQLite tests passed for cascade lifecycle, foreign-key/composite-key enforcement and email uniqueness. No JPA provider/proxy behavior was executed.
+
+
 ## Dedicated topic verification · Production Spring Boot Markdown link validation covered 341 Markdown files and 693 relative links with zero errors.
 
 [Production Spring Boot](08-production-spring-boot/README.md): Five static configuration assertions passed. No Boot context, application server, security chain or endpoint behavior was executed.

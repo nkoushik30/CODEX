@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Gradient Boosting Internals
+
+[Gradient Boosting Internals](08-gradient-boosting-internals/README.md): The package covers additive loss optimization, shrinkage, tree complexity, histogram methods, early stopping, imbalance and serving cost with separate task/scenario/interview/assessment solutions.
+
+
 ## Dedicated topic update · Decision Tree Internals
 
 [Decision Tree Internals](08-decision-tree-internals/README.md): The package covers impurity, split search, stopping/pruning, stability, missing/category behavior and importance with 12 tasks, five scenarios and separate interview/assessment answers.

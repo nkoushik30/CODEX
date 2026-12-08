@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · JPA Entity Relationships
+
+[JPA Entity Relationships](09-entity-relationships/README.md): The entity-relationships package covers ownership, cascade/orphan semantics, fetch plans, N+1, identity, constraints and transactions, with SQLite relationship fixture plus 12 tasks, five scenarios, interviews and separate answer keys.
+
+
 ## Dedicated topic update · Production Spring Boot
 
 [Production Spring Boot](08-production-spring-boot/README.md): The package covers externalized configuration, health/readiness, graceful shutdown, Actuator exposure, resource budgets, migration and immutable delivery, with tasks, scenarios, interviews and assessment solutions.
