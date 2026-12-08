@@ -1,3 +1,7 @@
+## Dedicated topic verification · Amazon SageMaker AI
+
+Repository link audit covered 975 Markdown files and 1414 relative links with zero errors. Three tests passed for toy job manifest fields and immutable image digest prefix. No SageMaker API or model job was run.
+
 ## Dedicated topic verification · AWS Fundamentals for ML
 
 Repository link audit covered 965 Markdown files and 1402 relative links with zero errors. Three tests passed for toy IAM scope checks. No IAM simulator, AWS account or service API was used.

@@ -1,3 +1,7 @@
+## Dedicated topic update · Amazon SageMaker AI
+
+[Amazon SageMaker AI](18-sagemaker-ai/README.md): Managed ML jobs, pipeline, registry, features, hosting and cost with job manifest fixture and separate solutions. No AWS API was used.
+
 ## Dedicated topic update · AWS Fundamentals for ML
 
 [AWS Fundamentals for ML](18-aws-fundamentals/README.md): AWS data, identity, VPC, compute, telemetry and cost with IAM scope fixture and separate solutions. No AWS APIs were used.

@@ -1,3 +1,7 @@
+## Dedicated topic verification · Load Testing
+
+Repository link audit covered 975 Markdown files and 1450 relative links with zero errors. Three tests passed for offered request and success-rate arithmetic. No load generator or target system was run.
+
 ## Dedicated topic verification · Performance Engineering
 
 Repository link audit covered 965 Markdown files and 1438 relative links with zero errors. Three tests passed for illustrative queue utilization/wait formula. No system load, profiler or benchmark was run.

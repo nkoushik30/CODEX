@@ -1,3 +1,7 @@
+## Dedicated topic update · Load Testing
+
+[Load Testing](18-load-testing/README.md): Open/closed load, tail metrics, overload, safety and analysis with workload arithmetic fixture and separate solutions. No traffic was generated.
+
 ## Dedicated topic update · Performance Engineering
 
 [Performance Engineering](18-performance-engineering/README.md): Measurement, profiling, load methods, bottlenecks and capacity with queue arithmetic fixture and separate solutions. No system was benchmarked.

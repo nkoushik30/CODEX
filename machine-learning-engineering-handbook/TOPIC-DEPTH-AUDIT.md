@@ -94,7 +94,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 18 | Feature stores | [Feature Stores](18-feature-stores/theory.md). Offline/online semantics, point-in-time joins, freshness, parity, governance and backfills; three parity fixture tests pass with separate tasks and solutions. No feature store was run. |
 | 18 | Model monitoring | [Model Monitoring](18-model-monitoring/theory.md). Input/score/outcome drift, delayed labels, subgroup quality, alerting and governance; three cohort helper tests pass with separate practical/scenario/interview/assessment content. No model was monitored. |
 | 18 | AWS fundamentals | [AWS Fundamentals for ML](18-aws-fundamentals/theory.md). S3/IAM/VPC/Glue/Athena/ECR/SageMaker, observability and cost; three toy IAM scope tests pass with separate task/scenario/interview/assessment answers. No AWS API was called. |
-| 18 | Amazon SageMaker AI | Phase coverage. Dedicated package pending. |
+| 18 | Amazon SageMaker AI | [Amazon SageMaker AI](18-sagemaker-ai/theory.md). Processing/training/pipelines/registry/features/hosting, network, monitoring and cost; three job manifest tests pass with separate practice, scenarios, interviews and assessment key. No AWS service was used. |
 | 18 | Amazon Bedrock | Phase coverage. Dedicated package pending. |
 | 18 | Production MLOps projects | Phase coverage. Dedicated package pending. |
 | 19 | ML system design fundamentals | Phase coverage. Dedicated package pending. |
