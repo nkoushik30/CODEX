@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Database Fundamentals
+
+[Database Fundamentals](07-database-engineering/fundamentals/README.md): Three SQLite tests passed for constraints/rollback, uniqueness/foreign keys and a composite index plan. No production-engine isolation, performance or restore behavior was validated.
+
+
 ## Dedicated topic verification · Low-Level Design Case Studies: Parking Lot Markdown link validation covered 307 Markdown files and 642 relative links with zero errors.
 
 [Low-Level Design Case Studies: Parking Lot](06-low-level-design/case-studies/README.md): Compiled with -Xlint:all -Werror and passed four lifecycle assertions. The model has no durable storage, concurrent access, payment, pricing or multi-process coordination.

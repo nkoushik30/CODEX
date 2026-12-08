@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Aspect-Oriented Programming
+
+[Aspect-Oriented Programming](07-aspect-oriented-programming/README.md): Java 21 compilation with -Xlint:all -Werror passed and three assertions passed for timing/exception propagation. The fixture is explicit decorator composition, not Spring proxy behavior.
+
+
 ## Dedicated topic verification · Servlets and JSP Markdown link validation covered 296 Markdown files and 633 relative links with zero errors.
 
 [Servlets and JSP](06-web-development/servlet-jsp/README.md): Static XML/JSP checks passed for descriptor version, secure cookie configuration and escaping convention. No servlet container was installed; Java example was not run as a servlet.

@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Machine Learning Fundamentals
+
+[Machine Learning Fundamentals](07-machine-learning-fundamentals/README.md): The package covers learning setup, valid splits, optimization, regularization, evaluation and responsible use. A NumPy least-squares fixture passed three tests; separate task/scenario/interview/assessment files are included.
+
+
 ## Dedicated topic update · Data Preprocessing and Feature Engineering
 
 [Data Preprocessing and Feature Engineering](06-data-preprocessing-feature-engineering/README.md): The package uses a scikit-learn Pipeline for training-only imputation/scaling and categorical encoding, and provides leakage, parity, split and missingness material with separate practice/scenario/interview/assessment answers.

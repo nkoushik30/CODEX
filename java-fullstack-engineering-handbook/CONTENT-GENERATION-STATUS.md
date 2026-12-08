@@ -1,5 +1,10 @@
 # Content Generation Status
 
+## Dedicated topic update · Aspect-Oriented Programming
+
+[Aspect-Oriented Programming](07-aspect-oriented-programming/README.md): The AOP package covers pointcuts, advice, proxy boundaries, self-invocation, transactions, security and observability, with 12 solved tasks, five scenario solutions, 25 interview prompts and 30 assessment answers.
+
+
 ## Dedicated topic update · Servlets and JSP
 
 [Servlets and JSP](06-web-development/servlet-jsp/README.md): The Servlets/JSP package covers container lifecycle, concurrency, filters, sessions, CSRF, escaping, errors and deployment, with 12 practical tasks, five solved scenarios, 25 interview Q&A and 30 assessment prompts/key.

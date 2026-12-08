@@ -1,5 +1,10 @@
 # Validation Report
 
+## Dedicated topic verification · Machine Learning Fundamentals
+
+[Machine Learning Fundamentals](07-machine-learning-fundamentals/README.md): The fixture recovers a known synthetic line and rejects bad inputs; it does not establish real-data generalization or model selection.
+
+
 ## Dedicated topic verification · Data Preprocessing and Feature Engineering Markdown link validation covered 301 Markdown files and 601 relative links with zero errors.
 
 [Data Preprocessing and Feature Engineering](06-data-preprocessing-feature-engineering/README.md): Three CPython tests passed: missing/unseen handling, train-only median fit, and schema mismatch rejection. Synthetic data does not establish model performance or production parity.
