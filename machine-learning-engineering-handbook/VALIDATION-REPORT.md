@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · Information theory
+
+[Information theory](02-mathematics-for-machine-learning/information-theory/README.md) passed four CPython tests for entropy, KL support, cross-entropy and mutual information on exact small distributions. No sample estimator or real model was evaluated. Link validation covered 212 Markdown files and 496 relative links, with zero errors.
+
 ## Dedicated topic verification · Optimization
 
 [Optimization for Machine Learning](02-mathematics-for-machine-learning/optimization/README.md) passed three CPython tests for gradient-descent/momentum behavior on a quadratic and invalid arguments. No model or data set was trained. Link validation covered 203 Markdown files and 487 relative links, with zero errors.

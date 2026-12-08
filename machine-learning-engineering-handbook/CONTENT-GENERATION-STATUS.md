@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · Information theory
+
+[Information theory](02-mathematics-for-machine-learning/information-theory/README.md) covers entropy, cross-entropy, KL, mutual information and ML connections, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Four tests use small exact distributions, not sample-based estimation.
+
 ## Dedicated topic update · Optimization
 
 [Optimization for Machine Learning](02-mathematics-for-machine-learning/optimization/README.md) covers gradient methods, momentum, adaptive optimizers, schedules, regularization and diagnostics, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. The tested functions use one deterministic quadratic only.

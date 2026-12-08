@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · Data Structures and Algorithms
+
+[Data Structures and Algorithms Using Java](04-data-structures-algorithms/README.md) covers complexity, core structures, sorting/searching, graphs, dynamic programming and correctness, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. A Java 21 verifier runs deterministic examples and 100 seeded differential sort cases.
+
 ## Dedicated topic update · JVM performance engineering
 
 [JVM performance engineering](03-advanced-java/jvm-performance-engineering/README.md) covers memory, GC, JIT, profiling and benchmark practice, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. The helper validates nearest-rank arithmetic; no JVM benchmark was run.

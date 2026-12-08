@@ -4,7 +4,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `03-practical-concurrency-engineering/theory.md`.
+**Exact next dedicated chapter:** `04-object-oriented-design/theory.md`.
 
 Most recent dedicated package: [DNS](02-networking-communication/dns/theory.md). Practice, scenario, interview, assessment and validation records accompany the topic.
 
@@ -17,6 +17,8 @@ Operating systems now has an explicit capacity-bound fixture. It does not emulat
 Concurrency now has an in-process idempotent ledger fixture and recovery scenarios. No distributed transaction or process-crash guarantee is claimed.
 
 Java concurrency now includes a semaphore gate with scope-safe permits. The limit is per JVM and is not a cluster-wide quota.
+
+Practical concurrency engineering now has retry-budget lessons and a tested capped backoff calculation. Service-level failure behavior remains unvalidated.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

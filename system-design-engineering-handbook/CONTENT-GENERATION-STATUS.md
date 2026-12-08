@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · Practical concurrency engineering
+
+[Practical concurrency engineering](03-practical-concurrency-engineering/README.md) covers admission, bounded queues, retry budgets, idempotency, hedging and recovery, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. The helper verifies backoff arithmetic only.
+
 ## Dedicated topic update · Java concurrency
 
 [Java concurrency](03-java-concurrency/README.md) covers bounded admission, executor/future behavior, deadlines, cancellation and virtual threads, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. The Java semaphore model is limited to one process.

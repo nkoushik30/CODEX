@@ -20,7 +20,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 3 | Operating systems | [Operating systems](03-operating-systems/theory.md). Dedicated OS resource lesson and capacity helper, 12 tasks, five scenarios, 25 interviews and 30 assessment items with separate answers. Target-container load validation remains pending. |
 | 3 | Concurrency | [Concurrency in system design](03-concurrency/theory.md). Dedicated correctness/capacity lesson and process-local idempotent ledger, 12 tasks, five scenarios, 25 interviews and 30 assessment items with separate solutions. Durable multi-process and partition tests remain pending. |
 | 3 | Java concurrency | [Java concurrency](03-java-concurrency/theory.md). Dedicated Java 21 admission/semaphore fixture, 12 tasks, five scenarios, 25 interviews and 30 assessment items with separate solutions. Multi-instance quotas and service-load behavior remain pending. |
-| 3 | Practical concurrency engineering | Phase coverage. Dedicated package pending. |
+| 3 | Practical concurrency engineering | [Practical concurrency engineering](03-practical-concurrency-engineering/theory.md). Dedicated overload and retry lesson, capped-jitter helper, 12 tasks, five scenarios, 25 interviews and 30 assessment items with solutions. Distributed fault/load validation remains pending. |
 | 4 | OOP foundations | Phase coverage. Dedicated package pending. |
 | 4 | SOLID principles | Phase coverage. Dedicated package pending. |
 | 4 | Additional software design principles | Phase coverage. Dedicated package pending. |

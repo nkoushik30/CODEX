@@ -16,7 +16,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 2 | Probability distributions | [Probability distributions](02-mathematics-for-machine-learning/probability-distributions/theory.md). Dedicated discrete/continuous lesson and scalar PMF/PDF fixture, 12 tasks, five scenarios, 25 interviews and 30 assessment items with separate answers. Fitting and goodness-of-fit evidence remain pending. |
 | 2 | Statistics | [Statistics for Machine Learning](02-mathematics-for-machine-learning/statistics/theory.md). Dedicated sampling and uncertainty lesson, mean/variance/interval fixture, 12 tasks, five scenarios, 25 interviews and 30 assessment items with separate solutions. Clustered, temporal and model-selection designs need further empirical work. |
 | 2 | Optimization | [Optimization for Machine Learning](02-mathematics-for-machine-learning/optimization/theory.md). Dedicated optimizer lesson, gradient descent/momentum fixture, 12 tasks, five scenarios, 25 interviews and 30 assessment items with separate solutions. Neural training and held-out validation remain pending. |
-| 2 | Information theory | Phase coverage. Dedicated package pending. |
+| 2 | Information theory | [Information theory](02-mathematics-for-machine-learning/information-theory/theory.md). Dedicated entropy, cross-entropy, KL and mutual-information lesson/lab, 12 tasks, five scenarios, 25 interviews and 30 assessment items with solutions. Sample-based high-dimensional estimation remains pending. |
 | 3 | Data Structures and Algorithms Using Python | Phase coverage. Dedicated package pending. |
 | 4 | NumPy | Phase coverage. Dedicated package pending. |
 | 4 | Pandas | Phase coverage. Dedicated package pending. |

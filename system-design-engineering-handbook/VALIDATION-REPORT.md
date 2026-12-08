@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · Practical concurrency engineering
+
+[Practical concurrency engineering](03-practical-concurrency-engineering/README.md) passed three CPython tests for exponential growth, cap, jitter scaling and input validation. No distributed service or retry storm was exercised. Link validation covered 217 Markdown files and 529 relative links, with zero errors.
+
 ## Dedicated topic verification · Java concurrency
 
 [Java concurrency](03-java-concurrency/README.md) compiled on OpenJDK 21 with warnings treated as errors and passed four assertions for bounded admission, release and invalid configuration. No multi-instance behavior was exercised. Link validation covered 208 Markdown files and 520 relative links, with zero errors.

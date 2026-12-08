@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · Data Structures and Algorithms
+
+[Data Structures and Algorithms Using Java](04-data-structures-algorithms/README.md) compiled on Java 21 with `--release 21 -Xlint:all -Werror`; 104 assertions/examples passed, including 100 seeded merge-sort comparisons against `Arrays.sort`. This does not benchmark algorithm performance. Link validation covered 206 Markdown files and 524 relative links, with zero errors.
+
 ## Dedicated topic verification · JVM performance engineering
 
 [JVM performance engineering](03-advanced-java/jvm-performance-engineering/README.md) compiled with Java 21 `--release 21 -Xlint:all -Werror`; four assertions passed for nearest-rank selection, input preservation and empty-input rejection. This is not a JVM benchmark. Link validation covered 198 Markdown files and 516 relative links, with zero errors.
