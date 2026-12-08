@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Sequence Modeling](13-sequence-modeling/theory.md) now covers classical/neural sequence models, masks, splits and streaming; synthetic mask/padding tests pass and practice materials have separate solutions.
+[Attention and Transformers](13-attention-transformers/theory.md) now covers attention math/masks, block architecture, complexity and evaluation, with passing masked numerical examples and separate practice materials.
 
 ## Opening package snapshot
 

@@ -62,7 +62,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 16 | CI/CD | [CI/CD](16-ci-cd/theory.md). Dedicated pipeline, artifact promotion, tests, rollout, security and delivery metrics; three local manifest policy tests pass, with separate tasks/scenarios/interviews/assessment. No CI provider was executed. |
 | 16 | AWS fundamentals | [AWS Fundamentals](16-aws-fundamentals/theory.md). Dedicated IAM/network/compute/storage/reliability/cost lesson and AWS references; two local policy-shape tests pass with separate practice, scenarios, interviews and assessment solutions. No IAM evaluator or AWS account check ran. |
 | 16 | Deployment architectures | [Deployment Architectures](16-deployment-architectures/theory.md). Dedicated compute/topology, release, reliability and recovery lesson; three local canary threshold tests pass with separate practice/scenario/interview/assessment solutions. The fixture does not model statistical rollout confidence. |
-| 16 | Infrastructure and observability | Phase coverage. Dedicated package pending. |
+| 16 | Infrastructure and observability | [Infrastructure and Observability](16-infrastructure-observability/theory.md). Dedicated IaC, telemetry, SLI/SLO, alerting and Java signals lesson; three SLO budget tests pass with separate practice, scenarios, interview and assessment solutions. No Terraform or telemetry backend was exercised. |
 | 17 | Low-level design | Phase coverage. Dedicated package pending. |
 | 17 | Design patterns | Phase coverage. Dedicated package pending. |
 | 17 | Software architecture | Phase coverage. Dedicated package pending. |

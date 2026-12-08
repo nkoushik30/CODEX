@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Search Systems](13-search-systems/theory.md) now covers indexing, ranking, vector retrieval, freshness and operations; local lag tests pass and separate scenarios/assessment solutions are included.
+[Probabilistic Data Structures](13-probabilistic-data-structures/theory.md) now covers Bloom, HLL, Count-Min and Cuckoo error/cost tradeoffs; its Bloom fixture passes and the topic has separate practice and assessment solutions.
 
 ## Opening package snapshot
 

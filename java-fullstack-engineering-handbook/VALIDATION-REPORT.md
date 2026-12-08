@@ -1,3 +1,7 @@
+## Dedicated topic verification · Infrastructure and Observability
+
+Markdown link validation covered 642 files and 1065 relative links with zero errors. Three standard-library tests passed for allowed-failure budget, burn rate and invalid inputs. No IaC plan, telemetry backend or alert pipeline ran.
+
 ## Dedicated topic verification · Deployment Architectures
 
 Markdown link validation covered 632 files and 1054 relative links with zero errors. Three tests passed for canary threshold decisions and invalid bounds. No deployment platform, traffic cohort or statistical confidence analysis was exercised.

@@ -1,3 +1,7 @@
+## Dedicated topic verification · Attention and Transformers
+
+Markdown link validation covered 646 files and 1031 relative links with zero errors. Three standard-library tests passed for masked attention output/weights and invalid mask. No gradients, GPU, Transformer model or training were evaluated.
+
 ## Dedicated topic verification · Sequence Modeling
 
 Markdown link validation covered 636 files and 1020 relative links with zero errors. Three tests passed for masked token accuracy, padding and empty-mask validation. No RNN/HMM/CRF model was trained.
