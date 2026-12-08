@@ -382,3 +382,7 @@ Transport theory now covers TCP flow/congestion details, QUIC 0-RTT risks and RF
 ## Phase 2 · HTTP and HTTPS validation
 
 Added a localhost HTTP/1.1-over-TLS fixture. Two tests pass for an explicitly trusted ephemeral certificate, rejection of a trusted certificate with the wrong hostname, and reuse across requests. HTTP/2/3, proxy and public CA behavior were not run.
+
+## Phase 2 · Communication architecture outbox
+
+Added a SQLite order/outbox transaction with idempotent inbox projection. Five tests cover atomic rollback, consumer failure rollback, duplicate delivery and the commit-before-ack crash window; three earlier in-memory consumer checks also pass. No broker or multi-host publisher was run.

@@ -514,3 +514,13 @@ The executable examples are bounded deterministic models. They do not establish 
 | Reused HTTPS connection across two requests | Passed |
 | HTTP/2, HTTP/3, reverse proxy, public CA, cache, production TLS policy | Not tested |
 | Markdown files and relative links | 1088 files, 1590 links, 0 errors |
+
+## System Design Phase 2 · Communication architecture · 2026-12-08
+
+| Check | Result |
+|---|---|
+| Existing in-memory idempotent-consumer fixture | 3 tests passed |
+| SQLite transactional outbox/inbox fixture | 5 tests passed |
+| Atomic write rollback, redelivery, dedupe and consumer transaction rollback | Passed |
+| Broker, multi-host event claiming, distributed effects or production load | Not tested |
+| Markdown files and relative links | 1089 files, 1592 links, 0 errors |
