@@ -1,3 +1,7 @@
+## Dedicated topic verification · Advanced Projects
+
+Repository link audit covered 1065 Markdown files and 1522 relative links with zero errors. Three tests passed for evidence completeness/tier checks. No capstone was trained, deployed or measured in production.
+
 ## Dedicated topic verification · Beginner Projects
 
 Repository link audit covered 1055 Markdown files and 1510 relative links with zero errors. Three tests passed for project README evidence fields/tier. No model deployment or dataset license was validated.

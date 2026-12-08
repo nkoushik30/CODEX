@@ -1,3 +1,7 @@
+## Dedicated topic update · Low-Level Design Interview Preparation
+
+[Low-Level Design Interview Preparation](20-lld-interview-preparation/README.md): LLD method, objects, invariants, concurrency and sample exercises with separate solutions. Local reservation fixture is sequential only.
+
 ## Dedicated topic update · Real-World Architecture Accuracy
 
 [Real-World Architecture Accuracy](19-real-world-architecture-accuracy/README.md): Source-backed claim review, assumptions, estimates and lifecycle with metadata fixture and separate solutions. URLs were not independently checked.

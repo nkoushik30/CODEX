@@ -1,3 +1,7 @@
+## Dedicated topic update · Advanced Projects
+
+[Advanced Projects](20-advanced-projects/README.md): Global recommender, RAG agent, multi-region MLOps, model optimization and privacy capstones with evidence checklist and separate solutions. No production claims are made.
+
 ## Dedicated topic update · Beginner Projects
 
 [Beginner Projects](20-beginner-projects/README.md): Tabular, NLP, vision, recommendation, forecast and API project patterns with evidence checklist and separate solutions.
