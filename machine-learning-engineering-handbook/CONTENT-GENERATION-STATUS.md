@@ -1,0 +1,9 @@
+# ML Engineering content status
+
+Snapshot on 2026-12-08. Topics without runnable material and detailed chapters remain pending.
+
+| Phase | Topic | File Path | Theory | Mathematics | Code | Tasks | Scenarios | References | Validation |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | CPython execution, binding and input boundaries | [Opening package](01-python-programming/python-fundamentals/README.md) | Two detailed chapters | Worked and tested mean and merge reasoning | 3 executable Python examples and 1 notebook | 12 with separate independent solutions | 5 with separate solutions | Tagged CPython sources checked | 8 unit tests and 1 clean notebook run passed |
+| 1 | Remaining Python types, control flow and development topics | [Syllabus](ROADMAP.md#python-fundamentals) | Pending | Pending | Pending | Pending | Pending | Pending | Pending |
+| 2–20 | Mathematics through capstones | [Syllabus](ROADMAP.md) | Pending | Pending | Pending | Pending | Pending | Pending | Pending |

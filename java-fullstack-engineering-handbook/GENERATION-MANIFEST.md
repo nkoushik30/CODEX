@@ -1,0 +1,7 @@
+# Generation manifest
+
+Snapshot on 2026-12-08. Current phase is 1, Core Java. The completed writing batch is [Java ecosystem and architecture](01-core-java/java-ecosystem-and-architecture/README.md). Its three chapters, runnable source files, verifier, practice, interview and assessment files are indexed there. The [validation report](VALIDATION-REPORT.md) records specific execution evidence and unverified areas. Primary research used accessible OpenJDK source and vendor metadata. Direct specification HTML was inaccessible from the environment.
+
+**Exact next file:** `01-core-java/java-programming-fundamentals/chapters/01-program-structure-types-and-operators.md`.
+
+Remaining programming fundamentals and phases 2 through 18 are pending. See the [content ledger](CONTENT-GENERATION-STATUS.md) and [tracker](PROGRESS-TRACKER.md) for details.

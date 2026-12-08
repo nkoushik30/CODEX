@@ -1,0 +1,18 @@
+# Source verification for Java ecosystem and architecture
+
+Sources below were accessed and relevant sections examined on 2026-12-08. OpenJDK implementation files describe what the implementation does. The observed tool output establishes the example behavior for the installed build. Links to the moving OpenJDK 21 update branch can change as it receives maintenance changes.
+
+| Claim or tool | Source examined | Evidence used |
+|---|---|---|
+| Default Java class loader delegation | [OpenJDK ClassLoader.java](https://github.com/openjdk/jdk21u/blob/master/src/java.base/share/classes/java/lang/ClassLoader.java) | `loadClass(String, boolean)` checks the cache, delegates and tries `findClass`. |
+| Launcher and entry resolution | [OpenJDK java.c](https://github.com/openjdk/jdk21u/blob/master/src/java.base/share/native/libjli/java.c) | `JavaMain` loads the entry class with `LoadMainClass` before it calls the entry method. |
+| Source file mode | [OpenJDK source launcher Main.java](https://github.com/openjdk/jdk21u/blob/master/src/jdk.compiler/share/classes/com/sun/tools/javac/launcher/Main.java) | Reads and compiles source and launches the resulting program. |
+| Compile flags and bytecode inspection | [OpenJDK compiler options](https://github.com/openjdk/jdk21u/blob/master/src/jdk.compiler/share/classes/com/sun/tools/javac/resources/javac.properties), [JavapTask.java](https://github.com/openjdk/jdk21u/blob/master/src/jdk.jdeps/share/classes/com/sun/tools/javap/JavapTask.java) | Tool help and actual compiler and disassembler runs establish `--release` and observed header values. |
+| Class format checks | [HotSpot classFileParser.cpp](https://github.com/openjdk/jdk21u/blob/master/src/hotspot/share/classfile/classFileParser.cpp) | Java 21 major version constant and version acceptance logic. |
+| Platform API compatibility exercise | [OpenJDK Math.java](https://github.com/openjdk/jdk21u/blob/master/src/java.base/share/classes/java/lang/Math.java) | The Java 21 `clamp(long, int, int)` overload and reversed bound behavior were cross-checked with executable fixtures. |
+| JShell | [OpenJDK JShell API implementation](https://github.com/openjdk/jdk21u/blob/master/src/jdk.jshell/share/classes/jdk/jshell/JShell.java) | Evaluation and session state APIs. |
+| Tiered compilation | [HotSpot compilationPolicy.cpp](https://github.com/openjdk/jdk21u/blob/master/src/hotspot/share/compiler/compilationPolicy.cpp) | Tier transitions, invocation and backedge profiles, and threshold scaling. |
+| Heap and native class metadata | [HotSpot gc_globals.hpp](https://github.com/openjdk/jdk21u/blob/master/src/hotspot/share/gc/shared/gc_globals.hpp), [metaspace.cpp](https://github.com/openjdk/jdk21u/blob/master/src/hotspot/share/memory/metaspace.cpp) | VM options for heap sizing and accounting for metadata space. |
+| Current distribution update | [Temurin Java 21 latest release API](https://api.github.com/repos/adoptium/temurin21-binaries/releases/latest), [Amazon Corretto 21 upstream](https://github.com/corretto/corretto-21/blob/develop/README.md) | Temurin release identifier and Corretto's relation to OpenJDK updates. |
+
+Direct specification pages on Oracle and release documentation on openjdk.org returned HTTP tunnel 403 from this environment. These remain canonical further reading, with access pending. Language or JVM specification statements were cross-checked against implementation material and local behavior where applicable. [JVM specification chapters 2, 4 and 5](https://docs.oracle.com/javase/specs/jvms/se21/html/) · [JDK 21 project](https://openjdk.org/projects/jdk/21/)

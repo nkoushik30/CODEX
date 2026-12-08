@@ -1,0 +1,25 @@
+# ML Engineering study plans
+
+Choose 18–22 hours per week for 90 days, 10–13 for 180 days, or 6–9 for 365 days. In each full week spend roughly 20% solving math problems, 15% practicing SQL, and 15% reviewing outputs and answering interview questions. Spend the other half writing and evaluating Python. Keep experiment records, compare results on a fixed dataset, and show one failure and repair before advancing. Later courses in this schedule are syllabus objectives as their study material is developed.
+
+| Milestone | 90 day week | 180 day weekly objectives | 365 day weekly objectives | Project checkpoint and dependency |
+|---|---:|---|---|---|
+| Python, data contracts | 1 | 1 runtime and types, 2 tests and packages | 1 runtime, 2 types and functions, 3 OOP, 4 tests and packaging | Reproduce valid and invalid profile. Start here. |
+| Linear algebra and calculus | 2 | 3 vectors and matrices, 4 derivatives and optimization | 5 vector operations, 6 matrix products, 7 gradients, 8 optimization | Check dimensions and gradients with a small numerical fixture. |
+| Statistics and algorithms | 3 | 5 probability and estimation, 6 algorithms and complexity | 9 probability, 10 estimation, 11 sampling and uncertainty, 12 data structures and algorithms | Work five probability examples and implement a baseline algorithm. |
+| Data analysis, SQL and features | 4 | 7 joins and profiling, 8 missing data and feature pipelines | 13 tabular exploration, 14 SQL, 15 ETL, 16 split safe preprocessing | Version an input dataset and prove a fitted transform uses only training data. |
+| Supervised ML | 5 | 9 regression from scratch, 10 classifiers and trees | 17 simple baseline, 18 regression, 19 classification, 20 trees and ensembles | Compare baseline and candidate on a fixed split. Uses math and features. |
+| Unsupervised ML and evaluation | 6 | 11 clustering and PCA, 12 validation and error analysis | 21 clustering, 22 PCA, 23 evaluation splits, 24 calibration and explainability | Document assumptions, validation and comparison under a fixed protocol. |
+| Deep learning | 7 | 13 tensors and gradients, 14 training and regularization | 25 tensor shapes, 26 backpropagation, 27 PyTorch, 28 optimization and evaluation | Reproduce a small training run and inspect errors. Uses gradients and validation. |
+| CV, NLP or specialization | 8 | 15 text or vision inputs, 16 specialization project | 29 CV representations, 30 CV evaluation, 31 tokenization, 32 NLP models | Demonstrate a selected CV/NLP workflow with appropriate metrics. |
+| Time series and recommendation | 9 | 17 time aware split, 18 recommendation baseline | 33 forecasting, 34 temporal backtest, 35 ranking and recommendation, 36 recommendation evaluation | Compare against naive baselines and guard future leakage. |
+| Generative AI and RL | 10 | 19 LLM application evaluation, 20 sequence or environment basics | 37 attention, 38 text generation and retrieval evaluation, 39 human and model evaluation, 40 RL | Record a small reproducible evaluation. RL is optional in the intensive route. |
+| Deployment and MLOps | 11 | 21 inference API, 22 data and model monitoring | 41 package inference, 42 test and deploy locally, 43 artifact lineage, 44 monitoring and AWS deployment design | Show a repeatable model release and recovery operation. |
+| System design and portfolio | 12 | 23 service design, 24 complete and document capstone | 45 ML architecture, 46 responsible deployment, 47 first capstone, 48 second capstone | Demo a working system with constraints and checks. |
+| Review and interviews | 13 | 25 mocks and troubleshooting, 26 evidence review and final demo | 49 math interview, 50 implementation interviews, 51 design mocks, 52 capstone review | Use a fresh environment and demonstrate how you know results are correct. |
+
+For 90 days, use days 85–90 for the final review block. For 180 days, week 26 has five days. For 365 days, review the portfolio on day 365. For each route, a learner enters later milestones after demonstrating their dependencies, even if that changes the calendar.
+
+P0 includes Python, SQL, linear algebra basics, statistics, validated preprocessing, train and validation discipline, classical ML and a tested deployment demo. P1 adds deeper debugging, monitoring and one useful specialization. P2 covers advanced architectures, evaluation and system designs. P3 covers research or domain specializations such as reinforcement learning and advanced multimodal systems. The minimum employment practice target is P0 with one end to end project that you can explain and reproduce.
+
+A new graduate listing index was inspected on 2026-12-08. It showed junior AI/ML and early career ML software roles, including entries from ShadowDragon and Qualcomm. Employer ATS endpoints sampled for full descriptions were not reachable here. The priority recommendations reflect curriculum dependencies and have not been verified as a frequency survey of job requirements. [Entry level listing index](https://github.com/SimplifyJobs/New-Grad-Positions/blob/dev/README.md)

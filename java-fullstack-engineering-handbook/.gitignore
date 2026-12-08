@@ -1,0 +1,14 @@
+# Local Java and chapter build output
+*.class
+*.jar
+**/build/
+**/target/
+**/work/
+**/releases/
+**/.gradle/
+
+# Editor and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
