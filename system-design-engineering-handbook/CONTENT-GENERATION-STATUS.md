@@ -1,3 +1,11 @@
+## Dedicated topic update · Distributed Systems Interview Preparation
+
+[Distributed Systems Interview Preparation](20-distributed-systems-interview-preparation/README.md): Consistency, quorum, leader, messaging and transaction interview scenarios with separate solutions. Local quorum fixture is arithmetic only.
+
+## Dedicated topic update · Mock Interviews
+
+[Mock Interviews](20-mock-interviews/README.md): Timed mock format, scorecards, reviewer behavior and practice loop with feedback checklist and separate solutions. No candidate evaluation occurred.
+
 ## Dedicated topic update · Interview Methodology
 
 [Interview Methodology](20-interview-methodology/README.md): Structured rounds, communication, behavioral examples and review rubric with scorecard fixture and separate solutions. No candidate was evaluated.

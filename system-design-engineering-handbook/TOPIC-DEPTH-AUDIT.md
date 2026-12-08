@@ -108,8 +108,8 @@ Source: [the original syllabus](ROADMAP.md).
 | 20 | Interview methodology | [Interview Methodology](20-interview-methodology/theory.md). Clarification, timebox, assumptions, diagram narration, hints, behavior and mock feedback; three rubric helper tests pass with separate tasks/scenarios/interviews/assessment key. No candidate was evaluated. |
 | 20 | Low-Level Design interview preparation | [Low-Level Design Interview Preparation](20-lld-interview-preparation/theory.md). Requirement-to-class method, invariants, concurrency, patterns, error handling and sample systems; three reservation fixture tests pass with separate interview/practice solutions. No concurrent service was implemented. |
 | 20 | High-Level Design interview preparation | [High-Level Design Interview Preparation](20-hld-interview-preparation/theory.md). Timed process and nine system prompts with estimates, deep dives and uncertainty handling; three timebox tests pass with separate practice and solutions. No mock round was conducted. |
-| 20 | Distributed systems interview preparation | Phase coverage. Dedicated package pending. |
-| 20 | Mock interviews | Phase coverage. Dedicated package pending. |
+| 20 | Distributed systems interview preparation | [Distributed Systems Interview Preparation](20-distributed-systems-interview-preparation/theory.md). Consistency, quorum, leader/fencing, messaging, transactions and failure histories; three quorum fixture tests pass with separate practice and answers. No distributed protocol was executed. |
+| 20 | Mock interviews | [Mock Interviews](20-mock-interviews/theory.md). Session format, HLD/behavioral rubrics, interviewer role and improvement loop; three feedback fixture tests pass with separate scenario/task/interview/assessment solutions. No person was interviewed. |
 
 ## Dedicated package acceptance
 
