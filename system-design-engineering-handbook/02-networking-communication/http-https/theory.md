@@ -1,0 +1,23 @@
+# HTTP and HTTPS
+
+HTTP is an application protocol for exchanging requests and responses. HTTP semantics describe methods, status codes and fields; HTTP/1.1, HTTP/2 and HTTP/3 carry those semantics over different transports. HTTPS protects HTTP with TLS, providing confidentiality, integrity and authenticated server identity when certificate validation succeeds. This chapter covers message structure, methods, status families, connection behavior, caching, timeouts, retries and security boundaries. The fixture models selected client policy; it is not a wire-protocol stack or TLS implementation.
+
+## Messages, methods and status
+
+A request identifies a method and target, carries fields such as Host, Accept, Content-Type and Authorization, and may carry a body. A response has a status, fields and optional body. Content-Type describes the representation; Content-Length or framing carries message size. HTTP/1.1 uses textual message syntax and connection persistence; HTTP/2 multiplexes streams over a connection; HTTP/3 maps streams to QUIC. Do not infer application delivery guarantees from transport protocol alone.
+
+GET retrieves a representation and is safe by intended semantics; PUT replaces or creates the target representation and is idempotent; DELETE is idempotent in intended effect. POST commonly performs an action and is not automatically idempotent. PATCH applies partial modifications and has no universal idempotency guarantee. Idempotence means repeating the request has the same intended effect, not necessarily identical response bytes. A server may support idempotent POST through a durable idempotency-key contract; clients must follow that contract and retain a key across retries.
+
+Status codes communicate outcomes: 2xx success, 3xx redirection or cache validation, 4xx request/client conditions, 5xx server or upstream failures. 201 Created, 202 Accepted, 204 No Content, 304 Not Modified, 400 Bad Request, 401 unauthenticated, 403 forbidden, 404 absent, 409 conflict, 429 rate limited, 500 internal error, 502 bad gateway, 503 unavailable and 504 gateway timeout have distinct meanings. A 202 response means processing may continue asynchronously. Status alone does not describe business completion.
+
+## Latency, retries and caching
+
+Set connection, TLS handshake, response and overall deadlines; an overall deadline bounds the entire operation. Retries can amplify overload, so retry only transient failures under a bounded budget, use exponential backoff with jitter, honor Retry-After where applicable, and avoid retrying non-idempotent work unless the application protocol guarantees deduplication. Distinguish connection failure before request delivery from a timeout after the server may have committed work. Circuit breakers, concurrency limits and load shedding complement retries.
+
+Cache behavior uses explicit directives and validators. Cache-Control max-age, no-store and private scope govern storage and reuse; ETag with If-None-Match can validate a representation and yield 304. Vary declares request fields that select distinct variants. Shared caches must not leak personalized responses; Authorization and cookie semantics need care. CDN invalidation, stale content and cache-key design affect system consistency. HTTPS encrypts transit but does not make a response correct or safe to cache.
+
+## HTTPS and operational design
+
+TLS authenticates the server through a certificate chain and hostname verification, negotiates keys and protects records in transit. Clients must validate certificate chains and hostnames; disabling validation creates a man-in-the-middle vulnerability. Certificate rotation, trust roots, protocol/cipher policy and termination boundaries are operational concerns. TLS termination at a load balancer means traffic on the backend hop needs its own protection where required. Never log secrets or unrestricted personal response bodies. Apply authorization at the application layer; HTTPS does not grant access rights.
+
+The lab encodes a narrow retry policy: safe/idempotent methods may be retried on selected transient statuses; POST requires an explicit idempotency-key guarantee. Unit tests cover method semantics and status classification. They do not test packet framing, real TLS, a proxy, certificate rotation, cache correctness or production timeout behavior. [RFC 9110 HTTP Semantics](https://www.rfc-editor.org/rfc/rfc9110), [RFC 9112 HTTP/1.1](https://www.rfc-editor.org/rfc/rfc9112), [RFC 9113 HTTP/2](https://www.rfc-editor.org/rfc/rfc9113), [RFC 9114 HTTP/3](https://www.rfc-editor.org/rfc/rfc9114), [RFC 8446 TLS 1.3](https://www.rfc-editor.org/rfc/rfc8446).

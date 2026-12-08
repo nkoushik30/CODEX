@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · Generics
+
+[Java generics](03-advanced-java/generics/README.md) covers bounds, invariance, PECS, erasure, inference and restrictions, with 12 tasks, five scenarios, 25 interview questions and 30 assessment questions plus separate solutions. The Java 21 fixture compiles with warnings treated as errors and checks type-safe producer/consumer behavior. See the topic audit for remaining syllabus depth.
+
 Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase chapters, 18 practice guides, and 18 worked-answer files. These are phase-level lessons. Dedicated coverage and original depth criteria remain incomplete as recorded in the [topic depth audit](TOPIC-DEPTH-AUDIT.md). Use the project validation section or repository validation below to see execution scope.
 
 ## Dedicated topic update

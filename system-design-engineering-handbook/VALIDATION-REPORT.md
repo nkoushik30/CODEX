@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · HTTP and HTTPS
+
+[HTTP and HTTPS](02-networking-communication/http-https/README.md) has four passing CPython unit tests for retry classification, status families and shared-cache decisions. The helper does not send HTTP, implement TLS, or validate a proxy/CDN. The final checker covered 172 Markdown files and 483 relative links, with zero errors.
+
 Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase chapters, 20 practice guides, and 20 worked-answer files. These are phase-level lessons. Dedicated coverage and original depth criteria remain incomplete as recorded in the [topic depth audit](TOPIC-DEPTH-AUDIT.md). Use the project validation section or repository validation below to see execution scope.
 
 ## Phase expansion validation

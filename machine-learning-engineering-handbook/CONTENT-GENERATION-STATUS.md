@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · Calculus
+
+[Calculus for Machine Learning](02-mathematics-for-machine-learning/calculus/README.md) covers derivatives, gradients, chain rule, numerical differentiation and optimization, with 12 tasks, five scenarios, 25 interview questions and 30 assessment questions plus separate solutions. The pure-Python fixture's unit tests verify finite differences and a convex quadratic only. See the topic audit for remaining syllabus depth.
+
 Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase chapters, 20 practice guides, and 20 worked-answer files. These are phase-level lessons. Dedicated coverage and original depth criteria remain incomplete as recorded in the [topic depth audit](TOPIC-DEPTH-AUDIT.md). Use the project validation section or repository validation below to see execution scope.
 
 ## Dedicated topic update
