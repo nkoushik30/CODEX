@@ -29,3 +29,6 @@ Submit source and setup instructions, a test or evaluation report, error analysi
 
 
 Start with [supervised learning fundamentals](chapters/01-supervised-learning.md).
+
+
+Common model families and preprocessing choices are covered in [chapter 02](chapters/02-regression-and-classification-models.md).

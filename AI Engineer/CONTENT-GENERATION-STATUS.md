@@ -11,6 +11,7 @@ Status is file-based for 2026-12-08. `Partial` means content exists but does not
 | Labeling, annotation and schema design | `03-data-engineering-for-ai/chapters/03-labeling-and-schema-design.md` | Partial | No | schema examples in text | 3 practical tasks | No separate bank | No | No (network 403) | Link check passed |
 | Data quality, provenance and leakage | `03-data-engineering-for-ai/chapters/01-data-quality-and-leakage.md` | Partial | Partial | process diagram | 2 practical tasks | No scenario bank | No | No (network 403) | Link check passed |
 | Supervised learning fundamentals | `04-classical-machine-learning/chapters/01-supervised-learning.md` | Partial | Partial | flow/tasks in chapter | 2 tasks | No scenario bank | No | No (network 403) | Link check passed |
+| Regression and classification models | `04-classical-machine-learning/chapters/02-regression-and-classification-models.md` | Partial | No diagram | illustrative sklearn pipeline | 3 tasks | No scenario bank | No | No (network 403) | Not run |
 | Data quality/lineage | `03-data-engineering-for-ai/data-quality-and-lineage/` | Partial | No | No | 1 lab/solution | No | No | No | Link check only |
 | ML validation/metrics | `04-classical-machine-learning/model-validation-and-metrics/` | Partial | No | No | 1 lab/solution | No | No | No | Link check only |
 | PyTorch training | `05-deep-learning-and-pytorch/pytorch-training/` | Partial | No | Illustrative snippet | No separate lab | No | No | No | Not run |
@@ -22,4 +23,4 @@ Status is file-based for 2026-12-08. `Partial` means content exists but does not
 
 Network source requests for Python, pytest and Linux documentation returned HTTP tunnel 403; no external-source content was fetched in this batch. Official links remain citations to verify later. Do not mark references verified until actual source pages are accessed and checked.
 
-## Next file: `04-classical-machine-learning/chapters/02-regression-and-classification-models.md`. Continue the remaining topics phase-by-phase; split large topics into chapters.
+## Next file: `04-classical-machine-learning/chapters/03-validation-metrics-and-cross-validation.md`. Continue the remaining topics phase-by-phase; split large topics into chapters.

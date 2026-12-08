@@ -69,3 +69,6 @@ See [IP addressing, subnetting and routing](chapters/01-ip-addressing-and-routin
 
 
 For name resolution and request-layer debugging, read [DNS, TCP, HTTP and TLS](chapters/02-dns-tcp-http-and-tls.md).
+
+
+Use the [network diagnostic tools chapter](chapters/03-network-diagnostic-tools.md) for a question-driven command workflow.
