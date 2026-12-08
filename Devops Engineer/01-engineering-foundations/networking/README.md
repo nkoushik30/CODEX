@@ -75,3 +75,6 @@ Use the [network diagnostic tools chapter](chapters/03-network-diagnostic-tools.
 
 
 Practice address allocation with the [CIDR challenge](practical-tasks/task-04-cidr-subnetting.md) and separate [solution notes](solutions/task-04-cidr-subnetting.md).
+
+
+Distinguish packet filtering, address translation and proxying in [chapter 04](chapters/04-firewalls-nat-and-proxies.md).

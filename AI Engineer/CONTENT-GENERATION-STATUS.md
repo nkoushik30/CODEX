@@ -13,6 +13,7 @@ Status is file-based for 2026-12-08. `Partial` means content exists but does not
 | Supervised learning fundamentals | `04-classical-machine-learning/chapters/01-supervised-learning.md` | Partial | Partial | flow/tasks in chapter | 2 tasks | No scenario bank | No | No (network 403) | Link check passed |
 | Regression and classification models | `04-classical-machine-learning/chapters/02-regression-and-classification-models.md` | Partial | No diagram | illustrative sklearn pipeline | 3 tasks | No scenario bank | No | No (network 403) | Not run |
 | Metrics and cross-validation | `04-classical-machine-learning/chapters/03-metrics-and-cross-validation.md` | Partial | No diagram | metric definitions/workflows | 4 tasks | No scenarios | No | No (network 403) | Not run |
+| Unsupervised learning/feature engineering | `04-classical-machine-learning/chapters/04-unsupervised-learning-and-feature-engineering.md` | Partial | No diagram | conceptual | 4 tasks | No scenario bank | No | No (network 403) | Not run |
 | Data quality/lineage | `03-data-engineering-for-ai/data-quality-and-lineage/` | Partial | No | No | 1 lab/solution | No | No | No | Link check only |
 | ML validation/metrics | `04-classical-machine-learning/model-validation-and-metrics/` | Partial | No | No | 1 lab/solution | No | No | No | Link check only |
 | PyTorch training | `05-deep-learning-and-pytorch/pytorch-training/` | Partial | No | Illustrative snippet | No separate lab | No | No | No | Not run |
@@ -24,4 +25,4 @@ Status is file-based for 2026-12-08. `Partial` means content exists but does not
 
 Network source requests for Python, pytest and Linux documentation returned HTTP tunnel 403; no external-source content was fetched in this batch. Official links remain citations to verify later. Do not mark references verified until actual source pages are accessed and checked.
 
-## Next file: `04-classical-machine-learning/chapters/04-unsupervised-learning-and-feature-engineering.md`. Continue the remaining topics phase-by-phase; split large topics into chapters.
+## Next file: `05-deep-learning-and-pytorch/chapters/01-neural-network-basics.md`. Continue the remaining topics phase-by-phase; split large topics into chapters.

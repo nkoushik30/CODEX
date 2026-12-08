@@ -35,3 +35,6 @@ Common model families and preprocessing choices are covered in [chapter 02](chap
 
 
 Metric choice, calibration, uncertainty and split design are explained in [chapter 03](chapters/03-metrics-and-cross-validation.md).
+
+
+Unsupervised methods and feature engineering are covered in [chapter 04](chapters/04-unsupervised-learning-and-feature-engineering.md).
