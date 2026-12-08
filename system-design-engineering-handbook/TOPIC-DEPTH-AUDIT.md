@@ -103,7 +103,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 19 | Beginner-level systems | [Beginner-Level Systems](19-beginner-systems/theory.md). URL shortener, pastebin, rate limiter, notifications and upload HLDs; three sizing helper tests pass with separate practice and solutions. Designs are instructional, not deployed. |
 | 19 | Intermediate-level systems | [Intermediate-Level Systems](19-intermediate-systems/theory.md). Feed, ride match, streaming video, collaboration and payments HLDs; three capacity helper tests pass with separate tasks/scenarios/interviews/assessment key. Designs are illustrative. |
 | 19 | Advanced-level systems | [Advanced-Level Systems](19-advanced-systems/theory.md). Global payments, feeds, storage, auctions and workflow with partition/quorum/failure analysis; three review template tests pass with separate practice and answers. Designs are illustrative. |
-| 19 | Mandatory structure for every HLD case study | Phase coverage. Dedicated package pending. |
+| 19 | Mandatory structure for every HLD case study | [Mandatory Structure](19-hld-case-study-structure/theory.md). Eleven required sections from scope/estimates through security/validation, plus communication method; three template tests pass with separate exercises/solutions. No architecture was validated. |
 | 19 | Real-world architecture accuracy | Phase coverage. Dedicated package pending. |
 | 20 | Interview methodology | Phase coverage. Dedicated package pending. |
 | 20 | Low-Level Design interview preparation | Phase coverage. Dedicated package pending. |

@@ -1,3 +1,7 @@
+## Dedicated topic update · Mandatory Structure for HLD Case Studies
+
+[Mandatory Structure](19-hld-case-study-structure/README.md): Reusable eleven-part HLD case format with completeness fixture and separate solutions. No system implementation is implied.
+
 ## Dedicated topic update · Advanced-Level Systems
 
 [Advanced-Level Systems](19-advanced-systems/README.md): Global and partition-tolerant HLD patterns with advanced review checklist and separate solutions. No systems were implemented.

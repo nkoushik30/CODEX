@@ -1,3 +1,7 @@
+## Dedicated topic verification · ML System Design Case Studies
+
+Repository link audit covered 1025 Markdown files and 1474 relative links with zero errors. Three tests passed for case section/evidence label checks. No domain model, online experiment or deployment was performed.
+
 ## Dedicated topic verification · Scalable ML Architecture
 
 Repository link audit covered 1015 Markdown files and 1462 relative links with zero errors. Three tests passed for toy scaling efficiency/cost arithmetic. No distributed training or serving benchmark was run.

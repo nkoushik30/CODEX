@@ -1,3 +1,7 @@
+## Dedicated topic update · ML System Design Case Studies
+
+[ML System Design Case Studies](19-ml-system-design-case-studies/README.md): Seven end-to-end domain cases with evidence labeling and separate solutions. Designs only; no production results claimed.
+
 ## Dedicated topic update · Scalable ML Architecture
 
 [Scalable ML Architecture](19-scalable-ml-architecture/README.md): Scaling data, training, serving and multi-tenant systems with arithmetic fixture and separate solutions. No benchmark ran.
