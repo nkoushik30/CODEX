@@ -503,3 +503,11 @@ The direct `docs.python.org` execution model page was inaccessible from the envi
 | Seeded XOR training / separate validation split / best checkpoint | Passed |
 | Framework autodiff, accelerator, real-data generalization, benchmark | Not run |
 | Markdown files and relative links | 1066 files, 1522 links, 0 errors |
+
+## Machine Learning Phase 2 · Empirical information · 2026-12-08
+
+| Check | Result |
+|---|---|
+| Exact finite information and empirical categorical estimates | 10 tests passed |
+| Balanced independent/dependent samples, smoothing and validation | Passed |
+| High-dimensional continuous estimation / inferential calibration | Not performed |

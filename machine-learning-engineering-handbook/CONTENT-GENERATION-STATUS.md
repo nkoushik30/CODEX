@@ -370,3 +370,7 @@ Added data-based sample moments, covariance, Wilson binomial interval, and seede
 ## Phase 2 · Neural optimization and vector backpropagation
 
 Added a small NumPy two-layer classifier with analytic backprop, Adam updates, held-out validation and best-epoch restoration. Finite-difference gradient, synthetic XOR learning, and validation checks pass. This is a seeded educational example; no deep-learning framework or real-data claim is made.
+
+## Phase 2 · Empirical information measures
+
+Added low-cardinality categorical plug-in entropy and mutual-information calculations with optional pseudocount smoothing. Ten exact and seeded tests pass. Continuous/high-dimensional estimation and estimator-bias calibration are explicitly outside this fixture.
