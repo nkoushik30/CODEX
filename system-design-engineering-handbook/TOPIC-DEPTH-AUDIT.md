@@ -79,7 +79,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 14 | Step 9 — Address security | [Address Security](14-address-security/theory.md). Dedicated threat modeling, identity, authorization, data protection, app controls and incident response; three threat-register completeness tests pass with separate tasks, scenarios, interviews and assessment key. No penetration test was run. |
 | 14 | Step 10 — Explain trade-offs | [Explain Trade-offs](14-explain-tradeoffs/theory.md). Requirement-led comparisons, uncertainty, ADRs and revisit triggers; three weighted-score validation tests pass with separate practice, scenarios, interviews and assessment key. No architecture was measured. |
 | 14 | Step 11 — Design monitoring and operations | [Design Monitoring and Operations](14-monitoring-operations/theory.md). SLI/SLO, burn alerts, telemetry, dashboards, runbooks, canaries and reviews; three SLO arithmetic checks pass with separate practice/scenario/interview/assessment answers. No service was monitored. |
-| 15 | Security foundations | Phase coverage. Dedicated package pending. |
+| 15 | Security foundations | [Security Foundations](15-security-foundations/theory.md). Threat models/STRIDE, identity, authorization, data/app controls, supply chain and incident response; three register validation tests pass with separate tasks/scenarios/interviews/assessment key. No security review was performed. |
 | 15 | Identity systems | Phase coverage. Dedicated package pending. |
 | 15 | Cryptography fundamentals | Phase coverage. Dedicated package pending. |
 | 15 | Application and infrastructure security | Phase coverage. Dedicated package pending. |

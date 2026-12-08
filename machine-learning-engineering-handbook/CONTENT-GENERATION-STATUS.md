@@ -1,3 +1,7 @@
+## Dedicated topic update · Embeddings and Vector Databases
+
+[Embeddings and Vector Databases](15-embeddings-vector-databases/README.md): Covers representation, indexing, migration, evaluation and isolation, with tiny-list/vector metric tests and separate solutions. No model or vector database was run.
+
 ## Dedicated topic update · LLM Fine-Tuning
 
 [LLM Fine-Tuning](15-llm-fine-tuning/README.md): PEFT, training data governance, evaluation and release; includes a LoRA parameter estimator and separate exercises/solutions. No model training was run.

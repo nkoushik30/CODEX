@@ -1,3 +1,7 @@
+## Dedicated topic update · Security Foundations
+
+[Security Foundations](15-security-foundations/README.md): Threat modeling, identity/data controls, SSRF and supply-chain coverage with a register-schema fixture and separate solutions. No penetration test or real threat review was done.
+
 ## Dedicated topic update · Design Monitoring and Operations
 
 [Design Monitoring and Operations](14-monitoring-operations/README.md): SLI/SLO, telemetry, alerting and incident operations; includes budget arithmetic and separate exercises/solutions. No live monitoring was configured.

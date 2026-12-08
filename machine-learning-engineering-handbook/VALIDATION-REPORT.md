@@ -1,3 +1,7 @@
+## Dedicated topic verification · Embeddings and Vector Databases
+
+Repository link audit covered 786 Markdown files and 1188 relative links with zero errors. Three tests passed for tiny-vector cosine, recall@k and invalid input. No embedding model, relevance set, vector index or tenant boundary was exercised.
+
 ## Dedicated topic verification · LLM Fine-Tuning
 
 Repository link audit covered 776 Markdown files and 1176 relative links with zero errors. Three tests passed for one-projection LoRA parameter arithmetic and invalid bounds. This estimate omits training/runtime memory; no model, data set, optimizer or accelerator was used.

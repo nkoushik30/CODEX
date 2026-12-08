@@ -75,7 +75,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 15 | Text generation | [Text Generation](15-text-generation/theory.md). Dedicated decoding, context/prompt, streaming, structured output and safety lesson; three sampling/budget tests pass with separate practice, scenario, interview and assessment solutions. No language model was called. |
 | 15 | Prompt engineering | [Prompt Engineering](15-prompt-engineering/theory.md). Task contracts, examples, schemas, tool safety, prompt injection and versioned evaluation; three cohort-metric fixture tests pass with separate tasks, scenarios, interview answers and assessment key. No model was called. |
 | 15 | LLM fine-tuning | [LLM Fine-Tuning](15-llm-fine-tuning/theory.md). Data governance/splits, PEFT/LoRA, memory, training, evaluation and release; three adapter-count checks pass with separate practice, scenarios, interviews and assessment answers. No model was trained. |
-| 15 | Embeddings and vector databases | Phase coverage. Dedicated package pending. |
+| 15 | Embeddings and vector databases | [Embeddings and Vector Databases](15-embeddings-vector-databases/theory.md). Chunk/version contracts, similarity/ANN, retrieval metrics, isolation and migration; three cosine/recall tests pass with separate practice/scenario/interview/assessment answers. No embedding model or index ran. |
 | 15 | Retrieval-Augmented Generation | Phase coverage. Dedicated package pending. |
 | 15 | AI agents | Phase coverage. Dedicated package pending. |
 | 15 | LLM serving and optimization | Phase coverage. Dedicated package pending. |
