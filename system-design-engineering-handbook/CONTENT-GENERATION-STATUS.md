@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Design Data Models](14-design-data-models/theory.md) now covers keys, partitioning, consistency and migrations, with passing invariant examples and separate practice/scenario/assessment answers.
+[Create the Baseline Architecture](14-baseline-architecture/theory.md) now provides a baseline design workflow and component obligations, with passing completeness checks and separate answer sets.
 
 ## Opening package snapshot
 

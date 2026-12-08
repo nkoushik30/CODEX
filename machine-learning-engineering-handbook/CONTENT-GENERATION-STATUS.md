@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Machine Learning Forecasting](14-machine-learning-forecasting/theory.md) now covers origin-safe features, model strategies, backtesting and uncertainty; temporal feature checks pass and separate exercise solutions are included.
+[Deep Learning Forecasting](14-deep-learning-forecasting/theory.md) now covers architectures, origin windows, losses and serving; MAE/quantile examples pass and separate practice materials are included.
 
 ## Opening package snapshot
 

@@ -72,7 +72,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 14 | Step 2 — Estimate scale | [Estimate Scale](14-estimate-scale/theory.md). Dedicated traffic/concurrency/storage/bandwidth/compute and uncertainty formulas; three arithmetic/validation tests pass with separate exercises, scenarios, interview bank and assessment key. |
 | 14 | Step 3 — Design APIs | [Design APIs](14-design-apis/theory.md). Dedicated HTTP semantics, auth, idempotency, concurrency, pagination and evolution lesson; three local payload-key/cursor tests pass with separate tasks, scenarios, interviews and assessment key. No persistent/authenticated service ran. |
 | 14 | Step 4 — Design data models | [Design Data Models](14-design-data-models/theory.md). Dedicated relational/document/key-value, index/partition, ownership and evolution choices; two idempotency/invariant checks pass with separate practice, scenarios, interviews and assessment key. No concurrent database test ran. |
-| 14 | Step 5 — Create the baseline architecture | Phase coverage. Dedicated package pending. |
+| 14 | Step 5 — Create the baseline architecture | [Create the Baseline Architecture](14-baseline-architecture/theory.md). Dedicated baseline workflow, component/flow/trust/recovery requirements and validation; two component completeness checks pass with separate tasks, scenarios, interviews and assessment key. |
 | 14 | Step 6 — Identify bottlenecks | Phase coverage. Dedicated package pending. |
 | 14 | Step 7 — Scale the design | Phase coverage. Dedicated package pending. |
 | 14 | Step 8 — Address reliability | Phase coverage. Dedicated package pending. |

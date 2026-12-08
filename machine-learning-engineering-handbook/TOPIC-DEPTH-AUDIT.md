@@ -68,7 +68,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 14 | Time series fundamentals | [Time Series Fundamentals](14-time-series-fundamentals/theory.md). Dedicated trend/seasonality/stationarity, features, temporal validation and metrics; three chronological split/MAE checks pass with separate practice and answer files. No forecast model was fit. |
 | 14 | Classical forecasting | [Classical Forecasting](14-classical-forecasting/theory.md). Dedicated smoothing, ARIMA/SARIMA, diagnostics, rolling evaluation and hierarchy; two seasonal-naive arithmetic checks pass with separate practical/scenario/interview/assessment solutions. No fitted model was evaluated. |
 | 14 | Machine learning forecasting | [Machine Learning Forecasting](14-machine-learning-forecasting/theory.md). Dedicated origin-based features, direct/recursive/global models, rolling backtests, uncertainty and serving; three lag/future-covariate checks pass with separate practice and solutions. No estimator was fit. |
-| 14 | Deep learning forecasting | Phase coverage. Dedicated package pending. |
+| 14 | Deep learning forecasting | [Deep Learning Forecasting](14-deep-learning-forecasting/theory.md). Dedicated DeepAR/N-BEATS/TFT/recurrent, origin windows, probabilistic loss, backtesting and deployment lesson; three loss arithmetic tests pass with separate practice/scenario/interview/assessment. No neural model was trained. |
 | 14 | Recommendation systems | Phase coverage. Dedicated package pending. |
 | 15 | Generative AI fundamentals | Phase coverage. Dedicated package pending. |
 | 15 | LLM internals | Phase coverage. Dedicated package pending. |

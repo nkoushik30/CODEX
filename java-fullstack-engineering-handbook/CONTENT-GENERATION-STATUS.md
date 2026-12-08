@@ -229,7 +229,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated batch
 
-[System Design Case Studies](17-system-design-case-studies/theory.md) now develops checkout, collaboration and media systems from requirements through recovery; reservation fixture tests pass and answer sets are separate.
+[Java Full Stack Capstone](18-capstone-projects-interview-preparation/theory.md) now specifies a booking platform, implementation milestones, evidence and interview prep; overlap fixtures pass with separate practice solutions.
 
 ## Opening package snapshot
 

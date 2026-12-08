@@ -1,3 +1,7 @@
+## Dedicated topic verification · Java Full Stack Capstone
+
+Markdown link validation covered 702 files and 1131 relative links with zero errors. Three tests passed for interval overlap and invalid duration. The fixture is not timezone-aware or concurrency safe; no full capstone application was built.
+
 ## Dedicated topic verification · System Design Case Studies
 
 Markdown link validation covered 692 files and 1120 relative links with zero errors. Two tests passed for inventory capacity and duplicate reservation idempotency. The local model is not transactionally safe under concurrent requests.

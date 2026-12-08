@@ -1,3 +1,7 @@
+## Dedicated topic verification · Deep Learning Forecasting
+
+Markdown link validation covered 706 files and 1097 relative links with zero errors. Three tests passed for MAE, median pinball loss and quantile validation. No neural network runtime/training or forecasting backtest ran.
+
 ## Dedicated topic verification · Machine Learning Forecasting
 
 Markdown link validation covered 696 files and 1086 relative links with zero errors. Three tests passed for origin-safe lag selection, known-future covariate availability and invalid lag. No trained forecast model or rolling backtest ran.

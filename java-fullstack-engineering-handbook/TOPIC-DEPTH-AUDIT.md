@@ -68,7 +68,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 17 | Software architecture | [Software Architecture](17-software-architecture/theory.md). Dedicated structures, quality attributes, Java boundaries, evolution and review lesson; two module-cycle fixture tests pass, with separate tasks, scenarios, interviews and assessment answers. The fixture does not inspect Java source. |
 | 17 | High-level system design | [High-Level System Design](17-high-level-system-design/theory.md). Dedicated design sequence, component/data choices, reliability, security and system case practice; two fanout estimate checks pass with separate practice, scenario, interview and assessment materials. |
 | 17 | System design case studies | [System Design Case Studies](17-system-design-case-studies/theory.md). Dedicated checkout/order, collaboration/chat and media pipeline cases; reservation capacity/idempotency checks pass with separate practice, scenarios, interview and assessment solutions. |
-| 18 | Capstone Projects and Interview Preparation | Phase coverage. Dedicated package pending. |
+| 18 | Capstone Projects and Interview Preparation | [Java Full Stack Capstone](18-capstone-projects-interview-preparation/theory.md). End-to-end multi-tenant booking capstone, milestones, acceptance evidence and interview prep; three overlap tests pass with separate project tasks, scenarios, interviews and assessment solutions. No full application was built. |
 
 ## Dedicated package acceptance
 
