@@ -20,7 +20,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 3 | Data Structures and Algorithms Using Python | [Data Structures and Algorithms](03-data-structures-algorithms/theory.md). Dedicated Python lesson and merge-sort/lower-bound/BFS fixtures with 100 seeded comparisons, 12 tasks, five scenarios, 25 interviews and 30 assessment items plus solutions. NumPy-scale performance remains pending. |
 | 4 | NumPy | [NumPy fundamentals](04-numpy/numpy-fundamentals/theory.md). Dedicated shapes, dtypes, broadcasting, view/copy, reduction and randomness lesson, 12 tasks, five scenarios, 25 interviews and 30 assessment items with solutions. Tests use small arrays; large workload profile remains pending. |
 | 4 | Pandas | [Pandas](04-pandas/theory.md). Dedicated schema, indexing, missing values, joins, leakage and memory lesson, DataFrame validation tests, 12 tasks, five scenarios, 25 interviews and 30 assessments with solutions. Large-data profile remains pending. |
-| 4 | Polars | Phase coverage. Dedicated package pending. |
+| 4 | Polars | [Polars](04-polars/theory.md). Dedicated lazy/eager and expression lesson, grouped lazy pipeline and two tests passed on Polars 2.2.0, 12 tasks, five scenarios, 25 interviews and 30 assessments with separate solutions. Large-data profiling remains pending. |
 | 4 | Exploratory data analysis | Phase coverage. Dedicated package pending. |
 | 4 | Visualization | Phase coverage. Dedicated package pending. |
 | 5 | SQL | Phase coverage. Dedicated package pending. |

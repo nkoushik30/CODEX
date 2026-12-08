@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · Polars
+
+[Polars](04-polars/README.md) passed two CPython tests with Polars 2.2.0 installed to a temporary target directory. Tests cover lazy grouped totals and duplicate-key rejection on tiny frames; no large-data performance result is claimed. Link validation covered 247 Markdown files and 532 relative links, with zero errors.
+
 ## Dedicated topic verification · Pandas
 
 [Pandas](04-pandas/README.md) passed three CPython tests for schema projection, grouped totals, many-to-one row preservation and invalid input rejection. No large dataset or model was evaluated. Link validation covered 238 Markdown files and 523 relative links, with zero errors.

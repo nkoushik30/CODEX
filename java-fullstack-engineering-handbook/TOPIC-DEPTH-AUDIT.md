@@ -20,7 +20,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 5 | Relational database fundamentals | [Relational database fundamentals](05-databases/relational-database-fundamentals/theory.md). Dedicated schema, keys, normalization, transaction and index lesson; SQLite fixture checks constraints, rollback and lookup, with 12 tasks, five scenarios, 25 interviews and 30 assessment items plus solutions. PostgreSQL/MySQL behavior remains to validate. |
 | 5 | SQL | [SQL](05-databases/sql/theory.md). Dedicated query semantics, joins, aggregates, windows, parameters and plans; SQLite query tests, 12 tasks, five scenarios, 25 interviews and 30 assessments with solutions. Target-dialect plans and load remain pending. |
 | 5 | Database internals and optimization | [Database internals and optimization](05-databases/database-internals-and-optimization/theory.md). Dedicated storage, WAL/MVCC, locking and plan lesson; SQLite conditional update and index-plan checks, 12 tasks, five scenarios, 25 interviews and 30 assessments with solutions. Production engine evidence remains pending. |
-| 5 | PostgreSQL and MySQL | Phase coverage. Dedicated package pending. |
+| 5 | PostgreSQL and MySQL | [PostgreSQL and MySQL](05-databases/postgresql-and-mysql/theory.md). Dedicated engine comparison, dialect SQL examples, 12 tasks, five scenarios, 25 interviews and 30 assessment items with separate solutions. Server scripts remain unexecuted here; version-specific validation is pending. |
 | 5 | MongoDB | Phase coverage. Dedicated package pending. |
 | 5 | Redis | Phase coverage. Dedicated package pending. |
 | 6 | JDBC | Phase coverage. Dedicated package pending. |

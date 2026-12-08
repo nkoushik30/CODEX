@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · PostgreSQL and MySQL
+
+[PostgreSQL and MySQL](05-databases/postgresql-and-mysql/README.md) covers engine differences, transaction behavior, JDBC pools, migrations, backup and recovery, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Dialect scripts are included but were not executed against servers.
+
 ## Dedicated topic update · Database internals and optimization
 
 [Database internals and optimization](05-databases/database-internals-and-optimization/README.md) covers pages/indexes, WAL/MVCC, locks, plans and workload, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. SQLite fixture checks conditional updates and one named index plan only.

@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · UML and software modeling
+
+[UML and software modeling](04-uml-and-software-modeling/README.md) contains four Mermaid views with source links checked. No local Mermaid renderer was available, so rendering in the target GitHub view remains unverified. Link validation covered 253 Markdown files and 572 relative links, with zero errors.
+
 ## Dedicated topic verification · Additional software design principles
 
 [Additional software design principles](04-additional-software-design-principles/README.md) compiled on Java 21 with `--release 21 -Xlint:all -Werror`; five assertions passed for valid delay ceilings and invalid configuration. No service retry behavior was exercised. Link validation covered 243 Markdown files and 562 relative links, with zero errors.

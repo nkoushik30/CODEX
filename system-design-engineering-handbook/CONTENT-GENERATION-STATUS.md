@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · UML and software modeling
+
+[UML and software modeling](04-uml-and-software-modeling/README.md) adds context/container, class, state and sequence Mermaid views, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Local diagram rendering was not available.
+
 ## Dedicated topic update · Additional software design principles
 
 [Additional software design principles](04-additional-software-design-principles/README.md) covers DRY, KISS, YAGNI, fail-fast and related tradeoffs, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Java fixture checks configuration bounds only.

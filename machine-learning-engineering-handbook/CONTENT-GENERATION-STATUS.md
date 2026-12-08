@@ -1,5 +1,9 @@
 # Content Generation Status
 
+## Dedicated topic update · Polars
+
+[Polars](04-polars/README.md) covers lazy plans, expressions, schema, nulls, joins and streaming, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Two Polars 2.2.0 tests passed from a temporary package install; no large-data benchmark was run.
+
 ## Dedicated topic update · Pandas
 
 [Pandas](04-pandas/README.md) covers schema, indexes, missing values, joins, leakage, time handling and memory, with 12 tasks, five scenarios, 25 interviews and 30 assessment questions plus solutions. Three tests use small in-memory frames.

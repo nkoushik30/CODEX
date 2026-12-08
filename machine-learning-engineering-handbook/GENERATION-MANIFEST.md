@@ -4,7 +4,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated topic queue
 
-**Exact next dedicated chapter:** `04-polars/theory.md`.
+**Exact next dedicated chapter:** `04-exploratory-data-analysis/theory.md`.
 
 Most recent dedicated package: [Linear algebra for Machine Learning](02-mathematics-for-machine-learning/linear-algebra/theory.md). Practice, scenario, interview, assessment and validation records accompany the topic.
 
@@ -25,6 +25,8 @@ Python data structures/algorithms now has seeded reference tests for search, sor
 NumPy fundamentals now has shape, broadcasting and aliasing tests with small arrays. Large array/device performance remains unmeasured.
 
 Pandas now has schema, grouped aggregate and validated-join fixtures. Large-data memory/performance and model training are not implied.
+
+Polars now has a lazy user-total pipeline; two tests passed with Polars 2.2.0 temporarily installed. No throughput claim is made.
 
 See the [phase index](PHASE-STUDY-INDEX.md), [topic depth audit](TOPIC-DEPTH-AUDIT.md) and [validation report](VALIDATION-REPORT.md).
 

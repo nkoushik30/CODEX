@@ -1,5 +1,9 @@
 # Validation Report
 
+## Dedicated topic verification · PostgreSQL and MySQL
+
+[PostgreSQL and MySQL](05-databases/postgresql-and-mysql/README.md) includes dialect SQL examples and review material, but the servers/clients were unavailable; no engine execution is claimed. Link validation covered 242 Markdown files and 564 relative links, with zero errors.
+
 ## Dedicated topic verification · Database internals and optimization
 
 [Database internals and optimization](05-databases/database-internals-and-optimization/README.md) passed three CPython SQLite tests for conditional stock update, no-stock rejection, named index plan selection and missing SKU. This does not validate a production query plan. Link validation covered 233 Markdown files and 553 relative links, with zero errors.
