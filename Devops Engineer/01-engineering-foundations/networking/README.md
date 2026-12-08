@@ -63,3 +63,6 @@ Examples are conceptual; verify provider-specific reserved addresses, limits and
 ## Scenario practice
 
 Complete the five cases in [scenario practice](scenarios/README.md); compare your evidence and repair plan with the independent [solutions](scenarios/SOLUTIONS.md).
+
+
+See [IP addressing, subnetting and routing](chapters/01-ip-addressing-and-routing.md) for CIDR calculations and packet next-hop behavior.
