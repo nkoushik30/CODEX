@@ -1,3 +1,7 @@
+## Dedicated topic update · Identity Systems
+
+[Identity Systems](15-identity-systems/README.md): Federation, service identity, token policy and authorization, with decoded-claim fixture and separate solutions. No signed token verification was exercised.
+
 ## Dedicated topic update · Security Foundations
 
 [Security Foundations](15-security-foundations/README.md): Threat modeling, identity/data controls, SSRF and supply-chain coverage with a register-schema fixture and separate solutions. No penetration test or real threat review was done.

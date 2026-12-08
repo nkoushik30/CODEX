@@ -1,3 +1,7 @@
+## Dedicated topic verification · Identity Systems
+
+Repository link audit covered 795 Markdown files and 1234 relative links with zero errors. Three tests passed for selected decoded token claim rules. No JWT signature, key rotation, revocation or production authorization policy was exercised.
+
 ## Dedicated topic verification · Security Foundations
 
 Repository link audit covered 785 Markdown files and 1222 relative links with zero errors. Three tests passed for threat register shape/category validation. This checks formatting only; no threat assessment, mitigation validation or penetration test was done.

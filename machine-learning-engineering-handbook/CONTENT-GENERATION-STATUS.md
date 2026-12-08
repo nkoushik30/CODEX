@@ -1,3 +1,7 @@
+## Dedicated topic update · Retrieval-Augmented Generation
+
+[Retrieval-Augmented Generation](15-retrieval-augmented-generation/README.md): Evidence flow, access filters, citation evaluation and freshness, with citation-ID fixture and separate solutions. No model/provider/index was run.
+
 ## Dedicated topic update · Embeddings and Vector Databases
 
 [Embeddings and Vector Databases](15-embeddings-vector-databases/README.md): Covers representation, indexing, migration, evaluation and isolation, with tiny-list/vector metric tests and separate solutions. No model or vector database was run.

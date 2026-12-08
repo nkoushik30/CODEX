@@ -1,3 +1,7 @@
+## Dedicated topic verification · Retrieval-Augmented Generation
+
+Repository link audit covered 796 Markdown files and 1200 relative links with zero errors. Three tests passed for citation-ID presence and invalid claim input. The fixture does not check entailment, retrieval, model output or access control.
+
 ## Dedicated topic verification · Embeddings and Vector Databases
 
 Repository link audit covered 786 Markdown files and 1188 relative links with zero errors. Three tests passed for tiny-vector cosine, recall@k and invalid input. No embedding model, relevance set, vector index or tenant boundary was exercised.
