@@ -1,3 +1,7 @@
+## Dedicated topic verification · RabbitMQ
+
+Markdown link validation covered 572 files and 988 relative links with zero errors. Two standard-library tests passed for topic-key wildcard routing and ack/redelivery state. No Java AMQP client, broker, durable queue, publisher confirm or quorum behavior was executed.
+
 ## Dedicated topic verification · Apache Kafka
 
 Markdown link validation covered 562 files and 977 relative links with zero errors. Three standard-library tests passed for stable key partition mapping, per-partition append order and committed offset position. This is a deterministic illustration only; no broker, replication, protocol or group rebalance was tested.

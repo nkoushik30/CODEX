@@ -1,3 +1,7 @@
+## Dedicated topic verification · Object detection
+
+Markdown link validation covered 576 files and 954 relative links with zero errors. Three standard-library tests passed for box IoU, deterministic greedy NMS and invalid bounds. No trained detector, COCO evaluator, dataset or latency benchmark was run.
+
 ## Dedicated topic verification · Image classification
 
 Markdown link validation covered 566 files and 943 relative links with zero errors. Three standard-library tests passed for confusion matrix, macro-F1, threshold boundary and input validation. No dataset, image model, training, calibration fit or held-out evaluation ran.

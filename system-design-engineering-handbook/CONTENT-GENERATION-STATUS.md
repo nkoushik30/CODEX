@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Architecture Styles](12-architecture-styles/theory.md) compares common architectural styles and decision criteria, with a tested scoring fixture and separate practice, scenario and assessment solutions.
+[Domain-Driven Design](12-domain-driven-design/theory.md) now covers bounded contexts, strategic relationships, tactical patterns and integration, with a tested context ownership fixture and separate practice/assessment solutions.
 
 ## Opening package snapshot
 

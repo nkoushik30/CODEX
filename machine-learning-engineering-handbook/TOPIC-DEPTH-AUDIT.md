@@ -55,7 +55,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 12 | Convolutional Neural Networks | [Convolutional Neural Networks](12-convolutional-neural-networks/theory.md). Dedicated convolution/padding/stride/pooling/receptive-field lesson and PyTorch CNN source with separate tests; syntax compilation passed. PyTorch is absent, so tensor shapes/gradients and training remain unverified. |
 | 12 | CNN architectures | [CNN Architectures](12-cnn-architectures/theory.md). Dedicated architecture comparison, PyTorch model-zoo source, syntax-checked tests, separate practical/scenario/interview/assessment materials and references. PyTorch is absent, so tensor shapes, parameter counts, accuracy and latency were not measured. |
 | 12 | Image classification | [Image Classification](12-image-classification/theory.md). Dedicated split/leakage, objective, transfer-learning, metrics, calibration and serving lesson; metric fixture has three passing tests, plus separate practice, scenarios, interviews and assessment solutions. No vision model was trained. |
-| 12 | Object detection | Phase coverage. Dedicated package pending. |
+| 12 | Object detection | [Object Detection](12-object-detection/theory.md). Dedicated detector families, box matching, IoU/AP/NMS, data leakage and serving lesson; synthetic geometry fixture has three passing tests, with separate tasks/scenarios/interviews/assessment and answer files. No detector was trained or benchmarked. |
 | 12 | Image segmentation | Phase coverage. Dedicated package pending. |
 | 12 | Advanced computer vision | Phase coverage. Dedicated package pending. |
 | 13 | Text processing fundamentals | Phase coverage. Dedicated package pending. |

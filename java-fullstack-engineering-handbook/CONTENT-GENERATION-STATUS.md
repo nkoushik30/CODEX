@@ -229,7 +229,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 18 phase ch
 
 ## Current dedicated batch
 
-[Apache Kafka](15-apache-kafka/theory.md) now has a partition/offset lesson, local simulator with tests, practical tasks, scenarios, interview bank and assessment with separate solutions.
+[RabbitMQ](15-rabbitmq/theory.md) now covers Java-side delivery design, routing and operations with a tested local semantics illustration, tasks, scenarios, interviews and assessment keys.
 
 ## Opening package snapshot
 

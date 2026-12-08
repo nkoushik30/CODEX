@@ -55,7 +55,7 @@ Source: [the original syllabus](ROADMAP.md).
 | 15 | Spring Cloud | [Spring Cloud](15-spring-cloud/theory.md). Dedicated discovery/config/routing/resilience/security lesson; local endpoint selector compiles/runs under JDK 21. It does not integrate Spring Cloud, health discovery or retry behavior. |
 | 15 | Resilience patterns | [Resilience Patterns](15-resilience-patterns/theory.md). Dedicated circuit-breaker state model, Java fixture, 12 exercises, five scenarios, 25 interview questions and 30 assessment items with separate solutions. JDK 21 checks passed for open/close transitions and recovery; the fixture is single-threaded and is not a production integration. |
 | 15 | Apache Kafka | [Apache Kafka](15-apache-kafka/theory.md). Dedicated partitions/key ordering, durability, consumer offsets, replay and operations lesson; local offset/partition model has three passing tests, with separate exercises, five scenarios, 25 interviews and 30 assessment items plus solutions. No Kafka broker/client semantics are exercised. |
-| 15 | RabbitMQ | Phase coverage. Dedicated package pending. |
+| 15 | RabbitMQ | [RabbitMQ](15-rabbitmq/theory.md). Dedicated exchanges, routing, confirms/returns, consumer acknowledgments, prefetch, retry/DLQ and operations; local routing/delivery model has two passing tests, with separate practice, scenario, interview and assessment solutions. No broker/AMQP behavior is claimed. |
 | 15 | Advanced microservices patterns | Phase coverage. Dedicated package pending. |
 | 16 | Linux and Git | Phase coverage. Dedicated package pending. |
 | 16 | Docker | Phase coverage. Dedicated package pending. |

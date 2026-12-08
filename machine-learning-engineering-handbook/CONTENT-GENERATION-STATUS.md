@@ -221,7 +221,7 @@ Updated on 2026-12-08. The [phase index](PHASE-STUDY-INDEX.md) links 20 phase ch
 
 ## Current dedicated batch
 
-[Image Classification](12-image-classification/theory.md) now covers split hygiene, losses, class imbalance, calibration and inference, with tested metric examples and separate practice and answer materials.
+[Object Detection](12-object-detection/theory.md) now covers model families, box evaluation, NMS, leakage and serving, with tested geometry fixtures and separate practice and answer materials.
 
 ## Opening package snapshot
 
