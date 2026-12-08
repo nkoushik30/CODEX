@@ -5,4 +5,4 @@
 - [Scenarios](scenarios.md) and [solutions](solutions/scenarios.md)
 - [Interviews](interview-questions.md) and [assessment](assessment.md)
 
-See the local lab for tested examples.
+See the [TTL fixture](lab/README.md) and [DNS wire-format fixture](lab/README.md) for tested local examples. They do not recurse or query public DNS.

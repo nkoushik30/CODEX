@@ -493,3 +493,14 @@ Source availability and provenance are recorded in the [research notes](01-syste
 | Storage migration, durable write capture, live traffic, distributed protocols, human mock interviews | Not executed |
 
 The executable examples are bounded deterministic models. They do not establish production performance, migration safety, fault tolerance or correctness of a live service.
+
+## System Design Phase 2 · Transport and DNS · 2026-12-08
+
+| Check | Result |
+|---|---|
+| Transport symbolic Java fixture | 5 previously recorded checks passed; not rerun in this runtime |
+| TCP framing and UDP datagram loopback | 2 tests passed |
+| DNS wire-format/local UDP A and AAAA fixture | 6 tests passed |
+| DNS TTL model | 3 tests passed |
+| Public DNS, recursion, DNSSEC, transport loss/congestion, WAN | Not tested |
+| Markdown files and relative links | 1087 files, 1588 links, 0 errors |

@@ -374,3 +374,7 @@ Snapshot on 2026-12-08. The introductory package is drafted, sourced and validat
 ## Dedicated topic update · Phase 20 interview modules
 
 [Distributed Systems Interview Preparation](20-distributed-systems-interview-preparation/README.md) and [Mock Interviews](20-mock-interviews/README.md): Expanded failure-history and interviewer/feedback guidance. Three quorum checks and three feedback-schema checks pass. No distributed protocol or human interview was run.
+
+## Phase 2 · Transport and DNS integration
+
+Transport theory now covers TCP flow/congestion details, QUIC 0-RTT risks and RFC references; five Java model checks and two local TCP/UDP socket tests pass. DNS now has a wire-format encoder/parser and loopback A/AAAA responder; six wire checks and three TTL model checks pass. Neither package claims WAN, resolver-recursion, DNSSEC or public propagation testing.
