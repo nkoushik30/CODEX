@@ -379,3 +379,11 @@ The I/O lab atomically replaces a file and forces file content, but does not syn
 | Problem bank | 40 coding problems in 8 groups, separate worked answer file |
 | Specialized algorithms outside implementation catalog | Bellman-Ford, Floyd-Warshall, MST, monotonic queues, lazy segment tree |
 | Markdown files and relative links | 706 files, 1146 links, 0 errors |
+
+## Database dialect example · 2026-12-09
+
+| Engine / scope | Result |
+|---|---|
+| PostgreSQL 16 | Script passed with `ON_ERROR_STOP`; first conditional reservation returned stock/version `1/1`, stale-version retry affected zero rows, final row remained `1/1`. |
+| MySQL 8.4 | Not run: image unpacking exceeded the available container storage. A MariaDB 11.4 image downloaded, but Docker could not create its container due to the same storage limit; no MariaDB behavior is claimed. |
+| Production scope | This validates the example script only. It is not a load, failover, query-plan, or production-engine validation. |
