@@ -8,8 +8,8 @@ The curriculum is in progress. The topic inventory is complete as a list; instru
 
 - 27 chapter directories and 677 required topic records exist.
 - 400 unique problem candidates are curated from pinned secondary metadata: reported 100 Easy, 220 Medium, 80 Hard. Official verification: 0; access/premium status unknown.
-- 51 standalone example files execute; 112 isolated judge adapters compile, and 108 adapter interface programs execute. Explicit local suites currently total 3,226,717 assertions.
-- Dedicated lessons include all base requirements in Chapters00–11, four traversal lessons and graph/DP/trie lessons. The ledger has 394 catalogued requirements without dedicated instructional coverage; 283 linked lesson/test entries remain subject to final audit. No row is labeled fully complete.
+- 54 standalone example files execute; 117 isolated judge adapters compile, and 113 adapter interface programs execute. Explicit local suites currently total 3,687,552 assertions.
+- Dedicated lessons include all base requirements in Chapters00–12, four traversal lessons and graph/DP/trie lessons. The ledger has 379 catalogued requirements without dedicated instructional coverage; 298 linked lesson/test entries remain subject to final audit. No row is labeled fully complete.
 - Complete day-by-day 30/60/90/120-day schedules exist, reusing 100/200/300/400 unique problem candidates respectively. Official metadata/access remains unverified.
 - Actual Java17 platform compilation/runtime validation succeeded on Temurin17.0.21.1 with `--release 17`; historical JDK21 fallback reports below are superseded for the current code.
 
@@ -210,3 +210,11 @@ Executed `DSA_JAVA_HOME=/tmp/dsa-jdk17 bash DSA/scripts/verify.sh`:51 example ma
 Six A–O lessons cover23 topics. Original code implements fixed/linked stacks, bracket validation, saved minima, checked binary expression grammar/six conversions/evaluators, four strict neighbor directions/spans/temperatures, histogram/matrix rectangles, safe-magnitude asteroid collisions and iterative intermediate-budget decoding. Independent models use sequence scans, exhaustive short bracket reduction, direct neighbor/range/cell enumeration, adjacent collision reduction, generated expression trees with BigInteger values and independent encoding expectations. Iterative deep20000 cases are tested. Nine judge adapters preserve explicit differences: signed150 literals, copied85 grid,394's100000-character intermediate budget.
 
 43 source receipts/701 secondary records,400 curated100/220/80 reported difficulties,0 official verifications/access unknown. Ledger394 catalogued+279 base-lesson/test+4 traversal-lesson/test;283/677≈41.8% linked instruction, nonefullycomplete. [Raw log](research/java17-validation.log).
+
+## Queue/deque instruction and validation checkpoint — 2026-12-09
+
+Executed `DSA_JAVA_HOME=/tmp/dsa-jdk17 bash DSA/scripts/verify.sh`:54 examples,117 isolated judge sources,113 interface programs,322 Java sources/139 READMEs. New QueueChecks437,924 and QueueBfsChecks22,911 assertions passed,raising total to **3,687,552**. All28 Mermaid blocks parsed with11.12.2(syntax only). Five new A–O lessons cover15 topics,with canonical Chapter05 window reuse,separate exercises/answers and five conventional adapters.
+
+Tests compare bounded/end operations,linked resets and lazy/rotated adapters with sequences;stream uniqueness/ready-task choices with full rescans;unit graph distances with Floyd/source minima;zero-grid distances with direct Manhattan scans. A dedicated graph demonstrates why same-end push/pop LIFO fails first-discovery shortest distances,guarding a documented issue in the pinned reference's Java illustration. Ring capacity0,wrapped arithmetic,duplicate sources,unreachable states,priority ties and checked completion are explicit.
+
+44 source receipts/703 secondary records,400 curated candidates still0 official verifications/access unknown. Ledger379catalogued+294base-lesson/test+4traversal-lesson/test,298/677≈44.0% linked instruction,nonefullycomplete. [Raw validation](research/java17-validation.log).

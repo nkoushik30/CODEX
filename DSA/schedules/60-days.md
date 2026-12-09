@@ -369,7 +369,7 @@ Understand **BFS.**; read the linked chapter, draw its changing state, and imple
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [225. Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | Stack, Design, Queue | Not Started |
+| [394. Decode String](https://leetcode.com/problems/decode-string/) | Medium | Stack, Recursion, String | Not Started |
 | [110. Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy | Tree, Depth-First Search, Binary Tree | Not Started |
 | [124. Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard | Tree, Depth-First Search, Dynamic Programming, Binary Tree, Tree DP | Not Started |
 | [112. Path Sum](https://leetcode.com/problems/path-sum/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Not Started |
@@ -384,7 +384,7 @@ Understand **Morris traversal.**; read the linked chapter, draw its changing sta
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | Stack, Design, Queue | Not Started |
+| [496. Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | Stack, Array, Hash Table, Monotonic Stack | Not Started |
 | [144. Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | Easy | Stack, Tree, Depth-First Search, Binary Tree | Not Started |
 | [297. Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | Hard | Tree, Depth-First Search, Breadth-First Search, Design, String, Binary Tree | Not Started |
 | [117. Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/) | Medium | Tree, Depth-First Search, Breadth-First Search, Linked List, Binary Tree | Not Started |
@@ -399,7 +399,7 @@ Understand **Zigzag traversal.**; read the linked chapter, draw its changing sta
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [394. Decode String](https://leetcode.com/problems/decode-string/) | Medium | Stack, Recursion, String | Not Started |
+| [503. Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) | Medium | Stack, Array, Monotonic Stack | Not Started |
 | [145. Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | Easy | Stack, Tree, Depth-First Search, Binary Tree | Not Started |
 | [437. Path Sum III](https://leetcode.com/problems/path-sum-iii/) | Medium | Tree, Depth-First Search, Binary Tree | Not Started |
 | [129. Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers/) | Medium | Tree, Depth-First Search, Binary Tree | Not Started |
@@ -414,7 +414,7 @@ Understand **Interval partitioning.**; read the linked chapter, draw its changin
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [496. Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | Stack, Array, Hash Table, Monotonic Stack | Not Started |
+| [901. Online Stock Span](https://leetcode.com/problems/online-stock-span/) | Medium | Stack, Design, Data Stream, Monotonic Stack | Not Started |
 | [199. Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | Medium | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Not Started |
 | [101. Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Not Started |
 | [98. Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | Not Started |
@@ -425,13 +425,13 @@ Expected outcome and completion: reproduce one correct method and trace without 
 
 Weekly assessment: use 45 minutes of the practice block for a timed mixed problem, reattempt two earlier errors, list the weakest pattern and use the implementation block for catch-up. Measure independent versus hinted solves; schedule the next revision before moving on.
 
-## Day 29 — [stacks](../11-stacks/README.md), [backtracking](../16-backtracking/README.md), [greedy](../17-greedy/README.md)
+## Day 29 — [queues deques](../12-queues-deques/README.md), [backtracking](../16-backtracking/README.md), [greedy](../17-greedy/README.md)
 
 Understand **Fractional knapsack.**; read the linked chapter, draw its changing state, and implement the relevant operation with a normal and boundary test. Explain the invariant and derive time/auxiliary-space cost. Use [the coverage ledger](../TOPIC_COVERAGE_MATRIX.md) to find the exact lesson or its outstanding authoring status.
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [503. Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) | Medium | Stack, Array, Monotonic Stack | Not Started |
+| [225. Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | Stack, Design, Queue | Not Started |
 | [39. Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium | Array, Backtracking | Not Started |
 | [494. Target Sum](https://leetcode.com/problems/target-sum/) | Medium | Array, Dynamic Programming, Backtracking, Knapsack, 0-1 Knapsack | Not Started |
 | [37. Sudoku Solver](https://leetcode.com/problems/sudoku-solver/) | Hard | Array, Hash Table, Backtracking, Matrix, Algorithm X, Dancing Links | Not Started |
@@ -440,13 +440,13 @@ Revision: day 28 notes/problems, day 26 notes/problems, day 22 notes/problems, d
 
 Expected outcome and completion: reproduce one correct method and trace without notes, explain an edge case, attempt the queue within available time, and set your own progress state honestly. Estimated time: 3–4 hours.
 
-## Day 30 — [stacks](../11-stacks/README.md), [backtracking](../16-backtracking/README.md), [greedy](../17-greedy/README.md)
+## Day 30 — [queues deques](../12-queues-deques/README.md), [backtracking](../16-backtracking/README.md), [greedy](../17-greedy/README.md)
 
 Understand **Job sequencing.**; read the linked chapter, draw its changing state, and implement the relevant operation with a normal and boundary test. Explain the invariant and derive time/auxiliary-space cost. Use [the coverage ledger](../TOPIC_COVERAGE_MATRIX.md) to find the exact lesson or its outstanding authoring status.
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [901. Online Stock Span](https://leetcode.com/problems/online-stock-span/) | Medium | Stack, Design, Data Stream, Monotonic Stack | Not Started |
+| [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | Stack, Design, Queue | Not Started |
 | [22. Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | String, Dynamic Programming, Backtracking, Parentheses | Not Started |
 | [131. Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | Medium | String, Dynamic Programming, Backtracking | Not Started |
 | [77. Combinations](https://leetcode.com/problems/combinations/) | Medium | Backtracking | Not Started |

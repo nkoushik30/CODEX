@@ -3214,15 +3214,11 @@
       "topic_id": "12-01",
       "topic": "Queue fundamentals.",
       "chapter_path": "12-queues-deques/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "12-queues-deques/01-fifo-representations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3230,15 +3226,11 @@
       "topic_id": "12-02",
       "topic": "FIFO behavior.",
       "chapter_path": "12-queues-deques/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "12-queues-deques/01-fifo-representations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3246,15 +3238,11 @@
       "topic_id": "12-03",
       "topic": "Array-based queue.",
       "chapter_path": "12-queues-deques/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "12-queues-deques/01-fifo-representations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3262,15 +3250,11 @@
       "topic_id": "12-04",
       "topic": "Linked queue.",
       "chapter_path": "12-queues-deques/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "12-queues-deques/01-fifo-representations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3278,15 +3262,11 @@
       "topic_id": "12-05",
       "topic": "Circular queue.",
       "chapter_path": "12-queues-deques/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "12-queues-deques/01-fifo-representations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3294,15 +3274,11 @@
       "topic_id": "12-06",
       "topic": "Double-ended queue.",
       "chapter_path": "12-queues-deques/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "12-queues-deques/02-deques-adapters/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3310,15 +3286,11 @@
       "topic_id": "12-07",
       "topic": "Priority queue introduction.",
       "chapter_path": "12-queues-deques/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "12-queues-deques/03-priority-stream-scheduling/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3326,15 +3298,11 @@
       "topic_id": "12-08",
       "topic": "Queue using stacks.",
       "chapter_path": "12-queues-deques/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "12-queues-deques/02-deques-adapters/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3342,15 +3310,11 @@
       "topic_id": "12-09",
       "topic": "Stack using queues.",
       "chapter_path": "12-queues-deques/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "12-queues-deques/02-deques-adapters/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3358,15 +3322,14 @@
       "topic_id": "12-10",
       "topic": "Monotonic queue.",
       "chapter_path": "12-queues-deques/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "12-queues-deques/04-monotonic-windows/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
+      ],
+      "related_lessons": [
+        "05-sliding-window/05-monotonic-deque/README.md"
       ]
     },
     {
@@ -3374,15 +3337,14 @@
       "topic_id": "12-11",
       "topic": "Sliding window maximum.",
       "chapter_path": "12-queues-deques/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "12-queues-deques/04-monotonic-windows/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
+      ],
+      "related_lessons": [
+        "05-sliding-window/05-monotonic-deque/README.md"
       ]
     },
     {
@@ -3390,15 +3352,11 @@
       "topic_id": "12-12",
       "topic": "BFS queue usage.",
       "chapter_path": "12-queues-deques/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "12-queues-deques/05-breadth-first-frontiers/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3406,15 +3364,11 @@
       "topic_id": "12-13",
       "topic": "Multi-source BFS.",
       "chapter_path": "12-queues-deques/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "12-queues-deques/05-breadth-first-frontiers/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3422,15 +3376,11 @@
       "topic_id": "12-14",
       "topic": "Stream processing.",
       "chapter_path": "12-queues-deques/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "12-queues-deques/03-priority-stream-scheduling/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3438,15 +3388,11 @@
       "topic_id": "12-15",
       "topic": "Scheduling applications.",
       "chapter_path": "12-queues-deques/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "12-queues-deques/03-priority-stream-scheduling/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {

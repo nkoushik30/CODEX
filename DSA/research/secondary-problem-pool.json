@@ -10222,6 +10222,25 @@
       "header_sha256": "db52e03b84adaf9a4bf99b87288c184534f99510bb721c28ad38146f55f60ac9"
     },
     {
+      "id": 622,
+      "title": "Design Circular Queue",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/design-circular-queue",
+      "topics": [
+        "Design",
+        "Queue",
+        "Array",
+        "Linked List"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0600-0699/0622.Design%20Circular%20Queue/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "fb12dc2a36574f89f5d8acda5e2dd43ff70b821a71b67e1eaa4428b9cf1e58d5"
+    },
+    {
       "id": 637,
       "title": "Average of Levels in Binary Tree",
       "difficulty": "Easy",
@@ -10239,6 +10258,25 @@
       "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
       "source_checked": "2026-12-09",
       "header_sha256": "45084b6017c1c0363fd2889b87eafdabd184121d43bbd60fcbe2eb6b59ee79eb"
+    },
+    {
+      "id": 641,
+      "title": "Design Circular Deque",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/design-circular-deque",
+      "topics": [
+        "Design",
+        "Queue",
+        "Array",
+        "Linked List"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0600-0699/0641.Design%20Circular%20Deque/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "fb12dc2a36574f89f5d8acda5e2dd43ff70b821a71b67e1eaa4428b9cf1e58d5"
     },
     {
       "id": 643,

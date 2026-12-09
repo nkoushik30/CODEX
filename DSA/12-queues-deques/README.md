@@ -1,43 +1,38 @@
 # Chapter 12 — Queues and Deques
 
-> **Coverage state: catalogued, instructional expansion in progress.** The checklist below records every minimum topic named in the supplied brief. It is not a claim that each item is already fully taught. Completed lessons, runnable code and verification are linked as they are authored.
+Five A–O lessons cover15 required topics with original Java17 sources, shared canonical sliding-window code, independent models, paired traces and separate exercises/answers. Base instruction remains subject to final audit.
 
-## Learning outcomes
+| Lesson | Topics | Complete implementation |
+|---|---|---|
+| [FIFO representations](01-fifo-representations/README.md) | Queue/FIFO, shifting array, linked ends, circular queue | [QueueStructures](examples/QueueStructures.java) |
+| [Deques/adapters](02-deques-adapters/README.md) | Both ends, queue using stacks, stack using queue | [QueueStructures](examples/QueueStructures.java) |
+| [Priority/stream/scheduling](03-priority-stream-scheduling/README.md) | Priority queue, first unique stream, nonpreemptive policy | [QueueApplications](examples/QueueApplications.java) |
+| [Monotonic windows](04-monotonic-windows/README.md) | Expiry/dominance, sliding maximum/minimum | [Canonical WindowApplications](../05-sliding-window/examples/WindowApplications.java) |
+| [BFS frontiers](05-breadth-first-frontiers/README.md) | Unit graph and simultaneous multi-source/grid BFS | [QueueBfs](examples/QueueBfs.java) |
 
-By the end of this chapter, explain when its structures and patterns apply, derive correctness from an invariant or recurrence, implement the core operations in Java 17, dry-run normal and boundary inputs, compare brute-force and optimized approaches, and justify time, auxiliary-space and recursion-stack costs.
+```mermaid
+flowchart TD
+    A[Define which item leaves next] --> B[Oldest: FIFO]
+    A --> C[Smallest key: priority queue]
+    B --> D[Array, linked ends or circular storage]
+    B --> E[Distance layers and simultaneous sources]
+    D --> F[Deque: expire front, dominate back]
+    C --> G[Admit ready tasks then select policy minimum]
+```
 
-## Complete minimum topic inventory
+Non-null inputs; all core int payloads are valid with OptionalInt absence. Bounded offers fail without changes. Capacity0 is both empty/full. Two-stack queue costs are amortized; one-queue stack push is linear. Task arrival≥0,duration>0,IDs unique,completion checked; priority ties are duration/arrival/id and running tasks are not preempted. BFS edges are unit weight and unreachable distance−1. Grid is rectangular/binary; no zeros means all−1. Shared window width must be1..n.
 
-- [ ] Queue fundamentals.
-- [ ] FIFO behavior.
-- [ ] Array-based queue.
-- [ ] Linked queue.
-- [ ] Circular queue.
-- [ ] Double-ended queue.
-- [ ] Priority queue introduction.
-- [ ] Queue using stacks.
-- [ ] Stack using queues.
-- [ ] Monotonic queue.
-- [ ] Sliding window maximum.
-- [ ] BFS queue usage.
-- [ ] Multi-source BFS.
-- [ ] Stream processing.
-- [ ] Scheduling applications.
+```sh
+mkdir -p /tmp/dsa-queues-build
+javac --release 17 -Xlint:all -Werror -d /tmp/dsa-queues-build DSA/12-queues-deques/examples/*.java DSA/12-queues-deques/tests/*.java
+java -cp /tmp/dsa-queues-build QueueChecks
+java -cp /tmp/dsa-queues-build QueueBfsChecks
+```
 
-## Lesson workflow
+Run from repository root. Independent models scan sequences, stream prefixes and ready tasks, compare graph distances with Floyd-Warshall/source minima and grid distances with direct Manhattan scans. The [full validator](../scripts/README.md) isolates five new judge interfaces and existing shared239. No online acceptance is claimed.
 
-1. **Model the problem.** Record input size, constraints, required output, mutation rules and edge behavior. Write a small example and draw its state.
-2. **Establish a baseline.** Describe a direct solution first; identify the operation that dominates its cost.
-3. **Choose an invariant.** State what must remain true before/after each loop, recursion step or data-structure operation. Prove termination and correctness.
-4. **Implement and trace.** The `examples/` directory contains standalone Java 17 programs. Match every dry-run table to executable behavior.
-5. **Validate.** Cover empty/singleton/duplicate/extreme cases and compare optimized code with a brute-force oracle on generated small inputs when practical.
-6. **Practice and review.** Use [chapter problems](PROBLEMS.md), separate [worked solutions](SOLUTIONS.md), [cheat sheet](CHEAT_SHEET.md) and [revision prompts](REVISION.md).
+[Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Problems](PROBLEMS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md).
 
-## Correctness and complexity checklist
+Pinned OpenJDK deque/list/priority queue and CP minimum-queue/BFS sources: [receipts](../research/source-checks.json). The BFS lesson documents a same-end push/pop issue in the pinned article's Java illustration and tests the FIFO counterexample; original code uses addLast/removeFirst. Official metadata/access remain unverified.
 
-For each algorithm, state assumptions and a loop/recursion invariant; explain why every valid candidate is considered and why no invalid candidate is returned. Derive the runtime from loop counts or recurrence. Separate auxiliary storage from output storage and count recursive frames. Use `long` when intermediate integer operations can exceed the 32-bit range; do not compare integers by subtraction in a comparator.
-
-## Practice and navigation
-
-- [Problems](PROBLEMS.md) · [Solutions](SOLUTIONS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md)
-- [Chapter home](README.md) · [Main handbook](../README.md)
+[Previous: stacks](../11-stacks/README.md) · [Handbook](../README.md) · [Next: trees](../13-trees/README.md)

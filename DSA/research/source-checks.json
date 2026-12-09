@@ -336,5 +336,12 @@
     "http_status": 200,
     "bytes": 9482,
     "sha256": "91a18a38000428594f64176ca84083603e245362cb46688ab833e5966776f207"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/graph/breadth-first-search.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 10120,
+    "sha256": "f24561256760036dbbb067e0ffb4a71b1f76763ef215a1d4692c1d3ec16df40c"
   }
 ]

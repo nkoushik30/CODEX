@@ -48,3 +48,7 @@ Retrieved/read pinned [OpenJDK17 ArrayList.java](https://github.com/openjdk/jdk1
 ## Stack expression parsing
 
 Retrieved/read the pinned [CP-Algorithms expression-parsing article](https://github.com/cp-algorithms/cp-algorithms/blob/9392ad98aabadd2bc2feab65b91881918dfe560e/src/string/expression_parsing.md) on2026-12-09. It explains reverse Polish evaluation, precedence and right associativity. The handbook's original Java parser uses a deliberately binary-only checked-long grammar; the article's unary extension is discussed as a different grammar rather than silently claimed implemented. Original generated-tree/BigInteger tests validate conversions/evaluation. [Exact retrieval receipt](research/source-checks.json).
+
+## Queue breadth-first reference cross-check
+
+Retrieved/read pinned [CP-Algorithms BFS](https://github.com/cp-algorithms/cp-algorithms/blob/9392ad98aabadd2bc2feab65b91881918dfe560e/src/graph/breadth-first-search.md) on2026-12-09. Its conceptual description and C++queue use FIFO. The pinned Java illustration calls LinkedList.push/pop at the same end,which instead gives LIFO; the handbook uses original addLast/removeFirst code and an explicit shortest-distance counterexample regression. Independent Floyd-Warshall/source-minimum and Manhattan oracles cross-check behavior. [Receipt](research/source-checks.json).

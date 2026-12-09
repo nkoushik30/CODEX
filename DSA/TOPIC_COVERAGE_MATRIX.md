@@ -18,7 +18,7 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | [09-recursion-divide-conquer](09-recursion-divide-conquer/README.md) | 23 | 23 | 0 |
 | [10-linked-lists](10-linked-lists/README.md) | 26 | 26 | 0 |
 | [11-stacks](11-stacks/README.md) | 23 | 23 | 0 |
-| [12-queues-deques](12-queues-deques/README.md) | 15 | 0 | 0 |
+| [12-queues-deques](12-queues-deques/README.md) | 15 | 15 | 0 |
 | [13-trees](13-trees/README.md) | 56 | 4 | 0 |
 | [14-binary-search-trees](14-binary-search-trees/README.md) | 22 | 0 | 0 |
 | [15-heaps](15-heaps/README.md) | 22 | 0 | 0 |
@@ -298,21 +298,21 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | 11-21 | Min Stack. | [Lesson](11-stacks/02-delimiters-minimum/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 11-22 | Asteroid collision. | [Lesson](11-stacks/06-simulations-decoding/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 11-23 | Nested expression decoding. | [Lesson](11-stacks/06-simulations-decoding/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
-| 12-01 | Queue fundamentals. | [Chapter catalog](12-queues-deques/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 12-02 | FIFO behavior. | [Chapter catalog](12-queues-deques/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 12-03 | Array-based queue. | [Chapter catalog](12-queues-deques/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 12-04 | Linked queue. | [Chapter catalog](12-queues-deques/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 12-05 | Circular queue. | [Chapter catalog](12-queues-deques/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 12-06 | Double-ended queue. | [Chapter catalog](12-queues-deques/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 12-07 | Priority queue introduction. | [Chapter catalog](12-queues-deques/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 12-08 | Queue using stacks. | [Chapter catalog](12-queues-deques/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 12-09 | Stack using queues. | [Chapter catalog](12-queues-deques/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 12-10 | Monotonic queue. | [Chapter catalog](12-queues-deques/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 12-11 | Sliding window maximum. | [Chapter catalog](12-queues-deques/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 12-12 | BFS queue usage. | [Chapter catalog](12-queues-deques/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 12-13 | Multi-source BFS. | [Chapter catalog](12-queues-deques/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 12-14 | Stream processing. | [Chapter catalog](12-queues-deques/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 12-15 | Scheduling applications. | [Chapter catalog](12-queues-deques/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 12-01 | Queue fundamentals. | [Lesson](12-queues-deques/01-fifo-representations/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 12-02 | FIFO behavior. | [Lesson](12-queues-deques/01-fifo-representations/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 12-03 | Array-based queue. | [Lesson](12-queues-deques/01-fifo-representations/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 12-04 | Linked queue. | [Lesson](12-queues-deques/01-fifo-representations/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 12-05 | Circular queue. | [Lesson](12-queues-deques/01-fifo-representations/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 12-06 | Double-ended queue. | [Lesson](12-queues-deques/02-deques-adapters/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 12-07 | Priority queue introduction. | [Lesson](12-queues-deques/03-priority-stream-scheduling/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 12-08 | Queue using stacks. | [Lesson](12-queues-deques/02-deques-adapters/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 12-09 | Stack using queues. | [Lesson](12-queues-deques/02-deques-adapters/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 12-10 | Monotonic queue. | [Lesson](12-queues-deques/04-monotonic-windows/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 12-11 | Sliding window maximum. | [Lesson](12-queues-deques/04-monotonic-windows/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 12-12 | BFS queue usage. | [Lesson](12-queues-deques/05-breadth-first-frontiers/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 12-13 | Multi-source BFS. | [Lesson](12-queues-deques/05-breadth-first-frontiers/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 12-14 | Stream processing. | [Lesson](12-queues-deques/03-priority-stream-scheduling/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 12-15 | Scheduling applications. | [Lesson](12-queues-deques/03-priority-stream-scheduling/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 13-01 | Tree terminology. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 13-02 | Nodes, edges and roots. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 13-03 | Parent, child and siblings. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
