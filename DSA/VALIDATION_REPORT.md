@@ -218,3 +218,7 @@ Executed `DSA_JAVA_HOME=/tmp/dsa-jdk17 bash DSA/scripts/verify.sh`:54 examples,1
 Tests compare bounded/end operations,linked resets and lazy/rotated adapters with sequences;stream uniqueness/ready-task choices with full rescans;unit graph distances with Floyd/source minima;zero-grid distances with direct Manhattan scans. A dedicated graph demonstrates why same-end push/pop LIFO fails first-discovery shortest distances,guarding a documented issue in the pinned reference's Java illustration. Ring capacity0,wrapped arithmetic,duplicate sources,unreachable states,priority ties and checked completion are explicit.
 
 44 source receipts/703 secondary records,400 curated candidates still0 official verifications/access unknown. Ledger379catalogued+294base-lesson/test+4traversal-lesson/test,298/677≈44.0% linked instruction,nonefullycomplete. [Raw validation](research/java17-validation.log).
+
+## In-progress tree metrics — focused execution, 2026-12-09
+
+Compiled `TreeTraversals.java TreeMetrics.java TreeMetricChecks.java` together with genuineJava17 `--release 17 -Xlint:all -Werror` to `/tmp/dsa-tree-metrics`,then ran TreeMetricChecks and TreeMetrics.18,016independent assertions passed,including all-pairs path/diameter oracles,BFS depths,ownership rejection and20000-node iterative chain. This new source has not yet been included in a full integrated run;the previous full-run snapshot above remains54examples/117adapters. Coverage promotion is pending integration.

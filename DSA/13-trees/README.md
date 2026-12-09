@@ -43,3 +43,7 @@ The topic matrix enumerates tree views, Morris traversal, height/depth, diameter
 - [Level order: frontier boundaries and recursive depth grouping](06-level-order-traversal/README.md)
 
 [Isolated judge wrappers](leetcode-solutions/README.md) and [exercise solutions](SOLUTIONS.md) accompany these lessons.
+
+## Bottom-up metrics
+
+[Depths,balance,diameter and maximum path sum](07-bottom-up-metrics/README.md) adds an original iterative ownership-validating implementation,paired normal/boundary traces and18,016independent checks. [Exercises](METRIC_EXERCISES.md) and[separate answers](METRIC_SOLUTIONS.md) complement the traversal exercises. Other advanced tree topics remain in progress.
