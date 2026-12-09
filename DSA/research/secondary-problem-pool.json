@@ -10149,6 +10149,26 @@
       "header_sha256": "31ac6c3e62a8e2cb93256122061ca5aec5a1f807bf6c7c689c2eb6833adb10e6"
     },
     {
+      "id": 572,
+      "title": "Subtree of Another Tree",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/subtree-of-another-tree",
+      "topics": [
+        "Tree",
+        "Depth-First Search",
+        "Binary Tree",
+        "String Matching",
+        "Hash Function"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0500-0599/0572.Subtree%20of%20Another%20Tree/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "c418396f07d4d00b6a47ffe8b31ed75b057ce1b39959d8ddd9d663517cdf4ee0"
+    },
+    {
       "id": 583,
       "title": "Delete Operation for Two Strings",
       "difficulty": "Medium",
@@ -11246,6 +11266,26 @@
       "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
       "source_checked": "2026-12-09",
       "header_sha256": "77d8594d0fea25a2a306bcd78a241f8ad32954a2a6c58824c87519e22f5e0b17"
+    },
+    {
+      "id": 863,
+      "title": "All Nodes Distance K in Binary Tree",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree",
+      "topics": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Hash Table",
+        "Binary Tree"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0800-0899/0863.All%20Nodes%20Distance%20K%20in%20Binary%20Tree/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "bf0ebc580118e647806c1302e079d62b490a8af0aa5d51b9f78f66078c7fccea"
     },
     {
       "id": 875,
@@ -12408,6 +12448,29 @@
       "header_sha256": "3e450f300aad400fe73ed8a073e2b5145999ca745227f407196cc81a7115330b"
     },
     {
+      "id": 1483,
+      "title": "Kth Ancestor of a Tree Node",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/kth-ancestor-of-a-tree-node",
+      "topics": [
+        "Bit Manipulation",
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Design",
+        "Binary Search",
+        "Dynamic Programming",
+        "Binary Lifting"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/1400-1499/1483.Kth%20Ancestor%20of%20a%20Tree%20Node/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "a690f9073070b19dab658575cf2e219eda920367f6dab415bf83efe4c9a306d4"
+    },
+    {
       "id": 1489,
       "title": "Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree",
       "difficulty": "Hard",
@@ -13088,6 +13151,26 @@
       "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
       "source_checked": "2026-12-09",
       "header_sha256": "3bb0c51b4cf2f88b8cf621f499a94ffaac3ae627e7e6aea9a00ea48aeab7473c"
+    },
+    {
+      "id": 2385,
+      "title": "Amount of Time for Binary Tree to Be Infected",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/amount-of-time-for-binary-tree-to-be-infected",
+      "topics": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Hash Table",
+        "Binary Tree"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/2300-2399/2385.Amount%20of%20Time%20for%20Binary%20Tree%20to%20Be%20Infected/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "92364d335b99b264146d8813bfa55589804614fdf71165544090a947215b76a7"
     },
     {
       "id": 2536,

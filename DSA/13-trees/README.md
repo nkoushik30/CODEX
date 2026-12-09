@@ -59,3 +59,13 @@ The topic matrix enumerates tree views, Morris traversal, height/depth, diameter
 ## Views and positional width
 
 [Vertical/top/bottom/side/zigzag/boundary views](09-tree-views/README.md) and[exact sparse positional width](10-positional-width/README.md) include explicit tie policies,paired traces and independent DFS-coordinate/path oracles. [Exercises](VIEW_EXERCISES.md),[separate answers](VIEW_SOLUTIONS.md),[full source](examples/TreeViews.java) and judge adapters103/199/987/662 accompany them.
+
+## Paths, relations, transformations and ancestor indexing
+
+- [Root-to-leaf and arbitrary downward path sums](11-tree-paths/README.md)
+- [Structural equality, symmetry and subtree matching](12-tree-relations/README.md)
+- [Inversion and preorder identity-preserving flattening](13-tree-transformations/README.md)
+- [LCA, distances, distance-K and burning queries](14-ancestor-distance-index/README.md)
+- [Euler subtree intervals and binary lifting](15-euler-binary-lifting/README.md)
+
+[Exercises](RELATION_EXERCISES.md), [separate answers](RELATION_SOLUTIONS.md), [TreeRelations](examples/TreeRelations.java) and [TreeIndex](examples/TreeIndex.java) accompany these lessons. The index captures topology once and deliberately ignores later child-link edits. Focused suites passed111,507 and771,293 independent assertions; integrated evidence is maintained in the validation report.

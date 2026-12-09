@@ -52,3 +52,7 @@ Retrieved/read the pinned [CP-Algorithms expression-parsing article](https://git
 ## Queue breadth-first reference cross-check
 
 Retrieved/read pinned [CP-Algorithms BFS](https://github.com/cp-algorithms/cp-algorithms/blob/9392ad98aabadd2bc2feab65b91881918dfe560e/src/graph/breadth-first-search.md) on2026-12-09. Its conceptual description and C++queue use FIFO. The pinned Java illustration calls LinkedList.push/pop at the same end,which instead gives LIFO; the handbook uses original addLast/removeFirst code and an explicit shortest-distance counterexample regression. Independent Floyd-Warshall/source-minimum and Manhattan oracles cross-check behavior. [Receipt](research/source-checks.json).
+
+## Binary lifting and subtree intervals
+
+Retrieved/read pinned [CP-Algorithms LCA/binary lifting](https://github.com/cp-algorithms/cp-algorithms/blob/9392ad98aabadd2bc2feab65b91881918dfe560e/src/graph/lca_binary_lifting.md) on2026-12-09. It explains power-of-two ancestors, ancestor tests and depth-alignment queries. The original Java index uses iterative entry-only half-open subtree intervals and captured topology; these differ from the reference's classic two-event clock. Independent parent-chain, subtree-enumeration and all-pairs BFS tests check the actual conventions. [Receipt](research/source-checks.json).

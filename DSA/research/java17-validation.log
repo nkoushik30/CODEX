@@ -10,7 +10,7 @@ size=9, capacity=16, copied=15
 [Job[priority=-2147483648, name=a], Job[priority=2147483647, name=z]]
 Pair[left=count, right=9]
 ArrayAlgorithms checks passed
-{4=1, -5=1, -2=1, -1=1, 2=1, 3=1}
+{-5=1, 4=1, 3=1, 2=1, -1=1, -2=1}
 [3, -1, 2, -5, 4, -2]
 [1, 3, 12, 0, 0]
 2
@@ -153,12 +153,20 @@ two stacks OptionalInt[2] OptionalInt[3]
 1,2,4,#,#,5,#,#,3,#,6,#,#
 [1, 5, 15]
 [[1], [3, 2], [4, 5, 6]]
+2
+4
+4
+[3]
 Metrics[nodes=6, maximumDepth=3, minimumDepth=3, balanced=true, diameterEdges=4, maximumPathSum=OptionalLong[17]]
 Metrics[nodes=2, maximumDepth=2, minimumDepth=2, balanced=true, diameterEdges=1, maximumPathSum=OptionalLong[-3]]
 Metrics[nodes=0, maximumDepth=0, minimumDepth=0, balanced=true, diameterEdges=0, maximumPathSum=OptionalLong.empty]
 [4, 2, 5, 1, 3, 6]
 [1, 2, 4, 5, 3, 6]
 [[1], [2, 3], [4, 5, 6]]
+[[1, 2, 4], [1, 2, 5], [1, 3, 6]]
+[[1, 2, 5]]
+2
+false
 Shape[full=false, complete=false, perfect=false, degenerate=false, leaves=3, maximumChildDegree=2]
 [1, 2, 4, 5, 3, 6]
 NaryStats[nodes=4, edges=3, leaves=3, maximumChildDegree=3, levelSizes=[1, 3]]
@@ -216,8 +224,10 @@ Expression tree / BigInteger / conversion / budgeted decoding independent checks
 Unit graph BFS / Floyd distance / zero-grid Manhattan oracle checks passed: 22911
 Queue / circular deque / adapter / stream / scheduling reference-model checks passed: 437924
 Traversal exercise assertions: 25
+Ancestor chain / all-pairs BFS / Euler subtree / snapshot identity checks passed: 771293
 Tree metrics / all-pairs path / level-depth independent checks passed: 18016
 Morris output / exact link restoration / repeated traversal checks passed: 335429
+Tree path / pair relation / transform identity independent checks passed: 111507
 Tree representation / shape / N-ary identity independent checks passed: 46036
 Tree traversal assertions: 8235; exhaustive shapes: 2056
 Tree view / DFS coordinate / leaf-path boundary / exact width independent checks passed: 21016
@@ -342,20 +352,31 @@ Queue adapter 232 interface checks passed
 Queue adapter 542 interface checks passed
 Queue adapter 622 interface checks passed
 Queue adapter 641 interface checks passed
+Tree relation/index adapter 100 interface checks passed
+Tree relation/index adapter 101 interface checks passed
 Tree view adapter 103 interface checks passed
 Tree metric adapter 104 interface checks passed
 Tree metric adapter 110 interface checks passed
 Tree metric adapter 111 interface checks passed
+Tree relation/index adapter 112 interface checks passed
+Tree relation/index adapter 113 interface checks passed
+Tree relation/index adapter 114 interface checks passed
 Tree metric adapter 124 interface checks passed
 Tree view adapter 199 interface checks passed
+Tree relation/index adapter 226 interface checks passed
+Tree relation/index adapter 236 interface checks passed
+Tree relation/index adapter 2385 interface checks passed
+Tree relation/index adapter 437 interface checks passed
 Tree metric adapter 543 interface checks passed
+Tree relation/index adapter 572 interface checks passed
 Tree view adapter 662 interface checks passed
+Tree relation/index adapter 863 interface checks passed
 Tree view adapter 987 interface checks passed
-Standalone examples compiled and executed: 58; isolated judge wrappers compiled: 126
+Standalone examples compiled and executed: 60; isolated judge wrappers compiled: 137
 {
   "chapters": 27,
-  "readmes": 145,
-  "java_sources_including_tests_wrappers": 348,
+  "readmes": 150,
+  "java_sources_including_tests_wrappers": 374,
   "mermaid_blocks": 28,
   "unique_problems": 400,
   "reported_difficulty_counts": {
@@ -364,14 +385,14 @@ Standalone examples compiled and executed: 58; isolated judge wrappers compiled:
     "Hard": 80
   },
   "officially_verified_problems": 0,
-  "relative_targets_checked": 6083,
-  "heading_fragments_checked": 19,
-  "external_markdown_urls_not_live_verified_by_this_script": 446,
+  "relative_targets_checked": 6203,
+  "heading_fragments_checked": 24,
+  "external_markdown_urls_not_live_verified_by_this_script": 451,
   "required_topics": 677,
   "coverage_status_counts": {
-    "base-lesson-and-tests-present": 317,
+    "base-lesson-and-tests-present": 326,
     "lesson-and-tests-present": 4,
-    "catalogued": 356
+    "catalogued": 347
   },
   "errors": 0
 }

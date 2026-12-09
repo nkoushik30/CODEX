@@ -19,7 +19,7 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | [10-linked-lists](10-linked-lists/README.md) | 26 | 26 | 0 |
 | [11-stacks](11-stacks/README.md) | 23 | 23 | 0 |
 | [12-queues-deques](12-queues-deques/README.md) | 15 | 15 | 0 |
-| [13-trees](13-trees/README.md) | 56 | 36 | 0 |
+| [13-trees](13-trees/README.md) | 56 | 48 | 0 |
 | [14-binary-search-trees](14-binary-search-trees/README.md) | 22 | 0 | 0 |
 | [15-heaps](15-heaps/README.md) | 22 | 0 | 0 |
 | [16-backtracking](16-backtracking/README.md) | 21 | 0 | 0 |
@@ -351,22 +351,22 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | 13-36 | Height-balanced tree. | [Lesson](13-trees/07-bottom-up-metrics/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 13-37 | Tree diameter. | [Lesson](13-trees/07-bottom-up-metrics/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 13-38 | Maximum path sum. | [Lesson](13-trees/07-bottom-up-metrics/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
-| 13-39 | Root-to-leaf paths. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-40 | Path sum variations. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-41 | Symmetric trees. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-42 | Identical trees. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-43 | Subtree checking. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-44 | Lowest common ancestor. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-45 | Nodes at distance K. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-46 | Burning tree problem. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 13-39 | Root-to-leaf paths. | [Lesson](13-trees/11-tree-paths/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 13-40 | Path sum variations. | [Lesson](13-trees/11-tree-paths/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 13-41 | Symmetric trees. | [Lesson](13-trees/12-tree-relations/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 13-42 | Identical trees. | [Lesson](13-trees/12-tree-relations/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 13-43 | Subtree checking. | [Lesson](13-trees/12-tree-relations/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 13-44 | Lowest common ancestor. | [Lesson](13-trees/14-ancestor-distance-index/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 13-45 | Nodes at distance K. | [Lesson](13-trees/14-ancestor-distance-index/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 13-46 | Burning tree problem. | [Lesson](13-trees/14-ancestor-distance-index/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 13-47 | Maximum width. | [Lesson](13-trees/10-positional-width/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
-| 13-48 | Tree inversion. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-49 | Flatten binary tree. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 13-48 | Tree inversion. | [Lesson](13-trees/13-tree-transformations/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 13-49 | Flatten binary tree. | [Lesson](13-trees/13-tree-transformations/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 13-50 | Tree serialization. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 13-51 | Tree deserialization. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 13-52 | Tree construction using traversal sequences. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-53 | Euler tour. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-54 | Binary lifting. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 13-53 | Euler tour. | [Lesson](13-trees/15-euler-binary-lifting/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 13-54 | Binary lifting. | [Lesson](13-trees/15-euler-binary-lifting/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 13-55 | Tree DP. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 13-56 | Rerooting DP. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 14-01 | BST properties. | [Chapter catalog](14-binary-search-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
