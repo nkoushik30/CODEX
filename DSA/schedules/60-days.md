@@ -11,8 +11,7 @@ Understand **DSA learning methodology.**; read the linked chapter, draw its chan
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [417. Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Medium | Depth-First Search, Breadth-First Search, Array, Matrix | Not Started |
-| [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table, String, Sorting | Not Started |
-| [647. Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Medium | Two Pointers, String, Dynamic Programming | Not Started |
+| [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Hash Table, String, Sliding Window | Not Started |
 
 Revision: write initial expectations and mistake journal. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -25,8 +24,8 @@ Understand **Algorithm characteristics.**; read the linked chapter, draw its cha
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [57. Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | Array | Not Started |
-| [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack, String, Parentheses | Not Started |
-| [76. Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | Hard | Hash Table, String, Sliding Window | Not Started |
+| [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers, String | Not Started |
+| [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | Two Pointers, String, Dynamic Programming, Manacher | Not Started |
 
 Revision: day 1 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -40,7 +39,7 @@ Understand **Time complexity.**; read the linked chapter, draw its changing stat
 |---|---|---|---|
 | [733. Flood Fill](https://leetcode.com/problems/flood-fill/) | Easy | Depth-First Search, Breadth-First Search, Array, Matrix | Not Started |
 | [59. Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/) | Medium | Array, Matrix, Simulation | Not Started |
-| [424. Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | Hash Table, String, Sliding Window | Not Started |
+| [76. Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | Hard | Hash Table, String, Sliding Window | Not Started |
 
 Revision: day 2 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -53,8 +52,8 @@ Understand **Space complexity.**; read the linked chapter, draw its changing sta
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [994. Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | Medium | Breadth-First Search, Array, Matrix | Not Started |
-| [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers, String | Not Started |
-| [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | Two Pointers, String, Dynamic Programming, Manacher | Not Started |
+| [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table, String, Sorting | Not Started |
+| [647. Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Medium | Two Pointers, String, Dynamic Programming | Not Started |
 
 Revision: day 3 notes/problems, day 1 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -67,7 +66,7 @@ Understand **Big O, Omega and Theta.**; read the linked chapter, draw its changi
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [54. Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Array, Matrix, Simulation | Not Started |
-| [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Hash Table, String, Sliding Window | Not Started |
+| [424. Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | Hash Table, String, Sliding Window | Not Started |
 
 Revision: day 4 notes/problems, day 2 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -236,7 +235,7 @@ Understand **Pick and not-pick approach.**; read the linked chapter, draw its ch
 | [452. Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium | Greedy, Array, Sorting | Not Started |
 | [146. LRU Cache](https://leetcode.com/problems/lru-cache/) | Medium | Design, Hash Table, Linked List, Doubly-Linked List | Not Started |
 | [148. Sort List](https://leetcode.com/problems/sort-list/) | Medium | Linked List, Two Pointers, Divide and Conquer, Sorting, Merge Sort | Not Started |
-| [150. Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | Stack, Array, Math | Not Started |
+| [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack, String, Parentheses | Not Started |
 
 Revision: day 15 notes/problems, day 13 notes/problems, day 9 notes/problems, day 2 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -296,7 +295,7 @@ Understand **Quick sort recursion.**; read the linked chapter, draw its changing
 | [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Recursion, Linked List, Math | Not Started |
 | [138. Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | Hash Table, Linked List | Not Started |
 | [25. Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | Recursion, Linked List | Not Started |
-| [155. Min Stack](https://leetcode.com/problems/min-stack/) | Medium | Stack, Design | Not Started |
+| [150. Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | Stack, Array, Math | Not Started |
 
 Revision: day 19 notes/problems, day 17 notes/problems, day 13 notes/problems, day 6 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -308,7 +307,7 @@ Understand **Postorder traversal.**; read the linked chapter, draw its changing 
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | Stack, Array, Monotonic Stack | Not Started |
+| [155. Min Stack](https://leetcode.com/problems/min-stack/) | Medium | Stack, Design | Not Started |
 | [102. Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Medium | Tree, Breadth-First Search, Binary Tree | Not Started |
 | [543. Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Easy | Tree, Depth-First Search, Binary Tree, Tree DP | Not Started |
 | [235. Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree, Lowest Common Ancestor, Binary Lifting | Not Started |
@@ -325,7 +324,7 @@ Understand **Level-order traversal.**; read the linked chapter, draw its changin
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [84. Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Hard | Stack, Array, Monotonic Stack, Range Query | Not Started |
+| [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | Stack, Array, Monotonic Stack | Not Started |
 | [94. Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | Easy | Stack, Tree, Depth-First Search, Binary Tree | Not Started |
 | [113. Path Sum II](https://leetcode.com/problems/path-sum-ii/) | Medium | Tree, Depth-First Search, Backtracking, Binary Tree | Not Started |
 | [114. Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/) | Medium | Stack, Tree, Depth-First Search, Linked List, Binary Tree | Not Started |
@@ -340,7 +339,7 @@ Understand **Recursive DFS.**; read the linked chapter, draw its changing state,
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [42. Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | Stack, Array, Two Pointers, Dynamic Programming, Monotonic Stack | Not Started |
+| [84. Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Hard | Stack, Array, Monotonic Stack, Range Query | Not Started |
 | [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Not Started |
 | [236. Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | Medium | Tree, Depth-First Search, Binary Tree, Lowest Common Ancestor, Binary Lifting | Not Started |
 | [116. Populating Next Right Pointers in Each Node](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/) | Medium | Tree, Depth-First Search, Breadth-First Search, Linked List, Binary Tree | Not Started |
@@ -355,7 +354,7 @@ Understand **Iterative DFS.**; read the linked chapter, draw its changing state,
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [225. Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | Stack, Design, Queue | Not Started |
+| [42. Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | Stack, Array, Two Pointers, Dynamic Programming, Monotonic Stack | Not Started |
 | [226. Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Not Started |
 | [105. Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium | Tree, Array, Hash Table, Divide and Conquer, Binary Tree | Not Started |
 | [100. Same Tree](https://leetcode.com/problems/same-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Not Started |
@@ -370,7 +369,7 @@ Understand **BFS.**; read the linked chapter, draw its changing state, and imple
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | Stack, Design, Queue | Not Started |
+| [225. Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | Stack, Design, Queue | Not Started |
 | [110. Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy | Tree, Depth-First Search, Binary Tree | Not Started |
 | [124. Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard | Tree, Depth-First Search, Dynamic Programming, Binary Tree, Tree DP | Not Started |
 | [112. Path Sum](https://leetcode.com/problems/path-sum/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Not Started |
@@ -385,7 +384,7 @@ Understand **Morris traversal.**; read the linked chapter, draw its changing sta
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [394. Decode String](https://leetcode.com/problems/decode-string/) | Medium | Stack, Recursion, String | Not Started |
+| [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | Stack, Design, Queue | Not Started |
 | [144. Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | Easy | Stack, Tree, Depth-First Search, Binary Tree | Not Started |
 | [297. Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | Hard | Tree, Depth-First Search, Breadth-First Search, Design, String, Binary Tree | Not Started |
 | [117. Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/) | Medium | Tree, Depth-First Search, Breadth-First Search, Linked List, Binary Tree | Not Started |
@@ -400,7 +399,7 @@ Understand **Zigzag traversal.**; read the linked chapter, draw its changing sta
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [496. Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | Stack, Array, Hash Table, Monotonic Stack | Not Started |
+| [394. Decode String](https://leetcode.com/problems/decode-string/) | Medium | Stack, Recursion, String | Not Started |
 | [145. Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | Easy | Stack, Tree, Depth-First Search, Binary Tree | Not Started |
 | [437. Path Sum III](https://leetcode.com/problems/path-sum-iii/) | Medium | Tree, Depth-First Search, Binary Tree | Not Started |
 | [129. Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers/) | Medium | Tree, Depth-First Search, Binary Tree | Not Started |
@@ -415,7 +414,7 @@ Understand **Interval partitioning.**; read the linked chapter, draw its changin
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [503. Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) | Medium | Stack, Array, Monotonic Stack | Not Started |
+| [496. Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | Stack, Array, Hash Table, Monotonic Stack | Not Started |
 | [199. Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | Medium | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Not Started |
 | [101. Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Not Started |
 | [98. Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | Not Started |
@@ -432,7 +431,7 @@ Understand **Fractional knapsack.**; read the linked chapter, draw its changing 
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [901. Online Stock Span](https://leetcode.com/problems/online-stock-span/) | Medium | Stack, Design, Data Stream, Monotonic Stack | Not Started |
+| [503. Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) | Medium | Stack, Array, Monotonic Stack | Not Started |
 | [39. Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium | Array, Backtracking | Not Started |
 | [494. Target Sum](https://leetcode.com/problems/target-sum/) | Medium | Array, Dynamic Programming, Backtracking, Knapsack, 0-1 Knapsack | Not Started |
 | [37. Sudoku Solver](https://leetcode.com/problems/sudoku-solver/) | Hard | Array, Hash Table, Backtracking, Matrix, Algorithm X, Dancing Links | Not Started |
@@ -441,13 +440,13 @@ Revision: day 28 notes/problems, day 26 notes/problems, day 22 notes/problems, d
 
 Expected outcome and completion: reproduce one correct method and trace without notes, explain an edge case, attempt the queue within available time, and set your own progress state honestly. Estimated time: 3–4 hours.
 
-## Day 30 — [binary search trees](../14-binary-search-trees/README.md), [backtracking](../16-backtracking/README.md), [greedy](../17-greedy/README.md)
+## Day 30 — [stacks](../11-stacks/README.md), [backtracking](../16-backtracking/README.md), [greedy](../17-greedy/README.md)
 
 Understand **Job sequencing.**; read the linked chapter, draw its changing state, and implement the relevant operation with a normal and boundary test. Explain the invariant and derive time/auxiliary-space cost. Use [the coverage ledger](../TOPIC_COVERAGE_MATRIX.md) to find the exact lesson or its outstanding authoring status.
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | Not Started |
+| [901. Online Stock Span](https://leetcode.com/problems/online-stock-span/) | Medium | Stack, Design, Data Stream, Monotonic Stack | Not Started |
 | [22. Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | String, Dynamic Programming, Backtracking, Parentheses | Not Started |
 | [131. Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | Medium | String, Dynamic Programming, Backtracking | Not Started |
 | [77. Combinations](https://leetcode.com/problems/combinations/) | Medium | Backtracking | Not Started |
@@ -462,7 +461,7 @@ Understand **Jump Game.**; read the linked chapter, draw its changing state, and
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [450. Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/) | Medium | Tree, Binary Search Tree, Binary Tree | Not Started |
+| [230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | Not Started |
 | [46. Permutations](https://leetcode.com/problems/permutations/) | Medium | Array, Backtracking | Not Started |
 | [51. N-Queens](https://leetcode.com/problems/n-queens/) | Hard | Array, Backtracking, Algorithm X | Not Started |
 | [216. Combination Sum III](https://leetcode.com/problems/combination-sum-iii/) | Medium | Array, Backtracking | Not Started |
@@ -477,7 +476,7 @@ Understand **Jump Game II.**; read the linked chapter, draw its changing state, 
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [173. Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | Medium | Stack, Tree, Design, Binary Search Tree, Binary Tree, Iterator | Not Started |
+| [450. Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/) | Medium | Tree, Binary Search Tree, Binary Tree | Not Started |
 | [40. Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | Medium | Array, Backtracking | Not Started |
 | [90. Subsets II](https://leetcode.com/problems/subsets-ii/) | Medium | Bit Manipulation, Array, Backtracking | Not Started |
 | [17. Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | Hash Table, String, Backtracking | Not Started |
@@ -492,7 +491,7 @@ Understand **Prim's algorithm.**; read the linked chapter, draw its changing sta
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [108. Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | Easy | Tree, Binary Search Tree, Array, Divide and Conquer, Binary Tree | Not Started |
+| [173. Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | Medium | Stack, Tree, Design, Binary Search Tree, Binary Tree, Iterator | Not Started |
 | [79. Word Search](https://leetcode.com/problems/word-search/) | Medium | Depth-First Search, Array, String, Backtracking, Matrix | Not Started |
 | [47. Permutations II](https://leetcode.com/problems/permutations-ii/) | Medium | Array, Backtracking, Sorting | Not Started |
 | [93. Restore IP Addresses](https://leetcode.com/problems/restore-ip-addresses/) | Medium | String, Backtracking | Not Started |
@@ -507,7 +506,7 @@ Understand **Kruskal's algorithm.**; read the linked chapter, draw its changing 
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [109. Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | Medium | Tree, Binary Search Tree, Linked List, Divide and Conquer, Binary Tree | Not Started |
+| [108. Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | Easy | Tree, Binary Search Tree, Array, Divide and Conquer, Binary Tree | Not Started |
 | [130. Surrounded Regions](https://leetcode.com/problems/surrounded-regions/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Array, Matrix | Not Started |
 | [547. Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Graph | Not Started |
 
@@ -521,7 +520,7 @@ Understand **Disjoint Set Union.**; read the linked chapter, draw its changing s
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [99. Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | Not Started |
+| [109. Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | Medium | Tree, Binary Search Tree, Linked List, Divide and Conquer, Binary Tree | Not Started |
 | [207. Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | Depth-First Search, Breadth-First Search, Graph, Topological Sort, Directed Acyclic Graph | Not Started |
 | [1584. Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) | Medium | Union Find, Graph, Array, Kruskal, Minimum Spanning Tree, Prim, Borůvka | Not Started |
 
@@ -531,13 +530,13 @@ Expected outcome and completion: reproduce one correct method and trace without 
 
 Weekly assessment: use 45 minutes of the practice block for a timed mixed problem, reattempt two earlier errors, list the weakest pattern and use the implementation block for catch-up. Measure independent versus hinted solves; schedule the next revision before moving on.
 
-## Day 36 — [heaps](../15-heaps/README.md), [graphs](../18-graphs/README.md)
+## Day 36 — [binary search trees](../14-binary-search-trees/README.md), [graphs](../18-graphs/README.md)
 
 Understand **Union by rank.**; read the linked chapter, draw its changing state, and implement the relevant operation with a normal and boundary test. Explain the invariant and derive time/auxiliary-space cost. Use [the coverage ledger](../TOPIC_COVERAGE_MATRIX.md) to find the exact lesson or its outstanding authoring status.
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | Array, Divide and Conquer, Quickselect, Sorting, Heap (Priority Queue) | Not Started |
+| [99. Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | Not Started |
 | [200. Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Array, Matrix | Not Started |
 | [787. Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium | Depth-First Search, Breadth-First Search, Graph, Dynamic Programming, Shortest Path, Heap (Priority Queue) | Not Started |
 
@@ -551,7 +550,7 @@ Understand **Union by size.**; read the linked chapter, draw its changing state,
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [347. Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | Array, Hash Table, Divide and Conquer, Bucket Sort, Counting, Quickselect, Sorting, Heap (Priority Queue) | Not Started |
+| [215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | Array, Divide and Conquer, Quickselect, Sorting, Heap (Priority Queue) | Not Started |
 | [133. Clone Graph](https://leetcode.com/problems/clone-graph/) | Medium | Depth-First Search, Breadth-First Search, Graph, Hash Table | Not Started |
 | [1631. Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Array, Binary Search, Matrix, Dijkstra, Heap (Priority Queue) | Not Started |
 
@@ -565,7 +564,7 @@ Understand **Path compression.**; read the linked chapter, draw its changing sta
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [295. Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | Hard | Design, Two Pointers, Data Stream, Sorting, Heap (Priority Queue) | Not Started |
+| [347. Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | Array, Hash Table, Divide and Conquer, Bucket Sort, Counting, Quickselect, Sorting, Heap (Priority Queue) | Not Started |
 | [210. Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Medium | Depth-First Search, Breadth-First Search, Graph, Topological Sort | Not Started |
 | [1192. Critical Connections in a Network](https://leetcode.com/problems/critical-connections-in-a-network/) | Hard | Depth-First Search, Graph, Bridge, Biconnected Component | Not Started |
 
@@ -579,7 +578,7 @@ Understand **Strongly connected components.**; read the linked chapter, draw its
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [621. Task Scheduler](https://leetcode.com/problems/task-scheduler/) | Medium | Greedy, Array, Hash Table, Counting, Sorting, Heap (Priority Queue) | Not Started |
+| [295. Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | Hard | Design, Two Pointers, Data Stream, Sorting, Heap (Priority Queue) | Not Started |
 | [684. Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Graph | Not Started |
 
 Revision: day 38 notes/problems, day 36 notes/problems, day 32 notes/problems, day 25 notes/problems, day 9 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
@@ -592,22 +591,22 @@ Understand **Kosaraju's algorithm.**; read the linked chapter, draw its changing
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [973. K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium | Geometry, Array, Math, Divide and Conquer, Quickselect, Sorting, Heap (Priority Queue), K-D Tree | Not Started |
+| [621. Task Scheduler](https://leetcode.com/problems/task-scheduler/) | Medium | Greedy, Array, Hash Table, Counting, Sorting, Heap (Priority Queue) | Not Started |
 | [743. Network Delay Time](https://leetcode.com/problems/network-delay-time/) | Medium | Depth-First Search, Breadth-First Search, Graph, Shortest Path, Dijkstra, Heap (Priority Queue) | Not Started |
 
 Revision: day 39 notes/problems, day 37 notes/problems, day 33 notes/problems, day 26 notes/problems, day 10 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
 Expected outcome and completion: reproduce one correct method and trace without notes, explain an edge case, attempt the queue within available time, and set your own progress state honestly. Estimated time: 3–4 hours.
 
-## Day 41 — [greedy](../17-greedy/README.md), [dynamic programming](../19-dynamic-programming/README.md)
+## Day 41 — [heaps](../15-heaps/README.md), [dynamic programming](../19-dynamic-programming/README.md)
 
 Understand **Stock buying and selling variations.**; read the linked chapter, draw its changing state, and implement the relevant operation with a normal and boundary test. Explain the invariant and derive time/auxiliary-space cost. Use [the coverage ledger](../TOPIC_COVERAGE_MATRIX.md) to find the exact lesson or its outstanding authoring status.
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [134. Gas Station](https://leetcode.com/problems/gas-station/) | Medium | Greedy, Array | Not Started |
-| [10. Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | Recursion, String, Dynamic Programming | Not Started |
-| [55. Jump Game](https://leetcode.com/problems/jump-game/) | Medium | Greedy, Array, Dynamic Programming | Not Started |
+| [973. K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium | Geometry, Array, Math, Divide and Conquer, Quickselect, Sorting, Heap (Priority Queue), K-D Tree | Not Started |
+| [97. Interleaving String](https://leetcode.com/problems/interleaving-string/) | Medium | String, Dynamic Programming | Not Started |
+| [45. Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | Greedy, Array, Dynamic Programming | Not Started |
 
 Revision: day 40 notes/problems, day 38 notes/problems, day 34 notes/problems, day 27 notes/problems, day 11 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -619,9 +618,9 @@ Understand **Matrix chain multiplication.**; read the linked chapter, draw its c
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [135. Candy](https://leetcode.com/problems/candy/) | Hard | Greedy, Array | Not Started |
-| [115. Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/) | Hard | String, Dynamic Programming | Not Started |
-| [279. Perfect Squares](https://leetcode.com/problems/perfect-squares/) | Medium | Breadth-First Search, Math, Dynamic Programming, Knapsack, Unbounded Knapsack | Not Started |
+| [134. Gas Station](https://leetcode.com/problems/gas-station/) | Medium | Greedy, Array | Not Started |
+| [72. Edit Distance](https://leetcode.com/problems/edit-distance/) | Medium | String, Dynamic Programming | Not Started |
+| [221. Maximal Square](https://leetcode.com/problems/maximal-square/) | Medium | Array, Dynamic Programming, Matrix | Not Started |
 
 Revision: day 41 notes/problems, day 39 notes/problems, day 35 notes/problems, day 28 notes/problems, day 12 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -629,15 +628,15 @@ Expected outcome and completion: reproduce one correct method and trace without 
 
 Weekly assessment: use 45 minutes of the practice block for a timed mixed problem, reattempt two earlier errors, list the weakest pattern and use the implementation block for catch-up. Measure independent versus hinted solves; schedule the next revision before moving on.
 
-## Day 43 — [dynamic programming](../19-dynamic-programming/README.md)
+## Day 43 — [greedy](../17-greedy/README.md), [dynamic programming](../19-dynamic-programming/README.md)
 
 Understand **Interval DP.**; read the linked chapter, draw its changing state, and implement the relevant operation with a normal and boundary test. Explain the invariant and derive time/auxiliary-space cost. Use [the coverage ledger](../TOPIC_COVERAGE_MATRIX.md) to find the exact lesson or its outstanding authoring status.
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [416. Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium | Array, Dynamic Programming, Knapsack, 0-1 Knapsack | Not Started |
-| [64. Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | Medium | Array, Dynamic Programming, Matrix | Not Started |
-| [152. Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Medium | Array, Dynamic Programming | Not Started |
+| [135. Candy](https://leetcode.com/problems/candy/) | Hard | Greedy, Array | Not Started |
+| [62. Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | Math, Dynamic Programming, Combinatorics | Not Started |
+| [518. Coin Change II](https://leetcode.com/problems/coin-change-ii/) | Medium | Array, Dynamic Programming, Knapsack, Unbounded Knapsack | Not Started |
 
 Revision: day 42 notes/problems, day 40 notes/problems, day 36 notes/problems, day 29 notes/problems, day 13 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -650,8 +649,8 @@ Understand **Burst balloons.**; read the linked chapter, draw its changing state
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [338. Counting Bits](https://leetcode.com/problems/counting-bits/) | Easy | Bit Manipulation, Dynamic Programming | Not Started |
-| [91. Decode Ways](https://leetcode.com/problems/decode-ways/) | Medium | String, Dynamic Programming | Not Started |
-| [188. Best Time to Buy and Sell Stock IV](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/) | Hard | Array, Dynamic Programming | Not Started |
+| [213. House Robber II](https://leetcode.com/problems/house-robber-ii/) | Medium | Array, Dynamic Programming | Not Started |
+| [309. Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | Medium | Array, Dynamic Programming | Not Started |
 
 Revision: day 43 notes/problems, day 41 notes/problems, day 37 notes/problems, day 30 notes/problems, day 14 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -664,8 +663,9 @@ Understand **Partition DP.**; read the linked chapter, draw its changing state, 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array, Dynamic Programming | Not Started |
-| [198. House Robber](https://leetcode.com/problems/house-robber/) | Medium | Array, Dynamic Programming | Not Started |
-| [312. Burst Balloons](https://leetcode.com/problems/burst-balloons/) | Hard | Array, Dynamic Programming | Not Started |
+| [1143. Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium | String, Dynamic Programming, Longest Common Subsequence | Not Started |
+| [44. Wildcard Matching](https://leetcode.com/problems/wildcard-matching/) | Hard | Greedy, Recursion, String, Dynamic Programming | Not Started |
+| [435. Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | Medium | Greedy, Array, Dynamic Programming, Sorting | Not Started |
 
 Revision: day 44 notes/problems, day 42 notes/problems, day 38 notes/problems, day 31 notes/problems, day 15 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -678,8 +678,8 @@ Understand **DP on trees.**; read the linked chapter, draw its changing state, a
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [70. Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Memoization, Math, Dynamic Programming | Not Started |
-| [213. House Robber II](https://leetcode.com/problems/house-robber-ii/) | Medium | Array, Dynamic Programming | Not Started |
-| [309. Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | Medium | Array, Dynamic Programming | Not Started |
+| [198. House Robber](https://leetcode.com/problems/house-robber/) | Medium | Array, Dynamic Programming | Not Started |
+| [312. Burst Balloons](https://leetcode.com/problems/burst-balloons/) | Hard | Array, Dynamic Programming | Not Started |
 
 Revision: day 45 notes/problems, day 43 notes/problems, day 39 notes/problems, day 32 notes/problems, day 16 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -692,8 +692,8 @@ Understand **DP on DAGs.**; read the linked chapter, draw its changing state, an
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Array, Divide and Conquer, Dynamic Programming | Not Started |
-| [62. Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | Math, Dynamic Programming, Combinatorics | Not Started |
-| [518. Coin Change II](https://leetcode.com/problems/coin-change-ii/) | Medium | Array, Dynamic Programming, Knapsack, Unbounded Knapsack | Not Started |
+| [91. Decode Ways](https://leetcode.com/problems/decode-ways/) | Medium | String, Dynamic Programming | Not Started |
+| [188. Best Time to Buy and Sell Stock IV](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/) | Hard | Array, Dynamic Programming | Not Started |
 
 Revision: day 46 notes/problems, day 44 notes/problems, day 40 notes/problems, day 33 notes/problems, day 17 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -705,9 +705,9 @@ Understand **DP on graphs where applicable.**; read the linked chapter, draw its
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [322. Coin Change](https://leetcode.com/problems/coin-change/) | Medium | Breadth-First Search, Array, Dynamic Programming, Knapsack, Unbounded Knapsack | Not Started |
-| [72. Edit Distance](https://leetcode.com/problems/edit-distance/) | Medium | String, Dynamic Programming | Not Started |
-| [221. Maximal Square](https://leetcode.com/problems/maximal-square/) | Medium | Array, Dynamic Programming, Matrix | Not Started |
+| [416. Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium | Array, Dynamic Programming, Knapsack, 0-1 Knapsack | Not Started |
+| [64. Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | Medium | Array, Dynamic Programming, Matrix | Not Started |
+| [152. Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Medium | Array, Dynamic Programming | Not Started |
 
 Revision: day 47 notes/problems, day 45 notes/problems, day 41 notes/problems, day 34 notes/problems, day 18 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -719,9 +719,9 @@ Understand **Digit DP.**; read the linked chapter, draw its changing state, and 
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [300. Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium | Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence | Not Started |
-| [97. Interleaving String](https://leetcode.com/problems/interleaving-string/) | Medium | String, Dynamic Programming | Not Started |
-| [45. Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | Greedy, Array, Dynamic Programming | Not Started |
+| [322. Coin Change](https://leetcode.com/problems/coin-change/) | Medium | Breadth-First Search, Array, Dynamic Programming, Knapsack, Unbounded Knapsack | Not Started |
+| [115. Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/) | Hard | String, Dynamic Programming | Not Started |
+| [279. Perfect Squares](https://leetcode.com/problems/perfect-squares/) | Medium | Breadth-First Search, Math, Dynamic Programming, Knapsack, Unbounded Knapsack | Not Started |
 
 Revision: day 48 notes/problems, day 46 notes/problems, day 42 notes/problems, day 35 notes/problems, day 19 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -735,9 +735,9 @@ Understand **Bitmask DP.**; read the linked chapter, draw its changing state, an
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [1143. Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium | String, Dynamic Programming, Longest Common Subsequence | Not Started |
-| [44. Wildcard Matching](https://leetcode.com/problems/wildcard-matching/) | Hard | Greedy, Recursion, String, Dynamic Programming | Not Started |
-| [435. Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | Medium | Greedy, Array, Dynamic Programming, Sorting | Not Started |
+| [300. Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium | Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence | Not Started |
+| [10. Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | Recursion, String, Dynamic Programming | Not Started |
+| [55. Jump Game](https://leetcode.com/problems/jump-game/) | Medium | Greedy, Array, Dynamic Programming | Not Started |
 
 Revision: day 49 notes/problems, day 47 notes/problems, day 43 notes/problems, day 36 notes/problems, day 20 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -866,7 +866,7 @@ Understand **Tree traversal templates.**; read the linked chapter, draw its chan
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [417. Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Medium | Depth-First Search, Breadth-First Search, Array, Matrix | Not Started |
-| [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table, String, Sorting | Not Started |
+| [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Hash Table, String, Sliding Window | Not Started |
 
 Revision: day 58 notes/problems, day 56 notes/problems, day 52 notes/problems, day 45 notes/problems, day 29 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -879,7 +879,7 @@ Understand **Backtracking templates.**; read the linked chapter, draw its changi
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [417. Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Medium | Depth-First Search, Breadth-First Search, Array, Matrix | Not Started |
-| [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table, String, Sorting | Not Started |
+| [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Hash Table, String, Sliding Window | Not Started |
 
 Revision: day 59 notes/problems, day 57 notes/problems, day 53 notes/problems, day 46 notes/problems, day 30 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 

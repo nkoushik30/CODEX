@@ -329,5 +329,12 @@
     "http_status": 200,
     "bytes": 35911,
     "sha256": "92f97c6625f4cd1994765acbd718e8a6f7c7697e5e65974a1d78d5e37e284ca8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/string/expression_parsing.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 9482,
+    "sha256": "91a18a38000428594f64176ca84083603e245362cb46688ab833e5966776f207"
   }
 ]

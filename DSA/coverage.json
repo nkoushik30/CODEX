@@ -2938,15 +2938,11 @@
       "topic_id": "11-01",
       "topic": "Stack abstract data type.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/01-stack-contracts/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -2954,15 +2950,11 @@
       "topic_id": "11-02",
       "topic": "Array-based implementation.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/01-stack-contracts/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -2970,15 +2962,11 @@
       "topic_id": "11-03",
       "topic": "Linked list implementation.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/01-stack-contracts/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -2986,15 +2974,11 @@
       "topic_id": "11-04",
       "topic": "ArrayDeque implementation.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/01-stack-contracts/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3002,15 +2986,11 @@
       "topic_id": "11-05",
       "topic": "Stack overflow and underflow.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/01-stack-contracts/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3018,15 +2998,11 @@
       "topic_id": "11-06",
       "topic": "Balanced parentheses.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/02-delimiters-minimum/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3034,15 +3010,11 @@
       "topic_id": "11-07",
       "topic": "Infix expressions.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/03-expressions/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3050,15 +3022,11 @@
       "topic_id": "11-08",
       "topic": "Prefix expressions.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/03-expressions/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3066,15 +3034,11 @@
       "topic_id": "11-09",
       "topic": "Postfix expressions.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/03-expressions/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3082,15 +3046,11 @@
       "topic_id": "11-10",
       "topic": "Expression evaluation.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/03-expressions/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3098,15 +3058,11 @@
       "topic_id": "11-11",
       "topic": "Expression conversion.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/03-expressions/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3114,15 +3070,11 @@
       "topic_id": "11-12",
       "topic": "Monotonic increasing stack.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/04-monotonic-neighbors/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3130,15 +3082,11 @@
       "topic_id": "11-13",
       "topic": "Monotonic decreasing stack.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/04-monotonic-neighbors/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3146,15 +3094,11 @@
       "topic_id": "11-14",
       "topic": "Next greater element.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/04-monotonic-neighbors/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3162,15 +3106,11 @@
       "topic_id": "11-15",
       "topic": "Next smaller element.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/04-monotonic-neighbors/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3178,15 +3118,11 @@
       "topic_id": "11-16",
       "topic": "Previous greater and smaller elements.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/04-monotonic-neighbors/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3194,15 +3130,11 @@
       "topic_id": "11-17",
       "topic": "Stock span problem.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/04-monotonic-neighbors/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3210,15 +3142,11 @@
       "topic_id": "11-18",
       "topic": "Daily temperatures.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/04-monotonic-neighbors/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3226,15 +3154,11 @@
       "topic_id": "11-19",
       "topic": "Largest rectangle in histogram.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/05-rectangles/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3242,15 +3166,11 @@
       "topic_id": "11-20",
       "topic": "Maximal rectangle.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/05-rectangles/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3258,15 +3178,11 @@
       "topic_id": "11-21",
       "topic": "Min Stack.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/02-delimiters-minimum/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3274,15 +3190,11 @@
       "topic_id": "11-22",
       "topic": "Asteroid collision.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/06-simulations-decoding/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3290,15 +3202,11 @@
       "topic_id": "11-23",
       "topic": "Nested expression decoding.",
       "chapter_path": "11-stacks/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "11-stacks/06-simulations-decoding/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {

@@ -8,8 +8,8 @@ The curriculum is in progress. The topic inventory is complete as a list; instru
 
 - 27 chapter directories and 677 required topic records exist.
 - 400 unique problem candidates are curated from pinned secondary metadata: reported 100 Easy, 220 Medium, 80 Hard. Official verification: 0; access/premium status unknown.
-- 47 standalone example files execute; 103 isolated judge adapters compile, and 99 adapter interface programs execute. Explicit local suites currently total 2,827,520 assertions.
-- Dedicated lessons include all base requirements in Chapters00–10, four traversal lessons and graph/DP/trie lessons. The ledger has 417 catalogued requirements without dedicated instructional coverage; 260 linked lesson/test entries remain subject to final audit. No row is labeled fully complete.
+- 51 standalone example files execute; 112 isolated judge adapters compile, and 108 adapter interface programs execute. Explicit local suites currently total 3,226,717 assertions.
+- Dedicated lessons include all base requirements in Chapters00–11, four traversal lessons and graph/DP/trie lessons. The ledger has 394 catalogued requirements without dedicated instructional coverage; 283 linked lesson/test entries remain subject to final audit. No row is labeled fully complete.
 - Complete day-by-day 30/60/90/120-day schedules exist, reusing 100/200/300/400 unique problem candidates respectively. Official metadata/access remains unverified.
 - Actual Java17 platform compilation/runtime validation succeeded on Temurin17.0.21.1 with `--release 17`; historical JDK21 fallback reports below are superseded for the current code.
 
@@ -202,3 +202,11 @@ Executed `DSA_JAVA_HOME=/tmp/dsa-jdk17 bash DSA/scripts/verify.sh`:47 examples,1
 Seven A–O lessons cover26 requirements with separate exercises/answers. Models test exact link restoration and ownership, identity-disjoint clones, singly/doubly/circular operations, stable destructive merges/sort, rearrangements and manual LRU/LFU. Cache oracles scan independent timestamps/recency instead of mirroring bucket implementation. Fifteen conventional adapters include problem-specific random/multilevel Node fixtures; both existing library and new manual146 sources remain independently compiled. Generator selection prefers the canonical lesson folder. Manual LRU now supplies the earlier Hashing extension, without claiming final completion.
 
 42 source receipts/700 secondary metadata records; curated400 still0 officially verified/access unknown. Ledger417 catalogued+256 base-lesson/test+4 traversal-lesson/test,260/677≈38.4% linked instruction, no fully complete entries. [Raw log](research/java17-validation.log).
+
+## Stack instruction and validation checkpoint — 2026-12-09
+
+Executed `DSA_JAVA_HOME=/tmp/dsa-jdk17 bash DSA/scripts/verify.sh`:51 example mains,112 isolated judge sources,108 interface programs,307 Java sources/133 READMEs. StackChecks passed367,034 and StackExpressionChecks32,163 assertions; total **3,226,717**. All27 Mermaid blocks parsed with11.12.2 (syntax only). Metadata generation initially found missing735; fetched its pinned secondary header, regenerated400 candidates/collections/all schedules and structural audit passed. No official verification or online acceptance is claimed.
+
+Six A–O lessons cover23 topics. Original code implements fixed/linked stacks, bracket validation, saved minima, checked binary expression grammar/six conversions/evaluators, four strict neighbor directions/spans/temperatures, histogram/matrix rectangles, safe-magnitude asteroid collisions and iterative intermediate-budget decoding. Independent models use sequence scans, exhaustive short bracket reduction, direct neighbor/range/cell enumeration, adjacent collision reduction, generated expression trees with BigInteger values and independent encoding expectations. Iterative deep20000 cases are tested. Nine judge adapters preserve explicit differences: signed150 literals, copied85 grid,394's100000-character intermediate budget.
+
+43 source receipts/701 secondary records,400 curated100/220/80 reported difficulties,0 official verifications/access unknown. Ledger394 catalogued+279 base-lesson/test+4 traversal-lesson/test;283/677≈41.8% linked instruction, nonefullycomplete. [Raw log](research/java17-validation.log).

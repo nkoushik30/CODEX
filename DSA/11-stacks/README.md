@@ -1,51 +1,42 @@
 # Chapter 11 — Stacks
 
-> **Coverage state: catalogued, instructional expansion in progress.** The checklist below records every minimum topic named in the supplied brief. It is not a claim that each item is already fully taught. Completed lessons, runnable code and verification are linked as they are authored.
+Six A–O lessons cover all23 minimum topics with four standalone Java17 examples, two independent suites, nine isolated judge adapters, matched normal/boundary traces and separate exercises/answers. This is base instruction pending the final per-topic audit.
 
-## Learning outcomes
+| Lesson | Scope | Source |
+|---|---|---|
+| [1. Stack contracts](01-stack-contracts/README.md) | ADT, fixed array, linked, ArrayDeque, overflow/underflow | [StackStructures](examples/StackStructures.java) |
+| [2. Delimiters/minimum](02-delimiters-minimum/README.md) | Balanced nesting, saved Min Stack aggregates | [StackStructures](examples/StackStructures.java) |
+| [3. Expressions](03-expressions/README.md) | Infix/prefix/postfix, six conversions, checked evaluation | [StackExpressions](examples/StackExpressions.java) |
+| [4. Monotonic neighbors](04-monotonic-neighbors/README.md) | Increasing/decreasing candidates, four strict neighbors, spans, temperatures | [MonotonicStacks](examples/MonotonicStacks.java) |
+| [5. Rectangles](05-rectangles/README.md) | Histogram and maximal binary matrix rectangle | [MonotonicStacks](examples/MonotonicStacks.java) |
+| [6. Simulations/decoding](06-simulations-decoding/README.md) | Asteroid encounters, bounded nested materialization | [StackSimulations](examples/StackSimulations.java) |
 
-By the end of this chapter, explain when its structures and patterns apply, derive correctness from an invariant or recurrence, implement the core operations in Java 17, dry-run normal and boundary inputs, compare brute-force and optimized approaches, and justify time, auxiliary-space and recursion-stack costs.
+```mermaid
+flowchart TD
+    A[Define stack meaning and empty policy] --> B[Newest unmatched state]
+    B --> C[Openings or saved aggregates]
+    B --> D[Pending expression operators]
+    B --> E[Undominated neighbor candidates]
+    B --> F[Survivors or enclosing decode frames]
+    E --> G[Nearest boundaries and rectangles]
+    D --> H[Validate precedence and operand order]
+```
 
-## Complete minimum topic inventory
+Containers/text are non-null. Fixed stack returns OptionalInt at empty and false at capacity; Min Stack throws on empty. Arrays are unchanged. Neighbors are strict and return indices. Histogram areas use long; matrix is rectangular/binary. Asteroids exclude zero and handle MIN magnitude in long. Decoder accepts ASCII letters/positive-int repetitions and bounds every materialized intermediate. Expression core accepts nonnegative long literals and binary operators only, with right-associative power and checked intermediates. Judge150 separately permits signed int literals, and394 has an explicit100000-character intermediate budget. No online acceptance is claimed.
 
-- [ ] Stack abstract data type.
-- [ ] Array-based implementation.
-- [ ] Linked list implementation.
-- [ ] ArrayDeque implementation.
-- [ ] Stack overflow and underflow.
-- [ ] Balanced parentheses.
-- [ ] Infix expressions.
-- [ ] Prefix expressions.
-- [ ] Postfix expressions.
-- [ ] Expression evaluation.
-- [ ] Expression conversion.
-- [ ] Monotonic increasing stack.
-- [ ] Monotonic decreasing stack.
-- [ ] Next greater element.
-- [ ] Next smaller element.
-- [ ] Previous greater and smaller elements.
-- [ ] Stock span problem.
-- [ ] Daily temperatures.
-- [ ] Largest rectangle in histogram.
-- [ ] Maximal rectangle.
-- [ ] Min Stack.
-- [ ] Asteroid collision.
-- [ ] Nested expression decoding.
+From repository root:
 
-## Lesson workflow
+```sh
+mkdir -p /tmp/dsa-stacks-build
+javac --release 17 -Xlint:all -Werror -d /tmp/dsa-stacks-build DSA/11-stacks/examples/*.java DSA/11-stacks/tests/*.java
+java -cp /tmp/dsa-stacks-build StackChecks
+java -cp /tmp/dsa-stacks-build StackExpressionChecks
+```
 
-1. **Model the problem.** Record input size, constraints, required output, mutation rules and edge behavior. Write a small example and draw its state.
-2. **Establish a baseline.** Describe a direct solution first; identify the operation that dominates its cost.
-3. **Choose an invariant.** State what must remain true before/after each loop, recursion step or data-structure operation. Prove termination and correctness.
-4. **Implement and trace.** The `examples/` directory contains standalone Java 17 programs. Match every dry-run table to executable behavior.
-5. **Validate.** Cover empty/singleton/duplicate/extreme cases and compare optimized code with a brute-force oracle on generated small inputs when practical.
-6. **Practice and review.** Use [chapter problems](PROBLEMS.md), separate [worked solutions](SOLUTIONS.md), [cheat sheet](CHEAT_SHEET.md) and [revision prompts](REVISION.md).
+The [full validator](../scripts/README.md) additionally isolates [nine judge interfaces](leetcode-solutions/README.md). Tests use ArrayList/rescan models, exhaustive short delimiter reduction, direct neighbor/range/rectangle scans, repeated adjacent collisions, independently generated expression trees with BigInteger values and independently generated decoding expectations. Deep iterative conversions/decoding are tested without deliberately exhausting the VM stack.
 
-## Correctness and complexity checklist
+[Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Problems](PROBLEMS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md).
 
-For each algorithm, state assumptions and a loop/recursion invariant; explain why every valid candidate is considered and why no invalid candidate is returned. Derive the runtime from loop counts or recurrence. Separate auxiliary storage from output storage and count recursive frames. Use `long` when intermediate integer operations can exceed the 32-bit range; do not compare integers by subtraction in a comparator.
+References: pinned OpenJDK ArrayDeque and CP-Algorithms stack/queue material, plus expression-parsing article retrieved/read2026-12-09; [receipts](../research/source-checks.json), [research limitations](../REFERENCES.md). Code/proofs/tests are original; official current metadata/access remain unverified.
 
-## Practice and navigation
-
-- [Problems](PROBLEMS.md) · [Solutions](SOLUTIONS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md)
-- [Chapter home](README.md) · [Main handbook](../README.md)
+[Previous: lists](../10-linked-lists/README.md) · [Handbook](../README.md) · [Next: queues](../12-queues-deques/README.md)

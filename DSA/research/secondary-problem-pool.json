@@ -10684,6 +10684,24 @@
       "header_sha256": "5e049296e38e9691af5390a4429dcea73a16dd2fc4b712308345b45bbaaae1e4"
     },
     {
+      "id": 735,
+      "title": "Asteroid Collision",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/asteroid-collision/",
+      "topics": [
+        "Stack",
+        "Array",
+        "Simulation"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0700-0799/0735.Asteroid%20Collision/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "7668c21b1fce817c627dd90460eb4456d48ce0f8ebd3ac38baa1fc03da98fbdb"
+    },
+    {
       "id": 739,
       "title": "Daily Temperatures",
       "difficulty": "Medium",
