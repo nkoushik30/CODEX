@@ -12353,6 +12353,24 @@
       "header_sha256": "25d3f7caa6397baaa92cd1a34033b31d68912036f90ef59759336ca127604e2d"
     },
     {
+      "id": 1552,
+      "title": "Magnetic Force Between Two Balls",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/magnetic-force-between-two-balls/",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Sorting"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/1500-1599/1552.Magnetic%20Force%20Between%20Two%20Balls/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "8d1a0decb0417ab6bc1fd2d9457d3f5b265c3de5c1c5356e03ba7b891248f788"
+    },
+    {
       "id": 1559,
       "title": "Detect Cycles in 2D Grid",
       "difficulty": "Medium",

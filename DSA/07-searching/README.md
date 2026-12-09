@@ -1,17 +1,40 @@
 # Chapter 07 — Searching
 
-## Binary search as a boundary proof
+Six A–O lessons cover the20 required topics with Java17 implementations, search invariants, paired normal/boundary traces, exercises/answers and eleven isolated judge adapters. Shared canonical matrix searches retain their existing detailed instruction/tests. These are base lessons pending final audit, not a claim that every handbook requirement is complete.
 
-Searching a sorted array is not merely halving indices: maintain a precise interval invariant. For a lower bound, use half-open `[lo,hi)`. At every step, indices before `lo` are known `< target`; indices at/after `hi` are known `>= target`. Choosing `mid=lo+(hi-lo)/2`, then moving `lo=mid+1` if `a[mid]<target` or `hi=mid` otherwise, strictly shrinks the interval. Termination `lo==hi` identifies the first not-less element. Upper bound changes `<` to `<=`.
+| Lesson | Scope | Java |
+|---|---|---|
+| [1. Bounds/invariants](01-bounds-invariants/README.md) | Linear, iterative/recursive first, lower/upper, first/last/insertion | [SearchAlgorithms](examples/SearchAlgorithms.java), [SearchExtensions](examples/SearchExtensions.java) |
+| [2. Rotated arrays](02-rotated-arrays/README.md) | Distinct index, duplicate ambiguity, OptionalInt minimum | [SearchExtensions](examples/SearchExtensions.java) |
+| [3. Peaks/ternary](03-peaks-ternary/README.md) | Weak local peaks versus strict-unimodal global maxima | [SearchExtensions](examples/SearchExtensions.java) |
+| [4. Answer/greedy](04-answer-greedy/README.md) | Pure monotone predicates, first/last feasibility, shipping/placement | [Both sources](examples/SearchExtensions.java) |
+| [5. Sqrt/exponential](05-sqrt-exponential/README.md) | Division-safe long sqrt, capped finite-array bracketing | [SearchExtensions](examples/SearchExtensions.java) |
+| [6. Matrices](06-matrix-search/README.md) | Global row-major versus row/column staircase contracts | [ArrayFamilies](../01-arrays/examples/ArrayFamilies.java) |
 
-Dry run: `[1,2,2,2,5]`, target 2. Lower-bound states `(lo,hi)`: `(0,5)`→`(0,2)`→`(1,2)`→`(1,1)`, answer 1. Upper bound ends at 4. Both take O(log n) time and O(1) extra space. Empty input returns boundary 0.
+```mermaid
+flowchart TD
+    A[Prove order or predicate structure] --> B{Desired boundary}
+    B --> C[First true: lower middle]
+    B --> D[Last true: upper middle]
+    A --> E[Rotated: identify sorted half or ambiguity]
+    A --> F[Peak or unimodal objective: state output strength]
+```
 
-## Binary search on answer
+All arguments are non-null/unmodified. Sorted/rotated/unimodal order is trusted rather than hidden O(n) validation. Generic predicate intervals are inclusive nonnegative longs and callbacks must be pure/monotone. weakPeakIndex returns a local nonstrict peak; adjacent-unequal judge inputs make it strict. Ternary requires strict monotone shoulders with an optional maximum plateau. Duplicate rotated searches may take linear worst-case time. Canonical matrix methods separately validate every row's shape, and their total costs include that scan.
 
-A capacity feasibility function is monotone: if capacity C can ship the sequence within D days, every capacity greater than C can too. Search the smallest feasible C between maximum package weight and total weight. The feasibility scan greedily fills each day until the next package would exceed capacity; because order is fixed and weights positive, this uses the minimum number of contiguous day-loads for that capacity. The included `minCapacity` uses `long` boundaries and rejects nonpositive weights/days.
+From repository root:
 
-## Sorting example
+```sh
+mkdir -p /tmp/dsa-search-build
+javac --release 17 -Xlint:all -Werror -d /tmp/dsa-search-build DSA/07-searching/examples/*.java DSA/07-searching/tests/*.java
+java -cp /tmp/dsa-search-build SearchChecks
+java -cp /tmp/dsa-search-build AnswerSearchChecks
+```
 
-The chapter's [SearchAlgorithms.java](examples/SearchAlgorithms.java) also includes stable merge sort. It copies sorted halves into a reusable auxiliary array and merges in linear time per recursion level: O(n log n) time, O(n) auxiliary storage, O(log n) call stack. `Arrays.sort` and `Collections.sort` should generally be preferred in application code; learn the algorithm for reasoning and constraints, not to replace optimized library routines without evidence.
+The [full validator](../scripts/README.md) also runs shared matrix suites and isolates [eleven judge adapters](leetcode-solutions/README.md). Oracles scan all sorted/rotated results, check BigInteger square inequalities, enumerate shipping partitions/placement subsets, and construct valid ternary mountains. Tests outside a trusted ordering premise do not establish algorithm correctness for that unsupported domain.
 
-The coverage matrix separately lists iterative/recursive search, rotated arrays, matrices, exponential/ternary search, comparison and non-comparison sorts, partition variants, inversion/reverse-pair counting and Java sort APIs. Each needs its own invariant and tests before marked complete.
+[Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Problems](PROBLEMS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md).
+
+References retrieved2026-12-09: pinned CP binary-search and ternary-search sources, with exact [receipts](../research/source-checks.json); related matrix/Java source references remain in canonical lessons. Code/explanations/traces/diagrams are original. Official metadata/current access/online acceptance remain unverified; [research limits](../REFERENCES.md). Legacy mergeSort remains in SearchAlgorithms for existing examples/tests and is not counted as searching-topic completion.
+
+[Previous: prefix/range](../06-prefix-range/README.md) · [Handbook](../README.md) · [Next: sorting](../08-sorting/README.md)

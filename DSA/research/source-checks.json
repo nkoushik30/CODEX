@@ -217,5 +217,21 @@
     "http_status": 200,
     "bytes": 1460,
     "sha256": "681745faee6cc72fddec81a2931eafbaa13c7b8f8f290f8f96419d9099a80681"
+  },
+  {
+    "label": "CP binary_search",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/num_methods/binary_search.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 19122,
+    "sha256": "070c74cc05987d0aeef7dee5e535c949f3a54e66a07f17a5cc179700b68c7b36"
+  },
+  {
+    "label": "CP ternary_search",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/num_methods/ternary_search.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 8666,
+    "sha256": "383970eb3d8f7119d2324d0ee62711a674c58580220aeecaa6c7dc7a9932926b"
   }
 ]

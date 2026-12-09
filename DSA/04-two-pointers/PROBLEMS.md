@@ -31,7 +31,6 @@
 | [443. String Compression](https://leetcode.com/problems/string-compression/) | Medium | Two Pointers, String | Recommended | 18 | [Lesson](../02-strings/04-parsing-framing/README.md) | [Java](../02-strings/leetcode-solutions/443/Solution.java) | Not Started |
 | [344. Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers, String | Recommended | 11 | [Lesson](../02-strings/01-java-text/README.md) | Not yet authored | Not Started |
 | [345. Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Easy | Two Pointers, String | Recommended | 19 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
-| [349. Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Array, Hash Table, Two Pointers, Binary Search, Sorting | Recommended | 20 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
-| [541. Reverse String II](https://leetcode.com/problems/reverse-string-ii/) | Easy | Two Pointers, String | Recommended | 21 | [Lesson](../02-strings/01-java-text/README.md) | Not yet authored | Not Started |
+| [541. Reverse String II](https://leetcode.com/problems/reverse-string-ii/) | Easy | Two Pointers, String | Recommended | 20 | [Lesson](../02-strings/01-java-text/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

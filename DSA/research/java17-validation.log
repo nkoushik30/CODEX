@@ -10,7 +10,7 @@ size=9, capacity=16, copied=15
 [Job[priority=-2147483648, name=a], Job[priority=2147483647, name=z]]
 Pair[left=count, right=9]
 ArrayAlgorithms checks passed
-{-5=1, -2=1, -1=1, 2=1, 3=1, 4=1}
+{-1=1, 2=1, 3=1, 4=1, -5=1, -2=1}
 [3, -1, 2, -5, 4, -2]
 [1, 3, 12, 0, 0]
 2
@@ -93,6 +93,13 @@ PrefixPatterns checks passed
 Result[unionLength=6, maximumOverlap=2, positiveSlabs=[Slab[start=1, end=2, active=1], Slab[start=2, end=4, active=2], Slab[start=4, end=5, active=1], Slab[start=5, end=7, active=1]]]
 18446744073709551615
 SearchAlgorithms checks passed
+[1, 3]
+4
+OptionalInt[0]
+3037000499
+3
+1
+3
 [Visit[value=1, depth=0], Visit[value=2, depth=1], Visit[value=4, depth=2], Visit[value=5, depth=2], Visit[value=3, depth=1], Visit[value=6, depth=2]]
 1,2,4,#,#,5,#,#,3,#,6,#,#
 [1, 5, 15]
@@ -134,6 +141,8 @@ Two-pointer sum / compaction / merge / area oracle checks passed: 13530
 Sliding-window / prefix-deque independent oracle checks passed: 30820
 Difference update / sweep independent oracle checks passed: 18613
 Prefix range / product / frequency / search oracle checks passed: 212596
+Greedy answer-search exhaustive partition / placement checks passed: 6276
+Search bound / rotated / peak / predicate / sqrt oracle checks passed: 311077
 Traversal exercise assertions: 25
 Tree traversal assertions: 8235; exhaustive shapes: 2056
 Graph extension assertions: 35216; path graphs 250, grids 200, dense forests 200
@@ -213,12 +222,23 @@ Prefix adapter 1480 interface checks passed
 Prefix adapter 2536 interface checks passed
 Prefix adapter 303 interface checks passed
 Prefix adapter 724 interface checks passed
-Standalone examples compiled and executed: 36; isolated judge wrappers compiled: 73
+Search adapter 1011 interface checks passed
+Search adapter 153 interface checks passed
+Search adapter 154 interface checks passed
+Search adapter 1552 interface checks passed
+Search adapter 162 interface checks passed
+Search adapter 33 interface checks passed
+Search adapter 34 interface checks passed
+Search adapter 35 interface checks passed
+Search adapter 69 interface checks passed
+Search adapter 704 interface checks passed
+Search adapter 81 interface checks passed
+Standalone examples compiled and executed: 37; isolated judge wrappers compiled: 84
 {
   "chapters": 27,
-  "readmes": 95,
-  "java_sources_including_tests_wrappers": 203,
-  "mermaid_blocks": 22,
+  "readmes": 102,
+  "java_sources_including_tests_wrappers": 228,
+  "mermaid_blocks": 23,
   "unique_problems": 400,
   "reported_difficulty_counts": {
     "Easy": 100,
@@ -226,13 +246,13 @@ Standalone examples compiled and executed: 36; isolated judge wrappers compiled:
     "Hard": 80
   },
   "officially_verified_problems": 0,
-  "relative_targets_checked": 5083,
+  "relative_targets_checked": 5239,
   "heading_fragments_checked": 7,
   "external_markdown_urls_not_live_verified_by_this_script": 438,
   "required_topics": 677,
   "coverage_status_counts": {
-    "base-lesson-and-tests-present": 146,
-    "catalogued": 527,
+    "base-lesson-and-tests-present": 162,
+    "catalogued": 511,
     "lesson-and-tests-present": 4
   },
   "errors": 0

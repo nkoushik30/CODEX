@@ -19,7 +19,7 @@
 | [43. Multiply Strings](https://leetcode.com/problems/multiply-strings/) | Medium | Math, String, Simulation | Recommended | 108 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
 | [60. Permutation Sequence](https://leetcode.com/problems/permutation-sequence/) | Hard | Recursion, Math | Advanced | 101 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
 | [66. Plus One](https://leetcode.com/problems/plus-one/) | Easy | Array, Math | Recommended | 109 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [69. Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Math, Binary Search, Newton's Method | Recommended | 110 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [69. Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Math, Binary Search, Newton's Method | Recommended | 110 | [Lesson](../07-searching/05-sqrt-exponential/README.md) | [Java](../07-searching/leetcode-solutions/69/Solution.java) | Not Started |
 | [149. Max Points on a Line](https://leetcode.com/problems/max-points-on-a-line/) | Hard | Geometry, Array, Hash Table, Math, Greatest Common Divisor, Euclidean Algorithm | Advanced | 111 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
 | [166. Fraction to Recurring Decimal](https://leetcode.com/problems/fraction-to-recurring-decimal/) | Medium | Hash Table, Math, String | Recommended | 112 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
 | [223. Rectangle Area](https://leetcode.com/problems/rectangle-area/) | Medium | Geometry, Math | Recommended | 113 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
@@ -31,6 +31,7 @@
 | [380. Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/) | Medium | Design, Array, Hash Table, Math, Randomized | Recommended | 119 | [Lesson](../03-hashing/08-hash-designs/README.md) | [Java](../03-hashing/leetcode-solutions/380/RandomizedSet.java) | Not Started |
 | [326. Power of Three](https://leetcode.com/problems/power-of-three/) | Easy | Recursion, Math | Recommended | 120 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
 | [335. Self Crossing](https://leetcode.com/problems/self-crossing/) | Hard | Geometry, Array, Math | Advanced | 111 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [381. Insert Delete GetRandom O(1) - Duplicates allowed](https://leetcode.com/problems/insert-delete-getrandom-o1-duplicates-allowed/) | Hard | Design, Array, Hash Table, Math, Randomized | Advanced | 112 | [Lesson](../03-hashing/08-hash-designs/README.md) | Not yet authored | Not Started |
+| [367. Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | Easy | Math, Binary Search | Recommended | 112 | [Lesson](../07-searching/05-sqrt-exponential/README.md) | Not yet authored | Not Started |
+| [381. Insert Delete GetRandom O(1) - Duplicates allowed](https://leetcode.com/problems/insert-delete-getrandom-o1-duplicates-allowed/) | Hard | Design, Array, Hash Table, Math, Randomized | Advanced | 113 | [Lesson](../03-hashing/08-hash-designs/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

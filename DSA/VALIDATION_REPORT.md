@@ -8,8 +8,8 @@ The curriculum is in progress. The topic inventory is complete as a list; instru
 
 - 27 chapter directories and 677 required topic records exist.
 - 400 unique problem candidates are curated from pinned secondary metadata: reported 100 Easy, 220 Medium, 80 Hard. Official verification: 0; access/premium status unknown.
-- 36 standalone example files execute; 73 isolated judge adapters compile, and 69 adapter interface programs execute. Explicit local suites currently total 1,831,264 assertions.
-- Dedicated lessons include all foundation/array/string/hash/two-pointer/window/prefix-range base topics, four traversal lessons and graph/DP/trie lessons. The ledger has 511 catalogued requirements without dedicated instructional coverage; 166 linked lesson/test entries remain subject to final audit. No row is labeled fully complete.
+- 37 standalone example files execute; 84 isolated judge adapters compile, and 80 adapter interface programs execute. Explicit local suites currently total 2,148,617 assertions.
+- Dedicated lessons include all foundation/array/string/hash/two-pointer/window/prefix-range/search base topics, four traversal lessons and graph/DP/trie lessons. The ledger has 491 catalogued requirements without dedicated instructional coverage; 186 linked lesson/test entries remain subject to final audit. No row is labeled fully complete.
 - Complete day-by-day 30/60/90/120-day schedules exist, reusing 100/200/300/400 unique problem candidates respectively. Official metadata/access remains unverified.
 - Actual Java17 platform compilation/runtime validation succeeded on Temurin17.0.21.1 with `--release 17`; historical JDK21 fallback reports below are superseded for the current code.
 
@@ -170,3 +170,11 @@ Executed `DSA_JAVA_HOME=/tmp/dsa-jdk17 bash DSA/scripts/verify.sh`:36 example pr
 Six A–O lessons cover16 topics, with shared canonical ArrayFamilies.prefix2D/rectangleSum instruction/tests. New sources implement suffix/running/XOR/frequency/equilibrium indexes, checked products, exact zero-aware BigInteger products, nonnegative prefix lower bounds, checked atomic1D/2D differences and half-open grouped sweeps. Oracles directly rescan ranges/cells, multiply products, count unit coverage and check failed-update atomicity. Full-MAX/MIN grids verify cancellation-safe reconstruction; a long-domain interval verifies exact union2^64−1. Growing product bit costs, bounded internal difference representation, target-overflow policy and static/dynamic distinctions are explicit.
 
 One CP union-sweep source retrieved/read;28 receipts total. Secondary pool698; curated400 remains100/220/80 reported difficulties with0 official verifications/access unknown. Coverage511 catalogued+162 base-lesson/test+4 traversal-lesson/test;166/677≈24.5% linked topics, no fully complete entries. [Raw Java log](research/java17-validation.log).
+
+## Searching instruction and validation checkpoint — 2026-12-09
+
+Executed `DSA_JAVA_HOME=/tmp/dsa-jdk17 bash DSA/scripts/verify.sh`:37 examples,84 isolated judge sources,80 interface programs and **2,148,617 explicit assertions** passed. New suites311,077 boundary/rotation/peak/predicate/sqrt checks and6,276 exhaustive greedy partition/placement checks add317,353.228 Java sources,102 READMEs;23 Mermaid blocks parsed with11.12.2 (syntax only). No online acceptance is claimed.
+
+Six A–O lessons cover20 topics with iterative/recursive bounds, rotated variants, local-versus-global/strictness contracts, first/last feasible nonnegative-long searches, greedy shipping/placement, division-safe sqrt, capped finite exponential search and shared matrix searches. Independent oracles scan rotated/bound results, verify square inequalities with BigInteger, construct valid ternary mountains and enumerate contiguous partitions/position subsets. Midpoint, predicate purity, duplicate linear worst case, trusted shape/order and actual matrix-validation costs are explicit. Legacy mergeSort remains for existing tests until Sorting instruction is authored.
+
+Two CP binary/ternary references retrieved/read;30 receipts total. Secondary pool699, curated400 official-unverified/access unknown. Ledger491 catalogued+182 base-lesson/test+4 traversal-lesson/test;186/677≈27.5% linked instruction with final editorial/practice gaps open. [Raw Java log](research/java17-validation.log).

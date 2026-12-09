@@ -1783,15 +1783,11 @@
       "topic_id": "07-01",
       "topic": "Linear search.",
       "chapter_path": "07-searching/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "07-searching/01-bounds-invariants/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1799,15 +1795,11 @@
       "topic_id": "07-02",
       "topic": "Binary search.",
       "chapter_path": "07-searching/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "07-searching/01-bounds-invariants/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1815,15 +1807,11 @@
       "topic_id": "07-03",
       "topic": "Iterative and recursive binary search.",
       "chapter_path": "07-searching/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "07-searching/01-bounds-invariants/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1831,15 +1819,11 @@
       "topic_id": "07-04",
       "topic": "Search invariants.",
       "chapter_path": "07-searching/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "07-searching/01-bounds-invariants/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1847,15 +1831,11 @@
       "topic_id": "07-05",
       "topic": "Lower bound.",
       "chapter_path": "07-searching/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "07-searching/01-bounds-invariants/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1863,15 +1843,11 @@
       "topic_id": "07-06",
       "topic": "Upper bound.",
       "chapter_path": "07-searching/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "07-searching/01-bounds-invariants/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1879,15 +1855,11 @@
       "topic_id": "07-07",
       "topic": "First and last occurrence.",
       "chapter_path": "07-searching/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "07-searching/01-bounds-invariants/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1895,15 +1867,11 @@
       "topic_id": "07-08",
       "topic": "Search insertion position.",
       "chapter_path": "07-searching/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "07-searching/01-bounds-invariants/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1911,15 +1879,11 @@
       "topic_id": "07-09",
       "topic": "Binary search on rotated arrays.",
       "chapter_path": "07-searching/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "07-searching/02-rotated-arrays/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1927,15 +1891,11 @@
       "topic_id": "07-10",
       "topic": "Binary search with duplicates.",
       "chapter_path": "07-searching/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "07-searching/02-rotated-arrays/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1943,15 +1903,11 @@
       "topic_id": "07-11",
       "topic": "Peak element.",
       "chapter_path": "07-searching/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "07-searching/03-peaks-ternary/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1959,15 +1915,14 @@
       "topic_id": "07-12",
       "topic": "Binary search on matrices.",
       "chapter_path": "07-searching/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "07-searching/06-matrix-search/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
+      ],
+      "related_lessons": [
+        "01-arrays/09-matrices/README.md"
       ]
     },
     {
@@ -1975,15 +1930,11 @@
       "topic_id": "07-13",
       "topic": "Binary search on answer.",
       "chapter_path": "07-searching/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "07-searching/04-answer-greedy/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1991,15 +1942,11 @@
       "topic_id": "07-14",
       "topic": "Monotonic predicate.",
       "chapter_path": "07-searching/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "07-searching/04-answer-greedy/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2007,15 +1954,11 @@
       "topic_id": "07-15",
       "topic": "Minimum feasible answer.",
       "chapter_path": "07-searching/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "07-searching/04-answer-greedy/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2023,15 +1966,11 @@
       "topic_id": "07-16",
       "topic": "Maximum feasible answer.",
       "chapter_path": "07-searching/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "07-searching/04-answer-greedy/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2039,15 +1978,11 @@
       "topic_id": "07-17",
       "topic": "Square root calculation.",
       "chapter_path": "07-searching/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "07-searching/05-sqrt-exponential/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2055,15 +1990,11 @@
       "topic_id": "07-18",
       "topic": "Exponential search.",
       "chapter_path": "07-searching/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "07-searching/05-sqrt-exponential/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2071,15 +2002,11 @@
       "topic_id": "07-19",
       "topic": "Ternary search and its valid conditions.",
       "chapter_path": "07-searching/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "07-searching/03-peaks-ternary/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2087,15 +2014,11 @@
       "topic_id": "07-20",
       "topic": "Binary search combined with greedy algorithms.",
       "chapter_path": "07-searching/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "07-searching/04-answer-greedy/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
