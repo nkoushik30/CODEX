@@ -1,50 +1,48 @@
 # Chapter 14 — Binary Search Trees
 
-> **Coverage state: catalogued, instructional expansion in progress.** The checklist below records every minimum topic named in the supplied brief. It is not a claim that each item is already fully taught. Completed lessons, runnable code and verification are linked as they are authored.
+Eight A–O lessons cover22 base topics with six original Java17 examples/suites,ten isolated judge adapters,paired traces,proofs and separate exercises/answers. Instructional coverage remains subject to the final per-topic audit.
 
-## Learning outcomes
+| Lesson | Scope | Complete Java |
+|---|---|---|
+| [1.Search/update](01-search-update/README.md) | Strict properties,search,insert,transplant deletion | [BstAlgorithms](examples/BstAlgorithms.java) |
+| [2.Ordered queries](02-order-queries/README.md) | Extrema,bounds,validation,kth,range,LCA,iterator | [BstAlgorithms](examples/BstAlgorithms.java) |
+| [3.Recovery/build](03-recovery-balanced-build/README.md) | Swapped-key repair with rollback,balanced sorted construction | [BstAlgorithms](examples/BstAlgorithms.java) |
+| [4.AVL/rotations](04-avl-rotations/README.md) | Height balance,updates,cached rank/select | [BalancedSets](examples/BalancedSets.java) |
+| [5.Red-black](05-red-black/README.md) | LLRB colors,black height,top-down deletion | [RedBlackSet](examples/RedBlackSet.java) |
+| [6.B/B+ trees](06-multiway-btrees/README.md) | Occupancy,splits,borrow/merge,linked-leaf ranges | [BTreeSet](examples/BTreeSet.java),[BPlusSet](examples/BPlusSet.java) |
+| [7.Treaps](07-treaps/README.md) | Randomized heap priorities,consuming split/join | [BalancedSets](examples/BalancedSets.java) |
+| [8.Ordered maps/apps](08-ordered-map-applications/README.md) | Comparator order,calendar,counted window floors | [OrderedApplications](examples/OrderedApplications.java) |
 
-By the end of this chapter, explain when its structures and patterns apply, derive correctness from an invariant or recurrence, implement the core operations in Java 17, dry-run normal and boundary inputs, compare brute-force and optimized approaches, and justify time, auxiliary-space and recursion-stack costs.
+```mermaid
+flowchart TD
+    A[Define strict key and ownership policies] --> B[Search and update by subtree order]
+    B --> C[Validate global bounds and iterator order]
+    B --> D[Maintain height, color or priority invariants]
+    D --> E[AVL, red-black or treap repairs]
+    B --> F[Multiway occupancy and separator invariants]
+    F --> G[B-tree data or B+ linked-leaf ranges]
+    C --> H[Ordered-map navigation and rank applications]
+```
 
-## Complete minimum topic inventory
+Core keys are unique ints;absence uses OptionalInt/null as explicitly documented. Basic operations trust proper strict BST input;validate checks ownership/order. Caller must retain returned roots. Basic deletion transplants identities;private balanced-set nodes expose only content. Basic recovery uses mutable keys and rolls back failed repairs. Iterators require stable structure/keys and are not fail-fast. AVL/red-black guarantee logarithmic update height;treaps have expected bounds and linear worst case. B/B+ APIs are in-memory teaching structures,not disk engines. Calendar uses half-open long endpoints;window floors retain duplicate counts.
 
-- [ ] BST properties.
-- [ ] BST insertion.
-- [ ] BST deletion.
-- [ ] BST searching.
-- [ ] Minimum and maximum values.
-- [ ] Inorder successor.
-- [ ] Inorder predecessor.
-- [ ] Floor and ceiling.
-- [ ] Validate BST.
-- [ ] Kth smallest and largest element.
-- [ ] Range sum.
-- [ ] Lowest common ancestor.
-- [ ] Recover BST.
-- [ ] Balanced BST construction.
-- [ ] BST iterator.
-- [ ] AVL trees.
-- [ ] Tree rotations.
-- [ ] Red-black trees.
-- [ ] B-trees and B+ trees.
-- [ ] Treaps.
-- [ ] Ordered sets and maps.
-- [ ] Self-balancing tree applications.
+From repository root:
 
-## Lesson workflow
+```sh
+mkdir -p /tmp/dsa-bst-all
+javac --release 17 -Xlint:all -Werror -d /tmp/dsa-bst-all DSA/14-binary-search-trees/examples/*.java DSA/14-binary-search-trees/tests/*.java
+java -cp /tmp/dsa-bst-all BstChecks
+java -cp /tmp/dsa-bst-all BalancedSetChecks
+java -cp /tmp/dsa-bst-all RedBlackChecks
+java -cp /tmp/dsa-bst-all BTreeChecks
+java -cp /tmp/dsa-bst-all BPlusChecks
+java -cp /tmp/dsa-bst-all OrderedApplicationChecks
+```
 
-1. **Model the problem.** Record input size, constraints, required output, mutation rules and edge behavior. Write a small example and draw its state.
-2. **Establish a baseline.** Describe a direct solution first; identify the operation that dominates its cost.
-3. **Choose an invariant.** State what must remain true before/after each loop, recursion step or data-structure operation. Prove termination and correctness.
-4. **Implement and trace.** The `examples/` directory contains standalone Java 17 programs. Match every dry-run table to executable behavior.
-5. **Validate.** Cover empty/singleton/duplicate/extreme cases and compare optimized code with a brute-force oracle on generated small inputs when practical.
-6. **Practice and review.** Use [chapter problems](PROBLEMS.md), separate [worked solutions](SOLUTIONS.md), [cheat sheet](CHEAT_SHEET.md) and [revision prompts](REVISION.md).
+Models use TreeSet/sorted lists,exact removed identities,random swaps/rollback,all small red-black permutations,treap split/join models,multiway occupancy/leaf-depth/separator/link audits,interval rescans and window rescans. Full validation isolates [ten judge interfaces](leetcode-solutions/README.md),including conventional BSTIterator.java. No online acceptance is claimed.
 
-## Correctness and complexity checklist
+[Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Problems](PROBLEMS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md).
 
-For each algorithm, state assumptions and a loop/recursion invariant; explain why every valid candidate is considered and why no invalid candidate is returned. Derive the runtime from loop counts or recurrence. Separate auxiliary storage from output storage and count recursive frames. Use `long` when intermediate integer operations can exceed the 32-bit range; do not compare integers by subtraction in a comparator.
+Pinned OpenJDK TreeMap and CP-Algorithms treap references were retrieved/read;[receipts](../research/source-checks.json),[research limitations](../REFERENCES.md). Conventions differ explicitly:our treap uses unsigned min-priority and split<p,while the cited article illustrates max-priority and another boundary. Implementations/proofs/tests are original;official metadata/access remain unverified.
 
-## Practice and navigation
-
-- [Problems](PROBLEMS.md) · [Solutions](SOLUTIONS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md)
-- [Chapter home](README.md) · [Main handbook](../README.md)
+[Previous: trees](../13-trees/README.md) · [Handbook](../README.md) · [Next: heaps](../15-heaps/README.md)

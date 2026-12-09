@@ -4092,15 +4092,11 @@
       "topic_id": "14-01",
       "topic": "BST properties.",
       "chapter_path": "14-binary-search-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "14-binary-search-trees/01-search-update/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4108,15 +4104,11 @@
       "topic_id": "14-02",
       "topic": "BST insertion.",
       "chapter_path": "14-binary-search-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "14-binary-search-trees/01-search-update/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4124,15 +4116,11 @@
       "topic_id": "14-03",
       "topic": "BST deletion.",
       "chapter_path": "14-binary-search-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "14-binary-search-trees/01-search-update/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4140,15 +4128,11 @@
       "topic_id": "14-04",
       "topic": "BST searching.",
       "chapter_path": "14-binary-search-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "14-binary-search-trees/01-search-update/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4156,15 +4140,11 @@
       "topic_id": "14-05",
       "topic": "Minimum and maximum values.",
       "chapter_path": "14-binary-search-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "14-binary-search-trees/02-order-queries/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4172,15 +4152,11 @@
       "topic_id": "14-06",
       "topic": "Inorder successor.",
       "chapter_path": "14-binary-search-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "14-binary-search-trees/02-order-queries/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4188,15 +4164,11 @@
       "topic_id": "14-07",
       "topic": "Inorder predecessor.",
       "chapter_path": "14-binary-search-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "14-binary-search-trees/02-order-queries/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4204,15 +4176,11 @@
       "topic_id": "14-08",
       "topic": "Floor and ceiling.",
       "chapter_path": "14-binary-search-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "14-binary-search-trees/02-order-queries/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4220,15 +4188,11 @@
       "topic_id": "14-09",
       "topic": "Validate BST.",
       "chapter_path": "14-binary-search-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "14-binary-search-trees/02-order-queries/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4236,15 +4200,11 @@
       "topic_id": "14-10",
       "topic": "Kth smallest and largest element.",
       "chapter_path": "14-binary-search-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "14-binary-search-trees/02-order-queries/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4252,15 +4212,11 @@
       "topic_id": "14-11",
       "topic": "Range sum.",
       "chapter_path": "14-binary-search-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "14-binary-search-trees/02-order-queries/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4268,15 +4224,11 @@
       "topic_id": "14-12",
       "topic": "Lowest common ancestor.",
       "chapter_path": "14-binary-search-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "14-binary-search-trees/02-order-queries/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4284,15 +4236,11 @@
       "topic_id": "14-13",
       "topic": "Recover BST.",
       "chapter_path": "14-binary-search-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "14-binary-search-trees/03-recovery-balanced-build/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4300,15 +4248,11 @@
       "topic_id": "14-14",
       "topic": "Balanced BST construction.",
       "chapter_path": "14-binary-search-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "14-binary-search-trees/03-recovery-balanced-build/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4316,15 +4260,11 @@
       "topic_id": "14-15",
       "topic": "BST iterator.",
       "chapter_path": "14-binary-search-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "14-binary-search-trees/02-order-queries/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4332,15 +4272,11 @@
       "topic_id": "14-16",
       "topic": "AVL trees.",
       "chapter_path": "14-binary-search-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "14-binary-search-trees/04-avl-rotations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4348,15 +4284,11 @@
       "topic_id": "14-17",
       "topic": "Tree rotations.",
       "chapter_path": "14-binary-search-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "14-binary-search-trees/04-avl-rotations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4364,15 +4296,11 @@
       "topic_id": "14-18",
       "topic": "Red-black trees.",
       "chapter_path": "14-binary-search-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "14-binary-search-trees/05-red-black/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4380,15 +4308,11 @@
       "topic_id": "14-19",
       "topic": "B-trees and B+ trees.",
       "chapter_path": "14-binary-search-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "14-binary-search-trees/06-multiway-btrees/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4396,15 +4320,11 @@
       "topic_id": "14-20",
       "topic": "Treaps.",
       "chapter_path": "14-binary-search-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "14-binary-search-trees/07-treaps/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4412,15 +4332,11 @@
       "topic_id": "14-21",
       "topic": "Ordered sets and maps.",
       "chapter_path": "14-binary-search-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "14-binary-search-trees/08-ordered-map-applications/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4428,15 +4344,11 @@
       "topic_id": "14-22",
       "topic": "Self-balancing tree applications.",
       "chapter_path": "14-binary-search-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "14-binary-search-trees/08-ordered-map-applications/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {

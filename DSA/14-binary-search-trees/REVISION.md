@@ -1,5 +1,14 @@
-# Chapter 14: Binary Search Trees — Revision
+# BST spaced retrieval
 
-Use spaced reviews after 1, 3, 7, 14 and 30 days. Record mistakes in [the progress tracker](../PROGRESS_TRACKER.md).
+Learner status:Not Started. Revisit after1/3/7/14/30days;derive before consulting answers.
 
-Self-check: Can you state the invariant? derive complexity? reproduce code from memory? explain one edge case? compare with a brute-force oracle?
+- Explain global strict order and all deletion identity/root cases.
+- Derive bounds,validation,iterator amortization,rank indexing,range pruning and presence-aware LCA.
+- Repair adjacent/separated swaps with rollback;build balanced sorted ranges.
+- Draw AVL four rotations/deletion-zero-balance case and size repairs.
+- Trace LLRB insert/delete colors;validate black heights independently of sorted output.
+- Distinguish B-tree data from B+ separator copies;force split/borrow/merge/root shrink and scan leaf ranges.
+- Derive treap priority/split boundaries,expected versus worst height and consuming ownership.
+- Prove ordered-calendar conflict checks and duplicate-count window eviction.
+
+[Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Chapter](README.md)

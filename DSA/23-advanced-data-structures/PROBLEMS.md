@@ -5,8 +5,8 @@
 | ID and title | Reported difficulty* | Pattern | Priority | First day | Lesson | Solution | Status |
 |---|---|---|---|---:|---|---|---|
 | [307. Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/) | Medium | Design, Binary Indexed Tree, Segment Tree, Array, Divide and Conquer, Sqrt Decomposition | Must Do | 113 | [Lesson](../23-advanced-data-structures/README.md) | Not yet authored | Not Started |
-| [327. Count of Range Sum](https://leetcode.com/problems/count-of-range-sum/) | Hard | Binary Indexed Tree, Segment Tree, Array, Binary Search, Divide and Conquer, Ordered Set, Treap, Merge Sort | Must Do | 114 | [Lesson](../23-advanced-data-structures/README.md) | Not yet authored | Not Started |
-| [406. Queue Reconstruction by Height](https://leetcode.com/problems/queue-reconstruction-by-height/) | Medium | Binary Indexed Tree, Segment Tree, Array, Sorting | Must Do | 115 | [Lesson](../23-advanced-data-structures/README.md) | Not yet authored | Not Started |
-| [218. The Skyline Problem](https://leetcode.com/problems/the-skyline-problem/) | Hard | Binary Indexed Tree, Segment Tree, Array, Divide and Conquer, Ordered Set, Sorting, Sweep Line, Heap (Priority Queue) | Advanced | 113 | [Lesson](../23-advanced-data-structures/README.md) | Not yet authored | Not Started |
+| [327. Count of Range Sum](https://leetcode.com/problems/count-of-range-sum/) | Hard | Binary Indexed Tree, Segment Tree, Array, Binary Search, Divide and Conquer, Ordered Set, Treap, Merge Sort | Must Do | 112 | [Lesson](../23-advanced-data-structures/README.md) | Not yet authored | Not Started |
+| [406. Queue Reconstruction by Height](https://leetcode.com/problems/queue-reconstruction-by-height/) | Medium | Binary Indexed Tree, Segment Tree, Array, Sorting | Must Do | 114 | [Lesson](../23-advanced-data-structures/README.md) | Not yet authored | Not Started |
+| [218. The Skyline Problem](https://leetcode.com/problems/the-skyline-problem/) | Hard | Binary Indexed Tree, Segment Tree, Array, Divide and Conquer, Ordered Set, Sorting, Sweep Line, Heap (Priority Queue) | Advanced | 115 | [Lesson](../23-advanced-data-structures/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

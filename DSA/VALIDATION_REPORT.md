@@ -8,8 +8,8 @@ The curriculum is in progress. The topic inventory is complete as a list; instru
 
 - 27 chapter directories and 677 required topic records exist.
 - 400 unique problem candidates are curated from pinned secondary metadata: reported 100 Easy, 220 Medium, 80 Hard. Official verification: 0; access/premium status unknown.
-- 62 standalone example files execute; 142 isolated judge adapters compile, and 138 adapter interface programs execute. Explicit local suites currently total 5,053,092 assertions.
-- Dedicated lessons include all base requirements in Chapters00–13 and selected graph/DP/trie lessons. The ledger has 327 catalogued requirements without dedicated instructional coverage; 350 linked lesson/test entries remain subject to final audit. No row is labeled fully complete.
+- 68 standalone example files execute; 152 isolated judge adapters compile, and 148 adapter interface programs execute. Explicit local suites currently total 7,136,333 assertions.
+- Dedicated lessons include all base requirements in Chapters00–14 and selected graph/DP/trie lessons. The ledger has 305 catalogued requirements without dedicated instructional coverage; 372 linked lesson/test entries remain subject to final audit. No row is labeled fully complete.
 - Complete day-by-day 30/60/90/120-day schedules exist, reusing 100/200/300/400 unique problem candidates respectively. Official metadata/access remains unverified.
 - Actual Java17 platform compilation/runtime validation succeeded on Temurin17.0.21.1 with `--release 17`; historical JDK21 fallback reports below are superseded for the current code.
 
@@ -258,3 +258,11 @@ Coverage327catalogued+346base-lesson/test+4traversal-lesson/test=677;350/677≈5
 ## In-progress BST focused checks — 2026-12-09
 
 Basic BST prototype passed360,129focused assertions before copying unchanged into Chapter14. New AVL/treap suites compiled/run on genuineJava17 and passed217,032checks,after correcting an initial helper-name qualification compile error. New left-leaning red-black suite passed747,532checks,including all small permutations through7with three deletion orders and20000sorted updates. These are focused results,not yet a new full snapshot or coverage promotion. Last full snapshot remains62examples/142adapters/5,053,092assertions.
+
+## BST full integration — 2026-12-09
+
+Executed full genuineJava17 `DSA_JAVA_HOME=/tmp/dsa-jdk17 bash DSA/scripts/verify.sh`:68 examples,152 isolated judge sources,148 interface programs,420Java/163READMEs. Six suites passed360,133basic BST,217,032AVL/treap,747,532red-black,311,219B-tree,361,223B+and86,102ordered-application assertions;full total **7,136,333**. All29Mermaid blocks parsed(syntax only). Ten new adapters passed isolated checks,including new BSTIterator.java discovery. Structural heading/next-link issues were corrected before the final structural audit completed successfully.
+
+Eight A–O lessons cover22requirements with explicit policies/proofs/paired traces/separate exercises/answers. Models include TreeSet/ranks/ranges,removed identities,recovery rollback,all small red-black permutations,destructive treap ownership,multiway occupancy/black-height/leaf-link audits,interval/window rescans and20000monotone updates. B/B+levels were executed to match teaching traces. Expected treap bounds,diagnostic costs,private-node identity differences and in-memory-only multiway semantics are explicit.
+
+Coverage305catalogued+368base-lesson/test+4traversal-lesson/test=677;372/677≈54.9%linked instruction,nonefullycomplete.712secondaryrecords/400curated candidates remain0officialverified/accessunknown;46source receipts. Heap prototype is outside this full snapshot. [Raw full log](research/java17-validation.log).

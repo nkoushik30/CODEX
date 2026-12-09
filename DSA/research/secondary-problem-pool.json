@@ -10513,6 +10513,42 @@
       "header_sha256": "dbef6677780789d24412e478daecb0a974a6cd542f863c63225c22e96555fdae"
     },
     {
+      "id": 700,
+      "title": "Search in a Binary Search Tree",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/search-in-a-binary-search-tree",
+      "topics": [
+        "Tree",
+        "Binary Search Tree",
+        "Binary Tree"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0700-0799/0700.Search%20in%20a%20Binary%20Search%20Tree/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "50ec6337006da9d44143328e2cbb51bece34267db9fd199a399d89761a619f5a"
+    },
+    {
+      "id": 701,
+      "title": "Insert into a Binary Search Tree",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/insert-into-a-binary-search-tree",
+      "topics": [
+        "Tree",
+        "Binary Search Tree",
+        "Binary Tree"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0700-0799/0701.Insert%20into%20a%20Binary%20Search%20Tree/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "99c82114b5b9fc638f944ec725f4e7f8e172ca29aefac4a950ad398e9f3abdcf"
+    },
+    {
       "id": 703,
       "title": "Kth Largest Element in a Stream",
       "difficulty": "Easy",
@@ -11497,6 +11533,25 @@
       "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
       "source_checked": "2026-12-09",
       "header_sha256": "5fd5f9927cc6f4aaddd952cd7923a15c5eb647c9966a20c5ac790f186ff89b41"
+    },
+    {
+      "id": 938,
+      "title": "Range Sum of BST",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/range-sum-of-bst",
+      "topics": [
+        "Tree",
+        "Depth-First Search",
+        "Binary Search Tree",
+        "Binary Tree"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0900-0999/0938.Range%20Sum%20of%20BST/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "30e53f9cd483df4baadda116cefcf7060feac1b6d194a921616484ca5456f2a3"
     },
     {
       "id": 940,

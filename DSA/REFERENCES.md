@@ -56,3 +56,7 @@ Retrieved/read pinned [CP-Algorithms BFS](https://github.com/cp-algorithms/cp-al
 ## Binary lifting and subtree intervals
 
 Retrieved/read pinned [CP-Algorithms LCA/binary lifting](https://github.com/cp-algorithms/cp-algorithms/blob/9392ad98aabadd2bc2feab65b91881918dfe560e/src/graph/lca_binary_lifting.md) on2026-12-09. It explains power-of-two ancestors, ancestor tests and depth-alignment queries. The original Java index uses iterative entry-only half-open subtree intervals and captured topology; these differ from the reference's classic two-event clock. Independent parent-chain, subtree-enumeration and all-pairs BFS tests check the actual conventions. [Receipt](research/source-checks.json).
+
+## Treap conventions and multiway teaching structures
+
+Retrieved/read pinned [CP-Algorithms treap](https://github.com/cp-algorithms/cp-algorithms/blob/9392ad98aabadd2bc2feab65b91881918dfe560e/src/data_structures/treap.md) concepts/split/merge/erase sections on2026-12-09. Its max-priority and inclusive split convention differ from the original Java implementation's unsigned min-priority and<p split. The private-node AVL/LLRB and in-memory B/B+ implementations have original proofs and independent TreeSet/structural tests;no disk-engine behavior or copied TreeMap implementation is claimed. [Receipt](research/source-checks.json).
