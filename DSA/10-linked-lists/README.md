@@ -1,54 +1,43 @@
 # Chapter 10 — Linked Lists
 
-> **Coverage state: catalogued, instructional expansion in progress.** The checklist below records every minimum topic named in the supplied brief. It is not a claim that each item is already fully taught. Completed lessons, runnable code and verification are linked as they are authored.
+Seven A–O lessons cover the26 required topics with original Java17 structures/algorithms/manual caches, identity/restoration proofs, paired traces, independent models and separate exercises/answers. This is base instruction pending final per-topic audit. Node identity, ownership and mutation policies are part of correctness, not optional implementation details.
 
-## Learning outcomes
+| Route | Scope | Complete Java |
+|---|---|---|
+| [1. Nodes/structures](01-node-structures/README.md) | Singly/doubly/circular, insertion/deletion/get, dummies/sentinels | [ListStructures](examples/ListStructures.java), [ListAlgorithms](examples/ListAlgorithms.java) |
+| [2. Reversal/cycles](02-reversal-cycles/README.md) | Iterative/recursive reverse, middle, Floyd entry, identity intersection | [ListAlgorithms](examples/ListAlgorithms.java) |
+| [3. Sorted merges](03-sorted-merges/README.md) | Stable2way/K-way frontier merge, linked merge sort | [ListAlgorithms](examples/ListAlgorithms.java) |
+| [4. Rearrangements](04-rearrangements/README.md) | Nth removal, K-groups, restored palindrome, rotate/reorder | [ListAlgorithms](examples/ListAlgorithms.java) |
+| [5. Topology/copies](05-topology-copies/README.md) | Multilevel DFS flatten, identity-map/interleaved random copy | [ListCopies](examples/ListCopies.java) |
+| [6. Manual LRU](06-lru/README.md) | Key map+doubly sentinel recency | [ListCaches](examples/ListCaches.java) |
+| [7. Manual LFU](07-lfu/README.md) | Frequency buckets, LRU ties, tracked minimum | [ListCaches](examples/ListCaches.java) |
 
-By the end of this chapter, explain when its structures and patterns apply, derive correctness from an invariant or recurrence, implement the core operations in Java 17, dry-run normal and boundary inputs, compare brute-force and optimized approaches, and justify time, auxiliary-space and recursion-stack costs.
+```mermaid
+flowchart TD
+    A[Define node identity and ownership] --> B[Finite, circular or random/child topology]
+    B --> C[State links, sentinels and size invariant]
+    C --> D[Save overwritten successors and relink]
+    D --> E[Verify identities, termination and restoration]
+    C --> F[Cache map plus known-node constant-time edits]
+```
 
-## Complete minimum topic inventory
+Array/list containers are non-null; null heads represent empty chains where documented. Most destructive transforms trust finite acyclic chains; sorted merges additionally require sorted, disjoint inputs. cycleEntry accepts cycles and middle rejects them. Recursive reversal is bounded learning; iterative reversal handles long chains. Palindrome restores exact next links on normal completion. Random-copy map validates internal random membership; interleaving trusts that domain and temporarily mutates/restores source. Flatten trusts unique acyclic next/child ownership and repairs previous links. Cache APIs accept every int payload with OptionalInt absence; capacities≥0, cap0empty, frequency increments checked. Diagnostic snapshots have their own O(n) costs.
 
-- [ ] Singly linked lists.
-- [ ] Doubly linked lists.
-- [ ] Circular linked lists.
-- [ ] Node design.
-- [ ] Insertion and deletion.
-- [ ] Dummy nodes.
-- [ ] Linked list reversal.
-- [ ] Recursive reversal.
-- [ ] Middle node.
-- [ ] Fast and slow pointers.
-- [ ] Floyd's cycle detection.
-- [ ] Cycle entry point.
-- [ ] Intersection of linked lists.
-- [ ] Merge sorted lists.
-- [ ] Merge K sorted lists.
-- [ ] Remove Nth node from end.
-- [ ] Reverse nodes in K-group.
-- [ ] Palindrome linked list.
-- [ ] Rotate list.
-- [ ] Reorder list.
-- [ ] Flatten linked structures.
-- [ ] Copy list with random pointer.
-- [ ] Merge sort on linked lists.
-- [ ] LRU cache.
-- [ ] LFU cache.
-- [ ] Sentinel node patterns.
+From repository root:
 
-## Lesson workflow
+```sh
+mkdir -p /tmp/dsa-lists-build
+javac --release 17 -Xlint:all -Werror -d /tmp/dsa-lists-build DSA/10-linked-lists/examples/*.java DSA/10-linked-lists/tests/*.java
+java -cp /tmp/dsa-lists-build ListAlgorithmChecks
+java -cp /tmp/dsa-lists-build ListStructureChecks
+java -cp /tmp/dsa-lists-build ListCopyChecks
+java -cp /tmp/dsa-lists-build ListCacheChecks
+```
 
-1. **Model the problem.** Record input size, constraints, required output, mutation rules and edge behavior. Write a small example and draw its state.
-2. **Establish a baseline.** Describe a direct solution first; identify the operation that dominates its cost.
-3. **Choose an invariant.** State what must remain true before/after each loop, recursion step or data-structure operation. Prove termination and correctness.
-4. **Implement and trace.** The `examples/` directory contains standalone Java 17 programs. Match every dry-run table to executable behavior.
-5. **Validate.** Cover empty/singleton/duplicate/extreme cases and compare optimized code with a brute-force oracle on generated small inputs when practical.
-6. **Practice and review.** Use [chapter problems](PROBLEMS.md), separate [worked solutions](SOLUTIONS.md), [cheat sheet](CHEAT_SHEET.md) and [revision prompts](REVISION.md).
+The [full validator](../scripts/README.md) also isolates [fifteen conventional adapters](leetcode-solutions/README.md), with problem-specific random/multilevel Node fixtures and existing ListNode fixtures. Oracles use node-reference arrays, independent identity sets/DFS, ArrayList models and slow timestamp/recency cache policies. They verify exact restoration, clone disjointness, backward links and eviction semantics, not just final values. No online acceptance is claimed.
 
-## Correctness and complexity checklist
+[Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Problems](PROBLEMS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md).
 
-For each algorithm, state assumptions and a loop/recursion invariant; explain why every valid candidate is considered and why no invalid candidate is returned. Derive the runtime from loop counts or recurrence. Separate auxiliary storage from output storage and count recursive frames. Use `long` when intermediate integer operations can exceed the 32-bit range; do not compare integers by subtraction in a comparator.
+References retrieved2026-12-09: pinned OpenJDK LinkedList/IdentityHashMap/PriorityQueue plus shared Floyd/linked-map sources; [exact receipts](../research/source-checks.json), [research limits](../REFERENCES.md). JDK node designs differ from our teaching sentinels; code/proofs/traces are original. Official current LeetCode metadata/access remain unverified.
 
-## Practice and navigation
-
-- [Problems](PROBLEMS.md) · [Solutions](SOLUTIONS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md)
-- [Chapter home](README.md) · [Main handbook](../README.md)
+[Previous: recursion](../09-recursion-divide-conquer/README.md) · [Handbook](../README.md) · [Next: stacks](../11-stacks/README.md)

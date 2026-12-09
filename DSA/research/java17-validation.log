@@ -10,7 +10,7 @@ size=9, capacity=16, copied=15
 [Job[priority=-2147483648, name=a], Job[priority=2147483647, name=z]]
 Pair[left=count, right=9]
 ArrayAlgorithms checks passed
-{-5=1, -2=1, -1=1, 2=1, 3=1, 4=1}
+{-2=1, -1=1, 2=1, 3=1, 4=1, -5=1}
 [3, -1, 2, -5, 4, -2]
 [1, 3, 12, 0, 0]
 2
@@ -121,6 +121,17 @@ true
 cba/true
 [, b, a, ab]
 [[], [2], [1], [1, 2]]
+[2, 1, 4, 3, 5]
+true/[1, 2, 2, 1]
+[1, 1, 3, 4]
+[1, 5, 2, 4, 3]
+[1, 3]
+{1=2, 3=1}
+true/true/true
+1 3 2
+[1, 3]
+[1, 3, 2]/[2, 3, 1]
+[2, 3, 1]
 [Visit[value=1, depth=0], Visit[value=2, depth=1], Visit[value=4, depth=2], Visit[value=5, depth=2], Visit[value=3, depth=1], Visit[value=6, depth=2]]
 1,2,4,#,#,5,#,#,3,#,6,#,#
 [1, 5, 15]
@@ -167,6 +178,10 @@ Search bound / rotated / peak / predicate / sqrt oracle checks passed: 311077
 Partition invariants / inversion / reverse-pair oracle checks passed: 34365
 Sorting / observable stability / library contract checks passed: 22848
 Recursion / positional-generation / explicit-frame oracle checks passed: 4740
+Linked transform / identity / restoration independent checks passed: 7959
+Manual LRU/LFU independent timestamp / recency-model checks passed: 140544
+Random-copy topology / restoration / multilevel DFS checks passed: 422156
+Singly / doubly / circular reference-model checks passed: 45413
 Traversal exercise assertions: 25
 Tree traversal assertions: 8235; exhaustive shapes: 2056
 Graph extension assertions: 35216; path graphs 250, grids 200, dense forests 200
@@ -261,12 +276,27 @@ Sort adapter 493 interface checks passed
 Sort adapter 912 interface checks passed
 Recursion adapter 344 interface checks passed
 Recursion adapter 78 interface checks passed
-Standalone examples compiled and executed: 43; isolated judge wrappers compiled: 88
+List adapter 138 interface checks passed
+List adapter 143 interface checks passed
+List adapter 146 interface checks passed
+List adapter 148 interface checks passed
+List adapter 160 interface checks passed
+List adapter 19 interface checks passed
+List adapter 206 interface checks passed
+List adapter 21 interface checks passed
+List adapter 23 interface checks passed
+List adapter 234 interface checks passed
+List adapter 25 interface checks passed
+List adapter 430 interface checks passed
+List adapter 460 interface checks passed
+List adapter 61 interface checks passed
+List adapter 707 interface checks passed
+Standalone examples compiled and executed: 47; isolated judge wrappers compiled: 103
 {
   "chapters": 27,
-  "readmes": 118,
-  "java_sources_including_tests_wrappers": 245,
-  "mermaid_blocks": 25,
+  "readmes": 126,
+  "java_sources_including_tests_wrappers": 283,
+  "mermaid_blocks": 26,
   "unique_problems": 400,
   "reported_difficulty_counts": {
     "Easy": 100,
@@ -274,13 +304,13 @@ Standalone examples compiled and executed: 43; isolated judge wrappers compiled:
     "Hard": 80
   },
   "officially_verified_problems": 0,
-  "relative_targets_checked": 5499,
+  "relative_targets_checked": 5677,
   "heading_fragments_checked": 7,
   "external_markdown_urls_not_live_verified_by_this_script": 438,
   "required_topics": 677,
   "coverage_status_counts": {
-    "base-lesson-and-tests-present": 207,
-    "catalogued": 466,
+    "base-lesson-and-tests-present": 230,
+    "catalogued": 443,
     "lesson-and-tests-present": 4
   },
   "errors": 0

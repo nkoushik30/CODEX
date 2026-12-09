@@ -110,7 +110,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Hash functions.** and **Hash tables.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [38. Count and Say](https://leetcode.com/problems/count-and-say/); [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/); [454. 4Sum II](https://leetcode.com/problems/4sum-ii/); [27. Remove Element](https://leetcode.com/problems/remove-element/).
+Practice (2–4 assigned/review problems): [38. Count and Say](https://leetcode.com/problems/count-and-say/); [525. Contiguous Array](https://leetcode.com/problems/contiguous-array/); [706. Design HashMap](https://leetcode.com/problems/design-hashmap/); [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/).
 
 Revisions due: day 10, day 8, day 4. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -120,7 +120,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **HashMap and HashSet.** and **LinkedHashMap and LinkedHashSet.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [58. Length of Last Word](https://leetcode.com/problems/length-of-last-word/); [127. Word Ladder](https://leetcode.com/problems/word-ladder/); [974. Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/); [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/).
+Practice (2–4 assigned/review problems): [58. Length of Last Word](https://leetcode.com/problems/length-of-last-word/); [73. Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/); [454. 4Sum II](https://leetcode.com/problems/4sum-ii/); [27. Remove Element](https://leetcode.com/problems/remove-element/).
 
 Revisions due: day 11, day 9, day 5. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -130,7 +130,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **TreeMap versus HashMap.** and **Hash collisions.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [65. Valid Number](https://leetcode.com/problems/valid-number/); [128. Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/); [219. Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/); [141. Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/).
+Practice (2–4 assigned/review problems): [65. Valid Number](https://leetcode.com/problems/valid-number/); [128. Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/); [974. Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/); [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/).
 
 Revisions due: day 12, day 10, day 6. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -140,7 +140,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Separate chaining.** and **Open addressing.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [68. Text Justification](https://leetcode.com/problems/text-justification/); [15. 3Sum](https://leetcode.com/problems/3sum/); [205. Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/); [381. Insert Delete GetRandom O(1) - Duplicates allowed](https://leetcode.com/problems/insert-delete-getrandom-o1-duplicates-allowed/).
+Practice (2–4 assigned/review problems): [68. Text Justification](https://leetcode.com/problems/text-justification/); [15. 3Sum](https://leetcode.com/problems/3sum/); [217. Contains Duplicate](https://leetcode.com/problems/contains-duplicate/); [141. Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/).
 
 Revisions due: day 13, day 11, day 7. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -152,7 +152,7 @@ Weekly checkpoint: reattempt two prior mistakes, run one 45-minute mixed timed s
 
 Study **Linear probing.** and **Quadratic probing.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [151. Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/); [1. Two Sum](https://leetcode.com/problems/two-sum/); [41. First Missing Positive](https://leetcode.com/problems/first-missing-positive/); [705. Design HashSet](https://leetcode.com/problems/design-hashset/).
+Practice (2–4 assigned/review problems): [151. Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/); [1. Two Sum](https://leetcode.com/problems/two-sum/); [205. Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/); [448. Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/).
 
 Revisions due: day 14, day 12, day 8, day 1. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -162,7 +162,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Double hashing.** and **Load factor and rehashing.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [187. Repeated DNA Sequences](https://leetcode.com/problems/repeated-dna-sequences/); [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/); [217. Contains Duplicate](https://leetcode.com/problems/contains-duplicate/); [448. Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/).
+Practice (2–4 assigned/review problems): [187. Repeated DNA Sequences](https://leetcode.com/problems/repeated-dna-sequences/); [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/); [219. Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/); [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/).
 
 Revisions due: day 15, day 13, day 9, day 2. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -172,7 +172,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Frequency maps.** and **Complement lookup.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [214. Shortest Palindrome](https://leetcode.com/problems/shortest-palindrome/); [146. LRU Cache](https://leetcode.com/problems/lru-cache/); [249. Group Shifted Strings 🔒](https://leetcode.com/problems/group-shifted-strings/); [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/).
+Practice (2–4 assigned/review problems): [214. Shortest Palindrome](https://leetcode.com/problems/shortest-palindrome/); [127. Word Ladder](https://leetcode.com/problems/word-ladder/); [290. Word Pattern](https://leetcode.com/problems/word-pattern/); [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/).
 
 Revisions due: day 16, day 14, day 10, day 3. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -182,7 +182,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Pair and triplet sum problems.** and **Prefix sum with hashing.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [243. Shortest Word Distance 🔒](https://leetcode.com/problems/shortest-word-distance/); [73. Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/); [290. Word Pattern](https://leetcode.com/problems/word-pattern/); [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/).
+Practice (2–4 assigned/review problems): [243. Shortest Word Distance 🔒](https://leetcode.com/problems/shortest-word-distance/); [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/); [380. Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/); [75. Sort Colors](https://leetcode.com/problems/sort-colors/).
 
 Revisions due: day 17, day 15, day 11, day 4. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -192,7 +192,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Grouping anagrams.** and **Longest consecutive sequence.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [245. Shortest Word Distance III 🔒](https://leetcode.com/problems/shortest-word-distance-iii/); [525. Contiguous Array](https://leetcode.com/problems/contiguous-array/); [380. Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/); [75. Sort Colors](https://leetcode.com/problems/sort-colors/).
+Practice (2–4 assigned/review problems): [245. Shortest Word Distance III 🔒](https://leetcode.com/problems/shortest-word-distance-iii/); [36. Valid Sudoku](https://leetcode.com/problems/valid-sudoku/); [705. Design HashSet](https://leetcode.com/problems/design-hashset/); [31. Next Permutation](https://leetcode.com/problems/next-permutation/).
 
 Revisions due: day 18, day 16, day 12, day 5. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -202,7 +202,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Custom key hashing.** and **Java equals() and hashCode().**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [247. Strobogrammatic Number II 🔒](https://leetcode.com/problems/strobogrammatic-number-ii/); [36. Valid Sudoku](https://leetcode.com/problems/valid-sudoku/); [706. Design HashMap](https://leetcode.com/problems/design-hashmap/); [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/).
+Practice (2–4 assigned/review problems): [248. Strobogrammatic Number III 🔒](https://leetcode.com/problems/strobogrammatic-number-iii/); [41. First Missing Positive](https://leetcode.com/problems/first-missing-positive/); [381. Insert Delete GetRandom O(1) - Duplicates allowed](https://leetcode.com/problems/insert-delete-getrandom-o1-duplicates-allowed/); [763. Partition Labels](https://leetcode.com/problems/partition-labels/).
 
 Revisions due: day 19, day 17, day 13, day 6. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -212,7 +212,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Linear search.** and **Binary search.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [248. Strobogrammatic Number III 🔒](https://leetcode.com/problems/strobogrammatic-number-iii/); [162. Find Peak Element](https://leetcode.com/problems/find-peak-element/); [278. First Bad Version](https://leetcode.com/problems/first-bad-version/); [164. Maximum Gap](https://leetcode.com/problems/maximum-gap/).
+Practice (2–4 assigned/review problems): [293. Flip Game 🔒](https://leetcode.com/problems/flip-game/); [162. Find Peak Element](https://leetcode.com/problems/find-peak-element/); [278. First Bad Version](https://leetcode.com/problems/first-bad-version/); [179. Largest Number](https://leetcode.com/problems/largest-number/).
 
 Revisions due: day 20, day 18, day 14, day 7. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -224,7 +224,7 @@ Weekly checkpoint: reattempt two prior mistakes, run one 45-minute mixed timed s
 
 Study **Iterative and recursive binary search.** and **Search invariants.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [293. Flip Game 🔒](https://leetcode.com/problems/flip-game/); [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/); [240. Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/); [148. Sort List](https://leetcode.com/problems/sort-list/).
+Practice (2–4 assigned/review problems): [443. String Compression](https://leetcode.com/problems/string-compression/); [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/); [240. Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/); [147. Insertion Sort List](https://leetcode.com/problems/insertion-sort-list/).
 
 Revisions due: day 21, day 19, day 15, day 8. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -234,7 +234,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Lower bound.** and **Upper bound.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [443. String Compression](https://leetcode.com/problems/string-compression/); [74. Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/); [81. Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/); [315. Count of Smaller Numbers After Self](https://leetcode.com/problems/count-of-smaller-numbers-after-self/).
+Practice (2–4 assigned/review problems): [796. Rotate String](https://leetcode.com/problems/rotate-string/); [74. Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/); [81. Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/); [315. Count of Smaller Numbers After Self](https://leetcode.com/problems/count-of-smaller-numbers-after-self/).
 
 Revisions due: day 22, day 20, day 16, day 9. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -244,7 +244,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **First and last occurrence.** and **Search insertion position.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [796. Rotate String](https://leetcode.com/problems/rotate-string/); [33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/); [4. Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/); [169. Majority Element](https://leetcode.com/problems/majority-element/).
+Practice (2–4 assigned/review problems): [541. Reverse String II](https://leetcode.com/problems/reverse-string-ii/); [33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/); [4. Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/); [169. Majority Element](https://leetcode.com/problems/majority-element/).
 
 Revisions due: day 23, day 21, day 17, day 10. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -254,7 +254,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Binary search on rotated arrays.** and **Binary search with duplicates.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [541. Reverse String II](https://leetcode.com/problems/reverse-string-ii/); [704. Binary Search](https://leetcode.com/problems/binary-search/); [410. Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/); [367. Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/).
+Practice (2–4 assigned/review problems): [392. Is Subsequence](https://leetcode.com/problems/is-subsequence/); [704. Binary Search](https://leetcode.com/problems/binary-search/); [410. Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/); [367. Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/).
 
 Revisions due: day 24, day 22, day 18, day 11. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -264,7 +264,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Peak element.** and **Binary search on matrices.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [392. Is Subsequence](https://leetcode.com/problems/is-subsequence/); [153. Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/); [69. Sqrt(x)](https://leetcode.com/problems/sqrtx/); [56. Merge Intervals](https://leetcode.com/problems/merge-intervals/).
+Practice (2–4 assigned/review problems): [459. Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/); [153. Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/); [69. Sqrt(x)](https://leetcode.com/problems/sqrtx/); [56. Merge Intervals](https://leetcode.com/problems/merge-intervals/).
 
 Revisions due: day 25, day 23, day 19, day 12. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -274,7 +274,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Binary search on answer.** and **Monotonic predicate.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [459. Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/); [981. Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/); [154. Find Minimum in Rotated Sorted Array II](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/); [452. Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/).
+Practice (2–4 assigned/review problems): [1044. Longest Duplicate Substring](https://leetcode.com/problems/longest-duplicate-substring/); [981. Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/); [154. Find Minimum in Rotated Sorted Array II](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/); [452. Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/).
 
 Revisions due: day 26, day 24, day 20, day 13. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -284,7 +284,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Minimum feasible answer.** and **Maximum feasible answer.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [1044. Longest Duplicate Substring](https://leetcode.com/problems/longest-duplicate-substring/); [34. Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/); [1552. Magnetic Force Between Two Balls](https://leetcode.com/problems/magnetic-force-between-two-balls/); [147. Insertion Sort List](https://leetcode.com/problems/insertion-sort-list/).
+Practice (2–4 assigned/review problems): [142. Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/); [34. Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/); [1552. Magnetic Force Between Two Balls](https://leetcode.com/problems/magnetic-force-between-two-balls/); [164. Maximum Gap](https://leetcode.com/problems/maximum-gap/).
 
 Revisions due: day 27, day 25, day 21, day 14. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -296,7 +296,7 @@ Weekly checkpoint: reattempt two prior mistakes, run one 45-minute mixed timed s
 
 Study **Square root calculation.** and **Exponential search.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [31. Next Permutation](https://leetcode.com/problems/next-permutation/); [875. Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/); [852. Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/); [179. Largest Number](https://leetcode.com/problems/largest-number/).
+Practice (2–4 assigned/review problems): [287. Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/); [875. Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/); [852. Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/); [229. Majority Element II](https://leetcode.com/problems/majority-element-ii/).
 
 Revisions due: day 28, day 26, day 22, day 15. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -306,7 +306,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Ternary search and its valid conditions.** and **Binary search combined with greedy algorithms.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [763. Partition Labels](https://leetcode.com/problems/partition-labels/); [1011. Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/); [302. Smallest Rectangle Enclosing Black Pixels 🔒](https://leetcode.com/problems/smallest-rectangle-enclosing-black-pixels/); [229. Majority Element II](https://leetcode.com/problems/majority-element-ii/).
+Practice (2–4 assigned/review problems): [16. 3Sum Closest](https://leetcode.com/problems/3sum-closest/); [1011. Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/); [302. Smallest Rectangle Enclosing Black Pixels 🔒](https://leetcode.com/problems/smallest-rectangle-enclosing-black-pixels/); [252. Meeting Rooms 🔒](https://leetcode.com/problems/meeting-rooms/).
 
 Revisions due: day 29, day 27, day 23, day 16. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -316,7 +316,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Recursive functions.** and **Base cases.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [142. Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/); [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/); [82. Remove Duplicates from Sorted List II](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/); [225. Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/).
+Practice (2–4 assigned/review problems): [18. 4Sum](https://leetcode.com/problems/4sum/); [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/); [328. Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/); [155. Min Stack](https://leetcode.com/problems/min-stack/).
 
 Revisions due: day 30, day 28, day 24, day 17, day 1. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -326,7 +326,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Recursive cases.** and **Call stack.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [287. Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/); [19. Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/); [328. Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/); [84. Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/).
+Practice (2–4 assigned/review problems): [80. Remove Duplicates from Sorted Array II](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/); [19. Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/); [61. Rotate List](https://leetcode.com/problems/rotate-list/); [430. Flatten a Multilevel Doubly Linked List](https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list/).
 
 Revisions due: day 31, day 29, day 25, day 18, day 2. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -336,7 +336,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Stack frames.** and **Recursion trees.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [16. 3Sum Closest](https://leetcode.com/problems/3sum-closest/); [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/); [61. Rotate List](https://leetcode.com/problems/rotate-list/); [155. Min Stack](https://leetcode.com/problems/min-stack/).
+Practice (2–4 assigned/review problems): [161. One Edit Distance 🔒](https://leetcode.com/problems/one-edit-distance/); [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/); [148. Sort List](https://leetcode.com/problems/sort-list/); [237. Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/).
 
 Revisions due: day 32, day 30, day 26, day 19, day 3. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -346,7 +346,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Direct and indirect recursion.** and **Tail recursion.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [18. 4Sum](https://leetcode.com/problems/4sum/); [344. Reverse String](https://leetcode.com/problems/reverse-string/); [160. Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/); [237. Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/).
+Practice (2–4 assigned/review problems): [165. Compare Version Numbers](https://leetcode.com/problems/compare-version-numbers/); [344. Reverse String](https://leetcode.com/problems/reverse-string/); [203. Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/); [86. Partition List](https://leetcode.com/problems/partition-list/).
 
 Revisions due: day 33, day 31, day 27, day 20, day 4. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -356,7 +356,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Multiple recursive calls.** and **Parameterized recursion.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [80. Remove Duplicates from Sorted Array II](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/); [78. Subsets](https://leetcode.com/problems/subsets/); [203. Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/); [92. Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/).
+Practice (2–4 assigned/review problems): [167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/); [78. Subsets](https://leetcode.com/problems/subsets/); [460. LFU Cache](https://leetcode.com/problems/lfu-cache/); [83. Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/).
 
 Revisions due: day 34, day 32, day 28, day 21, day 5. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -368,7 +368,7 @@ Weekly checkpoint: reattempt two prior mistakes, run one 45-minute mixed timed s
 
 Study **Functional recursion.** and **Recursive array problems.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [161. One Edit Distance 🔒](https://leetcode.com/problems/one-edit-distance/); [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/); [25. Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/); [150. Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/).
+Practice (2–4 assigned/review problems): [170. Two Sum III - Data structure design 🔒](https://leetcode.com/problems/two-sum-iii-data-structure-design/); [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/); [160. Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/); [92. Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/).
 
 Revisions due: day 35, day 33, day 29, day 22, day 6. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -378,7 +378,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Recursive string problems.** and **Subsequence generation.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [165. Compare Version Numbers](https://leetcode.com/problems/compare-version-numbers/); [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/); [234. Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/); [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/).
+Practice (2–4 assigned/review problems): [186. Reverse Words in a String II 🔒](https://leetcode.com/problems/reverse-words-in-a-string-ii/); [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/); [25. Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/); [707. Design Linked List](https://leetcode.com/problems/design-linked-list/).
 
 Revisions due: day 36, day 34, day 30, day 23, day 7. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -388,7 +388,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Subset generation.** and **Pick and not-pick approach.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/); [143. Reorder List](https://leetcode.com/problems/reorder-list/); [24. Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/); [42. Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/).
+Practice (2–4 assigned/review problems): [244. Shortest Word Distance II 🔒](https://leetcode.com/problems/shortest-word-distance-ii/); [143. Reorder List](https://leetcode.com/problems/reorder-list/); [234. Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/); [150. Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/).
 
 Revisions due: day 37, day 35, day 31, day 24, day 8. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -398,7 +398,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Divide and conquer.** and **Recursive binary search.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [170. Two Sum III - Data structure design 🔒](https://leetcode.com/problems/two-sum-iii-data-structure-design/); [138. Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/); [83. Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/); [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/).
+Practice (2–4 assigned/review problems): [246. Strobogrammatic Number 🔒](https://leetcode.com/problems/strobogrammatic-number/); [146. LRU Cache](https://leetcode.com/problems/lru-cache/); [24. Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/); [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/).
 
 Revisions due: day 38, day 36, day 32, day 25, day 9. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -408,7 +408,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Merge sort recursion.** and **Quick sort recursion.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [186. Reverse Words in a String II 🔒](https://leetcode.com/problems/reverse-words-in-a-string-ii/); [460. LFU Cache](https://leetcode.com/problems/lfu-cache/); [86. Partition List](https://leetcode.com/problems/partition-list/); [394. Decode String](https://leetcode.com/problems/decode-string/).
+Practice (2–4 assigned/review problems): [986. Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/); [138. Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/); [82. Remove Duplicates from Sorted List II](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/); [84. Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/).
 
 Revisions due: day 39, day 37, day 33, day 26, day 10. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -418,7 +418,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Tree terminology.** and **Nodes, edges and roots.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [244. Shortest Word Distance II 🔒](https://leetcode.com/problems/shortest-word-distance-ii/); [437. Path Sum III](https://leetcode.com/problems/path-sum-iii/); [257. Binary Tree Paths](https://leetcode.com/problems/binary-tree-paths/); [347. Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/).
+Practice (2–4 assigned/review problems): [876. Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/); [437. Path Sum III](https://leetcode.com/problems/path-sum-iii/); [257. Binary Tree Paths](https://leetcode.com/problems/binary-tree-paths/); [347. Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/).
 
 Revisions due: day 40, day 38, day 34, day 27, day 11. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -428,7 +428,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Parent, child and siblings.** and **Ancestors and descendants.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [246. Strobogrammatic Number 🔒](https://leetcode.com/problems/strobogrammatic-number/); [297. Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/); [156. Binary Tree Upside Down 🔒](https://leetcode.com/problems/binary-tree-upside-down/); [272. Closest Binary Search Tree Value II 🔒](https://leetcode.com/problems/closest-binary-search-tree-value-ii/).
+Practice (2–4 assigned/review problems): [239. Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/); [297. Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/); [156. Binary Tree Upside Down 🔒](https://leetcode.com/problems/binary-tree-upside-down/); [272. Closest Binary Search Tree Value II 🔒](https://leetcode.com/problems/closest-binary-search-tree-value-ii/).
 
 Revisions due: day 41, day 39, day 35, day 28, day 12. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -440,7 +440,7 @@ Weekly checkpoint: reattempt two prior mistakes, run one 45-minute mixed timed s
 
 Study **Leaf and internal nodes.** and **Depth, height and level.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [986. Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/); [124. Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/); [107. Binary Tree Level Order Traversal II](https://leetcode.com/problems/binary-tree-level-order-traversal-ii/); [95. Unique Binary Search Trees II](https://leetcode.com/problems/unique-binary-search-trees-ii/).
+Practice (2–4 assigned/review problems): [862. Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/); [124. Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/); [107. Binary Tree Level Order Traversal II](https://leetcode.com/problems/binary-tree-level-order-traversal-ii/); [95. Unique Binary Search Trees II](https://leetcode.com/problems/unique-binary-search-trees-ii/).
 
 Revisions due: day 42, day 40, day 36, day 29, day 13. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -450,7 +450,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Degree of a node.** and **Subtrees and forests.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [876. Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/); [199. Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/); [103. Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/); [99. Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/).
+Practice (2–4 assigned/review problems): [30. Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/); [199. Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/); [103. Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/); [99. Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/).
 
 Revisions due: day 43, day 41, day 37, day 30, day 14. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -460,7 +460,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **General trees and N-ary trees.** and **Binary trees.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [239. Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/); [145. Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/); [114. Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/); [108. Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/).
+Practice (2–4 assigned/review problems): [159. Longest Substring with At Most Two Distinct Characters 🔒](https://leetcode.com/problems/longest-substring-with-at-most-two-distinct-characters/); [145. Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/); [114. Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/); [108. Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/).
 
 Revisions due: day 44, day 42, day 38, day 31, day 15. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -470,7 +470,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Full binary trees.** and **Complete binary trees.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [862. Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/); [144. Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/); [116. Populating Next Right Pointers in Each Node](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/); [450. Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/).
+Practice (2–4 assigned/review problems): [209. Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/); [144. Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/); [116. Populating Next Right Pointers in Each Node](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/); [450. Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/).
 
 Revisions due: day 45, day 43, day 39, day 32, day 16. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -480,7 +480,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Perfect binary trees.** and **Balanced binary trees.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [30. Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/); [110. Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/); [100. Same Tree](https://leetcode.com/problems/same-tree/); [98. Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/).
+Practice (2–4 assigned/review problems): [220. Contains Duplicate III](https://leetcode.com/problems/contains-duplicate-iii/); [110. Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/); [100. Same Tree](https://leetcode.com/problems/same-tree/); [98. Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/).
 
 Revisions due: day 46, day 44, day 40, day 33, day 17. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -490,7 +490,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Skewed and degenerate trees.** and **Tree representations.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [159. Longest Substring with At Most Two Distinct Characters 🔒](https://leetcode.com/problems/longest-substring-with-at-most-two-distinct-characters/); [226. Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/); [101. Symmetric Tree](https://leetcode.com/problems/symmetric-tree/); [235. Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/).
+Practice (2–4 assigned/review problems): [1456. Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/); [226. Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/); [101. Symmetric Tree](https://leetcode.com/problems/symmetric-tree/); [235. Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/).
 
 Revisions due: day 47, day 45, day 41, day 34, day 18. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -500,7 +500,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Recursive tree construction.** and **Iterative tree construction.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [209. Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/); [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/); [112. Path Sum](https://leetcode.com/problems/path-sum/); [230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/).
+Practice (2–4 assigned/review problems): [1438. Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/); [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/); [112. Path Sum](https://leetcode.com/problems/path-sum/); [230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/).
 
 Revisions due: day 48, day 46, day 42, day 35, day 19. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -512,7 +512,7 @@ Weekly checkpoint: reattempt two prior mistakes, run one 45-minute mixed timed s
 
 Study **Preorder traversal.** and **Inorder traversal.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [220. Contains Duplicate III](https://leetcode.com/problems/contains-duplicate-iii/); [94. Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/); [117. Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/); [173. Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/).
+Practice (2–4 assigned/review problems): [904. Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/); [94. Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/); [117. Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/); [173. Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/).
 
 Revisions due: day 49, day 47, day 43, day 36, day 20. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -522,7 +522,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Postorder traversal.** and **Level-order traversal.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [1456. Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/); [102. Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/); [129. Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers/); [109. Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/).
+Practice (2–4 assigned/review problems): [713. Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/); [102. Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/); [129. Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers/); [109. Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/).
 
 Revisions due: day 50, day 48, day 44, day 37, day 21. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -532,7 +532,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Recursive DFS.** and **Iterative DFS.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [1438. Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/); [105. Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/); [106. Construct Binary Tree from Inorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/); [96. Unique Binary Search Trees](https://leetcode.com/problems/unique-binary-search-trees/).
+Practice (2–4 assigned/review problems): [567. Permutation in String](https://leetcode.com/problems/permutation-in-string/); [105. Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/); [106. Construct Binary Tree from Inorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/); [96. Unique Binary Search Trees](https://leetcode.com/problems/unique-binary-search-trees/).
 
 Revisions due: day 51, day 49, day 45, day 38, day 22. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -542,7 +542,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **BFS.** and **Morris traversal.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [904. Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/); [236. Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/); [111. Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree/); [270. Closest Binary Search Tree Value 🔒](https://leetcode.com/problems/closest-binary-search-tree-value/).
+Practice (2–4 assigned/review problems): [438. Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/); [236. Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/); [111. Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree/); [270. Closest Binary Search Tree Value 🔒](https://leetcode.com/problems/closest-binary-search-tree-value/).
 
 Revisions due: day 52, day 50, day 46, day 39, day 23. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -552,7 +552,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Zigzag traversal.** and **Boundary traversal.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [713. Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/); [113. Path Sum II](https://leetcode.com/problems/path-sum-ii/); [222. Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes/); [215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/).
+Practice (2–4 assigned/review problems): [643. Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/); [113. Path Sum II](https://leetcode.com/problems/path-sum-ii/); [222. Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes/); [215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/).
 
 Revisions due: day 53, day 51, day 47, day 40, day 24. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -562,7 +562,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Vertical traversal.** and **Top view.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [567. Permutation in String](https://leetcode.com/problems/permutation-in-string/); [543. Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/); [337. House Robber III](https://leetcode.com/problems/house-robber-iii/); [295. Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/).
+Practice (2–4 assigned/review problems): [992. Subarrays with K Different Integers](https://leetcode.com/problems/subarrays-with-k-different-integers/); [543. Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/); [337. House Robber III](https://leetcode.com/problems/house-robber-iii/); [295. Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/).
 
 Revisions due: day 54, day 52, day 48, day 41, day 25. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -572,7 +572,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Decision trees.** and **State-space trees.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [438. Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/); [494. Target Sum](https://leetcode.com/problems/target-sum/); [126. Word Ladder II](https://leetcode.com/problems/word-ladder-ii/).
+Practice (2–4 assigned/review problems): [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/); [494. Target Sum](https://leetcode.com/problems/target-sum/); [126. Word Ladder II](https://leetcode.com/problems/word-ladder-ii/).
 
 Revisions due: day 55, day 53, day 49, day 42, day 26. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -584,7 +584,7 @@ Weekly checkpoint: reattempt two prior mistakes, run one 45-minute mixed timed s
 
 Study **Choose, explore and unchoose.** and **Pruning.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [643. Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/); [131. Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/); [89. Gray Code](https://leetcode.com/problems/gray-code/).
+Practice (2–4 assigned/review problems): [724. Find Pivot Index](https://leetcode.com/problems/find-pivot-index/); [131. Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/); [89. Gray Code](https://leetcode.com/problems/gray-code/).
 
 Revisions due: day 56, day 54, day 50, day 43, day 27. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -594,7 +594,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Subsets.** and **Subsets with duplicates.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [992. Subarrays with K Different Integers](https://leetcode.com/problems/subarrays-with-k-different-integers/); [40. Combination Sum II](https://leetcode.com/problems/combination-sum-ii/); [17. Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/); [330. Patching Array](https://leetcode.com/problems/patching-array/).
+Practice (2–4 assigned/review problems): [303. Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/); [40. Combination Sum II](https://leetcode.com/problems/combination-sum-ii/); [17. Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/); [330. Patching Array](https://leetcode.com/problems/patching-array/).
 
 Revisions due: day 57, day 55, day 51, day 44, day 28. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -604,7 +604,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Permutations.** and **Unique permutations.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/); [46. Permutations](https://leetcode.com/problems/permutations/); [216. Combination Sum III](https://leetcode.com/problems/combination-sum-iii/); [134. Gas Station](https://leetcode.com/problems/gas-station/).
+Practice (2–4 assigned/review problems): [304. Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/); [46. Permutations](https://leetcode.com/problems/permutations/); [216. Combination Sum III](https://leetcode.com/problems/combination-sum-iii/); [134. Gas Station](https://leetcode.com/problems/gas-station/).
 
 Revisions due: day 58, day 56, day 52, day 45, day 29. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -614,7 +614,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Combinations.** and **Combination Sum variations.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [724. Find Pivot Index](https://leetcode.com/problems/find-pivot-index/); [22. Generate Parentheses](https://leetcode.com/problems/generate-parentheses/); [77. Combinations](https://leetcode.com/problems/combinations/); [301. Remove Invalid Parentheses](https://leetcode.com/problems/remove-invalid-parentheses/).
+Practice (2–4 assigned/review problems): [2536. Increment Submatrices by One](https://leetcode.com/problems/increment-submatrices-by-one/); [22. Generate Parentheses](https://leetcode.com/problems/generate-parentheses/); [77. Combinations](https://leetcode.com/problems/combinations/); [301. Remove Invalid Parentheses](https://leetcode.com/problems/remove-invalid-parentheses/).
 
 Revisions due: day 59, day 57, day 53, day 46, day 30. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -624,7 +624,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **N-Queens.** and **Sudoku solver.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [303. Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/); [39. Combination Sum](https://leetcode.com/problems/combination-sum/); [37. Sudoku Solver](https://leetcode.com/problems/sudoku-solver/); [135. Candy](https://leetcode.com/problems/candy/).
+Practice (2–4 assigned/review problems): [253. Meeting Rooms II 🔒](https://leetcode.com/problems/meeting-rooms-ii/); [39. Combination Sum](https://leetcode.com/problems/combination-sum/); [37. Sudoku Solver](https://leetcode.com/problems/sudoku-solver/); [135. Candy](https://leetcode.com/problems/candy/).
 
 Revisions due: day 60, day 58, day 54, day 47, day 31. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -634,7 +634,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Rat in a maze.** and **Word search.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [304. Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/); [79. Word Search](https://leetcode.com/problems/word-search/); [93. Restore IP Addresses](https://leetcode.com/problems/restore-ip-addresses/).
+Practice (2–4 assigned/review problems): [1314. Matrix Block Sum](https://leetcode.com/problems/matrix-block-sum/); [79. Word Search](https://leetcode.com/problems/word-search/); [93. Restore IP Addresses](https://leetcode.com/problems/restore-ip-addresses/).
 
 Revisions due: day 61, day 59, day 55, day 48, day 32. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -644,7 +644,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Palindrome partitioning.** and **Generate parentheses.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [2536. Increment Submatrices by One](https://leetcode.com/problems/increment-submatrices-by-one/); [51. N-Queens](https://leetcode.com/problems/n-queens/); [52. N-Queens II](https://leetcode.com/problems/n-queens-ii/).
+Practice (2–4 assigned/review problems): [1310. XOR Queries of a Subarray](https://leetcode.com/problems/xor-queries-of-a-subarray/); [51. N-Queens](https://leetcode.com/problems/n-queens/); [52. N-Queens II](https://leetcode.com/problems/n-queens-ii/).
 
 Revisions due: day 62, day 60, day 56, day 49, day 33. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -656,7 +656,7 @@ Weekly checkpoint: reattempt two prior mistakes, run one 45-minute mixed timed s
 
 Study **Graph coloring.** and **Hamiltonian path.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [253. Meeting Rooms II 🔒](https://leetcode.com/problems/meeting-rooms-ii/); [90. Subsets II](https://leetcode.com/problems/subsets-ii/); [282. Expression Add Operators](https://leetcode.com/problems/expression-add-operators/).
+Practice (2–4 assigned/review problems): [1292. Maximum Side Length of a Square with Sum Less than or Equal to Threshold](https://leetcode.com/problems/maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold/); [90. Subsets II](https://leetcode.com/problems/subsets-ii/); [282. Expression Add Operators](https://leetcode.com/problems/expression-add-operators/).
 
 Revisions due: day 63, day 61, day 57, day 50, day 34. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -666,7 +666,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Branch and bound.** and **Constraint satisfaction.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [1314. Matrix Block Sum](https://leetcode.com/problems/matrix-block-sum/); [47. Permutations II](https://leetcode.com/problems/permutations-ii/); [491. Non-decreasing Subsequences](https://leetcode.com/problems/non-decreasing-subsequences/).
+Practice (2–4 assigned/review problems): [1109. Corporate Flight Bookings](https://leetcode.com/problems/corporate-flight-bookings/); [47. Permutations II](https://leetcode.com/problems/permutations-ii/); [491. Non-decreasing Subsequences](https://leetcode.com/problems/non-decreasing-subsequences/).
 
 Revisions due: day 64, day 62, day 58, day 51, day 35. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -676,7 +676,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Graph terminology.** and **Directed and undirected graphs.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [1310. XOR Queries of a Subarray](https://leetcode.com/problems/xor-queries-of-a-subarray/); [332. Reconstruct Itinerary](https://leetcode.com/problems/reconstruct-itinerary/).
+Practice (2–4 assigned/review problems): [1094. Car Pooling](https://leetcode.com/problems/car-pooling/); [332. Reconstruct Itinerary](https://leetcode.com/problems/reconstruct-itinerary/).
 
 Revisions due: day 65, day 63, day 59, day 52, day 36. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -686,7 +686,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Weighted and unweighted graphs.** and **Cyclic and acyclic graphs.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [1292. Maximum Side Length of a Square with Sum Less than or Equal to Threshold](https://leetcode.com/problems/maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold/); [547. Number of Provinces](https://leetcode.com/problems/number-of-provinces/); [1368. Minimum Cost to Make at Least One Valid Path in a Grid](https://leetcode.com/problems/minimum-cost-to-make-at-least-one-valid-path-in-a-grid/).
+Practice (2–4 assigned/review problems): [1480. Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/); [547. Number of Provinces](https://leetcode.com/problems/number-of-provinces/); [1368. Minimum Cost to Make at Least One Valid Path in a Grid](https://leetcode.com/problems/minimum-cost-to-make-at-least-one-valid-path-in-a-grid/).
 
 Revisions due: day 66, day 64, day 60, day 53, day 37. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -696,7 +696,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Connected and disconnected graphs.** and **Adjacency matrix.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [1109. Corporate Flight Bookings](https://leetcode.com/problems/corporate-flight-bookings/); [1584. Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/); [2290. Minimum Obstacle Removal to Reach Corner](https://leetcode.com/problems/minimum-obstacle-removal-to-reach-corner/).
+Practice (2–4 assigned/review problems): [912. Sort an Array](https://leetcode.com/problems/sort-an-array/); [1584. Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/); [2290. Minimum Obstacle Removal to Reach Corner](https://leetcode.com/problems/minimum-obstacle-removal-to-reach-corner/).
 
 Revisions due: day 67, day 65, day 61, day 54, day 38. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -706,7 +706,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Adjacency list.** and **Edge list.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [1094. Car Pooling](https://leetcode.com/problems/car-pooling/); [787. Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/); [305. Number of Islands II 🔒](https://leetcode.com/problems/number-of-islands-ii/).
+Practice (2–4 assigned/review problems): [1122. Relative Sort Array](https://leetcode.com/problems/relative-sort-array/); [787. Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/); [305. Number of Islands II 🔒](https://leetcode.com/problems/number-of-islands-ii/).
 
 Revisions due: day 68, day 66, day 62, day 55, day 39. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -716,7 +716,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Graph construction.** and **Breadth-first search.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [1480. Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/); [684. Redundant Connection](https://leetcode.com/problems/redundant-connection/); [1334. Find the City With the Smallest Number of Neighbors at a Threshold Distance](https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/).
+Practice (2–4 assigned/review problems): [493. Reverse Pairs](https://leetcode.com/problems/reverse-pairs/); [684. Redundant Connection](https://leetcode.com/problems/redundant-connection/); [1334. Find the City With the Smallest Number of Neighbors at a Threshold Distance](https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/).
 
 Revisions due: day 69, day 67, day 63, day 56, day 40. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -728,7 +728,7 @@ Weekly checkpoint: reattempt two prior mistakes, run one 45-minute mixed timed s
 
 Study **Depth-first search.** and **Connected components.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [252. Meeting Rooms 🔒](https://leetcode.com/problems/meeting-rooms/); [210. Course Schedule II](https://leetcode.com/problems/course-schedule-ii/); [847. Shortest Path Visiting All Nodes](https://leetcode.com/problems/shortest-path-visiting-all-nodes/).
+Practice (2–4 assigned/review problems): [42. Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/); [210. Course Schedule II](https://leetcode.com/problems/course-schedule-ii/); [847. Shortest Path Visiting All Nodes](https://leetcode.com/problems/shortest-path-visiting-all-nodes/).
 
 Revisions due: day 70, day 68, day 64, day 57, day 41. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -738,7 +738,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Flood fill.** and **Grid-based graph problems.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [912. Sort an Array](https://leetcode.com/problems/sort-an-array/); [133. Clone Graph](https://leetcode.com/problems/clone-graph/); [778. Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/).
+Practice (2–4 assigned/review problems): [225. Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/); [133. Clone Graph](https://leetcode.com/problems/clone-graph/); [778. Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/).
 
 Revisions due: day 71, day 69, day 65, day 58, day 42. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -748,7 +748,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Multi-source BFS.** and **Bidirectional BFS.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [1122. Relative Sort Array](https://leetcode.com/problems/relative-sort-array/); [200. Number of Islands](https://leetcode.com/problems/number-of-islands/); [721. Accounts Merge](https://leetcode.com/problems/accounts-merge/).
+Practice (2–4 assigned/review problems): [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/); [200. Number of Islands](https://leetcode.com/problems/number-of-islands/); [721. Accounts Merge](https://leetcode.com/problems/accounts-merge/).
 
 Revisions due: day 72, day 70, day 66, day 59, day 43. Record the incorrect assumption, failed method, corrected invariant and next review date.
 
@@ -758,7 +758,7 @@ Completion criteria: explain the chosen approach and complexity without notes, i
 
 Study **Cycle detection in undirected graphs.** and **Cycle detection in directed graphs.**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.
 
-Practice (2–4 assigned/review problems): [493. Reverse Pairs](https://leetcode.com/problems/reverse-pairs/); [207. Course Schedule](https://leetcode.com/problems/course-schedule/); [834. Sum of Distances in Tree](https://leetcode.com/problems/sum-of-distances-in-tree/).
+Practice (2–4 assigned/review problems): [394. Decode String](https://leetcode.com/problems/decode-string/); [207. Course Schedule](https://leetcode.com/problems/course-schedule/); [834. Sum of Distances in Tree](https://leetcode.com/problems/sum-of-distances-in-tree/).
 
 Revisions due: day 73, day 71, day 67, day 60, day 44. Record the incorrect assumption, failed method, corrected invariant and next review date.
 

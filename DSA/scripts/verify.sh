@@ -56,15 +56,28 @@ class ListNode {
     ListNode(int val) { this.val = val; }
 }
 JAVA
+    case "$problem" in
+    138)
+        cat > "$isolated/Node.java" <<'JAVA'
+class Node { int val; Node next, random; Node(int val) { this.val = val; } }
+JAVA
+        ;;
+    430)
+        cat > "$isolated/Node.java" <<'JAVA'
+class Node { int val; Node prev, next, child; Node(int val) { this.val = val; } }
+JAVA
+        ;;
+    esac
     judge_sources=("$isolated/TreeNode.java" "$isolated/ListNode.java" "$solution")
+    if [[ -f "$isolated/Node.java" ]]; then judge_sources+=("$isolated/Node.java"); fi
     if [[ -f "$(dirname "$solution")/JudgeChecks.java" ]]; then
         judge_sources+=("$(dirname "$solution")/JudgeChecks.java")
     fi
     "${compiler[@]}" "${flags[@]}" -d "$isolated" "${judge_sources[@]}"
-    if (( ${#judge_sources[@]} == 4 )); then
+    if [[ -f "$(dirname "$solution")/JudgeChecks.java" ]]; then
         "${java_command[@]}" -cp "$isolated" JudgeChecks
     fi
     wrappers=$((wrappers+1))
-done < <(find "$handbook_dir" -path '*/leetcode-solutions/*' \( -name Solution.java -o -name NumMatrix.java -o -name NumArray.java -o -name LRUCache.java -o -name RandomizedSet.java \) -print0 | sort -z)
+done < <(find "$handbook_dir" -path '*/leetcode-solutions/*' \( -name Solution.java -o -name NumMatrix.java -o -name NumArray.java -o -name LRUCache.java -o -name LFUCache.java -o -name MyLinkedList.java -o -name RandomizedSet.java \) -print0 | sort -z)
 printf 'Standalone examples compiled and executed: %s; isolated judge wrappers compiled: %s\n' "$sources" "$wrappers"
 python3 "$handbook_dir/scripts/audit.py"

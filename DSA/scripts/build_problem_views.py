@@ -20,7 +20,7 @@ for i in selected+sorted(byid):
  x=byid[i]
  if i not in chosen and counts[x['difficulty']]<quota[x['difficulty']]:chosen.append(i);counts[x['difficulty']]+=1
 # Keep specific algorithm variants required by authored lessons without changing the quota.
-must_keep={78,344,509,231,90,491,912,147,148,493,164,1122,179,315,215,75,56,448,41,268,704,35,34,33,81,153,154,162,69,74,240,875,1011,410,1552,852,367,303,724,1480,1310,1109,1094,304,560,253,56,238,1314,1292,2536,643,1456,209,992,904,3,567,438,76,713,239,1438,862,560,11,15,18,26,42,80,88,125,141,142,167,287,876,1,15,49,128,146,217,219,380,381,454,525,560,705,706,974,3,5,8,14,20,28,49,76,125,151,187,214,242,344,392,424,443,459,541,647,796,1044,27,75,189,215,217,268,283,48,54,74,240,304,31,41,448,229,986,144,105,114,297,94,98,230,173,99,145,104,543,124,102,107,199,103,787,743,1334,1462,1368,2290,1824,1584,1489,684,198,213,337,740,416,494,322,208,211,212,1268}
+must_keep={206,92,876,141,142,160,21,23,19,25,234,61,143,430,138,148,146,460,707,203,78,344,509,231,90,491,912,147,148,493,164,1122,179,315,215,75,56,448,41,268,704,35,34,33,81,153,154,162,69,74,240,875,1011,410,1552,852,367,303,724,1480,1310,1109,1094,304,560,253,56,238,1314,1292,2536,643,1456,209,992,904,3,567,438,76,713,239,1438,862,560,11,15,18,26,42,80,88,125,141,142,167,287,876,1,15,49,128,146,217,219,380,381,454,525,560,705,706,974,3,5,8,14,20,28,49,76,125,151,187,214,242,344,392,424,443,459,541,647,796,1044,27,75,189,215,217,268,283,48,54,74,240,304,31,41,448,229,986,144,105,114,297,94,98,230,173,99,145,104,543,124,102,107,199,103,787,743,1334,1462,1368,2290,1824,1584,1489,684,198,213,337,740,416,494,322,208,211,212,1268}
 for item in sorted(must_keep):
     if item in chosen: continue
     assert item in byid, item
@@ -89,6 +89,15 @@ authored_groups.update({
  '09-recursion-divide-conquer/03-arrays-strings/README.md':[344],
  '09-recursion-divide-conquer/04-pick-not-pick/README.md':[78],
 })
+authored_groups.update({
+ '10-linked-lists/01-node-structures/README.md':[707,203],
+ '10-linked-lists/02-reversal-cycles/README.md':[206,160],
+ '10-linked-lists/03-sorted-merges/README.md':[21,23,148],
+ '10-linked-lists/04-rearrangements/README.md':[19,25,234,61,143,92],
+ '10-linked-lists/05-topology-copies/README.md':[138,430],
+ '10-linked-lists/06-lru/README.md':[146],
+ '10-linked-lists/07-lfu/README.md':[460],
+})
 authored_lessons={number:path for path,numbers in authored_groups.items() for number in numbers}
 records=[]
 for rank,i in enumerate(chosen,1):
@@ -101,8 +110,11 @@ for rank,i in enumerate(chosen,1):
   # Authored instruction is the canonical curriculum location, even if source tags suggest another chapter.
   folder=authored_lessons[i].split('/')[0]
   row['chapter']=int(folder[:2]);row['prerequisites']='Chapter 00; '+folder
- solution_candidates=list(root.glob(f'*/leetcode-solutions/{i}/Solution.java'))+list(root.glob(f'*/leetcode-solutions/{i}/NumMatrix.java'))+list(root.glob(f'*/leetcode-solutions/{i}/NumArray.java'))+list(root.glob(f'*/leetcode-solutions/{i}/LRUCache.java'))+list(root.glob(f'*/leetcode-solutions/{i}/RandomizedSet.java'))
- if solution_candidates:row['solution']=str(solution_candidates[0].relative_to(root))
+ solution_candidates=list(root.glob(f'*/leetcode-solutions/{i}/Solution.java'))+list(root.glob(f'*/leetcode-solutions/{i}/NumMatrix.java'))+list(root.glob(f'*/leetcode-solutions/{i}/NumArray.java'))+list(root.glob(f'*/leetcode-solutions/{i}/LRUCache.java'))+list(root.glob(f'*/leetcode-solutions/{i}/LFUCache.java'))+list(root.glob(f'*/leetcode-solutions/{i}/MyLinkedList.java'))+list(root.glob(f'*/leetcode-solutions/{i}/RandomizedSet.java'))
+ if solution_candidates:
+  canonical_folder=row['lesson'].split('/')[0]
+  solution_candidates.sort(key=lambda path:(path.relative_to(root).parts[0]!=canonical_folder,str(path)))
+  row['solution']=str(solution_candidates[0].relative_to(root))
  records.append(row)
 # Build the requested phase allocation; assign each first attempt near its chapter block.
 blocks=[(1,10,[0,1,2]),(11,20,[3,4,5,6]),(21,30,[7,8]),(31,40,[9,10,11,12]),(41,55,[13,14,15]),(56,65,[16,17]),(66,80,[18]),(81,100,[19]),(101,110,[20,21,22]),(111,115,[23,24]),(116,120,[25,26])]

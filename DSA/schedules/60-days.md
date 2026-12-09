@@ -80,9 +80,9 @@ Understand **Hash collisions.**; read the linked chapter, draw its changing stat
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [128. Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Union Find, Array, Hash Table | Not Started |
-| [525. Contiguous Array](https://leetcode.com/problems/contiguous-array/) | Medium | Array, Hash Table, Prefix Sum | Not Started |
-| [27. Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Array, Two Pointers | Not Started |
-| [142. Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Medium | Hash Table, Linked List, Two Pointers, Floyd Cycle Detection | Not Started |
+| [141. Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | Hash Table, Linked List, Two Pointers, Floyd Cycle Detection | Not Started |
+| [75. Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Array, Two Pointers, Bubble Sort, Sorting, Quick Sort | Not Started |
+| [287. Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Medium | Bit Manipulation, Array, Two Pointers, Binary Search, Floyd Cycle Detection, Pigeonhole Principle | Not Started |
 
 Revision: day 5 notes/problems, day 3 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -95,9 +95,9 @@ Understand **Separate chaining.**; read the linked chapter, draw its changing st
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [15. 3Sum](https://leetcode.com/problems/3sum/) | Medium | Array, Two Pointers, Sorting | Not Started |
-| [73. Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | Medium | Array, Hash Table, Matrix | Not Started |
-| [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Array, Two Pointers | Not Started |
-| [31. Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | Array, Two Pointers | Not Started |
+| [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | Array, Hash Table, Prefix Sum | Not Started |
+| [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Array, Two Pointers | Not Started |
+| [763. Partition Labels](https://leetcode.com/problems/partition-labels/) | Medium | Greedy, Hash Table, Two Pointers, String | Not Started |
 
 Revision: day 6 notes/problems, day 4 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -112,9 +112,9 @@ Understand **Open addressing.**; read the linked chapter, draw its changing stat
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Table | Not Started |
-| [127. Word Ladder](https://leetcode.com/problems/word-ladder/) | Hard | Breadth-First Search, Hash Table, String, Bidirectional Search | Not Started |
-| [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Greedy, Array, Two Pointers | Not Started |
-| [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Array, Two Pointers, Sorting | Not Started |
+| [73. Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | Medium | Array, Hash Table, Matrix | Not Started |
+| [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Array, Two Pointers | Not Started |
+| [31. Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | Array, Two Pointers | Not Started |
 
 Revision: day 7 notes/problems, day 5 notes/problems, day 1 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -127,9 +127,9 @@ Understand **Linear probing.**; read the linked chapter, draw its changing state
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Array, Hash Table, String, Sorting | Not Started |
-| [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | Array, Hash Table, Prefix Sum | Not Started |
-| [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Array, Two Pointers | Not Started |
-| [763. Partition Labels](https://leetcode.com/problems/partition-labels/) | Medium | Greedy, Hash Table, Two Pointers, String | Not Started |
+| [525. Contiguous Array](https://leetcode.com/problems/contiguous-array/) | Medium | Array, Hash Table, Prefix Sum | Not Started |
+| [27. Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Array, Two Pointers | Not Started |
+| [142. Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Medium | Hash Table, Linked List, Two Pointers, Floyd Cycle Detection | Not Started |
 
 Revision: day 8 notes/problems, day 6 notes/problems, day 2 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -141,10 +141,10 @@ Understand **Quadratic probing.**; read the linked chapter, draw its changing st
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [146. LRU Cache](https://leetcode.com/problems/lru-cache/) | Medium | Design, Hash Table, Linked List, Doubly-Linked List | Not Started |
-| [141. Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | Hash Table, Linked List, Two Pointers, Floyd Cycle Detection | Not Started |
-| [75. Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Array, Two Pointers, Bubble Sort, Sorting, Quick Sort | Not Started |
-| [287. Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Medium | Bit Manipulation, Array, Two Pointers, Binary Search, Floyd Cycle Detection, Pigeonhole Principle | Not Started |
+| [127. Word Ladder](https://leetcode.com/problems/word-ladder/) | Hard | Breadth-First Search, Hash Table, String, Bidirectional Search | Not Started |
+| [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Greedy, Array, Two Pointers | Not Started |
+| [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Array, Two Pointers, Sorting | Not Started |
+| [239. Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard | Queue, Array, Sliding Window, Monotonic Queue, Heap (Priority Queue), Range Query | Not Started |
 
 Revision: day 9 notes/problems, day 7 notes/problems, day 3 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -156,7 +156,7 @@ Understand **Peak element.**; read the linked chapter, draw its changing state, 
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [239. Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard | Queue, Array, Sliding Window, Monotonic Queue, Heap (Priority Queue), Range Query | Not Started |
+| [862. Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) | Hard | Queue, Array, Binary Search, Prefix Sum, Sliding Window, Monotonic Queue, Heap (Priority Queue) | Not Started |
 | [74. Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | Array, Binary Search, Matrix | Not Started |
 | [875. Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Medium | Array, Binary Search | Not Started |
 | [56. Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | Array, Sorting, Quick Sort | Not Started |
@@ -165,13 +165,13 @@ Revision: day 10 notes/problems, day 8 notes/problems, day 4 notes/problems. Fir
 
 Expected outcome and completion: reproduce one correct method and trace without notes, explain an edge case, attempt the queue within available time, and set your own progress state honestly. Estimated time: 3–4 hours.
 
-## Day 12 — [sliding window](../05-sliding-window/README.md), [searching](../07-searching/README.md), [sorting](../08-sorting/README.md)
+## Day 12 — [prefix range](../06-prefix-range/README.md), [searching](../07-searching/README.md), [sorting](../08-sorting/README.md)
 
 Understand **Binary search on matrices.**; read the linked chapter, draw its changing state, and implement the relevant operation with a normal and boundary test. Explain the invariant and derive time/auxiliary-space cost. Use [the coverage ledger](../TOPIC_COVERAGE_MATRIX.md) to find the exact lesson or its outstanding authoring status.
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [862. Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) | Hard | Queue, Array, Binary Search, Prefix Sum, Sliding Window, Monotonic Queue, Heap (Priority Queue) | Not Started |
+| [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Array, Prefix Sum | Not Started |
 | [33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | Array, Binary Search | Not Started |
 | [34. Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | Array, Binary Search | Not Started |
 | [4. Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | Array, Binary Search, Divide and Conquer | Not Started |
@@ -186,7 +186,7 @@ Understand **Binary search on answer.**; read the linked chapter, draw its chang
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Array, Prefix Sum | Not Started |
+| [724. Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array, Prefix Sum | Not Started |
 | [704. Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Array, Binary Search | Not Started |
 | [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Array, Binary Search | Not Started |
 | [410. Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/) | Hard | Greedy, Array, Binary Search, Dynamic Programming, Prefix Sum | Not Started |
@@ -201,7 +201,7 @@ Understand **Monotonic predicate.**; read the linked chapter, draw its changing 
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [724. Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array, Prefix Sum | Not Started |
+| [303. Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Easy | Design, Array, Prefix Sum | Not Started |
 | [153. Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | Array, Binary Search | Not Started |
 | [162. Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Medium | Array, Binary Search | Not Started |
 | [169. Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array, Hash Table, Divide and Conquer, Counting, Sorting, Boyer-Moore Voting | Not Started |
@@ -218,7 +218,7 @@ Understand **Minimum feasible answer.**; read the linked chapter, draw its chang
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [303. Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Easy | Design, Array, Prefix Sum | Not Started |
+| [304. Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/) | Medium | Design, Array, Matrix, Prefix Sum | Not Started |
 | [981. Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/) | Medium | Design, Hash Table, String, Binary Search | Not Started |
 | [1011. Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) | Medium | Array, Binary Search | Not Started |
 | [315. Count of Smaller Numbers After Self](https://leetcode.com/problems/count-of-smaller-numbers-after-self/) | Hard | Binary Indexed Tree, Segment Tree, Array, Binary Search, Divide and Conquer, Ordered Set, Treap, Merge Sort | Not Started |
@@ -227,45 +227,45 @@ Revision: day 14 notes/problems, day 12 notes/problems, day 8 notes/problems, da
 
 Expected outcome and completion: reproduce one correct method and trace without notes, explain an edge case, attempt the queue within available time, and set your own progress state honestly. Estimated time: 3–4 hours.
 
-## Day 16 — [prefix range](../06-prefix-range/README.md), [recursion divide conquer](../09-recursion-divide-conquer/README.md), [linked lists](../10-linked-lists/README.md), [stacks](../11-stacks/README.md), [queues deques](../12-queues-deques/README.md)
+## Day 16 — [sorting](../08-sorting/README.md), [recursion divide conquer](../09-recursion-divide-conquer/README.md), [linked lists](../10-linked-lists/README.md), [stacks](../11-stacks/README.md), [queues deques](../12-queues-deques/README.md)
 
 Understand **Pick and not-pick approach.**; read the linked chapter, draw its changing state, and implement the relevant operation with a normal and boundary test. Explain the invariant and derive time/auxiliary-space cost. Use [the coverage ledger](../TOPIC_COVERAGE_MATRIX.md) to find the exact lesson or its outstanding authoring status.
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [304. Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/) | Medium | Design, Array, Matrix, Prefix Sum | Not Started |
-| [143. Reorder List](https://leetcode.com/problems/reorder-list/) | Medium | Stack, Recursion, Linked List, Two Pointers | Not Started |
-| [160. Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/) | Easy | Hash Table, Linked List, Two Pointers | Not Started |
+| [452. Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium | Greedy, Array, Sorting | Not Started |
+| [146. LRU Cache](https://leetcode.com/problems/lru-cache/) | Medium | Design, Hash Table, Linked List, Doubly-Linked List | Not Started |
+| [148. Sort List](https://leetcode.com/problems/sort-list/) | Medium | Linked List, Two Pointers, Divide and Conquer, Sorting, Merge Sort | Not Started |
 | [150. Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | Stack, Array, Math | Not Started |
 
 Revision: day 15 notes/problems, day 13 notes/problems, day 9 notes/problems, day 2 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
 Expected outcome and completion: reproduce one correct method and trace without notes, explain an edge case, attempt the queue within available time, and set your own progress state honestly. Estimated time: 3–4 hours.
 
-## Day 17 — [sorting](../08-sorting/README.md), [recursion divide conquer](../09-recursion-divide-conquer/README.md), [linked lists](../10-linked-lists/README.md), [stacks](../11-stacks/README.md), [queues deques](../12-queues-deques/README.md)
+## Day 17 — [recursion divide conquer](../09-recursion-divide-conquer/README.md), [linked lists](../10-linked-lists/README.md), [stacks](../11-stacks/README.md), [queues deques](../12-queues-deques/README.md)
 
 Understand **Divide and conquer.**; read the linked chapter, draw its changing state, and implement the relevant operation with a normal and boundary test. Explain the invariant and derive time/auxiliary-space cost. Use [the coverage ledger](../TOPIC_COVERAGE_MATRIX.md) to find the exact lesson or its outstanding authoring status.
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [452. Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium | Greedy, Array, Sorting | Not Started |
-| [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Recursion, Linked List, Math | Not Started |
-| [460. LFU Cache](https://leetcode.com/problems/lfu-cache/) | Hard | Design, Hash Table, Linked List, Doubly-Linked List | Not Started |
+| [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Recursion, Linked List | Not Started |
+| [143. Reorder List](https://leetcode.com/problems/reorder-list/) | Medium | Stack, Recursion, Linked List, Two Pointers | Not Started |
+| [203. Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | Easy | Recursion, Linked List | Not Started |
 | [234. Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | Easy | Stack, Recursion, Linked List, Two Pointers | Not Started |
 
 Revision: day 16 notes/problems, day 14 notes/problems, day 10 notes/problems, day 3 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
 Expected outcome and completion: reproduce one correct method and trace without notes, explain an edge case, attempt the queue within available time, and set your own progress state honestly. Estimated time: 3–4 hours.
 
-## Day 18 — [sorting](../08-sorting/README.md), [recursion divide conquer](../09-recursion-divide-conquer/README.md), [linked lists](../10-linked-lists/README.md), [stacks](../11-stacks/README.md), [queues deques](../12-queues-deques/README.md)
+## Day 18 — [recursion divide conquer](../09-recursion-divide-conquer/README.md), [linked lists](../10-linked-lists/README.md), [stacks](../11-stacks/README.md), [queues deques](../12-queues-deques/README.md)
 
 Understand **Recursive binary search.**; read the linked chapter, draw its changing state, and implement the relevant operation with a normal and boundary test. Explain the invariant and derive time/auxiliary-space cost. Use [the coverage ledger](../TOPIC_COVERAGE_MATRIX.md) to find the exact lesson or its outstanding authoring status.
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [148. Sort List](https://leetcode.com/problems/sort-list/) | Medium | Linked List, Two Pointers, Divide and Conquer, Sorting, Merge Sort | Not Started |
-| [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | Recursion, Linked List | Not Started |
-| [138. Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | Hash Table, Linked List | Not Started |
+| [78. Subsets](https://leetcode.com/problems/subsets/) | Medium | Bit Manipulation, Array, Backtracking | Not Started |
+| [19. Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Linked List, Two Pointers | Not Started |
+| [460. LFU Cache](https://leetcode.com/problems/lfu-cache/) | Hard | Design, Hash Table, Linked List, Doubly-Linked List | Not Started |
 | [61. Rotate List](https://leetcode.com/problems/rotate-list/) | Medium | Linked List, Two Pointers | Not Started |
 
 Revision: day 17 notes/problems, day 15 notes/problems, day 11 notes/problems, day 4 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
@@ -278,9 +278,9 @@ Understand **Merge sort recursion.**; read the linked chapter, draw its changing
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [78. Subsets](https://leetcode.com/problems/subsets/) | Medium | Bit Manipulation, Array, Backtracking | Not Started |
-| [19. Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Linked List, Two Pointers | Not Started |
-| [203. Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | Easy | Recursion, Linked List | Not Started |
+| [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | Recursion, Linked List | Not Started |
+| [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort | Not Started |
+| [160. Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/) | Easy | Hash Table, Linked List, Two Pointers | Not Started |
 | [328. Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | Medium | Linked List | Not Started |
 
 Revision: day 18 notes/problems, day 16 notes/problems, day 12 notes/problems, day 5 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
@@ -293,8 +293,8 @@ Understand **Quick sort recursion.**; read the linked chapter, draw its changing
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Recursion, Linked List | Not Started |
-| [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort | Not Started |
+| [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Recursion, Linked List, Math | Not Started |
+| [138. Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | Hash Table, Linked List | Not Started |
 | [25. Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | Recursion, Linked List | Not Started |
 | [155. Min Stack](https://leetcode.com/problems/min-stack/) | Medium | Stack, Design | Not Started |
 

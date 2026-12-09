@@ -1,5 +1,14 @@
-# Chapter 10: Linked Lists — Revision
+# Linked Lists — active recall
 
-Use spaced reviews after 1, 3, 7, 14 and 30 days. Record mistakes in [the progress tracker](../PROGRESS_TRACKER.md).
+- [ ] Draw singly/doubly/circular and sentinel/size/tail invariants; separate indexed traversal from known-node link edits.
+- [ ] Reverse iteratively/recursively with exact identities and saved successors; state stack policy.
+- [ ] Derive upper middle/Floyd meeting/entry and acyclic head-switch intersection without value equality.
+- [ ] Prove stable two/K merges and shrinking list sort under sorted/disjoint ownership.
+- [ ] Trace Nth removal,K groups,palindrome restoration,long rotation and split/reverse/weave reorder.
+- [ ] Preserve flatten child order/backlinks and random-clone identity mapping/source restoration.
+- [ ] Prove manual LRU map/list bijection and exact LFU min/frequency/recency bucket invariants.
+- [ ] Compare independent identity/reference/timestamp models; include null/single/negative/invalid/alias/domain cases that each API supports.
 
-Self-check: Can you state the invariant? derive complexity? reproduce code from memory? explain one edge case? compare with a brute-force oracle?
+Review after1/3/7/14/30 days: draw links before edits, implement without notes, compare a slower oracle, solve a variation and record the lost successor/identity/ownership/tie assumption. Learner progress is not prechecked; passing tests is not mastery or online acceptance.
+
+[Practice](PROBLEMS.md) · [Exercises](EXERCISES.md) · [Answers](SOLUTIONS.md)

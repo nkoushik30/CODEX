@@ -305,5 +305,29 @@
     "http_status": 200,
     "bytes": 1866,
     "sha256": "502d4008453715582a19429a3d1ac17e3da273c69185c7ee51e4cf32811109c8"
+  },
+  {
+    "label": "OpenJDK17 LinkedList",
+    "url": "https://raw.githubusercontent.com/openjdk/jdk17u/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/util/LinkedList.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 40232,
+    "sha256": "7611a67c220ac3236500d0911a336dab855e9d5b139084594e543a7a36d0bf00"
+  },
+  {
+    "label": "OpenJDK17 IdentityHashMap",
+    "url": "https://raw.githubusercontent.com/openjdk/jdk17u/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/util/IdentityHashMap.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 60756,
+    "sha256": "a74b2512192c5829ec6747645bac63262abb5ff5b1e82e3aeefa3be09c43e70b"
+  },
+  {
+    "label": "OpenJDK17 PriorityQueue",
+    "url": "https://raw.githubusercontent.com/openjdk/jdk17u/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/util/PriorityQueue.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 35911,
+    "sha256": "92f97c6625f4cd1994765acbd718e8a6f7c7697e5e65974a1d78d5e37e284ca8"
   }
 ]
