@@ -69,3 +69,51 @@ The brute oracle scans left/right maxima for each bar, O(n²). `trappedWaterPref
 ## Matrices 4 — Prefix queries
 
 `prefix2D` adds the current row prefix to the already-computed area above; `rectangleSum` applies inclusion-exclusion over padded half-open corners. The tests enumerate every valid rectangle on100 small signed matrices and compare with nested-loop direct summation. Empty rectangles give0 and negative cells are retained. The table is a snapshot: changing the original matrix does not update it. Rebuild for rare updates or select a dynamic range-query structure when updates are frequent.
+
+## Array contracts 1 — Counts and duplicates
+
+`ArrayBasics.frequencies` increments a HashMap count for each visited value and returns an unmodifiable copy; `containsDuplicate` returns at the first failed HashSet insertion. For `[2,-1,2,0]`, counts are2→2,−1→1,0→1 and duplicate detection is true. Empty input produces an empty map/false. The test oracle counts each candidate by a direct full scan over bounded signed values, independently checking both map and offset-array outputs. A rescan for each distinct candidate has O(nd) work (quadratic when d grows with n), compared with expected O(n) map counting. Counter-array tests validate the full−5..5 domain; the production method supports any allocatable validated integer width.
+
+## Array contracts 2 — Checked versus trusted missing0..n
+
+`missingZeroToNChecked` validates range and uniqueness with a boolean array, then calls the constant-workspace XOR routine. `missingZeroToNTrusted` relies on caller-guaranteed distinctness; it checks range but intentionally does not allocate a uniqueness set. `[3,0,1]` returns2, empty returns0, and checked `[1,1]` is rejected. Generated tests remove one member of a full0..n range, shuffle the remainder and require both APIs to recover the removed member. Do not claim O(1) total space for the checked API.
+
+## Array contracts 3 — Logical compaction
+
+`moveZeros` writes nonzero values in input order, records the logical count and fills remaining slots with0. `compactNotEqual` retains every value except the requested one, returns the prefix length and leaves suffix unspecified. `[0,1,0,3,12]` becomes `[1,3,12,0,0]` for move-zero; remove-element callers inspect only the returned prefix. Since write≤read, writes cannot destroy unread positions. Both use Θ(n) time/O(1) working space; tests compare meaningful output against independent stream filtering and verify zero tails where required.
+
+## Array contracts 4 — Stable sign interleaving
+
+`alternateSignsStable` builds two input-order groups, treats zero as nonnegative, emits one of each while both exist, and appends the excess. The example `[3,-1,2,-5,-2,4]` gives `[3,-1,2,-5,4,-2]`; `[-1,-2,3]` gives `[3,-1,-2]`. The method returns a new array and uses O(n) buffer/output memory. Tests check sorted multisets, each group's preserved order and alternation over the first2·min(group sizes) positions. Full alternation is not promised when the group counts make it impossible under the chosen starting rule.
+
+## Array contracts 5 — Count versus enumerate
+
+For n0,1,2,3,4, nonempty subarray counts are0,1,3,6,10 and positional selection counts are1,2,4,8,16. `valuesAtMask([2,2],1)` and mask2 both return `[2]` but refer to different positions. The BigInteger count represents2^n without claiming that enumerating those outputs is efficient. The mask helper has an explicit62-position limit; the separate count does not use that fixed-width representation. Tests verify count formulas against nested range loops and selected values against index-bit membership.
+
+## Reversal/rotation 1 — Two reversal contracts
+
+`reverse` swaps symmetric positions and changes input; `reverseCopy` allocates an independent reversed result. Tests compare with direct mirrored indexing and then reverse again to require the original sequence. Empty/singleton and duplicate values are valid; no numeric comparisons or arithmetic on values are needed. Both use linear work, while only the in-place version has constant auxiliary workspace.
+
+## Reversal/rotation 2 — Three approaches
+
+`rotateRightRepeated` performs a normalized number of one-step shifts, making an O(nk) baseline. `rotateRightBuffered` places source i at its long-safe destination((long)i+shift)%n and copies back. `rotateRight` applies the proven three-reversal identity. The independent test reference computes destination positions directly and compares all three variants on500 generated arrays/offsets. Distance normalization handles negative values and avoids raw huge repeated work; empty arrays return before modulo.
+
+## Reversal/rotation 3 — Safe inverse
+
+Normalize shift first. For n>0 the inverse right offset is0 if shift0, otherwise n−shift. The core tests clone the rotated output, apply that inverse and compare with the original, including negative normalized shifts. Do not compute−distance as int when distance may be Integer.MIN_VALUE. Explicit extreme-offset tests on length5 expect `[4,5,1,2,3]` for the minimum int offset. Inverse construction uses a bounded normalized value, so no raw-negation overflow is needed.
+
+## Partition/selection 1 — Stable and unstable boundaries
+
+`ArrayBasics.partition` classifies with left/right swaps and returns a boundary. It preserves the multiset but not within-group order: negatives-first on `[3,-1,2,-5]` can give `[-5,-1,2,3]`. `partitionCopy` evaluates the pure predicate twice, first collecting matches and then failures in original order, giving `[-1,-5,3,2]` and boundary2. Tests compare the stable version with concatenated independent filters, the unstable sides with predicate truth, and both multisets with sorted originals. All-true/all-false boundaries may be n or0.
+
+## Partition/selection 2 — Color classification
+
+`sortColors` validates all values before mutation, then maintains zero/one/unknown/two regions. `sortColorsCounting` validates/counts into three counters, then rewrites colors by count. Both are Θ(n)/O(1) for a fixed three-label domain. Tests compare each with sorting on generated0/1/2 arrays and require invalid `[2,0,3,1]` to be rejected without mutation. All-twos termination depends on decreasing high, not on scan advancing every iteration.
+
+## Partition/selection 3 — Rank oracles
+
+For every rank of each small signed/duplicate array, tests compare deterministic middle-position quickselect and reproducible seeded quickselect with a fully sorted copy. The methods return the kth smallest value, mutate input, and do not promise to sort both sides. Three-way equality handles duplicate-heavy cases without repeatedly removing one duplicate at a time. The lesson's seed42 trace was obtained from the actual production method with temporary print instrumentation; no instrumented duplicate implementation is committed.
+
+## Partition/selection 4 — Largest-rank adapter
+
+For1-based kth-largest k, validate1≤k≤n, then select zero-based smallest rank n−k. `[7,2,5,2,9]`, k2 gives rank3 and value7. The isolated candidate215 adapter uses the seeded helper with a newly chosen seed; it retains quadratic worst-case behavior and only the random-pivot model supports the expected-linear statement. Invalid k is checked before subtraction. The color/rotation/membership/compaction adapters and their local interface programs are listed in the numbered submission directories; none has been claimed accepted online.

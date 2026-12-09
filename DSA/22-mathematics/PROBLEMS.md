@@ -5,7 +5,7 @@
 | ID and title | Reported difficulty* | Pattern | Priority | First day | Lesson | Solution | Status |
 |---|---|---|---|---:|---|---|---|
 | [48. Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | Array, Math, Matrix | Must Do | 107 | [Lesson](../22-mathematics/README.md) | [Java](../01-arrays/leetcode-solutions/48/Solution.java) | Not Started |
-| [189. Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Array, Math, Two Pointers | Must Do | 102 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [189. Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Array, Math, Two Pointers | Must Do | 102 | [Lesson](../22-mathematics/README.md) | [Java](../01-arrays/leetcode-solutions/189/Solution.java) | Not Started |
 | [202. Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Hash Table, Math, Two Pointers, Floyd Cycle Detection | Recommended | 108 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
 | [50. Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Recursion, Math | Recommended | 101 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
 | [204. Count Primes](https://leetcode.com/problems/count-primes/) | Medium | Array, Math, Enumeration, Number Theory, Primality Test, Sieve, Sieve of Eratosthenes | Recommended | 109 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |

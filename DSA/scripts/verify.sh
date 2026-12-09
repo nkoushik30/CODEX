@@ -103,6 +103,11 @@ mkdir "$build_dir/array-families"
  "$handbook_dir/01-arrays/tests/ArrayFamiliesChecks.java"
 "${java_command[@]}" -cp "$build_dir/array-families" ArrayFamiliesChecks
 "${java_command[@]}" -cp "$build_dir/array-families" ProductExceptSelfChecks
+mkdir "$build_dir/array-basics"
+"${compiler[@]}" "${flags[@]}" -d "$build_dir/array-basics" \
+ "$handbook_dir/01-arrays/examples/ArrayBasics.java" \
+ "$handbook_dir/01-arrays/tests/ArrayBasicsChecks.java"
+"${java_command[@]}" -cp "$build_dir/array-basics" ArrayBasicsChecks
 # Isolate duplicate Solution classes and the judge fixture per problem.
 wrappers=0
 while IFS= read -r -d '' solution; do

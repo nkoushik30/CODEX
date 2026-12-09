@@ -132,6 +132,6 @@ State endpoint semantics, input normalization, mutation policy, tail-merge maxim
 
 References: [Princeton sorting resources](https://algs4.cs.princeton.edu/20sorting/) are further research targets, not claimed current page verification. [Source status](../../REFERENCES.md).
 
-[Previous: subarray extrema](../03-subarray-extrema/README.md) · [Chapter home](../README.md) · [Main handbook](../../README.md) · [Next: array practice](../PROBLEMS.md) · [Practice](../PROBLEMS.md)
+[Previous: subarray extrema](../05-subarray-extrema/README.md) · [Chapter home](../README.md) · [Main handbook](../../README.md) · [Next: array practice](../PROBLEMS.md) · [Practice](../PROBLEMS.md)
 
 [Self-contained judge wrappers](../leetcode-solutions/README.md) are compiled in isolation. Official current constraints and online acceptance remain unverified.

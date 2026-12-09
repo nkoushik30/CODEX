@@ -21,10 +21,18 @@ public final class CorePatternsChecks {
             int n=random.nextInt(13);int[] a=new int[n];for(int i=0;i<n;i++)a[i]=random.nextInt(15)-7;
             int[] sorted=a.clone();Arrays.sort(sorted);
             check(Arrays.equals(SearchAlgorithms.mergeSort(a),sorted));
-            for(int k=0;k<n;k++)check(ArrayAlgorithms.quickselect(a.clone(),k)==sorted[k]);
+            for(int k=0;k<n;k++){
+                check(ArrayAlgorithms.quickselect(a.clone(),k)==sorted[k]);
+                check(ArrayAlgorithms.quickselectRandomized(a.clone(),k,trial*31L+k)==sorted[k]);
+            }
+            int[] reversed=a.clone(),reverseExpected=new int[n];for(int i=0;i<n;i++)reverseExpected[i]=a[n-1-i];
+            ArrayAlgorithms.reverse(reversed);check(Arrays.equals(reversed,reverseExpected));ArrayAlgorithms.reverse(reversed);check(Arrays.equals(reversed,a));check(Arrays.equals(ArrayAlgorithms.reverseCopy(a),reverseExpected));
+            int[] colors=Arrays.stream(a).map(v->Math.floorMod(v,3)).toArray(),sortedColors=colors.clone();Arrays.sort(sortedColors);ArrayAlgorithms.sortColors(colors);check(Arrays.equals(colors,sortedColors));int[] countingColors=Arrays.stream(a).map(v->Math.floorMod(v,3)).toArray();ArrayAlgorithms.sortColorsCounting(countingColors);check(Arrays.equals(countingColors,sortedColors));
             int shift=random.nextInt(41)-20;int[] rotated=a.clone(),expected=new int[n];
             if(n>0)for(int i=0;i<n;i++)expected[(i+Math.floorMod(shift,n))%n]=a[i];
             ArrayAlgorithms.rotateRight(rotated,shift);check(Arrays.equals(rotated,expected));
+            int[] restored=rotated.clone();if(n>0){int normalized=Math.floorMod(shift,n);ArrayAlgorithms.rotateRight(restored,normalized==0?0:n-normalized);}check(Arrays.equals(restored,a));
+            int[] repeated=a.clone(),buffered=a.clone();ArrayAlgorithms.rotateRightRepeated(repeated,shift);ArrayAlgorithms.rotateRightBuffered(buffered,shift);check(Arrays.equals(repeated,expected));check(Arrays.equals(buffered,expected));
             if(n>0){check(ArrayAlgorithms.maxSubarraySum(a)==maxSubarray(a));
                 for(int k=1;k<=n;k++){long best=Long.MIN_VALUE;for(int l=0;l+k<=n;l++){long sum=0;for(int r=l;r<l+k;r++)sum+=a[r];best=Math.max(best,sum);}check(WindowPatterns.maxFixedWindowSum(a,k)==best);}}
             long[] products=ArrayAlgorithms.productExceptSelf(a);
@@ -54,6 +62,12 @@ public final class CorePatternsChecks {
         check(Arrays.equals(ArrayAlgorithms.productExceptSelf(new int[]{0}),new long[]{1}));
         check(Arrays.equals(ArrayAlgorithms.productExceptSelf(new int[]{Integer.MIN_VALUE,Integer.MIN_VALUE,2,-1,0}),new long[]{0,0,0,0,Long.MIN_VALUE}));
         check(Arrays.equals(ArrayAlgorithms.productExceptSelf(new int[]{Integer.MIN_VALUE,Integer.MIN_VALUE,2,-1,-1}),new long[]{-4294967296L,-4294967296L,4611686018427387904L,Long.MIN_VALUE,Long.MIN_VALUE}));
+        int[] invalidColors={2,0,3,1},beforeColors=invalidColors.clone();boolean rejected=false;
+        try{ArrayAlgorithms.sortColors(invalidColors);}catch(IllegalArgumentException expected){rejected=true;}check(rejected);check(Arrays.equals(invalidColors,beforeColors));
+        rejected=false;try{ArrayAlgorithms.quickselectRandomized(new int[]{},0,42);}catch(IllegalArgumentException expected){rejected=true;}check(rejected);
+        rejected=false;try{ArrayAlgorithms.quickselect(new int[]{4,2},-1);}catch(IllegalArgumentException expected){rejected=true;}check(rejected);
+        int[] extremeRotation={1,2,3,4,5};ArrayAlgorithms.rotateRight(extremeRotation,Integer.MIN_VALUE);check(Arrays.equals(extremeRotation,new int[]{4,5,1,2,3}));
+        extremeRotation=new int[]{1,2,3,4,5};ArrayAlgorithms.rotateRightBuffered(extremeRotation,Integer.MAX_VALUE);check(Arrays.equals(extremeRotation,new int[]{4,5,1,2,3}));
         System.out.println("Core differential assertions: "+checks+"; seeded cases: 500");
     }
 }

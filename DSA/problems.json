@@ -1776,7 +1776,7 @@
       "pattern": "Array, Divide and Conquer, Quickselect, Sorting, Heap (Priority Queue)",
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 15-heaps",
-      "solution": null,
+      "solution": "01-arrays/leetcode-solutions/215/Solution.java",
       "study_day": 59,
       "learner_status": "Not Started"
     },
@@ -3041,7 +3041,7 @@
       "pattern": "Array, Two Pointers",
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 04-two-pointers",
-      "solution": null,
+      "solution": "01-arrays/leetcode-solutions/283/Solution.java",
       "study_day": 20,
       "learner_status": "Not Started"
     },
@@ -3093,7 +3093,7 @@
       "pattern": "Array, Two Pointers",
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 04-two-pointers",
-      "solution": null,
+      "solution": "01-arrays/leetcode-solutions/27/Solution.java",
       "study_day": 14,
       "learner_status": "Not Started"
     },
@@ -3282,7 +3282,7 @@
       "pattern": "Array, Two Pointers, Bubble Sort, Sorting, Quick Sort",
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 04-two-pointers",
-      "solution": null,
+      "solution": "01-arrays/leetcode-solutions/75/Solution.java",
       "study_day": 16,
       "learner_status": "Not Started"
     },
@@ -3336,7 +3336,7 @@
       "pattern": "Array, Math, Two Pointers",
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 22-mathematics",
-      "solution": null,
+      "solution": "01-arrays/leetcode-solutions/189/Solution.java",
       "study_day": 102,
       "learner_status": "Not Started"
     },
@@ -5270,7 +5270,7 @@
       "pattern": "Bit Manipulation, Array, Hash Table, Math, Binary Search, Sorting",
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 21-bit-manipulation",
-      "solution": null,
+      "solution": "01-arrays/leetcode-solutions/268/Solution.java",
       "study_day": 107,
       "learner_status": "Not Started"
     },
@@ -8288,7 +8288,7 @@
       "pattern": "Array, Hash Table, Sorting",
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 08-sorting",
-      "solution": null,
+      "solution": "01-arrays/leetcode-solutions/217/Solution.java",
       "study_day": 22,
       "learner_status": "Not Started"
     },

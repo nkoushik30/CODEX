@@ -1,68 +1,51 @@
-# Chapter 01 — Arrays
+# Chapter01 — Arrays
 
-An array stores a fixed number of same-typed values in indexed contiguous slots. Random access is O(1); inserting in the middle generally shifts Θ(n) items. Java arrays have fixed length; `ArrayList` adds resizing and amortized append. A subarray is contiguous, a subsequence preserves order with gaps allowed, and a subset ignores order.
+An array stores fixed-length indexed positions. Algorithms use these positions as an iteration order, a place to compact data, a value's home, a partition boundary or a coordinate in a matrix. Before choosing one, state whether the task needs a subarray or subsequence, whether original indices/order must survive, whether mutation is allowed, and which numeric states can overflow.
 
-## Core invariants and patterns
+This chapter's detailed lessons form the following learning route. Read a concept, trace its invariant, implement the method, compare against a simple oracle, then attempt the separate problems before opening complete answers. The examples target Java17; local execution evidence is recorded in the handbook validation report. Topic coverage remains subject to the explicit editorial/metadata gaps in the ledger rather than inferred from folder existence.
 
-### In-place reversal and rotation
+## Detailed lesson route
 
-Reversal swaps symmetric positions while maintaining that the already-processed prefix and suffix match their final reversed positions. A right rotation by k uses three reversals: reverse all, reverse the first k, then reverse the remainder. Normalize k with `Math.floorMod(k,n)` so negative rotations and large k behave consistently; handle n=0 before modulo.
+| Step | Lesson | What you learn |
+|---:|---|---|
+| 01 | [Array foundations and contracts](01-array-foundations/README.md) | Representation, dynamic versus fixed storage, counts, duplicates, missing values, compaction and stable rearrangement. |
+| 02 | [Reversal and rotation](02-reversal-rotation/README.md) | Symmetric swaps, normalized offsets and three alternative rotation approaches. |
+| 03 | [Partition and selection](03-partition-selection/README.md) | Predicate boundaries, stable versus unstable results, DNF and deterministic/randomized quickselect. |
+| 04 | [Majority voting](04-voting/README.md) | Cancellation proofs, strict thresholds and generalized candidate verification. |
+| 05 | [Subarray extrema](05-subarray-extrema/README.md) | Sum/product endpoint states, signs/zeros, bounds and tie-aware reconstruction. |
+| 06 | [Closed intervals](06-intervals/README.md) | Merge/insert/intersect, endpoint semantics and ownership-preserving output. |
+| 07 | [Products and trapped water](07-products-and-water/README.md) | Prefix/suffix decomposition, exact signed-long handling and wall-boundary methods. |
+| 08 | [Cyclic placement and permutation](08-cyclic-and-permutation/README.md) | Bounded homes, missing positives, duplicate-safe swaps and lexicographic successors. |
+| 09 | [Matrix algorithms](09-matrices/README.md) | Shape validation, spiral values/coordinates, rotation, two search contracts and prefix rectangles. |
 
-For `[1,2,3,4,5]`, rotate right by 2:
+## Choose by contract
 
-```text
-[1 2 3 4 5] -> [5 4 3 2 1] -> [4 5 | 3 2 1] -> [4 5 | 1 2 3]
-```
+| Question | Candidate method | Assumption to verify |
+|---|---|---|
+| Need all arbitrary-key frequencies? | Map counts | Memory for distinct keys and hashing costs. |
+| Keep a stable meaningful prefix? | Compaction | Returned logical length, not physical array shrinkage. |
+| Only classify sides? | Predicate partition | Whether instability is acceptable. |
+| Only labels0,1,2? | DNF or counting | Validate domain before classifying. |
+| Only one rank rather than full order? | Quickselect | Rank convention, mutation and expected/worst-case bound. |
+| Strict majority threshold? | Voting plus verification | A survivor is not automatically a qualifying answer. |
+| Contiguous maximum sum/product? | Endpoint DP | Nonempty semantics, negative factors and numeric range. |
+| Static repeated rectangle sums? | 2D prefix | Immutable snapshot, half-open endpoints and checked arithmetic. |
 
-Each index participates in a constant number of swaps: O(n) time, O(1) auxiliary space.
+## Source and mutation map
 
-### Kadane's maximum subarray
+| Source | Main contents | Mutation |
+|---|---|---|
+| [ArrayBasics.java](examples/ArrayBasics.java) | Counts, trusted/checked missing0..n, masks, compaction and copied/in-place partitions | Each method documents whether it writes input. |
+| [ArrayAlgorithms.java](examples/ArrayAlgorithms.java) | Reversal/rotation, Kadane, DNF, exact exclusion products, two quickselect variants | Most transforms/selectors mutate; reverseCopy preserves. |
+| [ArrayFamilies.java](examples/ArrayFamilies.java) | Voting, missing homes, permutations, intervals, water, matrices and max-sum boundaries | Interval/copy outputs preserve; cyclic/next-permutation/square rotation mutate. |
+| [Judge adapters](leetcode-solutions/README.md) | Self-contained classes per problem | Separate compile directories; current official constraints/acceptance remain unverified. |
 
-Let `bestEndingAtI` be the maximum sum of a nonempty subarray ending at i. Either extend the previous subarray or begin at i:
+Three original suites support the core examples: [array basics](tests/ArrayBasicsChecks.java), [family methods](tests/ArrayFamiliesChecks.java) and [exact product boundaries](tests/ProductExceptSelfChecks.java). Additional reversal/rotation/selection tests are in [core checks](../tests/CorePatternsChecks.java). Run `DSA_JAVA_HOME=/path/to/jdk17 bash DSA/scripts/verify.sh` from the repository root.
 
-`bestEndingAtI = max(a[i], bestEndingAtI + a[i])`.
+## Practice and revision
 
-The global maximum is the max of these states. Initializing to zero is wrong for all-negative input; seed from the first value. The implementation uses `long` for sums.
+[Chapter problem candidates](PROBLEMS.md) · [Separate complete solutions](SOLUTIONS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision prompts](REVISION.md) · [Coverage ledger](../TOPIC_COVERAGE_MATRIX.md)
 
-| i | a[i] | extend | restart | best ending here | global best |
-|---:|---:|---:|---:|---:|---:|
-| 0 | -2 | — | -2 | -2 | -2 |
-| 1 | 3 | 1 | 3 | 3 | 3 |
-| 2 | -1 | 2 | -1 | 2 | 3 |
-| 3 | 4 | 6 | 4 | 6 | 6 |
+Worked examples are local executions and original explanations; none is a claim of an accepted LeetCode submission. Official metadata/access remains unverified where the source was unreachable. [Shared references and receipts](../REFERENCES.md).
 
-This is O(n) time and O(1) auxiliary space. Proof: every nonempty subarray ending at i either starts at i or extends one ending at i−1; the recurrence considers both exhaustive cases.
-
-### Dutch National Flag partition
-
-Maintain `[0,low)` as zeros, `[low,scan)` as ones, `(high,n)` as twos, and leave `[scan,high]` unknown. On 0, swap with `low` and advance both; on 1, advance scan; on 2, swap with high and decrement high **without** advancing scan because the incoming item has not yet been classified. Runs in O(n), O(1) space.
-
-## Other major array algorithms
-
-The runnable [ArrayAlgorithms.java](examples/ArrayAlgorithms.java) includes reversal, normalized rotation, Kadane, three-way color partition, product-except-self without division, and three-way quickselect. It throws on invalid k, invalid color values, empty Kadane input and long product overflow. The current test run is recorded in the validation report when executed.
-
-Additional required lessons to expand include majority voting, generalized voting, cyclic sort, merge/insert/intersect intervals, next permutation, trapping rain water, maximum product subarray, matrix traversal/rotation/search, multidimensional prefix sums, array rearrangement, and proof/limitations for each approach. Do not infer their implementation from a topic name.
-
-## Quickselect dry run
-
-For `[7,2,5,2,9]`, k=2 (third smallest), pivot 7 partitions into `<7: [2,5,2]`, `=7`, `>7:[9]`; k lies left. Next pivot (middle index) partitions the remaining region; the equal band containing k fixes the answer at 5. Three-way partition handles duplicates without repeated one-at-a-time pivot progress. Expected time is O(n), worst O(n²) with poor pivots; this implementation uses a deterministic middle-position pivot, so no worst-case linear guarantee. Auxiliary space is O(1).
-
-## Practice criteria
-
-For every array problem, explicitly decide whether mutation is allowed, whether duplicates matter, whether empty input is valid, whether arithmetic can overflow, whether stable order is required, and whether the output indexes refer to original or sorted order. Compare a simple O(n²) oracle against optimized methods on small generated arrays.
-
-- [Problem ledger](PROBLEMS.md) · [worked solutions](SOLUTIONS.md) · [cheat sheet](CHEAT_SHEET.md) · [revision](REVISION.md)
-
-## Detailed array-family lessons
-
-- [Boyer–Moore and generalized threshold voting](02-voting/README.md)
-- [Maximum-sum and maximum-product endpoint states](03-subarray-extrema/README.md)
-- [Closed-interval merge, insert and intersection](04-intervals/README.md)
-
-[ArrayFamilies.java](examples/ArrayFamilies.java) adds voting, cyclic placement, next permutation, product extrema, interval operations, trapping water, matrix traversal/rotation/search and two-dimensional prefixes. Not all of these methods have their full dedicated lesson yet; the coverage ledger keeps code-only families open. [Generated family checks](tests/ArrayFamiliesChecks.java) cover their local behavior.
-
-- [Product exclusion, zero/overflow handling and water-boundary methods](05-products-and-water/README.md)
-
-- [Cyclic placement, missing positives and next permutation](06-cyclic-and-permutation/README.md)
-
-- [Matrix traversal, rotation, search contracts and 2D prefix sums](07-matrices/README.md)
+[Previous chapter: foundations](../00-foundations/README.md) · [Main handbook](../README.md) · [Next chapter: strings](../02-strings/README.md)

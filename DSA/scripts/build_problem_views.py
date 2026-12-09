@@ -20,7 +20,7 @@ for i in selected+sorted(byid):
  x=byid[i]
  if i not in chosen and counts[x['difficulty']]<quota[x['difficulty']]:chosen.append(i);counts[x['difficulty']]+=1
 # Keep specific algorithm variants required by authored lessons without changing the quota.
-must_keep={48,54,74,240,304,31,41,448,229,986,144,105,114,297,94,98,230,173,99,145,104,543,124,102,107,199,103,787,743,1334,1462,1368,2290,1824,1584,1489,684,198,213,337,740,416,494,322,208,211,212,1268}
+must_keep={27,75,189,215,217,268,283,48,54,74,240,304,31,41,448,229,986,144,105,114,297,94,98,230,173,99,145,104,543,124,102,107,199,103,787,743,1334,1462,1368,2290,1824,1584,1489,684,198,213,337,740,416,494,322,208,211,212,1268}
 for item in sorted(must_keep):
     if item in chosen: continue
     assert item in byid, item

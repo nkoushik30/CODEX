@@ -139,6 +139,6 @@ Remember home=value−1, range and duplicate guards, first mismatch, rightmost a
 
 References: [Princeton Algorithms resources](https://algs4.cs.princeton.edu/) are a further research target, not a claim of current direct-page retrieval. [Research status](../../REFERENCES.md). All Java implementations and explanations here are original.
 
-[Previous: products/water](../05-products-and-water/README.md) · [Chapter home](../README.md) · [Main handbook](../../README.md) · [Next: array practice](../PROBLEMS.md) · [Practice](../PROBLEMS.md)
+[Previous: products/water](../07-products-and-water/README.md) · [Chapter home](../README.md) · [Main handbook](../../README.md) · [Next: array practice](../PROBLEMS.md) · [Practice](../PROBLEMS.md)
 
 [Self-contained judge adapters](../leetcode-solutions/README.md) cover candidates31,41 and448, with local interface checks.

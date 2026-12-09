@@ -126,6 +126,6 @@ Separate exclusion decomposition from wall minima; count zeros; preserve signed 
 
 References: [Java17 Math API](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Math.html) is a reference target with direct page access unverified; used APIs are compiler/runtime checked in the actual Java17 run. [Research receipts](../../REFERENCES.md).
 
-[Previous: intervals](../04-intervals/README.md) · [Chapter home](../README.md) · [Main handbook](../../README.md) · [Next: array practice](../PROBLEMS.md) · [Practice](../PROBLEMS.md)
+[Previous: intervals](../06-intervals/README.md) · [Chapter home](../README.md) · [Main handbook](../../README.md) · [Next: array practice](../PROBLEMS.md) · [Practice](../PROBLEMS.md)
 
 [Self-contained judge wrappers](../leetcode-solutions/README.md) are compiled in isolation. Official current constraints and online acceptance remain unverified.

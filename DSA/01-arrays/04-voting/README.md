@@ -124,6 +124,6 @@ Remember unlike-pair/group cancellation, strict thresholds and the second pass. 
 
 References: [Princeton Algorithms resources](https://algs4.cs.princeton.edu/) are a reference target; direct article retrieval not yet verified. [Research status](../../REFERENCES.md). Java and explanations are original.
 
-[Previous: arrays](../README.md) · [Chapter home](../README.md) · [Main handbook](../../README.md) · [Next: subarray extrema](../03-subarray-extrema/README.md) · [Practice](../PROBLEMS.md)
+[Previous: partition/selection](../03-partition-selection/README.md) · [Chapter home](../README.md) · [Main handbook](../../README.md) · [Next: subarray extrema](../05-subarray-extrema/README.md) · [Practice](../PROBLEMS.md)
 
 [Self-contained judge wrappers](../leetcode-solutions/README.md) are compiled in isolation. Official current constraints and online acceptance remain unverified.

@@ -157,6 +157,6 @@ State shape/order/mutation contracts, map coordinates, guard spiral boundaries a
 
 References: [Java17 array language reference](https://docs.oracle.com/javase/specs/jls/se17/html/jls-10.html) is a further verification target; direct page access has not been checked for this chapter. [Research status](../../REFERENCES.md). APIs used by examples are compiled/executed on Java17.
 
-[Previous: cyclic/permutation](../06-cyclic-and-permutation/README.md) · [Chapter home](../README.md) · [Main handbook](../../README.md) · [Next: array practice](../PROBLEMS.md) · [Practice](../PROBLEMS.md)
+[Previous: cyclic/permutation](../08-cyclic-and-permutation/README.md) · [Chapter home](../README.md) · [Main handbook](../../README.md) · [Next: array practice](../PROBLEMS.md) · [Practice](../PROBLEMS.md)
 
 [Self-contained judge adapters](../leetcode-solutions/README.md) cover the listed matrix candidates; NumMatrix uses its own matching filename and inclusive endpoint adapter.

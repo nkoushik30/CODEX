@@ -120,6 +120,6 @@ State ending-at-i, seed nonempty base from a[0], update from old states and sepa
 
 References: [Princeton Algorithms resources](https://algs4.cs.princeton.edu/) are a cross-reference target, not a claim of current direct page verification. [Research status](../../REFERENCES.md).
 
-[Previous: voting](../02-voting/README.md) · [Chapter home](../README.md) · [Main handbook](../../README.md) · [Next: intervals](../04-intervals/README.md) · [Practice](../PROBLEMS.md)
+[Previous: voting](../04-voting/README.md) · [Chapter home](../README.md) · [Main handbook](../../README.md) · [Next: intervals](../06-intervals/README.md) · [Practice](../PROBLEMS.md)
 
 [Self-contained judge wrappers](../leetcode-solutions/README.md) are compiled in isolation. Official current constraints and online acceptance remain unverified.

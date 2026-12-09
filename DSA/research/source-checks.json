@@ -33,5 +33,37 @@
     "http_status": 200,
     "bytes": 43433,
     "sha256": "b0e6051ed0ea7e95e3b66b1a7747d27763afa4dfb1c8785f0c0122e987081581"
+  },
+  {
+    "label": "Princeton Quick.sort/select",
+    "url": "https://raw.githubusercontent.com/kevin-wayne/algs4/7bb62c32f03fec900f0cc796a548ab992feffe4e/src/main/java/edu/princeton/cs/algs4/Quick.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 6954,
+    "sha256": "c35e4d7248793e0c316c52eb8775c3601ff4f4af572698d259f12dcbc66b9a9c"
+  },
+  {
+    "label": "OpenJDK17 ArrayList",
+    "url": "https://raw.githubusercontent.com/openjdk/jdk17u/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/util/ArrayList.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 63687,
+    "sha256": "c97bebb92cd9e3fbb79bf16b5a009a1c58217a1634cf730113220970a0059830"
+  },
+  {
+    "label": "OpenJDK17 Math.floorMod",
+    "url": "https://raw.githubusercontent.com/openjdk/jdk17u/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/lang/Math.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 111150,
+    "sha256": "ca85b54e20ee35896b675fef59f201dbc2c56c263f9c2a89cfa10285090bb1d1"
+  },
+  {
+    "label": "CP-Algorithms kth order statistic",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/sequences/k-th.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 2734,
+    "sha256": "f3fd84da078ffb25b531e065c395b672bc6036926e245fc1d3b1b385abd5218a"
   }
 ]

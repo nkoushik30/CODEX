@@ -8,8 +8,8 @@ The curriculum is in progress. The topic inventory is complete as a list; instru
 
 - 27 chapter directories and 677 required topic records exist.
 - 400 unique problem candidates are curated from pinned secondary metadata: reported 100 Easy, 220 Medium, 80 Hard. Official verification: 0; access/premium status unknown.
-- 20 standalone example files execute; 21 isolated judge adapters compile, and 17 array-adapter interface checks execute. Explicit local suites currently total 211,186 assertions.
-- Dedicated lessons now include four foundations lessons, four traversal lessons, graph/DP/trie lessons and four array-family lessons. The ledger still has 618 catalogued requirements without dedicated instructional coverage; no row is labeled fully complete.
+- 21 standalone example files execute; 28 isolated judge adapters compile, and 24 array-adapter interface checks execute. Explicit local suites currently total 244,400 assertions.
+- Dedicated lessons now include four foundations lessons, four traversal lessons, graph/DP/trie lessons and four array-family lessons. The ledger still has 606 catalogued requirements without dedicated instructional coverage; no row is labeled fully complete.
 - Complete day-by-day 30/60/90/120-day schedules exist, reusing 100/200/300/400 unique problem candidates respectively. Official metadata/access remains unverified.
 - Actual Java17 platform compilation/runtime validation succeeded on Temurin17.0.21.1 with `--release 17`; historical JDK21 fallback reports below are superseded for the current code.
 
@@ -118,3 +118,15 @@ A strict-compiler failure in an initial adapter attempt was fixed: NumMatrix was
 Two new A–O lessons document cyclic placement/permutation and matrices, including value versus coordinate traversal, exact mutation contracts, search-order counterexamples and half-open prefix queries. Practical extension code reuses one primitive-coordinate boundary walker instead of duplicating spiral logic. The tests independently compare coordinates/values with visited-cell traversal, map copy rotations, check monotone-grid membership and enumerate all rectangles.
 
 The structural scan before the last two lesson-navigation links counted4,153 relative targets/seven heading fragments with zero errors,53 READMEs,400 unique candidates and677 requirement rows. Coverage now has **618 catalogued,55 base-lesson/test and4 traversal-lesson/test entries**; none is promoted to fully complete. All15 Mermaid blocks parsed successfully. Official LeetCode metadata remains unverified; referenced local adapters have not been submitted online.
+
+## Array foundations, reversal and partition checkpoint — 2026-12-09
+
+Executed the complete verifier on actual Java17 after adding ArrayBasics and the remaining Chapter01 base lessons. The run passed **244,400 explicit suite assertions**, including26,271 new array-contract checks and40,278 expanded core checks. Twenty-one standalone examples execute,28 judge adapters compile separately, and24 local array-adapter interface programs execute. The complete raw run remains in research/java17-validation.log.
+
+The chapter now has nine dependency-ordered detailed lessons covering all30 required array-topic entries at base lesson/test level. This is not a claim that final editorial/metadata review or all higher-dimensional extensions are finished. The generic array cheat/revision templates were replaced with topic-specific formulas, costs, mutation contracts,20 assessment prompts, debugging examples, spaced reviews and candidate links. New separate answers cover every practical task in the three added lessons.
+
+New original code includes arbitrary/bounded frequencies, duplicate detection, checked/trusted missing0..n, positional counts/masks, stable compaction, stable sign interleaving, stable/unstable predicate partition, reversal copies, buffered/repeated rotations, a counting color alternative and reproducible randomized quickselect. Tests compare rank results with sorting, partitions with filters/multisets, numeric counts with direct enumeration and rotations with index mappings/inverses. Invalid color input is now rejected before mutation. The seeded selection trace was generated from actual method instrumentation rather than guessed.
+
+Seven additional local adapters cover candidates27,75,189,215,217,268,283. Available source count is87 Java files including adapters/tests. A final structural check passed4,240 relative targets/seven heading fragments, counted56 READMEs and preserved400 unique candidates with the reported100/220/80 distribution. Coverage is now **606 catalogued +67 base-lesson/test +4 traversal-lesson/test entries**:71/677≈10.5% have linked instruction/testing, while no row is declared fully complete. This ratio is a topic-development measure, not a weighted whole-project completion claim.
+
+All16 Mermaid blocks parsed successfully. Additional public sources were actually retrieved/read: Princeton Quick.select, CP-Algorithms kth-statistic guidance, OpenJDK17 ArrayList growth/size and Math.floorMod. They corroborate the original proofs/contracts without importing third-party implementation bodies; source receipts now contain nine snapshots. Official current LeetCode metadata/access remains unverified.

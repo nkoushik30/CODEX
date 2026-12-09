@@ -222,15 +222,11 @@
       "topic_id": "01-01",
       "topic": "Array properties and memory representation.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/01-array-foundations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional/assessment review",
+        "official practice metadata/access confirmation"
       ]
     },
     {
@@ -238,15 +234,11 @@
       "topic_id": "01-02",
       "topic": "Static and dynamic arrays.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/01-array-foundations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional/assessment review",
+        "official practice metadata/access confirmation"
       ]
     },
     {
@@ -254,15 +246,11 @@
       "topic_id": "01-03",
       "topic": "Subarrays, subsequences and subsets.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/01-array-foundations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional/assessment review",
+        "official practice metadata/access confirmation"
       ]
     },
     {
@@ -270,15 +258,11 @@
       "topic_id": "01-04",
       "topic": "Array reversal.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/02-reversal-rotation/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final instructional/practice review",
+        "official metadata/access confirmation"
       ]
     },
     {
@@ -286,15 +270,11 @@
       "topic_id": "01-05",
       "topic": "Array rotation.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/02-reversal-rotation/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final instructional/practice review",
+        "official metadata/access confirmation"
       ]
     },
     {
@@ -302,15 +282,11 @@
       "topic_id": "01-06",
       "topic": "In-place modification.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/01-array-foundations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional/assessment review",
+        "official practice metadata/access confirmation"
       ]
     },
     {
@@ -318,15 +294,11 @@
       "topic_id": "01-07",
       "topic": "Frequency counting.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/01-array-foundations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional/assessment review",
+        "official practice metadata/access confirmation"
       ]
     },
     {
@@ -334,15 +306,11 @@
       "topic_id": "01-08",
       "topic": "Duplicate detection.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/01-array-foundations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional/assessment review",
+        "official practice metadata/access confirmation"
       ]
     },
     {
@@ -350,12 +318,14 @@
       "topic_id": "01-09",
       "topic": "Missing number problems.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": "01-arrays/06-cyclic-and-permutation/README.md",
+      "lesson": "01-arrays/08-cyclic-and-permutation/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
-        "additional missing-number variants beyond positive-home tasks",
         "final instructional/practice review",
         "official metadata/access confirmation"
+      ],
+      "related_lessons": [
+        "01-arrays/01-array-foundations/README.md"
       ]
     },
     {
@@ -363,15 +333,11 @@
       "topic_id": "01-10",
       "topic": "Array partitioning.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/03-partition-selection/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final instructional/practice review",
+        "official metadata/access confirmation"
       ]
     },
     {
@@ -379,15 +345,11 @@
       "topic_id": "01-11",
       "topic": "Dutch National Flag algorithm.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/03-partition-selection/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final instructional/practice review",
+        "official metadata/access confirmation"
       ]
     },
     {
@@ -395,7 +357,7 @@
       "topic_id": "01-12",
       "topic": "Kadane's algorithm.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": "01-arrays/03-subarray-extrema/README.md",
+      "lesson": "01-arrays/05-subarray-extrema/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
         "final instructional and practice-selection review",
@@ -407,7 +369,7 @@
       "topic_id": "01-13",
       "topic": "Maximum product subarray.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": "01-arrays/03-subarray-extrema/README.md",
+      "lesson": "01-arrays/05-subarray-extrema/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
         "final instructional and practice-selection review",
@@ -419,7 +381,7 @@
       "topic_id": "01-14",
       "topic": "Boyer\u2013Moore majority voting algorithm.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": "01-arrays/02-voting/README.md",
+      "lesson": "01-arrays/04-voting/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
         "final instructional and practice-selection review",
@@ -431,7 +393,7 @@
       "topic_id": "01-15",
       "topic": "Moore's voting algorithm generalization.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": "01-arrays/02-voting/README.md",
+      "lesson": "01-arrays/04-voting/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
         "final instructional and practice-selection review",
@@ -443,7 +405,7 @@
       "topic_id": "01-16",
       "topic": "Cyclic sort.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": "01-arrays/06-cyclic-and-permutation/README.md",
+      "lesson": "01-arrays/08-cyclic-and-permutation/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
         "additional missing-number variants beyond positive-home tasks",
@@ -456,7 +418,7 @@
       "topic_id": "01-17",
       "topic": "Merge intervals.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": "01-arrays/04-intervals/README.md",
+      "lesson": "01-arrays/06-intervals/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
         "final instructional and practice-selection review",
@@ -468,7 +430,7 @@
       "topic_id": "01-18",
       "topic": "Insert intervals.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": "01-arrays/04-intervals/README.md",
+      "lesson": "01-arrays/06-intervals/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
         "final instructional and practice-selection review",
@@ -480,7 +442,7 @@
       "topic_id": "01-19",
       "topic": "Interval intersection.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": "01-arrays/04-intervals/README.md",
+      "lesson": "01-arrays/06-intervals/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
         "final instructional and practice-selection review",
@@ -492,7 +454,7 @@
       "topic_id": "01-20",
       "topic": "Next permutation.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": "01-arrays/06-cyclic-and-permutation/README.md",
+      "lesson": "01-arrays/08-cyclic-and-permutation/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
         "additional missing-number variants beyond positive-home tasks",
@@ -505,7 +467,7 @@
       "topic_id": "01-21",
       "topic": "Product of array except self.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": "01-arrays/05-products-and-water/README.md",
+      "lesson": "01-arrays/07-products-and-water/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
         "final instructional and practice-selection review",
@@ -517,7 +479,7 @@
       "topic_id": "01-22",
       "topic": "Trapping rainwater.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": "01-arrays/05-products-and-water/README.md",
+      "lesson": "01-arrays/07-products-and-water/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
         "final instructional and practice-selection review",
@@ -529,15 +491,11 @@
       "topic_id": "01-23",
       "topic": "Array rearrangement.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/01-array-foundations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional/assessment review",
+        "official practice metadata/access confirmation"
       ]
     },
     {
@@ -545,15 +503,11 @@
       "topic_id": "01-24",
       "topic": "Quickselect.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/03-partition-selection/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final instructional/practice review",
+        "official metadata/access confirmation"
       ]
     },
     {
@@ -561,7 +515,7 @@
       "topic_id": "01-25",
       "topic": "Two-dimensional arrays.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": "01-arrays/07-matrices/README.md",
+      "lesson": "01-arrays/09-matrices/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
         "dimensions above two need separate implementation/trace",
@@ -573,7 +527,7 @@
       "topic_id": "01-26",
       "topic": "Matrix traversal.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": "01-arrays/07-matrices/README.md",
+      "lesson": "01-arrays/09-matrices/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
         "dimensions above two need separate implementation/trace",
@@ -585,7 +539,7 @@
       "topic_id": "01-27",
       "topic": "Spiral matrix.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": "01-arrays/07-matrices/README.md",
+      "lesson": "01-arrays/09-matrices/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
         "dimensions above two need separate implementation/trace",
@@ -597,7 +551,7 @@
       "topic_id": "01-28",
       "topic": "Matrix rotation.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": "01-arrays/07-matrices/README.md",
+      "lesson": "01-arrays/09-matrices/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
         "dimensions above two need separate implementation/trace",
@@ -609,7 +563,7 @@
       "topic_id": "01-29",
       "topic": "Matrix searching.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": "01-arrays/07-matrices/README.md",
+      "lesson": "01-arrays/09-matrices/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
         "dimensions above two need separate implementation/trace",
@@ -621,7 +575,7 @@
       "topic_id": "01-30",
       "topic": "Multi-dimensional prefix sums.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": "01-arrays/07-matrices/README.md",
+      "lesson": "01-arrays/09-matrices/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
         "dimensions above two need separate implementation/trace",
