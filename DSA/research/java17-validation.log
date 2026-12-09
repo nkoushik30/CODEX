@@ -10,7 +10,7 @@ size=9, capacity=16, copied=15
 [Job[priority=-2147483648, name=a], Job[priority=2147483647, name=z]]
 Pair[left=count, right=9]
 ArrayAlgorithms checks passed
-{4=1, 3=1, 2=1, -1=1, -2=1, -5=1}
+{-2=1, -1=1, 2=1, 3=1, 4=1, -5=1}
 [3, -1, 2, -5, 4, -2]
 [1, 3, 12, 0, 0]
 2
@@ -126,7 +126,7 @@ true/[1, 2, 2, 1]
 [1, 1, 3, 4]
 [1, 5, 2, 4, 3]
 [1, 3]
-{3=1, 1=2}
+{1=2, 3=1}
 true/true/true
 1 3 2
 [1, 3]
@@ -209,6 +209,24 @@ root=OptionalInt[1] keys=[1]
 root=OptionalInt[2] keys=[1, 2]
 root=OptionalInt[2] keys=[1, 2, 3]
 delete1 root=OptionalInt[3] keys=[2, 3] valid=true
+5
+[1, 2]
+[1, 1, 3, 4]
+29
+2
+[1, 2, 8, 3, 5]
+[0, 2, 1, 3, 5, 8]
+OptionalInt[0] [1, 2, 8, 3, 5]
+[8, 3, 5, 1, 2]
+OptionalDouble[5.0]
+OptionalDouble[3.0]
+OptionalDouble[5.0]
+OptionalDouble[3.5]
+OptionalDouble[2.147483647E9]
+Optional[Task[id=1, deadline=3, version=3]]
+Optional.empty
+Optional[Task[id=1, deadline=3, version=3]]
+Optional.empty
 GraphAlgorithms checks passed
 [0, 1, 2]
 [0, 1, 2]
@@ -271,6 +289,9 @@ AVL / treap TreeSet / rank-select / split-join invariant checks passed: 217032
 BST TreeSet / bounds / deletion identity / swapped-key recovery checks passed: 360133
 Ordered calendar / independent overlap scan / counted-window floor checks passed: 86102
 Red-black TreeSet / black-height / exhaustive small permutation checks passed: 747532
+Heap rank / frequency sort / concatenation / exhaustive merge / overlap oracle checks passed: 111510
+Heap PriorityQueue / physical removal / exhaustive heapify / sorted-copy checks passed: 300888
+Two-heap median / scheduling scan / lazy version / compaction checks passed: 182048
 Graph extension assertions: 35216; path graphs 250, grids 200, dense forests 200
 Shortest path assertions: 7442; random graphs: 700
 Minimum spanning forest assertions: 1254; exhaustive-subset graphs: 250
@@ -427,12 +448,18 @@ BST adapter 701 interface checks passed
 BST adapter 938 interface checks passed
 BST adapter 98 interface checks passed
 BST adapter 99 interface checks passed
-Standalone examples compiled and executed: 68; isolated judge wrappers compiled: 152
+Heap adapter 1167 interface checks passed
+Heap adapter 215 interface checks passed
+Heap adapter 253 interface checks passed
+Heap adapter 295 interface checks passed
+Heap adapter 347 interface checks passed
+Heap adapter 703 interface checks passed
+Standalone examples compiled and executed: 72; isolated judge wrappers compiled: 158
 {
   "chapters": 27,
-  "readmes": 163,
-  "java_sources_including_tests_wrappers": 420,
-  "mermaid_blocks": 29,
+  "readmes": 170,
+  "java_sources_including_tests_wrappers": 439,
+  "mermaid_blocks": 30,
   "unique_problems": 400,
   "reported_difficulty_counts": {
     "Easy": 100,
@@ -440,14 +467,14 @@ Standalone examples compiled and executed: 68; isolated judge wrappers compiled:
     "Hard": 80
   },
   "officially_verified_problems": 0,
-  "relative_targets_checked": 6457,
-  "heading_fragments_checked": 36,
-  "external_markdown_urls_not_live_verified_by_this_script": 456,
+  "relative_targets_checked": 6587,
+  "heading_fragments_checked": 42,
+  "external_markdown_urls_not_live_verified_by_this_script": 457,
   "required_topics": 677,
   "coverage_status_counts": {
-    "base-lesson-and-tests-present": 346,
+    "base-lesson-and-tests-present": 368,
     "lesson-and-tests-present": 4,
-    "catalogued": 327
+    "catalogued": 305
   },
   "errors": 0
 }

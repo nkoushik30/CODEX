@@ -21,7 +21,7 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | [12-queues-deques](12-queues-deques/README.md) | 15 | 15 | 0 |
 | [13-trees](13-trees/README.md) | 56 | 56 | 0 |
 | [14-binary-search-trees](14-binary-search-trees/README.md) | 22 | 22 | 0 |
-| [15-heaps](15-heaps/README.md) | 22 | 0 | 0 |
+| [15-heaps](15-heaps/README.md) | 22 | 22 | 0 |
 | [16-backtracking](16-backtracking/README.md) | 21 | 0 | 0 |
 | [17-greedy](17-greedy/README.md) | 20 | 0 | 0 |
 | [18-graphs](18-graphs/README.md) | 55 | 6 | 0 |
@@ -391,28 +391,28 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | 14-20 | Treaps. | [Lesson](14-binary-search-trees/07-treaps/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 14-21 | Ordered sets and maps. | [Lesson](14-binary-search-trees/08-ordered-map-applications/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 14-22 | Self-balancing tree applications. | [Lesson](14-binary-search-trees/08-ordered-map-applications/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
-| 15-01 | Heap properties. | [Chapter catalog](15-heaps/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 15-02 | Binary heap. | [Chapter catalog](15-heaps/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 15-03 | Min heap. | [Chapter catalog](15-heaps/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 15-04 | Max heap. | [Chapter catalog](15-heaps/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 15-05 | Array representation. | [Chapter catalog](15-heaps/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 15-06 | Heap insertion. | [Chapter catalog](15-heaps/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 15-07 | Heap deletion. | [Chapter catalog](15-heaps/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 15-08 | Heapify. | [Chapter catalog](15-heaps/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 15-09 | Build heap. | [Chapter catalog](15-heaps/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 15-10 | Heap sort. | [Chapter catalog](15-heaps/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 15-11 | Java PriorityQueue. | [Chapter catalog](15-heaps/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 15-12 | Custom comparator. | [Chapter catalog](15-heaps/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 15-13 | Kth largest and smallest elements. | [Chapter catalog](15-heaps/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 15-14 | Top K frequent elements. | [Chapter catalog](15-heaps/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 15-15 | K-way merge. | [Chapter catalog](15-heaps/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 15-16 | Merge K sorted lists. | [Chapter catalog](15-heaps/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 15-17 | Two heaps pattern. | [Chapter catalog](15-heaps/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 15-18 | Median from data stream. | [Chapter catalog](15-heaps/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 15-19 | Scheduling problems. | [Chapter catalog](15-heaps/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 15-20 | Greedy algorithms using heaps. | [Chapter catalog](15-heaps/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 15-21 | Lazy deletion. | [Chapter catalog](15-heaps/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 15-22 | Heap versus balanced BST. | [Chapter catalog](15-heaps/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 15-01 | Heap properties. | [Lesson](15-heaps/01-array-heap-mechanics/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 15-02 | Binary heap. | [Lesson](15-heaps/01-array-heap-mechanics/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 15-03 | Min heap. | [Lesson](15-heaps/01-array-heap-mechanics/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 15-04 | Max heap. | [Lesson](15-heaps/01-array-heap-mechanics/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 15-05 | Array representation. | [Lesson](15-heaps/01-array-heap-mechanics/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 15-06 | Heap insertion. | [Lesson](15-heaps/01-array-heap-mechanics/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 15-07 | Heap deletion. | [Lesson](15-heaps/01-array-heap-mechanics/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 15-08 | Heapify. | [Lesson](15-heaps/01-array-heap-mechanics/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 15-09 | Build heap. | [Lesson](15-heaps/01-array-heap-mechanics/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 15-10 | Heap sort. | [Lesson](15-heaps/02-sort-java-comparators/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 15-11 | Java PriorityQueue. | [Lesson](15-heaps/02-sort-java-comparators/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 15-12 | Custom comparator. | [Lesson](15-heaps/02-sort-java-comparators/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 15-13 | Kth largest and smallest elements. | [Lesson](15-heaps/03-top-k/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 15-14 | Top K frequent elements. | [Lesson](15-heaps/03-top-k/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 15-15 | K-way merge. | [Lesson](15-heaps/04-k-way-merge/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 15-16 | Merge K sorted lists. | [Lesson](15-heaps/04-k-way-merge/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 15-17 | Two heaps pattern. | [Lesson](15-heaps/05-two-heap-medians/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 15-18 | Median from data stream. | [Lesson](15-heaps/05-two-heap-medians/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 15-19 | Scheduling problems. | [Lesson](15-heaps/06-scheduling-greedy-lazy/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 15-20 | Greedy algorithms using heaps. | [Lesson](15-heaps/06-scheduling-greedy-lazy/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 15-21 | Lazy deletion. | [Lesson](15-heaps/06-scheduling-greedy-lazy/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 15-22 | Heap versus balanced BST. | [Lesson](15-heaps/02-sort-java-comparators/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 16-01 | Decision trees. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 16-02 | State-space trees. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 16-03 | Choose, explore and unchoose. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |

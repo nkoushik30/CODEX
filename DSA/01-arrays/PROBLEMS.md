@@ -23,13 +23,12 @@
 | [183. Customers Who Never Order](https://leetcode.com/problems/customers-who-never-order/) | Easy | Database | Recommended | 8 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
 | [184. Department Highest Salary](https://leetcode.com/problems/department-highest-salary/) | Medium | Database | Recommended | 1 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
 | [185. Department Top Three Salaries](https://leetcode.com/problems/department-top-three-salaries/) | Hard | Database | Advanced | 9 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
-| [192. Word Frequency](https://leetcode.com/problems/word-frequency/) | Medium | Shell | Recommended | 10 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
-| [193. Valid Phone Numbers](https://leetcode.com/problems/valid-phone-numbers/) | Easy | Shell | Recommended | 5 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
-| [195. Tenth Line](https://leetcode.com/problems/tenth-line/) | Easy | Shell | Recommended | 4 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
-| [196. Delete Duplicate Emails](https://leetcode.com/problems/delete-duplicate-emails/) | Easy | Database | Recommended | 6 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
-| [197. Rising Temperature](https://leetcode.com/problems/rising-temperature/) | Easy | Database | Recommended | 3 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
-| [228. Summary Ranges](https://leetcode.com/problems/summary-ranges/) | Easy | Array | Recommended | 7 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
-| [262. Trips and Users](https://leetcode.com/problems/trips-and-users/) | Hard | Database | Advanced | 2 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
-| [317. Shortest Distance from All Buildings 🔒](https://leetcode.com/problems/shortest-distance-from-all-buildings/) | Hard | Breadth-First Search, Array, Matrix | Advanced | 8 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
+| [193. Valid Phone Numbers](https://leetcode.com/problems/valid-phone-numbers/) | Easy | Shell | Recommended | 10 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
+| [195. Tenth Line](https://leetcode.com/problems/tenth-line/) | Easy | Shell | Recommended | 5 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
+| [196. Delete Duplicate Emails](https://leetcode.com/problems/delete-duplicate-emails/) | Easy | Database | Recommended | 4 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
+| [197. Rising Temperature](https://leetcode.com/problems/rising-temperature/) | Easy | Database | Recommended | 6 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
+| [228. Summary Ranges](https://leetcode.com/problems/summary-ranges/) | Easy | Array | Recommended | 3 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
+| [262. Trips and Users](https://leetcode.com/problems/trips-and-users/) | Hard | Database | Advanced | 7 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
+| [317. Shortest Distance from All Buildings 🔒](https://leetcode.com/problems/shortest-distance-from-all-buildings/) | Hard | Breadth-First Search, Array, Matrix | Advanced | 2 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

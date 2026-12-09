@@ -12033,6 +12033,24 @@
       "header_sha256": "f8c49e84c9198f335b980257b25481423e7edb673d69a18518ac14cc246759dc"
     },
     {
+      "id": 1167,
+      "title": "Minimum Cost to Connect Sticks",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/minimum-cost-to-connect-sticks",
+      "topics": [
+        "Greedy",
+        "Array",
+        "Heap (Priority Queue)"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/1100-1199/1167.Minimum%20Cost%20to%20Connect%20Sticks/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "c9a56b1721171ab773a16c5577081ec488392af3066548022e1e32679f7c0856"
+    },
+    {
       "id": 1168,
       "title": "Optimize Water Distribution in a Village \ud83d\udd12",
       "difficulty": "Hard",

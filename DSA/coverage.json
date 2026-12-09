@@ -4356,15 +4356,11 @@
       "topic_id": "15-01",
       "topic": "Heap properties.",
       "chapter_path": "15-heaps/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "15-heaps/01-array-heap-mechanics/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4372,15 +4368,11 @@
       "topic_id": "15-02",
       "topic": "Binary heap.",
       "chapter_path": "15-heaps/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "15-heaps/01-array-heap-mechanics/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4388,15 +4380,11 @@
       "topic_id": "15-03",
       "topic": "Min heap.",
       "chapter_path": "15-heaps/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "15-heaps/01-array-heap-mechanics/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4404,15 +4392,11 @@
       "topic_id": "15-04",
       "topic": "Max heap.",
       "chapter_path": "15-heaps/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "15-heaps/01-array-heap-mechanics/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4420,15 +4404,11 @@
       "topic_id": "15-05",
       "topic": "Array representation.",
       "chapter_path": "15-heaps/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "15-heaps/01-array-heap-mechanics/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4436,15 +4416,11 @@
       "topic_id": "15-06",
       "topic": "Heap insertion.",
       "chapter_path": "15-heaps/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "15-heaps/01-array-heap-mechanics/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4452,15 +4428,11 @@
       "topic_id": "15-07",
       "topic": "Heap deletion.",
       "chapter_path": "15-heaps/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "15-heaps/01-array-heap-mechanics/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4468,15 +4440,11 @@
       "topic_id": "15-08",
       "topic": "Heapify.",
       "chapter_path": "15-heaps/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "15-heaps/01-array-heap-mechanics/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4484,15 +4452,11 @@
       "topic_id": "15-09",
       "topic": "Build heap.",
       "chapter_path": "15-heaps/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "15-heaps/01-array-heap-mechanics/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4500,15 +4464,14 @@
       "topic_id": "15-10",
       "topic": "Heap sort.",
       "chapter_path": "15-heaps/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "15-heaps/02-sort-java-comparators/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
+      ],
+      "related_lessons": [
+        "08-sorting/04-heap-sort/README.md"
       ]
     },
     {
@@ -4516,15 +4479,11 @@
       "topic_id": "15-11",
       "topic": "Java PriorityQueue.",
       "chapter_path": "15-heaps/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "15-heaps/02-sort-java-comparators/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4532,15 +4491,11 @@
       "topic_id": "15-12",
       "topic": "Custom comparator.",
       "chapter_path": "15-heaps/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "15-heaps/02-sort-java-comparators/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4548,15 +4503,11 @@
       "topic_id": "15-13",
       "topic": "Kth largest and smallest elements.",
       "chapter_path": "15-heaps/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "15-heaps/03-top-k/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4564,15 +4515,11 @@
       "topic_id": "15-14",
       "topic": "Top K frequent elements.",
       "chapter_path": "15-heaps/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "15-heaps/03-top-k/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4580,15 +4527,11 @@
       "topic_id": "15-15",
       "topic": "K-way merge.",
       "chapter_path": "15-heaps/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "15-heaps/04-k-way-merge/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4596,15 +4539,14 @@
       "topic_id": "15-16",
       "topic": "Merge K sorted lists.",
       "chapter_path": "15-heaps/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "15-heaps/04-k-way-merge/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
+      ],
+      "related_lessons": [
+        "10-linked-lists/03-sorted-merges/README.md"
       ]
     },
     {
@@ -4612,15 +4554,11 @@
       "topic_id": "15-17",
       "topic": "Two heaps pattern.",
       "chapter_path": "15-heaps/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "15-heaps/05-two-heap-medians/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4628,15 +4566,11 @@
       "topic_id": "15-18",
       "topic": "Median from data stream.",
       "chapter_path": "15-heaps/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "15-heaps/05-two-heap-medians/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4644,15 +4578,14 @@
       "topic_id": "15-19",
       "topic": "Scheduling problems.",
       "chapter_path": "15-heaps/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "15-heaps/06-scheduling-greedy-lazy/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
+      ],
+      "related_lessons": [
+        "12-queues-deques/03-priority-stream-scheduling/README.md"
       ]
     },
     {
@@ -4660,15 +4593,11 @@
       "topic_id": "15-20",
       "topic": "Greedy algorithms using heaps.",
       "chapter_path": "15-heaps/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "15-heaps/06-scheduling-greedy-lazy/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4676,15 +4605,11 @@
       "topic_id": "15-21",
       "topic": "Lazy deletion.",
       "chapter_path": "15-heaps/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "15-heaps/06-scheduling-greedy-lazy/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4692,15 +4617,11 @@
       "topic_id": "15-22",
       "topic": "Heap versus balanced BST.",
       "chapter_path": "15-heaps/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "15-heaps/02-sort-java-comparators/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {

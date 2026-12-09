@@ -20,7 +20,7 @@ for i in selected+sorted(byid):
  x=byid[i]
  if i not in chosen and counts[x['difficulty']]<quota[x['difficulty']]:chosen.append(i);counts[x['difficulty']]+=1
 # Keep specific algorithm variants required by authored lessons without changing the quota.
-must_keep={700,701,450,98,230,938,235,99,108,173,105,106,297,337,834,100,101,112,113,437,572,226,114,236,863,2385,1483,103,199,662,987,111,110,104,543,124,225,232,622,641,542,20,155,496,739,84,85,735,394,150,901,503,206,92,876,141,142,160,21,23,19,25,234,61,143,430,138,148,146,460,707,203,78,344,509,231,90,491,912,147,148,493,164,1122,179,315,215,75,56,448,41,268,704,35,34,33,81,153,154,162,69,74,240,875,1011,410,1552,852,367,303,724,1480,1310,1109,1094,304,560,253,56,238,1314,1292,2536,643,1456,209,992,904,3,567,438,76,713,239,1438,862,560,11,15,18,26,42,80,88,125,141,142,167,287,876,1,15,49,128,146,217,219,380,381,454,525,560,705,706,974,3,5,8,14,20,28,49,76,125,151,187,214,242,344,392,424,443,459,541,647,796,1044,27,75,189,215,217,268,283,48,54,74,240,304,31,41,448,229,986,144,105,114,297,94,98,230,173,99,145,104,543,124,102,107,199,103,787,743,1334,1462,1368,2290,1824,1584,1489,684,198,213,337,740,416,494,322,208,211,212,1268}
+must_keep={215,347,295,703,253,1167,700,701,450,98,230,938,235,99,108,173,105,106,297,337,834,100,101,112,113,437,572,226,114,236,863,2385,1483,103,199,662,987,111,110,104,543,124,225,232,622,641,542,20,155,496,739,84,85,735,394,150,901,503,206,92,876,141,142,160,21,23,19,25,234,61,143,430,138,148,146,460,707,203,78,344,509,231,90,491,912,147,148,493,164,1122,179,315,215,75,56,448,41,268,704,35,34,33,81,153,154,162,69,74,240,875,1011,410,1552,852,367,303,724,1480,1310,1109,1094,304,560,253,56,238,1314,1292,2536,643,1456,209,992,904,3,567,438,76,713,239,1438,862,560,11,15,18,26,42,80,88,125,141,142,167,287,876,1,15,49,128,146,217,219,380,381,454,525,560,705,706,974,3,5,8,14,20,28,49,76,125,151,187,214,242,344,392,424,443,459,541,647,796,1044,27,75,189,215,217,268,283,48,54,74,240,304,31,41,448,229,986,144,105,114,297,94,98,230,173,99,145,104,543,124,102,107,199,103,787,743,1334,1462,1368,2290,1824,1584,1489,684,198,213,337,740,416,494,322,208,211,212,1268}
 for item in sorted(must_keep):
     if item in chosen: continue
     assert item in byid, item
@@ -136,6 +136,11 @@ authored_groups.update({
  '14-binary-search-trees/02-order-queries/README.md':[98,230,938,235,173],
  '14-binary-search-trees/03-recovery-balanced-build/README.md':[99,108],
 })
+authored_groups.update({
+ '15-heaps/03-top-k/README.md':[215,347,703],
+ '15-heaps/05-two-heap-medians/README.md':[295],
+ '15-heaps/06-scheduling-greedy-lazy/README.md':[253,1167],
+})
 authored_lessons={number:path for path,numbers in authored_groups.items() for number in numbers}
 records=[]
 for rank,i in enumerate(chosen,1):
@@ -148,7 +153,7 @@ for rank,i in enumerate(chosen,1):
   # Authored instruction is the canonical curriculum location, even if source tags suggest another chapter.
   folder=authored_lessons[i].split('/')[0]
   row['chapter']=int(folder[:2]);row['prerequisites']='Chapter 00; '+folder
- solution_names=('Solution','NumMatrix','NumArray','LRUCache','LFUCache','MyLinkedList','RandomizedSet','MinStack','MyQueue','MyStack','MyCircularQueue','MyCircularDeque','Codec','BSTIterator')
+ solution_names=('Solution','NumMatrix','NumArray','LRUCache','LFUCache','MyLinkedList','RandomizedSet','MinStack','MyQueue','MyStack','MyCircularQueue','MyCircularDeque','Codec','BSTIterator','MedianFinder','KthLargest')
  solution_candidates=[path for name in solution_names for path in root.glob(f'*/leetcode-solutions/{i}/{name}.java')]
  if solution_candidates:
   canonical_folder=row['lesson'].split('/')[0]

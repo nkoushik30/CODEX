@@ -24,8 +24,7 @@
 | [258. Add Digits](https://leetcode.com/problems/add-digits/) | Easy | Math, Number Theory, Simulation | Recommended | 102 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
 | [263. Ugly Number](https://leetcode.com/problems/ugly-number/) | Easy | Math | Recommended | 108 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
 | [273. Integer to English Words](https://leetcode.com/problems/integer-to-english-words/) | Hard | Recursion, Math, String | Advanced | 101 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [292. Nim Game](https://leetcode.com/problems/nim-game/) | Easy | Brainteaser, Minimax, Math, Game Theory, Nim Game, Impartial Game | Recommended | 109 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [296. Best Meeting Point 🔒](https://leetcode.com/problems/best-meeting-point/) | Hard | Array, Math, Matrix, Sorting | Advanced | 110 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [335. Self Crossing](https://leetcode.com/problems/self-crossing/) | Hard | Geometry, Array, Math | Advanced | 111 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [296. Best Meeting Point 🔒](https://leetcode.com/problems/best-meeting-point/) | Hard | Array, Math, Matrix, Sorting | Advanced | 109 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [335. Self Crossing](https://leetcode.com/problems/self-crossing/) | Hard | Geometry, Array, Math | Advanced | 110 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

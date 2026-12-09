@@ -8,8 +8,8 @@ The curriculum is in progress. The topic inventory is complete as a list; instru
 
 - 27 chapter directories and 677 required topic records exist.
 - 400 unique problem candidates are curated from pinned secondary metadata: reported 100 Easy, 220 Medium, 80 Hard. Official verification: 0; access/premium status unknown.
-- 68 standalone example files execute; 152 isolated judge adapters compile, and 148 adapter interface programs execute. Explicit local suites currently total 7,136,333 assertions.
-- Dedicated lessons include all base requirements in Chapters00–14 and selected graph/DP/trie lessons. The ledger has 305 catalogued requirements without dedicated instructional coverage; 372 linked lesson/test entries remain subject to final audit. No row is labeled fully complete.
+- 72 standalone example files execute; 158 isolated judge adapters compile, and 154 adapter interface programs execute. Explicit local suites currently total 7,730,779 assertions.
+- Dedicated lessons include all base requirements in Chapters00–15 and selected graph/DP/trie lessons. The ledger has 283 catalogued requirements without dedicated instructional coverage; 394 linked lesson/test entries remain subject to final audit. No row is labeled fully complete.
 - Complete day-by-day 30/60/90/120-day schedules exist, reusing 100/200/300/400 unique problem candidates respectively. Official metadata/access remains unverified.
 - Actual Java17 platform compilation/runtime validation succeeded on Temurin17.0.21.1 with `--release 17`; historical JDK21 fallback reports below are superseded for the current code.
 
@@ -266,3 +266,11 @@ Executed full genuineJava17 `DSA_JAVA_HOME=/tmp/dsa-jdk17 bash DSA/scripts/verif
 Eight A–O lessons cover22requirements with explicit policies/proofs/paired traces/separate exercises/answers. Models include TreeSet/ranks/ranges,removed identities,recovery rollback,all small red-black permutations,destructive treap ownership,multiway occupancy/black-height/leaf-link audits,interval/window rescans and20000monotone updates. B/B+levels were executed to match teaching traces. Expected treap bounds,diagnostic costs,private-node identity differences and in-memory-only multiway semantics are explicit.
 
 Coverage305catalogued+368base-lesson/test+4traversal-lesson/test=677;372/677≈54.9%linked instruction,nonefullycomplete.712secondaryrecords/400curated candidates remain0officialverified/accessunknown;46source receipts. Heap prototype is outside this full snapshot. [Raw full log](research/java17-validation.log).
+
+## Heap full integration — 2026-12-09
+
+Executed full genuineJava17 `DSA_JAVA_HOME=/tmp/dsa-jdk17 bash DSA/scripts/verify.sh`:72 examples,158 isolated judge sources,154 interface programs,439Java/170READMEs. Three new suites passed300,888heap-core,111,510application and182,048median/scheduler assertions;full total **7,730,779**. All30Mermaid blocks parsed(syntax only). Six adapters passed isolated checks after correcting an embedded heap self-reference;new MedianFinder/KthLargest primaries are discovered by both scripts.
+
+Six A–O lessons cover22requirements with paired traces/proofs/separate exercises/answers. Canonical in-place heapsort and destructive disjoint-list merge are linked to their existing sources/tests. Oracles use PriorityQueue/multiset snapshots,all ternary heapify arrays,full sorting/frequency order,concatenation,exhaustive small merge choices,overlap scans,sorted-prefix medians and full live-task scans. Scheduler checks stale identity,tie versions,readiness,periodic fresh-container rebuilding and bounds during updates/drains. Bulk structural audits are sampled after every128drain operations while every poll still checks ordering,size and memory counters;random updates retain full invariant audits.
+
+Coverage283catalogued+390base-lesson/test+4traversal-lesson/test=677;394/677≈58.2%linked instruction,nonefullycomplete.713secondaryrecords/400curated candidates remain0officialverified/accessunknown;46receipts. Backtracking prototype is outside this full snapshot. [Raw log](research/java17-validation.log).
