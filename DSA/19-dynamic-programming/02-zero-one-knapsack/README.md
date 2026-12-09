@@ -80,7 +80,7 @@ Maximize profit for the three items in F. Subset enumeration considers none, sin
 1. Return chosen item indices and verify total weight≤C and total profit equals the computed optimum. Sample selection `[0,1]`; empty input `[]`.
 2. Implement a boolean subset-sum decision method for nonnegative weights. Test `[2,3,4]` target5 true, target1 false, target0 true; explain descending iteration and zero values.
 
-Separate runnable extension solutions remain outstanding in [SOLUTIONS.md](../SOLUTIONS.md), so this lesson is not counted fully complete yet.
+[Separate answers](../SOLUTIONS.md) include runnable item reconstruction and boolean subset-sum methods with independent generated checks. Related-practice editorial expansion and official metadata checks remain open.
 
 ## N — Interview questions
 

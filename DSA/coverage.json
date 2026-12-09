@@ -7771,7 +7771,6 @@
       "lesson": "19-dynamic-programming/01-house-robber/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated extension exercise solutions",
         "official problem metadata/access verification",
         "related practice selection editorial review",
         "circular and tree variants not yet implemented"
@@ -7913,7 +7912,6 @@
       "lesson": "19-dynamic-programming/02-zero-one-knapsack/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated extension exercise solutions",
         "official problem metadata/access verification",
         "related practice selection editorial review"
       ]
@@ -8403,15 +8401,12 @@
       "topic_id": "20-01",
       "topic": "Prefix trees.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/01-counting-trie/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "autocomplete/wildcard extension solutions",
+        "official metadata/access verification",
+        "practice table editorial refinement"
       ]
     },
     {
@@ -8419,15 +8414,12 @@
       "topic_id": "20-02",
       "topic": "Trie node structure.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/01-counting-trie/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "autocomplete/wildcard extension solutions",
+        "official metadata/access verification",
+        "practice table editorial refinement"
       ]
     },
     {
@@ -8435,15 +8427,12 @@
       "topic_id": "20-03",
       "topic": "Array-based trie.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/01-counting-trie/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "autocomplete/wildcard extension solutions",
+        "official metadata/access verification",
+        "practice table editorial refinement"
       ]
     },
     {
@@ -8467,15 +8456,12 @@
       "topic_id": "20-05",
       "topic": "Word insertion.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/01-counting-trie/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "autocomplete/wildcard extension solutions",
+        "official metadata/access verification",
+        "practice table editorial refinement"
       ]
     },
     {
@@ -8483,15 +8469,12 @@
       "topic_id": "20-06",
       "topic": "Word searching.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/01-counting-trie/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "autocomplete/wildcard extension solutions",
+        "official metadata/access verification",
+        "practice table editorial refinement"
       ]
     },
     {
@@ -8499,15 +8482,12 @@
       "topic_id": "20-07",
       "topic": "Prefix searching.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/01-counting-trie/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "autocomplete/wildcard extension solutions",
+        "official metadata/access verification",
+        "practice table editorial refinement"
       ]
     },
     {
@@ -8515,15 +8495,12 @@
       "topic_id": "20-08",
       "topic": "Word deletion.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/01-counting-trie/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "autocomplete/wildcard extension solutions",
+        "official metadata/access verification",
+        "practice table editorial refinement"
       ]
     },
     {
@@ -8531,15 +8508,12 @@
       "topic_id": "20-09",
       "topic": "Prefix counting.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/01-counting-trie/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "autocomplete/wildcard extension solutions",
+        "official metadata/access verification",
+        "practice table editorial refinement"
       ]
     },
     {
@@ -8547,15 +8521,12 @@
       "topic_id": "20-10",
       "topic": "Word frequency.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/01-counting-trie/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "autocomplete/wildcard extension solutions",
+        "official metadata/access verification",
+        "practice table editorial refinement"
       ]
     },
     {

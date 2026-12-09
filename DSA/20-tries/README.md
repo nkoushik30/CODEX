@@ -53,3 +53,9 @@ For each algorithm, state assumptions and a loop/recursion invariant; explain wh
 
 - [Problems](PROBLEMS.md) · [Solutions](SOLUTIONS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md)
 - [Chapter home](README.md) · [Main handbook](../README.md)
+
+## Detailed implementation lesson
+
+- [Counting trie: exact words, prefixes, duplicates and safe deletion](01-counting-trie/README.md)
+
+The [original Java implementation](examples/CountingTrie.java) is compared with a multiset oracle over 3,000 generated operations. Compressed/binary tries, Aho–Corasick and other advanced entries remain separate lessons to author.

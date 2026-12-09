@@ -63,3 +63,11 @@ Executed `node DSA/scripts/verify_diagrams.mjs /tmp/dsa-mermaid-tools`: **11 Mer
 ## Outstanding requirements
 
 The handbook must not be presented as complete: most topic-specific A–O lessons, complete advanced structures/algorithms, many worked LeetCode solutions and separate exercises, direct lesson-level 3–8 problem mappings, optional visualizers where useful, full alternate schedules, genuine Java 17 platform verification, external metadata/access checks and final editorial review remain. The active completion goal is to work through these requirements and publish only with an honest coverage report. A passing structural audit does not waive any of them.
+
+## DP extension and counting-trie checkpoint — 2026-12-09
+
+Executed the complete `bash DSA/scripts/verify.sh` again after adding reconstruction, circular House Robber, subset sum and counting-trie operations. All suites passed: **75,528 explicit assertions total** (the previous 54,310 plus 4,667 DP extension and 16,551 trie checks). The trie suite uses 3,000 generated insert/delete/query operations compared with a separate word multiset, including empty strings and failed invalid input. Fifteen standalone examples executed and four isolated judge wrappers compiled. There are now 27 Java source files including all tests/wrappers.
+
+The structural scan before expanding the per-topic matrix counted 42 READMEs, 2,511 relative targets, four heading fragments and zero errors. It recorded 400 unique candidates (100/220/80 reported difficulties), no officially verified problems, and 677 distinct requirements: **656 catalogued, 4 traversal lesson/test entries, 17 base lesson/test entries**. Linked entries still have explicit gaps; none is declared fully complete. The matrix is subsequently expanded into one traceable row per required topic, so its link count will grow on the next scan.
+
+Executed the Mermaid parser after adding the trie diagram: **12 blocks parsed successfully**. Direct official metadata/access verification and genuine Java 17 API/runtime execution remain unverified; these constraints do not prevent authoring the remaining local instruction.

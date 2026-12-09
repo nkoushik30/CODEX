@@ -85,7 +85,7 @@ For the original linear task `[2,7,9,3,1]`, start with exhaustive valid subsets.
 1. Reconstruct one optimal set of indices, returning no adjacent pair. Expected on the sample: `[0,2,4]`; empty returns `[]`.
 2. Adapt to a circle where first and last conflict. Expected `[2,3,2]→3`, `[1]→1`, `[]→0` under empty-selection semantics.
 
-Separate exercise answers are tracked in [SOLUTIONS.md](../SOLUTIONS.md); these extensions remain open until runnable code/tests are added.
+[Separate exercise answers](../SOLUTIONS.md) include runnable reconstruction and circular variants in `DpExercises.java`, compared with independent generated oracles. The tree variant still needs its own lesson.
 
 ## N — Interview questions
 

@@ -51,8 +51,11 @@ java -cp "$build_dir/mst" MinimumSpanningForestChecks
 mkdir "$build_dir/dp"
 "${compiler[@]}" "${flags[@]}" -d "$build_dir/dp" \
  "$handbook_dir/19-dynamic-programming/examples/DpPatterns.java" \
- "$handbook_dir/19-dynamic-programming/tests/DpPatternsChecks.java"
+ "$handbook_dir/19-dynamic-programming/tests/DpPatternsChecks.java" \
+ "$handbook_dir/19-dynamic-programming/examples/DpExercises.java" \
+ "$handbook_dir/19-dynamic-programming/tests/DpExercisesChecks.java"
 java -cp "$build_dir/dp" DpPatternsChecks
+java -cp "$build_dir/dp" DpExercisesChecks
 mkdir "$build_dir/core"
 core_sources=(
  "$handbook_dir/01-arrays/examples/ArrayAlgorithms.java"
@@ -66,6 +69,11 @@ core_sources=(
 )
 "${compiler[@]}" "${flags[@]}" -d "$build_dir/core" "${core_sources[@]}"
 java -cp "$build_dir/core" CorePatternsChecks
+mkdir "$build_dir/trie"
+"${compiler[@]}" "${flags[@]}" -d "$build_dir/trie" \
+ "$handbook_dir/20-tries/examples/CountingTrie.java" \
+ "$handbook_dir/20-tries/tests/CountingTrieChecks.java"
+java -cp "$build_dir/trie" CountingTrieChecks
 # Isolate duplicate Solution classes and the judge fixture per problem.
 for problem in 144 94 145 102; do
     isolated="$build_dir/judge-$problem"
