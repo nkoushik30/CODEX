@@ -4,7 +4,7 @@ import java.util.Map;
 public final class PrefixPatterns {
     private PrefixPatterns() { }
     public static long[] prefix(int[] a) {
-        long[] p=new long[a.length+1];
+        long[] p=new long[Math.addExact(a.length,1)];
         for(int i=0;i<a.length;i++)p[i+1]=p[i]+a[i];
         return p;
     }
@@ -17,7 +17,12 @@ public final class PrefixPatterns {
     public static long countSubarrays(int[] a,long target) {
         Map<Long,Long> seen=new HashMap<>(); seen.put(0L,1L);
         long sum=0,count=0;
-        for(int x:a) { sum+=x; count+=seen.getOrDefault(sum-target,0L); seen.merge(sum,1L,Long::sum); }
+        for(int x:a) {
+            sum+=x;
+            try { count+=seen.getOrDefault(Math.subtractExact(sum,target),0L); }
+            catch(ArithmeticException impossiblePrefix) { /* Mathematical wanted prefix is outside long. */ }
+            seen.merge(sum,1L,Long::sum);
+        }
         return count;
     }
     public static void main(String[] args) {

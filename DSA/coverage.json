@@ -1582,15 +1582,11 @@
       "topic_id": "06-01",
       "topic": "Prefix sums.",
       "chapter_path": "06-prefix-range/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "06-prefix-range/01-prefix-relations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1598,15 +1594,11 @@
       "topic_id": "06-02",
       "topic": "Suffix sums.",
       "chapter_path": "06-prefix-range/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "06-prefix-range/01-prefix-relations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1614,15 +1606,11 @@
       "topic_id": "06-03",
       "topic": "Prefix products.",
       "chapter_path": "06-prefix-range/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "06-prefix-range/02-prefix-products/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1630,15 +1618,11 @@
       "topic_id": "06-04",
       "topic": "Prefix XOR.",
       "chapter_path": "06-prefix-range/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "06-prefix-range/01-prefix-relations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1646,15 +1630,11 @@
       "topic_id": "06-05",
       "topic": "Prefix frequency.",
       "chapter_path": "06-prefix-range/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "06-prefix-range/01-prefix-relations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1662,15 +1642,11 @@
       "topic_id": "06-06",
       "topic": "Running sums.",
       "chapter_path": "06-prefix-range/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "06-prefix-range/01-prefix-relations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1678,15 +1654,11 @@
       "topic_id": "06-07",
       "topic": "Equilibrium index.",
       "chapter_path": "06-prefix-range/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "06-prefix-range/01-prefix-relations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1694,15 +1666,11 @@
       "topic_id": "06-08",
       "topic": "Range sum queries.",
       "chapter_path": "06-prefix-range/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "06-prefix-range/01-prefix-relations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1710,15 +1678,14 @@
       "topic_id": "06-09",
       "topic": "Subarray sum equals K.",
       "chapter_path": "06-prefix-range/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "06-prefix-range/05-search-hashing/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
+      ],
+      "related_lessons": [
+        "03-hashing/05-prefix-relations/README.md"
       ]
     },
     {
@@ -1726,15 +1693,11 @@
       "topic_id": "06-10",
       "topic": "Difference arrays.",
       "chapter_path": "06-prefix-range/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "06-prefix-range/03-difference-updates/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1742,15 +1705,11 @@
       "topic_id": "06-11",
       "topic": "Range updates.",
       "chapter_path": "06-prefix-range/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "06-prefix-range/03-difference-updates/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1758,15 +1717,14 @@
       "topic_id": "06-12",
       "topic": "Two-dimensional prefix sums.",
       "chapter_path": "06-prefix-range/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "06-prefix-range/04-two-dimensional-prefix/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
+      ],
+      "related_lessons": [
+        "01-arrays/09-matrices/README.md"
       ]
     },
     {
@@ -1774,15 +1732,11 @@
       "topic_id": "06-13",
       "topic": "Two-dimensional difference arrays.",
       "chapter_path": "06-prefix-range/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "06-prefix-range/03-difference-updates/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1790,15 +1744,11 @@
       "topic_id": "06-14",
       "topic": "Prefix sum combined with binary search.",
       "chapter_path": "06-prefix-range/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "06-prefix-range/05-search-hashing/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1806,15 +1756,14 @@
       "topic_id": "06-15",
       "topic": "Prefix sum combined with hashing.",
       "chapter_path": "06-prefix-range/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "06-prefix-range/05-search-hashing/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
+      ],
+      "related_lessons": [
+        "03-hashing/05-prefix-relations/README.md"
       ]
     },
     {
@@ -1822,15 +1771,11 @@
       "topic_id": "06-16",
       "topic": "Sweep line technique.",
       "chapter_path": "06-prefix-range/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "06-prefix-range/06-sweep-line/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {

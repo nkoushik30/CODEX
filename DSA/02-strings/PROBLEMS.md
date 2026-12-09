@@ -15,9 +15,8 @@
 | [245. Shortest Word Distance III 🔒](https://leetcode.com/problems/shortest-word-distance-iii/) | Medium | Array, String | Recommended | 8 | [Lesson](../02-strings/README.md) | Not yet authored | Not Started |
 | [247. Strobogrammatic Number II 🔒](https://leetcode.com/problems/strobogrammatic-number-ii/) | Medium | Recursion, Array, String | Recommended | 1 | [Lesson](../02-strings/README.md) | Not yet authored | Not Started |
 | [248. Strobogrammatic Number III 🔒](https://leetcode.com/problems/strobogrammatic-number-iii/) | Hard | Recursion, Array, String | Advanced | 9 | [Lesson](../02-strings/README.md) | Not yet authored | Not Started |
-| [271. Encode and Decode Strings 🔒](https://leetcode.com/problems/encode-and-decode-strings/) | Medium | Design, Array, String | Recommended | 10 | [Lesson](../02-strings/README.md) | Not yet authored | Not Started |
-| [293. Flip Game 🔒](https://leetcode.com/problems/flip-game/) | Easy | String | Recommended | 11 | [Lesson](../02-strings/README.md) | Not yet authored | Not Started |
-| [796. Rotate String](https://leetcode.com/problems/rotate-string/) | Easy | String, String Matching | Recommended | 12 | [Lesson](../02-strings/03-sequences-transformations/README.md) | [Java](../02-strings/leetcode-solutions/796/Solution.java) | Not Started |
-| [459. Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) | Easy | String, String Matching, KMP, Extended KMP | Recommended | 13 | [Lesson](../02-strings/06-prefix-kmp/README.md) | [Java](../02-strings/leetcode-solutions/459/Solution.java) | Not Started |
+| [293. Flip Game 🔒](https://leetcode.com/problems/flip-game/) | Easy | String | Recommended | 10 | [Lesson](../02-strings/README.md) | Not yet authored | Not Started |
+| [796. Rotate String](https://leetcode.com/problems/rotate-string/) | Easy | String, String Matching | Recommended | 11 | [Lesson](../02-strings/03-sequences-transformations/README.md) | [Java](../02-strings/leetcode-solutions/796/Solution.java) | Not Started |
+| [459. Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) | Easy | String, String Matching, KMP, Extended KMP | Recommended | 12 | [Lesson](../02-strings/06-prefix-kmp/README.md) | [Java](../02-strings/leetcode-solutions/459/Solution.java) | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

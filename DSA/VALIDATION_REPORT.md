@@ -8,8 +8,8 @@ The curriculum is in progress. The topic inventory is complete as a list; instru
 
 - 27 chapter directories and 677 required topic records exist.
 - 400 unique problem candidates are curated from pinned secondary metadata: reported 100 Easy, 220 Medium, 80 Hard. Official verification: 0; access/premium status unknown.
-- 33 standalone example files execute; 67 isolated judge adapters compile, and 63 adapter interface programs execute. Explicit local suites currently total 1,600,055 assertions.
-- Dedicated lessons include all foundation/array/string/hash/two-pointer/window base topics, four traversal lessons and graph/DP/trie lessons. The ledger has 527 catalogued requirements without dedicated instructional coverage; 150 linked lesson/test entries remain subject to final audit. No row is labeled fully complete.
+- 36 standalone example files execute; 73 isolated judge adapters compile, and 69 adapter interface programs execute. Explicit local suites currently total 1,831,264 assertions.
+- Dedicated lessons include all foundation/array/string/hash/two-pointer/window/prefix-range base topics, four traversal lessons and graph/DP/trie lessons. The ledger has 511 catalogued requirements without dedicated instructional coverage; 166 linked lesson/test entries remain subject to final audit. No row is labeled fully complete.
 - Complete day-by-day 30/60/90/120-day schedules exist, reusing 100/200/300/400 unique problem candidates respectively. Official metadata/access remains unverified.
 - Actual Java17 platform compilation/runtime validation succeeded on Temurin17.0.21.1 with `--release 17`; historical JDK21 fallback reports below are superseded for the current code.
 
@@ -162,3 +162,11 @@ Executed `DSA_JAVA_HOME=/tmp/dsa-jdk17 bash DSA/scripts/verify.sh` successfully:
 Six A–O lessons cover16 topics, sharing minimum-cover instruction/tests with Strings. Original methods include fixed sums, shortest nonnegative sums, at-most/exact distinct counts, first/all permutation starts, positive overflow-guarded product counts, fixed extrema and signed shortest-prefix deque. Oracles enumerate every short range/width, use independent sets/sorted substrings, and use BigInteger for exact product boundaries with several MAX_VALUE factors/Long.MAX_VALUE threshold. Different empty/nonempty API policies and conventional missing-result translations are explicit.
 
 One CP minimum-stack/queue reference retrieved/read;27 source receipts total. Source metadata pool693, curated400 at100/220/80 reported difficulties remain0 officially verified with access unknown. Coverage527 catalogued+146 base-lesson/test+4 traversal-lesson/test;150/677≈22.2% linked topics, no fully complete claim. Final audit/practice breadth still open. Raw execution: [log](research/java17-validation.log).
+
+## Prefix/range instruction and validation checkpoint — 2026-12-09
+
+Executed `DSA_JAVA_HOME=/tmp/dsa-jdk17 bash DSA/scripts/verify.sh`:36 example programs,73 isolated judge sources,69 interface programs,203 Java files/95 READMEs. New suites212,596 prefix/query/product/frequency/search assertions and18,613 difference/sweep assertions passed, raising total to **1,831,264 explicit assertions**. All22 Mermaid blocks parsed with11.12.2. No online acceptance is claimed.
+
+Six A–O lessons cover16 topics, with shared canonical ArrayFamilies.prefix2D/rectangleSum instruction/tests. New sources implement suffix/running/XOR/frequency/equilibrium indexes, checked products, exact zero-aware BigInteger products, nonnegative prefix lower bounds, checked atomic1D/2D differences and half-open grouped sweeps. Oracles directly rescan ranges/cells, multiply products, count unit coverage and check failed-update atomicity. Full-MAX/MIN grids verify cancellation-safe reconstruction; a long-domain interval verifies exact union2^64−1. Growing product bit costs, bounded internal difference representation, target-overflow policy and static/dynamic distinctions are explicit.
+
+One CP union-sweep source retrieved/read;28 receipts total. Secondary pool698; curated400 remains100/220/80 reported difficulties with0 official verifications/access unknown. Coverage511 catalogued+162 base-lesson/test+4 traversal-lesson/test;166/677≈24.5% linked topics, no fully complete entries. [Raw Java log](research/java17-validation.log).

@@ -24,8 +24,7 @@
 | [52. N-Queens II](https://leetcode.com/problems/n-queens-ii/) | Hard | Backtracking, Algorithm X | Advanced | 56 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
 | [126. Word Ladder II](https://leetcode.com/problems/word-ladder-ii/) | Hard | Breadth-First Search, Hash Table, String, Backtracking, Bidirectional Search | Advanced | 64 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
 | [254. Factor Combinations 🔒](https://leetcode.com/problems/factor-combinations/) | Medium | Backtracking, Prime Factorization | Recommended | 65 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
-| [267. Palindrome Permutation II 🔒](https://leetcode.com/problems/palindrome-permutation-ii/) | Medium | Hash Table, String, Backtracking | Recommended | 60 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
-| [282. Expression Add Operators](https://leetcode.com/problems/expression-add-operators/) | Hard | Math, String, Backtracking | Advanced | 59 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
-| [301. Remove Invalid Parentheses](https://leetcode.com/problems/remove-invalid-parentheses/) | Hard | Breadth-First Search, String, Backtracking | Advanced | 61 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
+| [282. Expression Add Operators](https://leetcode.com/problems/expression-add-operators/) | Hard | Math, String, Backtracking | Advanced | 60 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
+| [301. Remove Invalid Parentheses](https://leetcode.com/problems/remove-invalid-parentheses/) | Hard | Breadth-First Search, String, Backtracking | Advanced | 59 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

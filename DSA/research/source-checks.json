@@ -209,5 +209,13 @@
     "http_status": 200,
     "bytes": 6997,
     "sha256": "74787644b643d217ca723c3d8564b93a499d652d579a4589b9cda481b4a5ac94"
+  },
+  {
+    "label": "CP segment union sweep",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/geometry/length-of-segments-union.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 1460,
+    "sha256": "681745faee6cc72fddec81a2931eafbaa13c7b8f8f290f8f96419d9099a80681"
   }
 ]

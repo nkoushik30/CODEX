@@ -4,8 +4,8 @@
 
 | ID and title | Reported difficulty* | Pattern | Priority | First day | Lesson | Solution | Status |
 |---|---|---|---|---:|---|---|---|
-| [134. Gas Station](https://leetcode.com/problems/gas-station/) | Medium | Greedy, Array | Must Do | 58 | [Lesson](../17-greedy/README.md) | Not yet authored | Not Started |
-| [135. Candy](https://leetcode.com/problems/candy/) | Hard | Greedy, Array | Must Do | 62 | [Lesson](../17-greedy/README.md) | Not yet authored | Not Started |
-| [330. Patching Array](https://leetcode.com/problems/patching-array/) | Hard | Greedy, Array | Advanced | 57 | [Lesson](../17-greedy/README.md) | Not yet authored | Not Started |
+| [134. Gas Station](https://leetcode.com/problems/gas-station/) | Medium | Greedy, Array | Must Do | 61 | [Lesson](../17-greedy/README.md) | Not yet authored | Not Started |
+| [135. Candy](https://leetcode.com/problems/candy/) | Hard | Greedy, Array | Must Do | 58 | [Lesson](../17-greedy/README.md) | Not yet authored | Not Started |
+| [330. Patching Array](https://leetcode.com/problems/patching-array/) | Hard | Greedy, Array | Advanced | 62 | [Lesson](../17-greedy/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

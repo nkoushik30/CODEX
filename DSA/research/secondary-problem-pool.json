@@ -11962,6 +11962,25 @@
       "header_sha256": "4c2745588c12a3e7e75681d59e3588c5588a5b6ae90ba0514d67d108639106ca"
     },
     {
+      "id": 1292,
+      "title": "Maximum Side Length of a Square with Sum Less than or Equal to Threshold",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold/",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Matrix",
+        "Prefix Sum"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/1200-1299/1292.Maximum%20Side%20Length%20of%20a%20Square%20with%20Sum%20Less%20than%20or%20Equal%20to%20Threshold/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "aad2d051295b3be8bb50c21ceb06d0699db30cf7ddce9af31328ec91da05b15c"
+    },
+    {
       "id": 1293,
       "title": "Shortest Path in a Grid with Obstacles Elimination",
       "difficulty": "Hard",
@@ -11980,6 +11999,24 @@
       "header_sha256": "45038ef59a8967f7ba8ded104fc2f54c75a718431e8f74ded46a01a472006970"
     },
     {
+      "id": 1310,
+      "title": "XOR Queries of a Subarray",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/xor-queries-of-a-subarray/",
+      "topics": [
+        "Bit Manipulation",
+        "Array",
+        "Prefix Sum"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/1300-1399/1310.XOR%20Queries%20of%20a%20Subarray/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "d960877b65b46335b062fec76ed7f6ea8190e845c2b65c1c007648d72ca0996b"
+    },
+    {
       "id": 1312,
       "title": "Minimum Insertion Steps to Make a String Palindrome",
       "difficulty": "Hard",
@@ -11995,6 +12032,24 @@
       "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
       "source_checked": "2026-12-09",
       "header_sha256": "588416780ed3a39dc52fd103aa0371175b2a2274238b6734ca6956876aff6b99"
+    },
+    {
+      "id": 1314,
+      "title": "Matrix Block Sum",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/matrix-block-sum/",
+      "topics": [
+        "Array",
+        "Matrix",
+        "Prefix Sum"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/1300-1399/1314.Matrix%20Block%20Sum/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "ea039624e45246dadb665d046c82012b83c6ec5cabf751ac3387e92ff6dfa194"
     },
     {
       "id": 1316,
@@ -12217,6 +12272,23 @@
       "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
       "source_checked": "2026-12-09",
       "header_sha256": "b8a503677377b44ab0a6e0a01aec6d88aef819a0e81dbaf1192280967ac60698"
+    },
+    {
+      "id": 1480,
+      "title": "Running Sum of 1d Array",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/running-sum-of-1d-array/",
+      "topics": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/1400-1499/1480.Running%20Sum%20of%201d%20Array/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "3e450f300aad400fe73ed8a073e2b5145999ca745227f407196cc81a7115330b"
     },
     {
       "id": 1489,
@@ -12881,6 +12953,24 @@
       "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
       "source_checked": "2026-12-09",
       "header_sha256": "3bb0c51b4cf2f88b8cf621f499a94ffaac3ae627e7e6aea9a00ea48aeab7473c"
+    },
+    {
+      "id": 2536,
+      "title": "Increment Submatrices by One",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/increment-submatrices-by-one/",
+      "topics": [
+        "Array",
+        "Matrix",
+        "Prefix Sum"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/2500-2599/2536.Increment%20Submatrices%20by%20One/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "d57c5ff48bcbe7958c63be38c68434f3479c379e5c58f7c3645c6fc4aa0ac8be"
     }
   ],
   "errors": []

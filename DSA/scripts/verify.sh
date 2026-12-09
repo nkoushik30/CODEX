@@ -65,6 +65,6 @@ JAVA
         "${java_command[@]}" -cp "$isolated" JudgeChecks
     fi
     wrappers=$((wrappers+1))
-done < <(find "$handbook_dir" -path '*/leetcode-solutions/*' \( -name Solution.java -o -name NumMatrix.java -o -name LRUCache.java -o -name RandomizedSet.java \) -print0 | sort -z)
+done < <(find "$handbook_dir" -path '*/leetcode-solutions/*' \( -name Solution.java -o -name NumMatrix.java -o -name NumArray.java -o -name LRUCache.java -o -name RandomizedSet.java \) -print0 | sort -z)
 printf 'Standalone examples compiled and executed: %s; isolated judge wrappers compiled: %s\n' "$sources" "$wrappers"
 python3 "$handbook_dir/scripts/audit.py"
