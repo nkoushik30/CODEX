@@ -10,8 +10,8 @@ Understand **DSA learning methodology.**; read the linked chapter, draw its chan
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [417. Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Medium | Depth-First Search, Breadth-First Search, Array, Matrix | Not Started |
-| [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Hash Table, String, Sliding Window | Not Started |
+| [54. Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Array, Matrix, Simulation | Not Started |
+| [424. Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | Hash Table, String, Sliding Window | Not Started |
 
 Revision: write initial expectations and mistake journal. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -23,9 +23,9 @@ Understand **Algorithm characteristics.**; read the linked chapter, draw its cha
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [57. Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | Array | Not Started |
-| [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers, String | Not Started |
-| [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | Two Pointers, String, Dynamic Programming, Manacher | Not Started |
+| [994. Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | Medium | Breadth-First Search, Array, Matrix | Not Started |
+| [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table, String, Sorting | Not Started |
+| [647. Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Medium | Two Pointers, String, Dynamic Programming | Not Started |
 
 Revision: day 1 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -37,9 +37,9 @@ Understand **Time complexity.**; read the linked chapter, draw its changing stat
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [733. Flood Fill](https://leetcode.com/problems/flood-fill/) | Easy | Depth-First Search, Breadth-First Search, Array, Matrix | Not Started |
-| [59. Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/) | Medium | Array, Matrix, Simulation | Not Started |
-| [76. Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | Hard | Hash Table, String, Sliding Window | Not Started |
+| [57. Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | Array | Not Started |
+| [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers, String | Not Started |
+| [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | Two Pointers, String, Dynamic Programming, Manacher | Not Started |
 
 Revision: day 2 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -51,9 +51,8 @@ Understand **Space complexity.**; read the linked chapter, draw its changing sta
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [994. Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | Medium | Breadth-First Search, Array, Matrix | Not Started |
-| [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table, String, Sorting | Not Started |
-| [647. Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Medium | Two Pointers, String, Dynamic Programming | Not Started |
+| [417. Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Medium | Depth-First Search, Breadth-First Search, Array, Matrix | Not Started |
+| [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Hash Table, String, Sliding Window | Not Started |
 
 Revision: day 3 notes/problems, day 1 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -65,8 +64,8 @@ Understand **Big O, Omega and Theta.**; read the linked chapter, draw its changi
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [54. Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Array, Matrix, Simulation | Not Started |
-| [424. Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | Hash Table, String, Sliding Window | Not Started |
+| [59. Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/) | Medium | Array, Matrix, Simulation | Not Started |
+| [76. Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | Hard | Hash Table, String, Sliding Window | Not Started |
 
 Revision: day 4 notes/problems, day 2 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -507,8 +506,8 @@ Understand **Kruskal's algorithm.**; read the linked chapter, draw its changing 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [108. Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | Easy | Tree, Binary Search Tree, Array, Divide and Conquer, Binary Tree | Not Started |
-| [130. Surrounded Regions](https://leetcode.com/problems/surrounded-regions/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Array, Matrix | Not Started |
-| [547. Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Graph | Not Started |
+| [210. Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Medium | Depth-First Search, Breadth-First Search, Graph, Topological Sort | Not Started |
+| [1192. Critical Connections in a Network](https://leetcode.com/problems/critical-connections-in-a-network/) | Hard | Depth-First Search, Graph, Bridge, Biconnected Component | Not Started |
 
 Revision: day 33 notes/problems, day 31 notes/problems, day 27 notes/problems, day 20 notes/problems, day 4 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -521,8 +520,8 @@ Understand **Disjoint Set Union.**; read the linked chapter, draw its changing s
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [109. Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | Medium | Tree, Binary Search Tree, Linked List, Divide and Conquer, Binary Tree | Not Started |
-| [207. Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | Depth-First Search, Breadth-First Search, Graph, Topological Sort, Directed Acyclic Graph | Not Started |
-| [1584. Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) | Medium | Union Find, Graph, Array, Kruskal, Minimum Spanning Tree, Prim, Borůvka | Not Started |
+| [133. Clone Graph](https://leetcode.com/problems/clone-graph/) | Medium | Depth-First Search, Breadth-First Search, Graph, Hash Table | Not Started |
+| [1631. Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Array, Binary Search, Matrix, Dijkstra, Heap (Priority Queue) | Not Started |
 
 Revision: day 34 notes/problems, day 32 notes/problems, day 28 notes/problems, day 21 notes/problems, day 5 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -537,8 +536,8 @@ Understand **Union by rank.**; read the linked chapter, draw its changing state,
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [99. Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | Not Started |
-| [200. Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Array, Matrix | Not Started |
-| [787. Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium | Depth-First Search, Breadth-First Search, Graph, Dynamic Programming, Shortest Path, Heap (Priority Queue) | Not Started |
+| [733. Flood Fill](https://leetcode.com/problems/flood-fill/) | Easy | Depth-First Search, Breadth-First Search, Array, Matrix | Not Started |
+| [743. Network Delay Time](https://leetcode.com/problems/network-delay-time/) | Medium | Depth-First Search, Breadth-First Search, Graph, Shortest Path, Dijkstra, Heap (Priority Queue) | Not Started |
 
 Revision: day 35 notes/problems, day 33 notes/problems, day 29 notes/problems, day 22 notes/problems, day 6 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -551,8 +550,8 @@ Understand **Union by size.**; read the linked chapter, draw its changing state,
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | Array, Divide and Conquer, Quickselect, Sorting, Heap (Priority Queue) | Not Started |
-| [133. Clone Graph](https://leetcode.com/problems/clone-graph/) | Medium | Depth-First Search, Breadth-First Search, Graph, Hash Table | Not Started |
-| [1631. Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Array, Binary Search, Matrix, Dijkstra, Heap (Priority Queue) | Not Started |
+| [200. Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Array, Matrix | Not Started |
+| [787. Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium | Depth-First Search, Breadth-First Search, Graph, Dynamic Programming, Shortest Path, Heap (Priority Queue) | Not Started |
 
 Revision: day 36 notes/problems, day 34 notes/problems, day 30 notes/problems, day 23 notes/problems, day 7 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -565,8 +564,8 @@ Understand **Path compression.**; read the linked chapter, draw its changing sta
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [347. Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | Array, Hash Table, Divide and Conquer, Bucket Sort, Counting, Quickselect, Sorting, Heap (Priority Queue) | Not Started |
-| [210. Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Medium | Depth-First Search, Breadth-First Search, Graph, Topological Sort | Not Started |
-| [1192. Critical Connections in a Network](https://leetcode.com/problems/critical-connections-in-a-network/) | Hard | Depth-First Search, Graph, Bridge, Biconnected Component | Not Started |
+| [207. Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | Depth-First Search, Breadth-First Search, Graph, Topological Sort, Directed Acyclic Graph | Not Started |
+| [1584. Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) | Medium | Union Find, Graph, Array, Kruskal, Minimum Spanning Tree, Prim, Borůvka | Not Started |
 
 Revision: day 37 notes/problems, day 35 notes/problems, day 31 notes/problems, day 24 notes/problems, day 8 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -579,7 +578,8 @@ Understand **Strongly connected components.**; read the linked chapter, draw its
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [295. Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | Hard | Design, Two Pointers, Data Stream, Sorting, Heap (Priority Queue) | Not Started |
-| [684. Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Graph | Not Started |
+| [130. Surrounded Regions](https://leetcode.com/problems/surrounded-regions/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Array, Matrix | Not Started |
+| [547. Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Graph | Not Started |
 
 Revision: day 38 notes/problems, day 36 notes/problems, day 32 notes/problems, day 25 notes/problems, day 9 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -592,7 +592,7 @@ Understand **Kosaraju's algorithm.**; read the linked chapter, draw its changing
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [621. Task Scheduler](https://leetcode.com/problems/task-scheduler/) | Medium | Greedy, Array, Hash Table, Counting, Sorting, Heap (Priority Queue) | Not Started |
-| [743. Network Delay Time](https://leetcode.com/problems/network-delay-time/) | Medium | Depth-First Search, Breadth-First Search, Graph, Shortest Path, Dijkstra, Heap (Priority Queue) | Not Started |
+| [684. Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Graph | Not Started |
 
 Revision: day 39 notes/problems, day 37 notes/problems, day 33 notes/problems, day 26 notes/problems, day 10 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -826,7 +826,7 @@ Understand **Ordered sets.**; read the linked chapter, draw its changing state, 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [168. Excel Sheet Column Title](https://leetcode.com/problems/excel-sheet-column-title/) | Easy | Math, String | Not Started |
-| [417. Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Medium | Depth-First Search, Breadth-First Search, Array, Matrix | Not Started |
+| [54. Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Array, Matrix, Simulation | Not Started |
 
 Revision: day 55 notes/problems, day 53 notes/problems, day 49 notes/problems, day 42 notes/problems, day 26 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -854,7 +854,7 @@ Understand **Sliding window templates.**; read the linked chapter, draw its chan
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [327. Count of Range Sum](https://leetcode.com/problems/count-of-range-sum/) | Hard | Binary Indexed Tree, Segment Tree, Array, Binary Search, Divide and Conquer, Ordered Set, Treap, Merge Sort | Not Started |
-| [417. Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Medium | Depth-First Search, Breadth-First Search, Array, Matrix | Not Started |
+| [54. Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Array, Matrix, Simulation | Not Started |
 
 Revision: day 57 notes/problems, day 55 notes/problems, day 51 notes/problems, day 44 notes/problems, day 28 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -866,8 +866,8 @@ Understand **Tree traversal templates.**; read the linked chapter, draw its chan
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [417. Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Medium | Depth-First Search, Breadth-First Search, Array, Matrix | Not Started |
-| [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Hash Table, String, Sliding Window | Not Started |
+| [54. Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Array, Matrix, Simulation | Not Started |
+| [424. Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | Hash Table, String, Sliding Window | Not Started |
 
 Revision: day 58 notes/problems, day 56 notes/problems, day 52 notes/problems, day 45 notes/problems, day 29 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -879,8 +879,8 @@ Understand **Backtracking templates.**; read the linked chapter, draw its changi
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [417. Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Medium | Depth-First Search, Breadth-First Search, Array, Matrix | Not Started |
-| [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Hash Table, String, Sliding Window | Not Started |
+| [54. Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Array, Matrix, Simulation | Not Started |
+| [424. Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | Hash Table, String, Sliding Window | Not Started |
 
 Revision: day 59 notes/problems, day 57 notes/problems, day 53 notes/problems, day 46 notes/problems, day 30 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 

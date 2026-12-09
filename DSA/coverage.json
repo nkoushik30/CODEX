@@ -5127,15 +5127,11 @@
       "topic_id": "18-01",
       "topic": "Graph terminology.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/05-model-construction/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5143,15 +5139,11 @@
       "topic_id": "18-02",
       "topic": "Directed and undirected graphs.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/05-model-construction/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5159,15 +5151,11 @@
       "topic_id": "18-03",
       "topic": "Weighted and unweighted graphs.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/05-model-construction/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5175,15 +5163,11 @@
       "topic_id": "18-04",
       "topic": "Cyclic and acyclic graphs.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/05-model-construction/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5191,15 +5175,11 @@
       "topic_id": "18-05",
       "topic": "Connected and disconnected graphs.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/05-model-construction/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5207,15 +5187,11 @@
       "topic_id": "18-06",
       "topic": "Adjacency matrix.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/05-model-construction/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5223,15 +5199,11 @@
       "topic_id": "18-07",
       "topic": "Adjacency list.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/05-model-construction/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5239,15 +5211,11 @@
       "topic_id": "18-08",
       "topic": "Edge list.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/05-model-construction/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5255,15 +5223,11 @@
       "topic_id": "18-09",
       "topic": "Graph construction.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/05-model-construction/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5271,15 +5235,11 @@
       "topic_id": "18-10",
       "topic": "Breadth-first search.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/06-bfs-dfs/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5287,15 +5247,11 @@
       "topic_id": "18-11",
       "topic": "Depth-first search.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/06-bfs-dfs/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5303,15 +5259,11 @@
       "topic_id": "18-12",
       "topic": "Connected components.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/07-components-cycles-coloring/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5319,15 +5271,11 @@
       "topic_id": "18-13",
       "topic": "Flood fill.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/10-grid-graphs/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5335,15 +5283,11 @@
       "topic_id": "18-14",
       "topic": "Grid-based graph problems.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/10-grid-graphs/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5351,15 +5295,11 @@
       "topic_id": "18-15",
       "topic": "Multi-source BFS.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/10-grid-graphs/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5367,15 +5307,11 @@
       "topic_id": "18-16",
       "topic": "Bidirectional BFS.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/11-bidirectional-bfs/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5383,15 +5319,11 @@
       "topic_id": "18-17",
       "topic": "Cycle detection in undirected graphs.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/07-components-cycles-coloring/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5399,15 +5331,11 @@
       "topic_id": "18-18",
       "topic": "Cycle detection in directed graphs.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/08-topological-order/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5415,15 +5343,11 @@
       "topic_id": "18-19",
       "topic": "Bipartite graphs.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/07-components-cycles-coloring/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5431,15 +5355,14 @@
       "topic_id": "18-20",
       "topic": "Graph coloring.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/07-components-cycles-coloring/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
+      ],
+      "related_lessons": [
+        "16-backtracking/08-graph-constraints-bound/README.md"
       ]
     },
     {
@@ -5447,15 +5370,11 @@
       "topic_id": "18-21",
       "topic": "Topological sorting.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/08-topological-order/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5463,15 +5382,11 @@
       "topic_id": "18-22",
       "topic": "Kahn's algorithm.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/08-topological-order/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5479,15 +5394,11 @@
       "topic_id": "18-23",
       "topic": "DFS-based topological sort.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/08-topological-order/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5495,15 +5406,11 @@
       "topic_id": "18-24",
       "topic": "Shortest paths in unweighted graphs.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/06-bfs-dfs/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5511,15 +5418,11 @@
       "topic_id": "18-25",
       "topic": "Shortest paths in DAGs.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/09-exact-weighted-paths/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5527,15 +5430,11 @@
       "topic_id": "18-26",
       "topic": "Dijkstra's algorithm.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/09-exact-weighted-paths/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5567,15 +5466,15 @@
       "topic_id": "18-29",
       "topic": "Negative edge weights.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/09-exact-weighted-paths/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
+      ],
+      "related_lessons": [
+        "18-graphs/01-bellman-ford/README.md",
+        "18-graphs/02-floyd-warshall/README.md"
       ]
     },
     {
@@ -5583,15 +5482,15 @@
       "topic_id": "18-30",
       "topic": "Negative cycle detection.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/09-exact-weighted-paths/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
+      ],
+      "related_lessons": [
+        "18-graphs/01-bellman-ford/README.md",
+        "18-graphs/02-floyd-warshall/README.md"
       ]
     },
     {
@@ -5647,15 +5546,11 @@
       "topic_id": "18-35",
       "topic": "Disjoint Set Union.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/12-dsu/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5663,15 +5558,11 @@
       "topic_id": "18-36",
       "topic": "Union by rank.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/12-dsu/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5679,15 +5570,11 @@
       "topic_id": "18-37",
       "topic": "Union by size.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/12-dsu/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5695,15 +5582,11 @@
       "topic_id": "18-38",
       "topic": "Path compression.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/12-dsu/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {

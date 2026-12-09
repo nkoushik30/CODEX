@@ -32,3 +32,18 @@ DSU uses path compression and union by size; amortized operations are O(α(n)). 
 - [0–1 BFS](03-zero-one-bfs/README.md)
 
 - [Kruskal and Prim minimum spanning forests](04-minimum-spanning-forests/README.md)
+
+## Graph foundations and exact path APIs
+
+- [Graph terminology and immutable multigraph construction](05-model-construction/README.md)
+- [FIFO distances and recursive-style iterative DFS](06-bfs-dfs/README.md)
+- [Components, multigraph cycles and bipartite coloring](07-components-cycles-coloring/README.md)
+- [Kahn indegrees and DFS reverse postorder](08-topological-order/README.md)
+- [Exact DAG paths, heap Dijkstra and negative-weight boundaries](09-exact-weighted-paths/README.md)
+- [Flood fill, islands and multisource grid distances](10-grid-graphs/README.md)
+- [Bidirectional BFS with complete layers and reverse edges](11-bidirectional-bfs/README.md)
+- [Disjoint sets with rank, size and full path compression](12-dsu/README.md)
+
+GraphCore is an immutable directed/undirected multigraph with explicit edge IDs, loops and parallel edges. New exact DAG/Dijkstra APIs use BigInteger distances/null unreachable; prior introductory/fixed-width examples remain preserved with their own contracts. GridGraphs provides copy-preserving implicit-grid algorithms. DisjointSets provides both rank and size balancing. All sources have mains; compile examples/tests together with genuine Java17.
+
+[Foundation exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Judge adapters](leetcode-solutions/README.md). Other advanced graph topics remain explicit coverage-ledger obligations; these additions do not claim all55 graph topics are complete.

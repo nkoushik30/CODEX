@@ -53,3 +53,35 @@ This is the same cut-property greedy proof as heap Prim. A V-vertex graph uses O
 ## Local validation scope
 
 The extension suite checks250 generated path graphs with negative-edge DAGs/nonnegative cycles,200 tiny grids against exhaustive simple-path search, and200 dense forests against Kruskal plus independent selected-forest BFS verification. It includes source/global negative-cycle scope, zero-cost next-hop cycles and self-loop rejection. These are local executions; no online judge submissions are claimed.
+
+## 5. Graph model
+
+Parallel0–1 IDs0/1 create two arcs each direction; loop1 creates two more row1 incidences. Matrix[[0,2],[2,2]], degrees2/4. Records contain immutable primitive values, so freezing list structure suffices for ownership. A DAG is directed acyclic; an undirected forest is a union of trees. Neither term can replace the other without changing direction semantics.
+
+## 6. BFS and DFS
+
+Sources0/3 in the lesson graph produce distances[0,1,1,0,-1]. Vertex3's parent is itself, so its path is[3] rather than a path through0. Copies prevent caller edits from corrupting later path queries. For edges0→1,1→2,2→3,0→3 in that neighbor order, DFS first follows length3 to3; BFS finds direct length1. FIFO first discovery minimizes edges; recursive preorder does not.
+
+## 7. Components and coloring
+
+When DFS enters1 from0 by edge0, only edge0 is skipped on return; edge1 between the same vertices closes the2-edge multigraph cycle. A square0–1–2–3–0 is cyclic but has colors0/1/0/1. Undirected connectivity uses unoriented reachability; weak directed connectivity ignores direction; strong connectivity requires paths both ways. A directed chain is weakly connected but has singleton SCCs.
+
+## 8. Topological order
+
+Two parallel0→1 arcs give indegree1=2. Emitting0 decrements twice and queues1 only at0, not after the first decrement. Gray means the vertex remains on the active DFS path, so an edge to it closes a cycle. Black means its descendants finished; an edge to black may simply be a DAG dependency. The outer loop/root queue must cover disconnected vertices, including an otherwise hidden cycle.
+
+## 9. Weighted paths
+
+DAG0→1=4,0→2=5,1→2=−2 yields[0,4,2]. In the nonnegative lesson graph, d1 starts4 and improves2 via2; pending distance4 is discarded later. Two MAX edges have exact sum18446744073709551614; null represents unreachable separately. Bellman source detection only reports cycles reachable from that source; a super-source reaches every component for a global check. Negative edges without negative cycles can still have finite minima.
+
+## 10. Grid graphs
+
+[[1,0],[0,1]] has two four-connected islands. Same-color replacement must return its deep copy early or use separate marks; otherwise recoloring does not distinguish discovered cells and repeated queueing can occur. A key/door problem needs state(cell,keyMask): visiting a cell before acquiring a key must not suppress a later visit with that key. Manhattan distance is only a lower bound when obstacles block direct routes.
+
+## 11. Bidirectional BFS
+
+On0→1→2→3, the smaller-frontier tie chooses forward each time, discovering layers1/2/3 and best3; next depth sum3 proves termination. Different per-side depths are safe because each side still completes one whole layer before updating its depth. Target traversal must follow incoming original edges. Reversing directed adjacency costs O(V+E) time/storage; the undirected immutable reverse can reuse the same object. Concatenated meeting paths may be walks, but still provide a valid upper bound.
+
+## 12. DSU
+
+Rank merges0/1 and2/3 make ranks0=1,2=1; merge0/2 attaches2 to0 and increments rank0 to2. Parent3 remains2 until find3 follows3→2→0 and compresses3 directly to0. Rank stays2 as a historical upper bound. Validate both endpoints before find so an invalid union cannot even cause partial compression. A node attached by size enters a group at least twice as large, so it changes ancestor height O(log n) times; the stronger α(n) amortized theorem also uses compression and a deeper analysis. DSU merges undirected equivalence classes and does not discover directed SCCs.

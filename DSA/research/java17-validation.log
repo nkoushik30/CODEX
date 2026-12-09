@@ -10,7 +10,7 @@ size=9, capacity=16, copied=15
 [Job[priority=-2147483648, name=a], Job[priority=2147483647, name=z]]
 Pair[left=count, right=9]
 ArrayAlgorithms checks passed
-{3=1, 2=1, -1=1, -2=1, -5=1, 4=1}
+{-5=1, -2=1, -1=1, 2=1, 3=1, 4=1}
 [3, -1, 2, -5, 4, -2]
 [1, 3, 12, 0, 0]
 2
@@ -126,7 +126,7 @@ true/[1, 2, 2, 1]
 [1, 1, 3, 4]
 [1, 5, 2, 4, 3]
 [1, 3]
-{1=2, 3=1}
+{3=1, 1=2}
 true/true/true
 1 3 2
 [1, 3]
@@ -252,13 +252,23 @@ JobPlan[profit=142, jobs=[Slotted[slot=1, job=Job[id=2, deadline=2, profit=27]],
 11
 101001
 [65, 66, 67, 65]
+true 4 2
+[0, 0, 0, 0, 4]
 GraphAlgorithms checks passed
+[0, 1, 1, 2, -1]
+[0, 1, 3, 2]
+Optional[[0, 4, 2, 1, 3]]
+[0, 2, 1, 4, null]
+OptionalInt[2]
 [0, 1, 2]
 [0, 1, 2]
 0
 [0, 4, 2, 2305843009213693951]
 [[0, 4, 2, 2305843009213693951], [2305843009213693951, 0, -2, 2305843009213693951], [2305843009213693951, 2305843009213693951, 0, 2305843009213693951], [2305843009213693951, 2305843009213693951, 2305843009213693951, 0]]
 [0, 0, 0]
+2
+[[0, 1, -1], [-1, 2, 1], [-1, -1, 0]]
+[[7, 7, 0], [0, 7, 7], [1, 0, 7]]
 Result[totalWeight=0, edges=[Edge[a=3, b=4, weight=-3], Edge[a=0, b=2, weight=1], Edge[a=1, b=2, weight=2]], components=2]
 Result[totalWeight=0, edges=[Edge[a=0, b=2, weight=1], Edge[a=2, b=1, weight=2], Edge[a=3, b=4, weight=-3]], components=2]
 [0, 2, 4]
@@ -323,8 +333,10 @@ Grid queen-permutation / graph-path / all-walk / Sudoku rollback checks passed: 
 Greedy exact LP-vertex / prefix-tree DP / codec roundtrip checks passed: 11012
 Greedy paths BFS / circular-start / constraint-relaxation checks passed: 87484
 Greedy schedule subset / endpoint-depth / feasible-job checks passed: 26152
+Graph construction / Floyd reach / topo / coloring / exact-distance checks passed: 604265
 Graph extension assertions: 35216; path graphs 250, grids 200, dense forests 200
 Shortest path assertions: 7442; random graphs: 700
+Grid fixed-point / distance relaxation / DSU label-model checks passed: 4714383
 Minimum spanning forest assertions: 1254; exhaustive-subset graphs: 250
 DP extension assertions: 4667; generated cases: 500
 DP assertions: 4024; randomized paired cases: 500
@@ -504,11 +516,19 @@ Greedy adapter 135 interface checks passed
 Greedy adapter 435 interface checks passed
 Greedy adapter 45 interface checks passed
 Greedy adapter 55 interface checks passed
-Standalone examples compiled and executed: 79; isolated judge wrappers compiled: 177
+Graph foundation adapter 200 interface checks passed
+Graph foundation adapter 207 interface checks passed
+Graph foundation adapter 210 interface checks passed
+Graph foundation adapter 547 interface checks passed
+Graph foundation adapter 684 interface checks passed
+Graph foundation adapter 733 interface checks passed
+Graph foundation adapter 743 interface checks passed
+Graph foundation adapter 785 interface checks passed
+Standalone examples compiled and executed: 82; isolated judge wrappers compiled: 185
 {
   "chapters": 27,
-  "readmes": 188,
-  "java_sources_including_tests_wrappers": 490,
+  "readmes": 197,
+  "java_sources_including_tests_wrappers": 511,
   "mermaid_blocks": 32,
   "unique_problems": 400,
   "reported_difficulty_counts": {
@@ -517,14 +537,14 @@ Standalone examples compiled and executed: 79; isolated judge wrappers compiled:
     "Hard": 80
   },
   "officially_verified_problems": 0,
-  "relative_targets_checked": 6845,
-  "heading_fragments_checked": 58,
-  "external_markdown_urls_not_live_verified_by_this_script": 458,
+  "relative_targets_checked": 6976,
+  "heading_fragments_checked": 66,
+  "external_markdown_urls_not_live_verified_by_this_script": 462,
   "required_topics": 677,
   "coverage_status_counts": {
-    "base-lesson-and-tests-present": 411,
+    "base-lesson-and-tests-present": 431,
     "lesson-and-tests-present": 4,
-    "catalogued": 262
+    "catalogued": 242
   },
   "errors": 0
 }

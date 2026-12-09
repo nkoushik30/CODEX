@@ -365,5 +365,37 @@
     "http_status": 200,
     "bytes": 7631,
     "sha256": "f1005a06f339f1057920a1232b5dcb65674de2d27b92e93e31a67d3d6baf24db"
+  },
+  {
+    "label": "CP disjoint_set_union.md",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/data_structures/disjoint_set_union.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 29307,
+    "sha256": "66276bff9758574588d97926c3e15d72b2d2b816efc9e2585197c0e10bf7ab27"
+  },
+  {
+    "label": "CP depth-first-search.md",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/graph/depth-first-search.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 10290,
+    "sha256": "e3c9e7556bd9e1fa20432396083765b1fa079ead1c836855b49033790005fda5"
+  },
+  {
+    "label": "CP topological-sort.md",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/graph/topological-sort.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 6094,
+    "sha256": "1a77f0a8b2e2ca7998da4bfb0252564b9f8af7d2aa41d18873ca136474743d22"
+  },
+  {
+    "label": "CP dijkstra.md",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/graph/dijkstra.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 12954,
+    "sha256": "3a575e168cc4ed753252a2e2e3d2f7e6bf486eb19260ccdece952b261b06674d"
   }
 ]
