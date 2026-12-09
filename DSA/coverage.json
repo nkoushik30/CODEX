@@ -8404,9 +8404,9 @@
       "lesson": "20-tries/01-counting-trie/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
-        "autocomplete/wildcard extension solutions",
         "official metadata/access verification",
-        "practice table editorial refinement"
+        "practice table editorial refinement",
+        "separate advanced trie variants remain outside this base lesson"
       ]
     },
     {
@@ -8417,9 +8417,9 @@
       "lesson": "20-tries/01-counting-trie/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
-        "autocomplete/wildcard extension solutions",
         "official metadata/access verification",
-        "practice table editorial refinement"
+        "practice table editorial refinement",
+        "separate advanced trie variants remain outside this base lesson"
       ]
     },
     {
@@ -8430,9 +8430,9 @@
       "lesson": "20-tries/01-counting-trie/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
-        "autocomplete/wildcard extension solutions",
         "official metadata/access verification",
-        "practice table editorial refinement"
+        "practice table editorial refinement",
+        "separate advanced trie variants remain outside this base lesson"
       ]
     },
     {
@@ -8459,9 +8459,9 @@
       "lesson": "20-tries/01-counting-trie/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
-        "autocomplete/wildcard extension solutions",
         "official metadata/access verification",
-        "practice table editorial refinement"
+        "practice table editorial refinement",
+        "separate advanced trie variants remain outside this base lesson"
       ]
     },
     {
@@ -8472,9 +8472,9 @@
       "lesson": "20-tries/01-counting-trie/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
-        "autocomplete/wildcard extension solutions",
         "official metadata/access verification",
-        "practice table editorial refinement"
+        "practice table editorial refinement",
+        "separate advanced trie variants remain outside this base lesson"
       ]
     },
     {
@@ -8485,9 +8485,9 @@
       "lesson": "20-tries/01-counting-trie/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
-        "autocomplete/wildcard extension solutions",
         "official metadata/access verification",
-        "practice table editorial refinement"
+        "practice table editorial refinement",
+        "separate advanced trie variants remain outside this base lesson"
       ]
     },
     {
@@ -8498,9 +8498,9 @@
       "lesson": "20-tries/01-counting-trie/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
-        "autocomplete/wildcard extension solutions",
         "official metadata/access verification",
-        "practice table editorial refinement"
+        "practice table editorial refinement",
+        "separate advanced trie variants remain outside this base lesson"
       ]
     },
     {
@@ -8511,9 +8511,9 @@
       "lesson": "20-tries/01-counting-trie/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
-        "autocomplete/wildcard extension solutions",
         "official metadata/access verification",
-        "practice table editorial refinement"
+        "practice table editorial refinement",
+        "separate advanced trie variants remain outside this base lesson"
       ]
     },
     {
@@ -8524,9 +8524,9 @@
       "lesson": "20-tries/01-counting-trie/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
-        "autocomplete/wildcard extension solutions",
         "official metadata/access verification",
-        "practice table editorial refinement"
+        "practice table editorial refinement",
+        "separate advanced trie variants remain outside this base lesson"
       ]
     },
     {
@@ -8534,15 +8534,12 @@
       "topic_id": "20-11",
       "topic": "Autocomplete.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/01-counting-trie/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "official metadata/access verification",
+        "practice table editorial refinement",
+        "separate advanced trie variants remain outside this base lesson"
       ]
     },
     {
@@ -8566,15 +8563,12 @@
       "topic_id": "20-13",
       "topic": "Wildcard word search.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/01-counting-trie/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "official metadata/access verification",
+        "practice table editorial refinement",
+        "separate advanced trie variants remain outside this base lesson"
       ]
     },
     {

@@ -26,7 +26,7 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | [17-greedy](17-greedy/README.md) | 20 | 0 | 0 |
 | [18-graphs](18-graphs/README.md) | 55 | 6 | 0 |
 | [19-dynamic-programming](19-dynamic-programming/README.md) | 56 | 2 | 0 |
-| [20-tries](20-tries/README.md) | 27 | 9 | 0 |
+| [20-tries](20-tries/README.md) | 27 | 11 | 0 |
 | [21-bit-manipulation](21-bit-manipulation/README.md) | 21 | 0 | 0 |
 | [22-mathematics](22-mathematics/README.md) | 26 | 0 | 0 |
 | [23-advanced-data-structures](23-advanced-data-structures/README.md) | 23 | 0 | 0 |
@@ -565,19 +565,19 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | 19-54 | Game theory DP. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 19-55 | Rerooting DP. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 19-56 | DP optimization techniques. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 20-01 | Prefix trees. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; autocomplete/wildcard extension solutions; official metadata/access verification; practice table editorial refinement |
-| 20-02 | Trie node structure. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; autocomplete/wildcard extension solutions; official metadata/access verification; practice table editorial refinement |
-| 20-03 | Array-based trie. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; autocomplete/wildcard extension solutions; official metadata/access verification; practice table editorial refinement |
+| 20-01 | Prefix trees. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; official metadata/access verification; practice table editorial refinement; separate advanced trie variants remain outside this base lesson |
+| 20-02 | Trie node structure. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; official metadata/access verification; practice table editorial refinement; separate advanced trie variants remain outside this base lesson |
+| 20-03 | Array-based trie. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; official metadata/access verification; practice table editorial refinement; separate advanced trie variants remain outside this base lesson |
 | 20-04 | HashMap-based trie. | [Chapter catalog](20-tries/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 20-05 | Word insertion. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; autocomplete/wildcard extension solutions; official metadata/access verification; practice table editorial refinement |
-| 20-06 | Word searching. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; autocomplete/wildcard extension solutions; official metadata/access verification; practice table editorial refinement |
-| 20-07 | Prefix searching. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; autocomplete/wildcard extension solutions; official metadata/access verification; practice table editorial refinement |
-| 20-08 | Word deletion. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; autocomplete/wildcard extension solutions; official metadata/access verification; practice table editorial refinement |
-| 20-09 | Prefix counting. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; autocomplete/wildcard extension solutions; official metadata/access verification; practice table editorial refinement |
-| 20-10 | Word frequency. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; autocomplete/wildcard extension solutions; official metadata/access verification; practice table editorial refinement |
-| 20-11 | Autocomplete. | [Chapter catalog](20-tries/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 20-05 | Word insertion. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; official metadata/access verification; practice table editorial refinement; separate advanced trie variants remain outside this base lesson |
+| 20-06 | Word searching. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; official metadata/access verification; practice table editorial refinement; separate advanced trie variants remain outside this base lesson |
+| 20-07 | Prefix searching. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; official metadata/access verification; practice table editorial refinement; separate advanced trie variants remain outside this base lesson |
+| 20-08 | Word deletion. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; official metadata/access verification; practice table editorial refinement; separate advanced trie variants remain outside this base lesson |
+| 20-09 | Prefix counting. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; official metadata/access verification; practice table editorial refinement; separate advanced trie variants remain outside this base lesson |
+| 20-10 | Word frequency. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; official metadata/access verification; practice table editorial refinement; separate advanced trie variants remain outside this base lesson |
+| 20-11 | Autocomplete. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; official metadata/access verification; practice table editorial refinement; separate advanced trie variants remain outside this base lesson |
 | 20-12 | Dictionary implementation. | [Chapter catalog](20-tries/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 20-13 | Wildcard word search. | [Chapter catalog](20-tries/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 20-13 | Wildcard word search. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; official metadata/access verification; practice table editorial refinement; separate advanced trie variants remain outside this base lesson |
 | 20-14 | Word Search II. | [Chapter catalog](20-tries/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 20-15 | Longest word with valid prefixes. | [Chapter catalog](20-tries/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 20-16 | Longest common prefix. | [Chapter catalog](20-tries/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |

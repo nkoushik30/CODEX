@@ -43,6 +43,38 @@ public final class CountingTrie {
         }
         return true;
     }
+    /** Distinct suggestions in lowercase lexicographic order, including empty word if stored. */
+    public java.util.List<String> autocomplete(String prefix,int limit){
+        if(limit<0)throw new IllegalArgumentException("negative limit");
+        Node node=walk(prefix);java.util.List<String> result=new java.util.ArrayList<>();
+        if(node!=null&&limit>0)collect(node,new StringBuilder(prefix),limit,result);
+        return java.util.List.copyOf(result);
+    }
+    private static void collect(Node node,StringBuilder word,int limit,java.util.List<String> result){
+        if(result.size()==limit)return;
+        if(node.ending>0)result.add(word.toString());
+        for(int edge=0;edge<26&&result.size()<limit;edge++)if(node.children[edge]!=null){
+            word.append((char)('a'+edge));collect(node.children[edge],word,limit,result);word.setLength(word.length()-1);
+        }
+    }
+    /** Dot matches exactly one lowercase character; there is no star/regex syntax. */
+    public boolean matches(String pattern){
+        if(pattern==null)throw new IllegalArgumentException("null pattern");
+        for(int i=0;i<pattern.length();i++){
+            char symbol=pattern.charAt(i);
+            if(symbol!='.'&&(symbol<'a'||symbol>'z'))throw new IllegalArgumentException("invalid wildcard pattern");
+        }
+        return match(root,pattern,0);
+    }
+    private static boolean match(Node node,String pattern,int index){
+        if(index==pattern.length())return node.ending>0;
+        char symbol=pattern.charAt(index);
+        if(symbol!='.'){
+            Node next=node.children[symbol-'a'];return next!=null&&match(next,pattern,index+1);
+        }
+        for(Node next:node.children)if(next!=null&&match(next,pattern,index+1))return true;
+        return false;
+    }
     public static void main(String[] args){
         CountingTrie trie=new CountingTrie();trie.insert("cat");trie.insert("cap");trie.insert("cat");
         System.out.println(trie.prefixCount("ca"));System.out.println(trie.wordCount("cat"));

@@ -72,8 +72,10 @@ java -cp "$build_dir/core" CorePatternsChecks
 mkdir "$build_dir/trie"
 "${compiler[@]}" "${flags[@]}" -d "$build_dir/trie" \
  "$handbook_dir/20-tries/examples/CountingTrie.java" \
- "$handbook_dir/20-tries/tests/CountingTrieChecks.java"
+ "$handbook_dir/20-tries/tests/CountingTrieChecks.java" \
+ "$handbook_dir/20-tries/tests/TrieExtensionsChecks.java"
 java -cp "$build_dir/trie" CountingTrieChecks
+java -cp "$build_dir/trie" TrieExtensionsChecks
 # Isolate duplicate Solution classes and the judge fixture per problem.
 for problem in 144 94 145 102; do
     isolated="$build_dir/judge-$problem"

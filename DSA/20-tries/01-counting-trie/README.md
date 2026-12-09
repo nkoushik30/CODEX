@@ -97,7 +97,7 @@ Maintain a word multiset supporting total occurrences with prefix `ca`, and dele
 1. Implement lexicographic autocomplete with a result limit. After inserting car,cap,cat,cat, prefix ca with limit2 returns `[cap,car]` if output is distinct words; define whether repeated occurrences should duplicate suggestions.
 2. Add wildcard lookup where `.` matches one lowercase character. Test `c.t` true after inserting cat, `c..s` false, and empty pattern against an empty-string insertion. Explain the exponential branching bound in wildcard count.
 
-Separate runnable extension answers remain pending in [SOLUTIONS.md](../SOLUTIONS.md); this lesson remains open in the coverage ledger until they and its practice mapping are completed.
+[Separate extension answers](../SOLUTIONS.md) now include runnable autocomplete and single-character wildcard lookup with independent query-oracle tests. Practice-mapping refinement and official metadata verification still remain open.
 
 ## N — Interview questions
 
