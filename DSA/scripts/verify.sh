@@ -49,12 +49,19 @@ class TreeNode {
     TreeNode(int val) { this.val = val; }
 }
 JAVA
-    judge_sources=("$isolated/TreeNode.java" "$solution")
+    cat > "$isolated/ListNode.java" <<'JAVA'
+class ListNode {
+    int val;
+    ListNode next;
+    ListNode(int val) { this.val = val; }
+}
+JAVA
+    judge_sources=("$isolated/TreeNode.java" "$isolated/ListNode.java" "$solution")
     if [[ -f "$(dirname "$solution")/JudgeChecks.java" ]]; then
         judge_sources+=("$(dirname "$solution")/JudgeChecks.java")
     fi
     "${compiler[@]}" "${flags[@]}" -d "$isolated" "${judge_sources[@]}"
-    if (( ${#judge_sources[@]} == 3 )); then
+    if (( ${#judge_sources[@]} == 4 )); then
         "${java_command[@]}" -cp "$isolated" JudgeChecks
     fi
     wrappers=$((wrappers+1))

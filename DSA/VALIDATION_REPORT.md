@@ -8,8 +8,8 @@ The curriculum is in progress. The topic inventory is complete as a list; instru
 
 - 27 chapter directories and 677 required topic records exist.
 - 400 unique problem candidates are curated from pinned secondary metadata: reported 100 Easy, 220 Medium, 80 Hard. Official verification: 0; access/premium status unknown.
-- 30 standalone example files execute; 50 isolated judge adapters compile, and 46 array/string/hash adapter interface programs execute. Explicit local suites currently total 1,549,063 assertions.
-- Dedicated lessons include all foundation/array/string/hash base topics, four traversal lessons and graph/DP/trie lessons. The ledger has 558 catalogued requirements without dedicated instructional coverage; 119 linked lesson/test entries remain subject to final audit. No row is labeled fully complete.
+- 32 standalone example files execute; 59 isolated judge adapters compile, and 55 adapter interface programs execute. Explicit local suites currently total 1,569,235 assertions.
+- Dedicated lessons include all foundation/array/string/hash/two-pointer base topics, four traversal lessons and graph/DP/trie lessons. The ledger has 543 catalogued requirements without dedicated instructional coverage; 134 linked lesson/test entries remain subject to final audit. No row is labeled fully complete.
 - Complete day-by-day 30/60/90/120-day schedules exist, reusing 100/200/300/400 unique problem candidates respectively. Official metadata/access remains unverified.
 - Actual Java17 platform compilation/runtime validation succeeded on Temurin17.0.21.1 with `--release 17`; historical JDK21 fallback reports below are superseded for the current code.
 
@@ -146,3 +146,11 @@ Executed `DSA_JAVA_HOME=/tmp/dsa-jdk17 bash DSA/scripts/verify.sh`: strict Java1
 Eight detailed A–O hashing lessons cover22 topics. Original int maps implement chaining plus linear/triangular/double probing, full-route bounds, tombstone reuse and separate live/occupied thresholds. Mixed operations compare with HashMap; probe permutations are independently enumerated for powers4..512. Application tests enumerate pairs/triples/ranges and compare count grouping with sorted-string canonicalization. Design tests use map+list recency and set membership models. No timing result or finite random sample is claimed as proof of asymptotic complexity/uniformity.
 
 Eight additional pinned sources were retrieved/read (six OpenJDK collections and two Princeton hash implementations);25 receipts total. The secondary metadata pool has689 records; curated400 remain100/220/80 reported difficulties with0 official verifications, access/premium unknown. Current ledger558 catalogued+115 base-lesson/test+4 traversal-lesson/test;119/677≈17.6% linked instruction, no fully complete entries. Separate manual linked-list LRU and final practice/editorial extensions remain explicit. Raw Java output: [log](research/java17-validation.log).
+
+## Two-pointer instruction and validation checkpoint — 2026-12-09
+
+Executed `DSA_JAVA_HOME=/tmp/dsa-jdk17 bash DSA/scripts/verify.sh` successfully:32 example programs,59 isolated judge sources,55 interface programs and **1,569,235 explicit assertions**. New independent checks:13,530 sum/compaction/merge/area assertions and6,642 fast/slow identity assertions.168 Java files,81 READMEs; all20 Mermaid diagrams parsed with11.12.2. Temporary ListNode and TreeNode fixtures are supplied only inside each isolated judge compile. No fixture is a repository submission dependency.
+
+Five A–O lessons cover15 topics, sharing existing substantive array/string partition/water/palindrome sources with explicit cross-links. Generic copied/sorted k-sum is tested against exhaustive subsets for k2..5, merging against concatenate/sort and area against every endpoint pair. Floyd/middle tests cover all last-link targets through80 nodes using an independent visited-identity oracle, repeated payloads, cycles/self-loops and upper-even middle. Nine conventional adapters have separate interface programs. One CP Floyd reference was retrieved/read,26 receipts total. Curated metadata remains400 official-unverified records; source pool689.
+
+Coverage543 catalogued+130 base-lesson/test+4 traversal-lesson/test;134/677≈19.8% linked instruction with final audit/practice gaps open, no fully complete claim. Raw Java results are saved in [the validation log](research/java17-validation.log).

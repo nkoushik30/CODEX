@@ -4,7 +4,7 @@
 
 | ID and title | Reported difficulty* | Pattern | Priority | First day | Lesson | Solution | Status |
 |---|---|---|---|---:|---|---|---|
-| [287. Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Medium | Bit Manipulation, Array, Two Pointers, Binary Search, Floyd Cycle Detection, Pigeonhole Principle | Recommended | 109 | [Lesson](../21-bit-manipulation/README.md) | Not yet authored | Not Started |
+| [287. Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Medium | Bit Manipulation, Array, Two Pointers, Binary Search, Floyd Cycle Detection, Pigeonhole Principle | Recommended | 109 | [Lesson](../04-two-pointers/05-fast-slow/README.md) | Not yet authored | Not Started |
 | [136. Single Number](https://leetcode.com/problems/single-number/) | Easy | Bit Manipulation, Array | Recommended | 110 | [Lesson](../21-bit-manipulation/README.md) | Not yet authored | Not Started |
 | [137. Single Number II](https://leetcode.com/problems/single-number-ii/) | Medium | Bit Manipulation, Array | Recommended | 105 | [Lesson](../21-bit-manipulation/README.md) | Not yet authored | Not Started |
 | [260. Single Number III](https://leetcode.com/problems/single-number-iii/) | Medium | Bit Manipulation, Array | Recommended | 104 | [Lesson](../21-bit-manipulation/README.md) | Not yet authored | Not Started |

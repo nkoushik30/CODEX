@@ -6,7 +6,7 @@
 |---|---|---|---|---:|---|---|---|
 | [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Recursion, Linked List | Must Do | 35 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
 | [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | Recursion, Linked List | Must Do | 34 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
-| [141. Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | Hash Table, Linked List, Two Pointers, Floyd Cycle Detection | Must Do | 36 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
+| [141. Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | Hash Table, Linked List, Two Pointers, Floyd Cycle Detection | Must Do | 36 | [Lesson](../04-two-pointers/05-fast-slow/README.md) | [Java](../04-two-pointers/leetcode-solutions/141/Solution.java) | Not Started |
 | [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Recursion, Linked List, Math | Must Do | 33 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
 | [19. Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Linked List, Two Pointers | Must Do | 37 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
 | [143. Reorder List](https://leetcode.com/problems/reorder-list/) | Medium | Stack, Recursion, Linked List, Two Pointers | Must Do | 32 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
@@ -16,7 +16,7 @@
 | [460. LFU Cache](https://leetcode.com/problems/lfu-cache/) | Hard | Design, Hash Table, Linked List, Doubly-Linked List | Advanced | 40 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
 | [203. Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | Easy | Recursion, Linked List | Recommended | 35 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
 | [160. Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/) | Easy | Hash Table, Linked List, Two Pointers | Recommended | 34 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
-| [142. Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Medium | Hash Table, Linked List, Two Pointers, Floyd Cycle Detection | Recommended | 36 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
+| [142. Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Medium | Hash Table, Linked List, Two Pointers, Floyd Cycle Detection | Recommended | 36 | [Lesson](../04-two-pointers/05-fast-slow/README.md) | [Java](../04-two-pointers/leetcode-solutions/142/Solution.java) | Not Started |
 | [148. Sort List](https://leetcode.com/problems/sort-list/) | Medium | Linked List, Two Pointers, Divide and Conquer, Sorting, Merge Sort | Recommended | 33 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
 | [25. Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | Recursion, Linked List | Advanced | 37 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
 | [61. Rotate List](https://leetcode.com/problems/rotate-list/) | Medium | Linked List, Two Pointers | Recommended | 32 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
@@ -29,7 +29,8 @@
 | [92. Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Medium | Linked List | Recommended | 36 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
 | [147. Insertion Sort List](https://leetcode.com/problems/insertion-sort-list/) | Medium | Linked List, Sorting | Recommended | 33 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
 | [237. Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/) | Medium | Linked List | Recommended | 37 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
-| [706. Design HashMap](https://leetcode.com/problems/design-hashmap/) | Easy | Design, Array, Hash Table, Linked List, Hash Function | Recommended | 32 | [Lesson](../03-hashing/01-tables-chaining/README.md) | Not yet authored | Not Started |
-| [705. Design HashSet](https://leetcode.com/problems/design-hashset/) | Easy | Design, Array, Hash Table, Linked List, Hash Function | Recommended | 38 | [Lesson](../03-hashing/01-tables-chaining/README.md) | Not yet authored | Not Started |
+| [876. Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy | Linked List, Two Pointers | Recommended | 32 | [Lesson](../04-two-pointers/05-fast-slow/README.md) | [Java](../04-two-pointers/leetcode-solutions/876/Solution.java) | Not Started |
+| [706. Design HashMap](https://leetcode.com/problems/design-hashmap/) | Easy | Design, Array, Hash Table, Linked List, Hash Function | Recommended | 38 | [Lesson](../03-hashing/01-tables-chaining/README.md) | Not yet authored | Not Started |
+| [705. Design HashSet](https://leetcode.com/problems/design-hashset/) | Easy | Design, Array, Hash Table, Linked List, Hash Function | Recommended | 31 | [Lesson](../03-hashing/01-tables-chaining/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

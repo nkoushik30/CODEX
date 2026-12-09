@@ -1185,15 +1185,11 @@
       "topic_id": "04-01",
       "topic": "Opposite-direction pointers.",
       "chapter_path": "04-two-pointers/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "04-two-pointers/01-sorted-sums/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1201,15 +1197,11 @@
       "topic_id": "04-02",
       "topic": "Same-direction pointers.",
       "chapter_path": "04-two-pointers/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "04-two-pointers/02-compaction-partition/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1217,15 +1209,11 @@
       "topic_id": "04-03",
       "topic": "Fast and slow pointers.",
       "chapter_path": "04-two-pointers/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "04-two-pointers/05-fast-slow/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1233,15 +1221,11 @@
       "topic_id": "04-04",
       "topic": "Sorted array problems.",
       "chapter_path": "04-two-pointers/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "04-two-pointers/01-sorted-sums/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1249,15 +1233,11 @@
       "topic_id": "04-05",
       "topic": "Pair sum.",
       "chapter_path": "04-two-pointers/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "04-two-pointers/01-sorted-sums/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1265,15 +1245,11 @@
       "topic_id": "04-06",
       "topic": "Three sum.",
       "chapter_path": "04-two-pointers/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "04-two-pointers/01-sorted-sums/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1281,15 +1257,11 @@
       "topic_id": "04-07",
       "topic": "Four sum.",
       "chapter_path": "04-two-pointers/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "04-two-pointers/01-sorted-sums/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1297,15 +1269,11 @@
       "topic_id": "04-08",
       "topic": "K-sum generalization.",
       "chapter_path": "04-two-pointers/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "04-two-pointers/01-sorted-sums/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1313,15 +1281,11 @@
       "topic_id": "04-09",
       "topic": "Duplicate removal.",
       "chapter_path": "04-two-pointers/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "04-two-pointers/02-compaction-partition/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1329,15 +1293,15 @@
       "topic_id": "04-10",
       "topic": "In-place partitioning.",
       "chapter_path": "04-two-pointers/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "04-two-pointers/02-compaction-partition/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
+      ],
+      "related_lessons": [
+        "01-arrays/01-array-foundations/README.md",
+        "01-arrays/03-partition-selection/README.md"
       ]
     },
     {
@@ -1345,15 +1309,14 @@
       "topic_id": "04-11",
       "topic": "Palindrome checking.",
       "chapter_path": "04-two-pointers/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "04-two-pointers/03-palindromes-water/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
+      ],
+      "related_lessons": [
+        "02-strings/02-frequency-order/README.md"
       ]
     },
     {
@@ -1361,15 +1324,11 @@
       "topic_id": "04-12",
       "topic": "Container with most water.",
       "chapter_path": "04-two-pointers/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "04-two-pointers/03-palindromes-water/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1377,15 +1336,14 @@
       "topic_id": "04-13",
       "topic": "Trapping rainwater.",
       "chapter_path": "04-two-pointers/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "04-two-pointers/03-palindromes-water/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
+      ],
+      "related_lessons": [
+        "01-arrays/07-products-and-water/README.md"
       ]
     },
     {
@@ -1393,15 +1351,11 @@
       "topic_id": "04-14",
       "topic": "Merging sorted sequences.",
       "chapter_path": "04-two-pointers/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "04-two-pointers/04-sorted-merging/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -1409,15 +1363,11 @@
       "topic_id": "04-15",
       "topic": "Pointer movement invariants.",
       "chapter_path": "04-two-pointers/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "04-two-pointers/01-sorted-sums/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {

@@ -193,5 +193,13 @@
     "http_status": 200,
     "bytes": 8733,
     "sha256": "189ecf8591bdf38fbe0f73013611c801ab8fdf9bdcb66b9f00a4ff09b813bb11"
+  },
+  {
+    "label": "CP tortoise and hare",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/others/tortoise_and_hare.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 5243,
+    "sha256": "04e3735a23af43060bc47adee1368e6212e272ff637f54bc92d95b69a724c470"
   }
 ]

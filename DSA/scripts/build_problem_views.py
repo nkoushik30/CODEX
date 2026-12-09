@@ -20,7 +20,7 @@ for i in selected+sorted(byid):
  x=byid[i]
  if i not in chosen and counts[x['difficulty']]<quota[x['difficulty']]:chosen.append(i);counts[x['difficulty']]+=1
 # Keep specific algorithm variants required by authored lessons without changing the quota.
-must_keep={1,15,49,128,146,217,219,380,381,454,525,560,705,706,974,3,5,8,14,20,28,49,76,125,151,187,214,242,344,392,424,443,459,541,647,796,1044,27,75,189,215,217,268,283,48,54,74,240,304,31,41,448,229,986,144,105,114,297,94,98,230,173,99,145,104,543,124,102,107,199,103,787,743,1334,1462,1368,2290,1824,1584,1489,684,198,213,337,740,416,494,322,208,211,212,1268}
+must_keep={11,15,18,26,42,80,88,125,141,142,167,287,876,1,15,49,128,146,217,219,380,381,454,525,560,705,706,974,3,5,8,14,20,28,49,76,125,151,187,214,242,344,392,424,443,459,541,647,796,1044,27,75,189,215,217,268,283,48,54,74,240,304,31,41,448,229,986,144,105,114,297,94,98,230,173,99,145,104,543,124,102,107,199,103,787,743,1334,1462,1368,2290,1824,1584,1489,684,198,213,337,740,416,494,322,208,211,212,1268}
 for item in sorted(must_keep):
     if item in chosen: continue
     assert item in byid, item
@@ -48,6 +48,13 @@ authored_groups.update({
  '03-hashing/06-anagram-groups/README.md':[49],
  '03-hashing/07-consecutive-runs/README.md':[128],
  '03-hashing/08-hash-designs/README.md':[146,380,381],
+})
+authored_groups.update({
+ '04-two-pointers/01-sorted-sums/README.md':[18,167],
+ '04-two-pointers/02-compaction-partition/README.md':[26,80],
+ '04-two-pointers/03-palindromes-water/README.md':[11],
+ '04-two-pointers/04-sorted-merging/README.md':[88],
+ '04-two-pointers/05-fast-slow/README.md':[141,142,876,287],
 })
 authored_lessons={number:path for path,numbers in authored_groups.items() for number in numbers}
 records=[]
