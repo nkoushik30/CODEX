@@ -4629,15 +4629,11 @@
       "topic_id": "16-01",
       "topic": "Decision trees.",
       "chapter_path": "16-backtracking/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "16-backtracking/01-state-undo-pruning/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4645,15 +4641,11 @@
       "topic_id": "16-02",
       "topic": "State-space trees.",
       "chapter_path": "16-backtracking/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "16-backtracking/01-state-undo-pruning/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4661,15 +4653,11 @@
       "topic_id": "16-03",
       "topic": "Choose, explore and unchoose.",
       "chapter_path": "16-backtracking/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "16-backtracking/01-state-undo-pruning/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4677,15 +4665,11 @@
       "topic_id": "16-04",
       "topic": "Pruning.",
       "chapter_path": "16-backtracking/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "16-backtracking/01-state-undo-pruning/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4693,15 +4677,11 @@
       "topic_id": "16-05",
       "topic": "Subsets.",
       "chapter_path": "16-backtracking/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "16-backtracking/02-subsets-permutations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4709,15 +4689,11 @@
       "topic_id": "16-06",
       "topic": "Subsets with duplicates.",
       "chapter_path": "16-backtracking/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "16-backtracking/02-subsets-permutations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4725,15 +4701,11 @@
       "topic_id": "16-07",
       "topic": "Permutations.",
       "chapter_path": "16-backtracking/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "16-backtracking/02-subsets-permutations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4741,15 +4713,11 @@
       "topic_id": "16-08",
       "topic": "Unique permutations.",
       "chapter_path": "16-backtracking/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "16-backtracking/02-subsets-permutations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4757,15 +4725,11 @@
       "topic_id": "16-09",
       "topic": "Combinations.",
       "chapter_path": "16-backtracking/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "16-backtracking/03-combinations-sums/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4773,15 +4737,11 @@
       "topic_id": "16-10",
       "topic": "Combination Sum variations.",
       "chapter_path": "16-backtracking/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "16-backtracking/03-combinations-sums/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4789,15 +4749,11 @@
       "topic_id": "16-11",
       "topic": "N-Queens.",
       "chapter_path": "16-backtracking/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "16-backtracking/04-n-queens/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4805,15 +4761,11 @@
       "topic_id": "16-12",
       "topic": "Sudoku solver.",
       "chapter_path": "16-backtracking/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "16-backtracking/05-sudoku-csp/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4821,15 +4773,11 @@
       "topic_id": "16-13",
       "topic": "Rat in a maze.",
       "chapter_path": "16-backtracking/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "16-backtracking/06-maze-word-search/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4837,15 +4785,11 @@
       "topic_id": "16-14",
       "topic": "Word search.",
       "chapter_path": "16-backtracking/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "16-backtracking/06-maze-word-search/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4853,15 +4797,11 @@
       "topic_id": "16-15",
       "topic": "Palindrome partitioning.",
       "chapter_path": "16-backtracking/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "16-backtracking/07-string-constructions/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4869,15 +4809,11 @@
       "topic_id": "16-16",
       "topic": "Generate parentheses.",
       "chapter_path": "16-backtracking/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "16-backtracking/07-string-constructions/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4885,15 +4821,11 @@
       "topic_id": "16-17",
       "topic": "Graph coloring.",
       "chapter_path": "16-backtracking/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "16-backtracking/08-graph-constraints-bound/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4901,15 +4833,11 @@
       "topic_id": "16-18",
       "topic": "Hamiltonian path.",
       "chapter_path": "16-backtracking/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "16-backtracking/08-graph-constraints-bound/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4917,15 +4845,11 @@
       "topic_id": "16-19",
       "topic": "Branch and bound.",
       "chapter_path": "16-backtracking/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "16-backtracking/08-graph-constraints-bound/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4933,15 +4857,14 @@
       "topic_id": "16-20",
       "topic": "Constraint satisfaction.",
       "chapter_path": "16-backtracking/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "16-backtracking/05-sudoku-csp/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
+      ],
+      "related_lessons": [
+        "16-backtracking/08-graph-constraints-bound/README.md"
       ]
     },
     {
@@ -4949,15 +4872,14 @@
       "topic_id": "16-21",
       "topic": "Backtracking optimization.",
       "chapter_path": "16-backtracking/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "16-backtracking/01-state-undo-pruning/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
+      ],
+      "related_lessons": [
+        "16-backtracking/08-graph-constraints-bound/README.md"
       ]
     },
     {

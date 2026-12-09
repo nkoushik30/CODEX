@@ -1,12 +1,40 @@
-# Chapter 16 — Backtracking
+# Chapter16 — Backtracking
 
-> **Coverage state: catalogued, instructional expansion in progress.** The checklist below records every minimum topic named in the supplied brief. It is not a claim that each item is already fully taught. Completed lessons, runnable code and verification are linked as they are authored.
+All21 minimum topics now have base lessons and executable implementations. Final per-topic depth, reference and practice audits remain open; learner checkboxes remain unmarked.
 
-## Learning outcomes
+## Lessons
 
-By the end of this chapter, explain when its structures and patterns apply, derive correctness from an invariant or recurrence, implement the core operations in Java 17, dry-run normal and boundary inputs, compare brute-force and optimized approaches, and justify time, auxiliary-space and recursion-stack costs.
+1. [Search states, choose/explore/unchoose and safe pruning](01-state-undo-pruning/README.md)
+2. [Positional and unique subsets and permutations](02-subsets-permutations/README.md)
+3. [Combinations, positive sum variants and cardinality bounds](03-combinations-sums/README.md)
+4. [N-Queens placement and count-only search](04-n-queens/README.md)
+5. [Sudoku as a constraint satisfaction problem with MRV](05-sudoku-csp/README.md)
+6. [Simple maze routes and word search with path-local visits](06-maze-word-search/README.md)
+7. [Palindrome partitions and balanced parentheses](07-string-constructions/README.md)
+8. [Graph coloring, Hamiltonian paths and exact branch and bound](08-graph-constraints-bound/README.md)
+
+## Search lifecycle
+
+```mermaid
+flowchart TD
+  A[Enter partial state] --> B{Complete?}
+  B -->|yes| C[Snapshot answer or update incumbent]
+  B -->|no| D{Necessary constraints and bound permit work?}
+  D -->|no| E[Return]
+  D -->|yes| F[Choose next candidate]
+  F --> G[Explore recursively]
+  G --> H[Unchoose in finally]
+  H --> I{More candidates?}
+  I -->|yes| F
+  I -->|no| E
+```
+
+## Runnable material and contracts
+
+[Generators](examples/BacktrackingGenerators.java), [grid constraints](examples/GridConstraints.java), [graph constraints](examples/GraphConstraints.java); compile the three together with Java17. Outputs are snapshots; source arrays/grids stay unchanged except Sudoku, whose true result commits a solution and whose false/limit exits restore input. Search-limit failures propagate. Count-only queens avoids board output. Full commands and evidence are in the [validation report](../VALIDATION_REPORT.md).
 
 ## Complete minimum topic inventory
+
 
 - [ ] Decision trees.
 - [ ] State-space trees.
@@ -30,20 +58,11 @@ By the end of this chapter, explain when its structures and patterns apply, deri
 - [ ] Constraint satisfaction.
 - [ ] Backtracking optimization.
 
-## Lesson workflow
 
-1. **Model the problem.** Record input size, constraints, required output, mutation rules and edge behavior. Write a small example and draw its state.
-2. **Establish a baseline.** Describe a direct solution first; identify the operation that dominates its cost.
-3. **Choose an invariant.** State what must remain true before/after each loop, recursion step or data-structure operation. Prove termination and correctness.
-4. **Implement and trace.** The `examples/` directory contains standalone Java 17 programs. Match every dry-run table to executable behavior.
-5. **Validate.** Cover empty/singleton/duplicate/extreme cases and compare optimized code with a brute-force oracle on generated small inputs when practical.
-6. **Practice and review.** Use [chapter problems](PROBLEMS.md), separate [worked solutions](SOLUTIONS.md), [cheat sheet](CHEAT_SHEET.md) and [revision prompts](REVISION.md).
+## Practice and references
 
-## Correctness and complexity checklist
+[Exercises](EXERCISES.md) · [Worked answers](SOLUTIONS.md) · [Problems](PROBLEMS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md) · [14 standalone judge adapters](leetcode-solutions/README.md).
 
-For each algorithm, state assumptions and a loop/recursion invariant; explain why every valid candidate is considered and why no invalid candidate is returned. Derive the runtime from loop counts or recurrence. Separate auxiliary storage from output storage and count recursive frames. Use `long` when intermediate integer operations can exceed the 32-bit range; do not compare integers by subtraction in a comparator.
+The independent test models use masks, index permutations, frequency vectors, cut masks, full color assignments and vertex permutations. Tests establish local behavior, not online acceptance. [Actual reference receipts](../research/source-checks.json) and [research policy](../REFERENCES.md) distinguish retrieved sources from unavailable official metadata. Original proofs and traces appear in every lesson.
 
-## Practice and navigation
-
-- [Problems](PROBLEMS.md) · [Solutions](SOLUTIONS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md)
-- [Chapter home](README.md) · [Main handbook](../README.md)
+[Main handbook](../README.md) · [Previous: heaps](../15-heaps/README.md) · [Next: greedy](../17-greedy/README.md)

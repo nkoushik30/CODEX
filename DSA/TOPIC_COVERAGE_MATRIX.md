@@ -22,7 +22,7 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | [13-trees](13-trees/README.md) | 56 | 56 | 0 |
 | [14-binary-search-trees](14-binary-search-trees/README.md) | 22 | 22 | 0 |
 | [15-heaps](15-heaps/README.md) | 22 | 22 | 0 |
-| [16-backtracking](16-backtracking/README.md) | 21 | 0 | 0 |
+| [16-backtracking](16-backtracking/README.md) | 21 | 21 | 0 |
 | [17-greedy](17-greedy/README.md) | 20 | 0 | 0 |
 | [18-graphs](18-graphs/README.md) | 55 | 6 | 0 |
 | [19-dynamic-programming](19-dynamic-programming/README.md) | 56 | 2 | 0 |
@@ -413,27 +413,27 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | 15-20 | Greedy algorithms using heaps. | [Lesson](15-heaps/06-scheduling-greedy-lazy/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 15-21 | Lazy deletion. | [Lesson](15-heaps/06-scheduling-greedy-lazy/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 15-22 | Heap versus balanced BST. | [Lesson](15-heaps/02-sort-java-comparators/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
-| 16-01 | Decision trees. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 16-02 | State-space trees. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 16-03 | Choose, explore and unchoose. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 16-04 | Pruning. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 16-05 | Subsets. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 16-06 | Subsets with duplicates. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 16-07 | Permutations. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 16-08 | Unique permutations. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 16-09 | Combinations. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 16-10 | Combination Sum variations. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 16-11 | N-Queens. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 16-12 | Sudoku solver. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 16-13 | Rat in a maze. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 16-14 | Word search. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 16-15 | Palindrome partitioning. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 16-16 | Generate parentheses. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 16-17 | Graph coloring. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 16-18 | Hamiltonian path. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 16-19 | Branch and bound. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 16-20 | Constraint satisfaction. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 16-21 | Backtracking optimization. | [Chapter catalog](16-backtracking/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 16-01 | Decision trees. | [Lesson](16-backtracking/01-state-undo-pruning/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 16-02 | State-space trees. | [Lesson](16-backtracking/01-state-undo-pruning/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 16-03 | Choose, explore and unchoose. | [Lesson](16-backtracking/01-state-undo-pruning/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 16-04 | Pruning. | [Lesson](16-backtracking/01-state-undo-pruning/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 16-05 | Subsets. | [Lesson](16-backtracking/02-subsets-permutations/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 16-06 | Subsets with duplicates. | [Lesson](16-backtracking/02-subsets-permutations/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 16-07 | Permutations. | [Lesson](16-backtracking/02-subsets-permutations/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 16-08 | Unique permutations. | [Lesson](16-backtracking/02-subsets-permutations/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 16-09 | Combinations. | [Lesson](16-backtracking/03-combinations-sums/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 16-10 | Combination Sum variations. | [Lesson](16-backtracking/03-combinations-sums/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 16-11 | N-Queens. | [Lesson](16-backtracking/04-n-queens/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 16-12 | Sudoku solver. | [Lesson](16-backtracking/05-sudoku-csp/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 16-13 | Rat in a maze. | [Lesson](16-backtracking/06-maze-word-search/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 16-14 | Word search. | [Lesson](16-backtracking/06-maze-word-search/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 16-15 | Palindrome partitioning. | [Lesson](16-backtracking/07-string-constructions/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 16-16 | Generate parentheses. | [Lesson](16-backtracking/07-string-constructions/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 16-17 | Graph coloring. | [Lesson](16-backtracking/08-graph-constraints-bound/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 16-18 | Hamiltonian path. | [Lesson](16-backtracking/08-graph-constraints-bound/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 16-19 | Branch and bound. | [Lesson](16-backtracking/08-graph-constraints-bound/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 16-20 | Constraint satisfaction. | [Lesson](16-backtracking/05-sudoku-csp/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 16-21 | Backtracking optimization. | [Lesson](16-backtracking/01-state-undo-pruning/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
 | 17-01 | Greedy choice property. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 17-02 | Optimal substructure. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 17-03 | Exchange arguments. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
