@@ -51,3 +51,7 @@ The topic matrix enumerates tree views, Morris traversal, height/depth, diameter
 ## Structure and construction
 
 [Rooted terminology/N-ary trees/shape predicates](01-structure-terminology/README.md) and[positional representations with recursive/iterative construction](02-representations-construction/README.md) add original Java17 implementations and46,036independent checks. [Exercises](STRUCTURE_EXERCISES.md) and[answers](STRUCTURE_SOLUTIONS.md) are separate. These lessons distinguish identity from payload,child degree from graph degree,and positional slots from compressed BFS tokens.
+
+## Morris traversal
+
+[Constant-workspace inorder/preorder with temporary threads](08-morris-traversal/README.md) includes normal-completion restoration proof,paired traces and335,429focused output/link-identity checks. [Exercises](MORRIS_EXERCISES.md) and[answers](MORRIS_SOLUTIONS.md) are separate. TreeViews source/tests are also under development;their dedicated instruction/integration remains pending.
