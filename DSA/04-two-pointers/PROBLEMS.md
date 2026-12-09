@@ -4,7 +4,7 @@
 
 | ID and title | Reported difficulty* | Pattern | Priority | First day | Lesson | Solution | Status |
 |---|---|---|---|---:|---|---|---|
-| [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers, String | Must Do | 18 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
+| [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers, String | Must Do | 18 | [Lesson](../02-strings/02-frequency-order/README.md) | Not yet authored | Not Started |
 | [15. 3Sum](https://leetcode.com/problems/3sum/) | Medium | Array, Two Pointers, Sorting | Must Do | 11 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
 | [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Greedy, Array, Two Pointers | Must Do | 19 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
 | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Array, Two Pointers | Must Do | 20 | [Lesson](../04-two-pointers/README.md) | [Java](../01-arrays/leetcode-solutions/283/Solution.java) | Not Started |
@@ -16,9 +16,9 @@
 | [763. Partition Labels](https://leetcode.com/problems/partition-labels/) | Medium | Greedy, Hash Table, Two Pointers, String | Must Do | 12 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
 | [16. 3Sum Closest](https://leetcode.com/problems/3sum-closest/) | Medium | Array, Two Pointers, Sorting | Recommended | 18 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
 | [18. 4Sum](https://leetcode.com/problems/4sum/) | Medium | Array, Two Pointers, Sorting | Recommended | 11 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
-| [28. Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Two Pointers, String, String Matching, KMP, Boyer–Moore, Extended KMP | Recommended | 19 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
+| [28. Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Two Pointers, String, String Matching, KMP, Boyer–Moore, Extended KMP | Recommended | 19 | [Lesson](../02-strings/06-prefix-kmp/README.md) | [Java](../02-strings/leetcode-solutions/28/Solution.java) | Not Started |
 | [80. Remove Duplicates from Sorted Array II](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) | Medium | Array, Two Pointers | Recommended | 20 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
-| [151. Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Medium | Two Pointers, String | Recommended | 15 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
+| [151. Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Medium | Two Pointers, String | Recommended | 15 | [Lesson](../02-strings/03-sequences-transformations/README.md) | [Java](../02-strings/leetcode-solutions/151/Solution.java) | Not Started |
 | [161. One Edit Distance 🔒](https://leetcode.com/problems/one-edit-distance/) | Medium | Two Pointers, String | Recommended | 14 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
 | [165. Compare Version Numbers](https://leetcode.com/problems/compare-version-numbers/) | Medium | Two Pointers, String | Recommended | 16 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
 | [167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | Array, Two Pointers, Binary Search | Recommended | 13 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
@@ -29,9 +29,11 @@
 | [251. Flatten 2D Vector 🔒](https://leetcode.com/problems/flatten-2d-vector/) | Medium | Design, Array, Two Pointers, Iterator | Recommended | 19 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
 | [259. 3Sum Smaller 🔒](https://leetcode.com/problems/3sum-smaller/) | Medium | Array, Two Pointers, Binary Search, Sorting | Recommended | 20 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
 | [986. Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/) | Medium | Array, Two Pointers, Sweep Line | Recommended | 21 | [Lesson](../04-two-pointers/README.md) | [Java](../01-arrays/leetcode-solutions/986/Solution.java) | Not Started |
-| [344. Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers, String | Recommended | 22 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
-| [345. Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Easy | Two Pointers, String | Recommended | 23 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
-| [349. Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Array, Hash Table, Two Pointers, Binary Search, Sorting | Recommended | 24 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
-| [350. Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | Easy | Array, Hash Table, Two Pointers, Binary Search, Sorting | Recommended | 25 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
+| [443. String Compression](https://leetcode.com/problems/string-compression/) | Medium | Two Pointers, String | Recommended | 22 | [Lesson](../02-strings/04-parsing-framing/README.md) | [Java](../02-strings/leetcode-solutions/443/Solution.java) | Not Started |
+| [344. Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers, String | Recommended | 23 | [Lesson](../02-strings/01-java-text/README.md) | Not yet authored | Not Started |
+| [345. Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Easy | Two Pointers, String | Recommended | 24 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
+| [349. Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Array, Hash Table, Two Pointers, Binary Search, Sorting | Recommended | 25 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
+| [350. Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | Easy | Array, Hash Table, Two Pointers, Binary Search, Sorting | Recommended | 26 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
+| [541. Reverse String II](https://leetcode.com/problems/reverse-string-ii/) | Easy | Two Pointers, String | Recommended | 27 | [Lesson](../02-strings/01-java-text/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

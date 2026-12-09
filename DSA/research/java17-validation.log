@@ -10,7 +10,7 @@ size=9, capacity=16, copied=15
 [Job[priority=-2147483648, name=a], Job[priority=2147483647, name=z]]
 Pair[left=count, right=9]
 ArrayAlgorithms checks passed
-{-1=1, -2=1, -5=1, 4=1, 3=1, 2=1}
+{-2=1, -1=1, 2=1, 3=1, 4=1, -5=1}
 [3, -1, 2, -5, 4, -2]
 [1, 3, 12, 0, 0]
 2
@@ -22,7 +22,30 @@ OptionalInt[2]
 24
 7
 [1, 2, 3, 6, 9, 8, 7, 4, 5]
+[1, 1, 1, 1]
+[0, 0, 2, 0]
+bab/6
 StringAlgorithms checks passed
+cat/bat; snapshot=ab; builder=abc; buffer=local!
+units=2, points=1
+false/true
+true/false
+[1, 3]
+true
+false
+fl
+true
+a3b2c
+[, a#b, 12]
+-2147483648/-42
+true
+blue is sky the
+[0, 1, 0, 0, 3, 1, 0]
+[0, 2]
+[0, 2]
+collision=true; exact matches=[1]
+ab
+BANC
 HashPatterns checks passed
 TwoPointerPatterns checks passed
 WindowPatterns checks passed
@@ -54,20 +77,23 @@ true
 3
 2
 1
-Tree traversal assertions: 8235; exhaustive shapes: 2056
-Traversal exercise assertions: 25
-Shortest path assertions: 7442; random graphs: 700
-Minimum spanning forest assertions: 1254; exhaustive-subset graphs: 250
-DP assertions: 4024; randomized paired cases: 500
-DP extension assertions: 4667; generated cases: 500
-Core differential assertions: 40278; seeded cases: 500
-Counting trie assertions: 16551; generated operations: 3000
-Trie extension assertions: 1007; generated query pairs: 500
-Graph extension assertions: 35216; path graphs 250, grids 200, dense forests 200
 Foundations assertions: 44037; 10000 appends, 1000 numeric round trips
+Array basics assertions: 26271; generated cases: 500
 Array family assertions: 51836; random arrays 500, matrices 100, permutations through 6
 Product exact-or-overflow assertions: 3557; BigInteger oracle cases: 2004
-Array basics assertions: 26271; generated cases: 500
+String exercise oracle checks passed: 132100
+String operations / windows oracle checks passed: 46069
+String search / palindrome oracle checks passed: 101036
+Traversal exercise assertions: 25
+Tree traversal assertions: 8235; exhaustive shapes: 2056
+Graph extension assertions: 35216; path graphs 250, grids 200, dense forests 200
+Shortest path assertions: 7442; random graphs: 700
+Minimum spanning forest assertions: 1254; exhaustive-subset graphs: 250
+DP extension assertions: 4667; generated cases: 500
+DP assertions: 4024; randomized paired cases: 500
+Counting trie assertions: 16551; generated operations: 3000
+Trie extension assertions: 1007; generated query pairs: 500
+Core differential assertions: 40278; seeded cases: 500
 Judge wrapper 152: passed local interface check
 Judge wrapper 169: passed local interface check
 Judge wrapper 189: passed local interface check
@@ -92,12 +118,26 @@ Judge wrapper 57: passed local interface check
 Judge wrapper 74: passed local interface check
 Judge wrapper 75: passed local interface check
 Judge wrapper 986: passed local interface check
-Standalone examples compiled and executed: 21; isolated judge wrappers compiled: 28
+String adapter 14 interface checks passed
+String adapter 151 interface checks passed
+String adapter 20 interface checks passed
+String adapter 242 interface checks passed
+String adapter 28 interface checks passed
+String adapter 3 interface checks passed
+String adapter 392 interface checks passed
+String adapter 443 interface checks passed
+String adapter 459 interface checks passed
+String adapter 5 interface checks passed
+String adapter 647 interface checks passed
+String adapter 76 interface checks passed
+String adapter 796 interface checks passed
+String adapter 8 interface checks passed
+Standalone examples compiled and executed: 27; isolated judge wrappers compiled: 42
 {
   "chapters": 27,
-  "readmes": 56,
-  "java_sources_including_tests_wrappers": 87,
-  "mermaid_blocks": 16,
+  "readmes": 66,
+  "java_sources_including_tests_wrappers": 124,
+  "mermaid_blocks": 17,
   "unique_problems": 400,
   "reported_difficulty_counts": {
     "Easy": 100,
@@ -105,9 +145,9 @@ Standalone examples compiled and executed: 21; isolated judge wrappers compiled:
     "Hard": 80
   },
   "officially_verified_problems": 0,
-  "relative_targets_checked": 4240,
+  "relative_targets_checked": 4454,
   "heading_fragments_checked": 7,
-  "external_markdown_urls_not_live_verified_by_this_script": 433,
+  "external_markdown_urls_not_live_verified_by_this_script": 438,
   "required_topics": 677,
   "coverage_status_counts": {
     "base-lesson-and-tests-present": 67,

@@ -1,23 +1,53 @@
 # Chapter 02 — Strings
 
-Java `String` is immutable and indexed by UTF-16 code units (`char`), not Unicode code points. Repeated concatenation in a loop may allocate quadratically; use `StringBuilder` for construction. `StringBuffer` synchronizes methods and is rarely needed for a local algorithm. For user-facing text, normalization, grapheme clusters and locale-aware casing require additional Unicode rules beyond basic DSA.
+This chapter now has nine dedicated A–O lessons covering its26 required topics, runnable Java17 implementations, independent oracle checks, fourteen isolated judge adapters, and separate exercises/answers. This is **base instruction with tests**, pending the final handbook-wide instructional audit. Official LeetCode metadata and online acceptance remain unverified; a catalog link is not evidence of a completed worked solution.
 
-## Pattern matching: KMP
+Start by deciding what a character means. Java indices count UTF-16 units. A code point may need two units; a grapheme cluster may need multiple points. Most search/window/palindrome algorithms below deliberately use Java unit offsets, while the Unicode foundation methods explicitly validate well-formed text and operate on code points. No implicit normalization or locale casing is performed.
 
-A naive search tries each start and may compare O(nm) characters. KMP preprocesses pattern prefix lengths so a mismatch reuses the longest proper prefix that is also a suffix; text position never moves backward. The prefix array `pi[i]` is the length of the longest proper prefix of `pattern[0..i]` that is also its suffix.
+## Reading route
 
-For pattern `ababaca`, the prefix lengths are `[0,0,1,2,3,0,1]`. On mismatch after matching `ababa`, KMP falls back from matched length 5 to `pi[4]=3`, retaining `aba` rather than restarting at zero. Each text index advances once and each fallback strictly decreases the matched prefix length, giving O(n+m) time and O(m) preprocessing space.
+| Order | Dedicated lesson | Required scope | Runnable implementation |
+|---:|---|---|---|
+| 1 | [Java text](01-java-text/README.md) | Immutability, builders/buffers, Unicode | [StringBasics](examples/StringBasics.java) |
+| 2 | [Frequency and order](02-frequency-order/README.md) | Counts, anagrams, palindrome checks, lexical order | [StringBasics](examples/StringBasics.java) |
+| 3 | [Sequences and transformations](03-sequences-transformations/README.md) | Substrings/subsequences, rotation, LCP, reverse words | [StringOperations](examples/StringOperations.java) |
+| 4 | [Parsing and framing](04-parsing-framing/README.md) | Compression, parsers, brackets, encode/decode | [StringOperations](examples/StringOperations.java) |
+| 5 | [Sliding windows](05-sliding-windows/README.md) | Longest unique and minimum multiplicity cover | [StringWindows](examples/StringWindows.java) |
+| 6 | [Prefix/LPS and KMP](06-prefix-kmp/README.md) | Borders, failure links, overlapping exact matches | [StringAlgorithms](examples/StringAlgorithms.java) |
+| 7 | [Z algorithm](07-z-algorithm/README.md) | Prefix-match windows and safe integer separator | [StringSearch](examples/StringSearch.java) |
+| 8 | [Hashes and Rabin–Karp](08-hashing-rabin-karp/README.md) | Polynomial range/rolling hashes, exact verification | [StringSearch](examples/StringSearch.java) |
+| 9 | [Palindrome radii](09-palindrome-radii/README.md) | Center expansion, Manacher, counts and range queries | [PalindromeAlgorithms](examples/PalindromeAlgorithms.java) |
 
-The implementation in [StringAlgorithms.java](examples/StringAlgorithms.java) returns UTF-16 code-unit offsets, which is appropriate for Java substring/index APIs but is not a grapheme-cluster index. Empty pattern is explicitly defined to match every boundary. Java 17 `List.of` is used for test expectations.
+Read6 before using the KMP rotation implementation in3; a direct split-based rotation test is enough for the first pass. Read9 before the palindrome range exercise. [StringExercises.java](examples/StringExercises.java) contains extensions using borders, exact hash-filtered range equality and precomputed radii.
 
-## Palindrome by center expansion
+```mermaid
+flowchart TD
+    A[Define symbols and offsets] --> B{Question}
+    B --> C[Multiplicity: counts or anagrams]
+    B --> D[Contiguous range: window or palindrome]
+    B --> E[Exact pattern: KMP or Z]
+    B --> F[Grammar: parser or framing]
+    E --> G[Hash filter: verify equal candidates]
+```
 
-Every palindrome has an odd center on a character or an even center between adjacent characters. Expand from both center types until a mismatch or boundary. Every center costs at most O(n), so total time O(n²), auxiliary space O(1), output O(n). The implementation uses strict `>` for best-length updates, making ties leftmost.
+## Compile and verify
 
-Dry run on `abba`: even center between indices 1 and 2 expands `b|b`, then `a|a`, reaching length 4. On empty input there are no centers and the empty string is returned.
+From the repository root, run `DSA_JAVA_HOME=/path/to/jdk17 bash DSA/scripts/verify.sh`. For only this chapter:
 
-## Other required string families
+```sh
+mkdir -p /tmp/dsa-string-build
+javac --release 17 -Xlint:all -Werror -d /tmp/dsa-string-build DSA/02-strings/examples/*.java DSA/02-strings/tests/*.java
+java -cp /tmp/dsa-string-build StringSearchChecks
+java -cp /tmp/dsa-string-build StringOperationsChecks
+java -cp /tmp/dsa-string-build StringExerciseChecks
+```
 
-This chapter's coverage matrix lists frequency/anagram methods, subsequences vs substrings, compression, rotation, parsing, longest common prefix, rolling hashes/Rabin–Karp, Z algorithm, Manacher, encoding/decoding and parentheses. For rolling hashes, discuss collision verification; for regex-like matching, distinguish problem-defined wildcard semantics from Java regex behavior. These algorithms require their own correctness dry runs and tests before being marked complete.
+The checks use exhaustive binary strings, arbitrary UTF-16-unit samples, deliberately weak colliding hashes, direct substring comparisons, independently enumerated palindrome ranges, set/map window oracles, codec round trips and signed-int boundaries. They do not prove every possible input; correctness arguments are in the lessons. Judge wrappers are compiled separately because class names repeat.
 
-- [Problems](PROBLEMS.md) · [solutions](SOLUTIONS.md) · [cheat sheet](CHEAT_SHEET.md) · [revision](REVISION.md)
+## Practice and references
+
+[Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Candidate problem collection](PROBLEMS.md) · [Judge adapters](leetcode-solutions/README.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md).
+
+Primary implementation references retrieved2026-12-09: pinned CP Algorithms prefix-function, Z, hashing, Rabin–Karp and Manacher sources, plus OpenJDK17u String/AbstractStringBuilder/StringBuffer. [Exact URLs and hashes](../research/source-checks.json), [reference limitations](../REFERENCES.md). Search and radii examples were independently authored. Direct official LeetCode retrieval is blocked in this environment; candidate metadata is explicitly secondary-source-only, access unknown.
+
+[Previous: arrays](../01-arrays/README.md) · [Handbook](../README.md) · [Next: hashing](../03-hashing/README.md)

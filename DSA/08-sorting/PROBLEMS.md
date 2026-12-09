@@ -4,10 +4,10 @@
 
 | ID and title | Reported difficulty* | Pattern | Priority | First day | Lesson | Solution | Status |
 |---|---|---|---|---:|---|---|---|
-| [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table, String, Sorting | Must Do | 29 | [Lesson](../08-sorting/README.md) | Not yet authored | Not Started |
+| [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table, String, Sorting | Must Do | 29 | [Lesson](../02-strings/02-frequency-order/README.md) | [Java](../02-strings/leetcode-solutions/242/Solution.java) | Not Started |
 | [169. Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array, Hash Table, Divide and Conquer, Counting, Sorting, Boyer-Moore Voting | Must Do | 30 | [Lesson](../08-sorting/README.md) | [Java](../01-arrays/leetcode-solutions/169/Solution.java) | Not Started |
 | [56. Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | Array, Sorting, Quick Sort | Must Do | 25 | [Lesson](../08-sorting/README.md) | [Java](../01-arrays/leetcode-solutions/56/Solution.java) | Not Started |
-| [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Array, Hash Table, String, Sorting | Must Do | 24 | [Lesson](../08-sorting/README.md) | Not yet authored | Not Started |
+| [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Array, Hash Table, String, Sorting | Must Do | 24 | [Lesson](../02-strings/02-frequency-order/README.md) | Not yet authored | Not Started |
 | [452. Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium | Greedy, Array, Sorting | Must Do | 26 | [Lesson](../08-sorting/README.md) | Not yet authored | Not Started |
 | [164. Maximum Gap](https://leetcode.com/problems/maximum-gap/) | Medium | Array, Bucket Sort, Radix Sort, Sorting, Pigeonhole Principle | Recommended | 23 | [Lesson](../08-sorting/README.md) | Not yet authored | Not Started |
 | [179. Largest Number](https://leetcode.com/problems/largest-number/) | Medium | Greedy, Array, String, Sorting | Recommended | 27 | [Lesson](../08-sorting/README.md) | Not yet authored | Not Started |

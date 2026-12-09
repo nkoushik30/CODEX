@@ -587,15 +587,11 @@
       "topic_id": "02-01",
       "topic": "Java String immutability.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/01-java-text/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -603,15 +599,11 @@
       "topic_id": "02-02",
       "topic": "StringBuilder and StringBuffer.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/01-java-text/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -619,15 +611,11 @@
       "topic_id": "02-03",
       "topic": "Character frequency.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/02-frequency-order/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -635,15 +623,11 @@
       "topic_id": "02-04",
       "topic": "Anagrams.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/02-frequency-order/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -651,15 +635,11 @@
       "topic_id": "02-05",
       "topic": "Palindromes.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/02-frequency-order/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -667,15 +647,11 @@
       "topic_id": "02-06",
       "topic": "Substrings and subsequences.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/03-sequences-transformations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -683,15 +659,11 @@
       "topic_id": "02-07",
       "topic": "String compression.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/04-parsing-framing/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -699,15 +671,11 @@
       "topic_id": "02-08",
       "topic": "String rotation.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/03-sequences-transformations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -715,15 +683,11 @@
       "topic_id": "02-09",
       "topic": "String parsing.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/04-parsing-framing/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -731,15 +695,11 @@
       "topic_id": "02-10",
       "topic": "Pattern matching.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/06-prefix-kmp/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -747,15 +707,11 @@
       "topic_id": "02-11",
       "topic": "Longest common prefix.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/03-sequences-transformations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -763,15 +719,11 @@
       "topic_id": "02-12",
       "topic": "Longest palindromic substring.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/09-palindrome-radii/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -779,15 +731,11 @@
       "topic_id": "02-13",
       "topic": "Expand-around-center technique.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/09-palindrome-radii/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -795,15 +743,11 @@
       "topic_id": "02-14",
       "topic": "String sliding window.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/05-sliding-windows/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -811,15 +755,11 @@
       "topic_id": "02-15",
       "topic": "String hashing.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/08-hashing-rabin-karp/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -827,15 +767,11 @@
       "topic_id": "02-16",
       "topic": "Polynomial rolling hash.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/08-hashing-rabin-karp/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -843,15 +779,11 @@
       "topic_id": "02-17",
       "topic": "Rabin\u2013Karp algorithm.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/08-hashing-rabin-karp/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -859,15 +791,11 @@
       "topic_id": "02-18",
       "topic": "Knuth\u2013Morris\u2013Pratt algorithm.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/06-prefix-kmp/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -875,15 +803,11 @@
       "topic_id": "02-19",
       "topic": "Longest proper prefix-suffix array.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/06-prefix-kmp/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -891,15 +815,11 @@
       "topic_id": "02-20",
       "topic": "Z algorithm.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/07-z-algorithm/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -907,15 +827,11 @@
       "topic_id": "02-21",
       "topic": "Manacher's algorithm.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/09-palindrome-radii/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -923,15 +839,11 @@
       "topic_id": "02-22",
       "topic": "String transformation.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/03-sequences-transformations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -939,15 +851,11 @@
       "topic_id": "02-23",
       "topic": "Parentheses validation.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/04-parsing-framing/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -955,15 +863,11 @@
       "topic_id": "02-24",
       "topic": "String encoding and decoding.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/04-parsing-framing/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -971,15 +875,11 @@
       "topic_id": "02-25",
       "topic": "Lexicographical ordering.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/02-frequency-order/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -987,15 +887,11 @@
       "topic_id": "02-26",
       "topic": "Basic Unicode considerations in Java.",
       "chapter_path": "02-strings/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "02-strings/01-java-text/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access checks where available"
       ]
     },
     {

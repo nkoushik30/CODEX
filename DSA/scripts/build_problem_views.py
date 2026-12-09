@@ -20,7 +20,7 @@ for i in selected+sorted(byid):
  x=byid[i]
  if i not in chosen and counts[x['difficulty']]<quota[x['difficulty']]:chosen.append(i);counts[x['difficulty']]+=1
 # Keep specific algorithm variants required by authored lessons without changing the quota.
-must_keep={27,75,189,215,217,268,283,48,54,74,240,304,31,41,448,229,986,144,105,114,297,94,98,230,173,99,145,104,543,124,102,107,199,103,787,743,1334,1462,1368,2290,1824,1584,1489,684,198,213,337,740,416,494,322,208,211,212,1268}
+must_keep={3,5,8,14,20,28,49,76,125,151,187,214,242,344,392,424,443,459,541,647,796,1044,27,75,189,215,217,268,283,48,54,74,240,304,31,41,448,229,986,144,105,114,297,94,98,230,173,99,145,104,543,124,102,107,199,103,787,743,1334,1462,1368,2290,1824,1584,1489,684,198,213,337,740,416,494,322,208,211,212,1268}
 for item in sorted(must_keep):
     if item in chosen: continue
     assert item in byid, item
@@ -29,12 +29,25 @@ for item in sorted(must_keep):
 assert len(chosen)==400,counts
 chapters={int(p.name[:2]):p for p in root.iterdir() if p.is_dir() and p.name[:2].isdigit()}
 tag_chapters={'Binary Indexed Tree':23,'Segment Tree':23,'Union Find':18,'Graph':18,'Topological Sort':18,'Shortest Path':18,'Minimum Spanning Tree':18,'Trie':20,'Binary Search Tree':14,'Binary Tree':13,'Tree':13,'Linked List':10,'Monotonic Stack':11,'Stack':11,'Monotonic Queue':12,'Queue':12,'Heap (Priority Queue)':15,'Backtracking':16,'Dynamic Programming':19,'Bit Manipulation':21,'Math':22,'Number Theory':22,'Geometry':24,'Sliding Window':5,'Two Pointers':4,'Prefix Sum':6,'Binary Search':7,'Sorting':8,'Greedy':17,'Hash Table':3,'String':2,'Array':1}
+# Dedicated instruction is linked only where an authored lesson actually exists.
+authored_groups={
+ '02-strings/01-java-text/README.md':[344,541],
+ '02-strings/02-frequency-order/README.md':[49,125,242],
+ '02-strings/03-sequences-transformations/README.md':[14,151,392,796],
+ '02-strings/04-parsing-framing/README.md':[8,20,443],
+ '02-strings/05-sliding-windows/README.md':[3,76,424],
+ '02-strings/06-prefix-kmp/README.md':[28,214,459],
+ '02-strings/08-hashing-rabin-karp/README.md':[187,1044],
+ '02-strings/09-palindrome-radii/README.md':[5,647],
+}
+authored_lessons={number:path for path,numbers in authored_groups.items() for number in numbers}
 records=[]
 for rank,i in enumerate(chosen,1):
  row=byid[i].copy();tags=set(row['topics']);chapter=next((n for t,n in tag_chapters.items() if t in tags),1)
  row.update({'curation_rank':rank,'chapter':chapter,'lesson':str(chapters[chapter].relative_to(root))+'/README.md','pattern':', '.join(row['topics']),
  'priority':'Must Do' if rank<=150 else ('Advanced' if row['difficulty']=='Hard' else 'Recommended'),
  'prerequisites':'Chapter 00; '+str(chapters[chapter].relative_to(root)),'solution':None,'study_day':None,'learner_status':'Not Started'})
+ if i in authored_lessons: row['lesson']=authored_lessons[i]
  solution_candidates=list(root.glob(f'*/leetcode-solutions/{i}/Solution.java'))+list(root.glob(f'*/leetcode-solutions/{i}/NumMatrix.java'))
  if solution_candidates:row['solution']=str(solution_candidates[0].relative_to(root))
  records.append(row)

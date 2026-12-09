@@ -18,7 +18,7 @@
 | [77. Combinations](https://leetcode.com/problems/combinations/) | Medium | Backtracking | Must Do | 59 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
 | [216. Combination Sum III](https://leetcode.com/problems/combination-sum-iii/) | Medium | Array, Backtracking | Must Do | 61 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
 | [37. Sudoku Solver](https://leetcode.com/problems/sudoku-solver/) | Hard | Array, Hash Table, Backtracking, Matrix, Algorithm X, Dancing Links | Must Do | 58 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
-| [17. Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | Hash Table, String, Backtracking | Must Do | 62 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
+| [17. Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | Hash Table, String, Backtracking | Recommended | 62 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
 | [93. Restore IP Addresses](https://leetcode.com/problems/restore-ip-addresses/) | Medium | String, Backtracking | Recommended | 57 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
 | [89. Gray Code](https://leetcode.com/problems/gray-code/) | Medium | Bit Manipulation, Math, Backtracking | Recommended | 63 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
 | [52. N-Queens II](https://leetcode.com/problems/n-queens-ii/) | Hard | Backtracking, Algorithm X | Advanced | 56 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
@@ -27,6 +27,5 @@
 | [267. Palindrome Permutation II 🔒](https://leetcode.com/problems/palindrome-permutation-ii/) | Medium | Hash Table, String, Backtracking | Recommended | 60 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
 | [282. Expression Add Operators](https://leetcode.com/problems/expression-add-operators/) | Hard | Math, String, Backtracking | Advanced | 59 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
 | [301. Remove Invalid Parentheses](https://leetcode.com/problems/remove-invalid-parentheses/) | Hard | Breadth-First Search, String, Backtracking | Advanced | 61 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
-| [401. Binary Watch](https://leetcode.com/problems/binary-watch/) | Easy | Bit Manipulation, Backtracking | Recommended | 58 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

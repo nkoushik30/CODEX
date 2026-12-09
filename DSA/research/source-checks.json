@@ -65,5 +65,69 @@
     "http_status": 200,
     "bytes": 2734,
     "sha256": "f3fd84da078ffb25b531e065c395b672bc6036926e245fc1d3b1b385abd5218a"
+  },
+  {
+    "label": "CP prefix-function",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/string/prefix-function.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 23144,
+    "sha256": "df056c4a7c3b46d7aaaba17d7a9c3367cffd3f4841f1d0db0a512791933251c1"
+  },
+  {
+    "label": "CP z-function",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/string/z-function.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 13224,
+    "sha256": "ffcebd38db34f02c6e79aefaf860cf0a8be93817b6fc01819086b8f2c5a5b167"
+  },
+  {
+    "label": "CP string-hashing",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/string/string-hashing.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 12488,
+    "sha256": "6712f5dc423bdecd8fe8d39aaa06a65c9bd3e2783e5c61e2f1d52ffc072558e2"
+  },
+  {
+    "label": "CP rabin-karp",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/string/rabin-karp.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 2188,
+    "sha256": "565a3f1f81a13c106a242d3b93de6ccbac01407f07e1178eff7163ab808f3d0d"
+  },
+  {
+    "label": "CP manacher",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/string/manacher.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 11231,
+    "sha256": "7e6bf3c682643b544edee3407774119225b82154cada4211b5e54f759be24872"
+  },
+  {
+    "label": "JDK String",
+    "url": "https://raw.githubusercontent.com/openjdk/jdk17u/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/lang/String.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 182638,
+    "sha256": "06b3373be9643b9711acb19845164b30b00f3558f8f2775b685b634d755f25bd"
+  },
+  {
+    "label": "JDK AbstractStringBuilder",
+    "url": "https://raw.githubusercontent.com/openjdk/jdk17u/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/lang/AbstractStringBuilder.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 69760,
+    "sha256": "78fd23e8e9aa04955d6921bf1097509d3f44303b96f21a8f517b30273bc5c416"
+  },
+  {
+    "label": "JDK StringBuffer",
+    "url": "https://raw.githubusercontent.com/openjdk/jdk17u/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/lang/StringBuffer.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 24908,
+    "sha256": "f049314231dab0688917c13b57aa2dd39cfbc1218333666710198f98735d3101"
   }
 ]

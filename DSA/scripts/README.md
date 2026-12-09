@@ -10,7 +10,7 @@ python3 DSA/scripts/build_alternate_schedules.py
 python3 DSA/scripts/update_coverage_matrix.py
 ```
 
-`verify.sh` compiles isolated examples and judge wrappers in a temporary directory, executes the examples and explicit regression suites, then checks relative links and curriculum metadata. It probes `--release 17` first. If the runtime is stripped of release signatures it reports a fallback to Java 17 source/bytecode targeting against the installed JDK APIs. That fallback does **not** certify Java 17 platform API compatibility.
+`verify.sh` compiles uniquely named examples/checks together and judge wrappers in isolated folders in a temporary directory, executes all example mains and discovered tests/*Checks.java suites, then checks relative links and curriculum metadata. It probes `--release 17` first. If the runtime is stripped of release signatures it reports a fallback to Java 17 source/bytecode targeting against the installed JDK APIs. That fallback does **not** certify Java 17 platform API compatibility.
 
 `audit.py` checks the 00–26 chapter sequence, 677 distinct topic IDs, existing lesson/solution paths, unique problem IDs, declared difficulty categories, official-verification receipt requirements, all 120 day headings and Markdown file/heading references. It does not decide whether prose is substantive or an algorithm explanation is correct; those require editorial review and executable checks.
 

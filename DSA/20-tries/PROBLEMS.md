@@ -9,7 +9,7 @@
 | [212. Word Search II](https://leetcode.com/problems/word-search-ii/) | Hard | Trie, Array, String, Backtracking, Matrix | Must Do | 106 | [Lesson](../20-tries/README.md) | Not yet authored | Not Started |
 | [139. Word Break](https://leetcode.com/problems/word-break/) | Medium | Trie, Memoization, Array, Hash Table, String, Dynamic Programming, Brute-Force Search | Must Do | 103 | [Lesson](../20-tries/README.md) | Not yet authored | Not Started |
 | [140. Word Break II](https://leetcode.com/problems/word-break-ii/) | Hard | Trie, Memoization, Array, Hash Table, String, Dynamic Programming, Backtracking | Advanced | 107 | [Lesson](../20-tries/README.md) | Not yet authored | Not Started |
-| [14. Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Trie, Array, String | Recommended | 102 | [Lesson](../20-tries/README.md) | Not yet authored | Not Started |
+| [14. Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Trie, Array, String | Recommended | 102 | [Lesson](../02-strings/03-sequences-transformations/README.md) | [Java](../02-strings/leetcode-solutions/14/Solution.java) | Not Started |
 | [1268. Search Suggestions System](https://leetcode.com/problems/search-suggestions-system/) | Medium | Trie, Array, String, Binary Search, Sorting, Heap (Priority Queue) | Recommended | 108 | [Lesson](../20-tries/README.md) | Not yet authored | Not Started |
 | [336. Palindrome Pairs](https://leetcode.com/problems/palindrome-pairs/) | Hard | Trie, Array, Hash Table, String, Hash Function | Advanced | 101 | [Lesson](../20-tries/README.md) | Not yet authored | Not Started |
 

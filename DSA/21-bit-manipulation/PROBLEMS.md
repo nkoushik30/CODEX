@@ -16,9 +16,8 @@
 | [231. Power of Two](https://leetcode.com/problems/power-of-two/) | Easy | Bit Manipulation, Recursion, Math | Recommended | 101 | [Lesson](../21-bit-manipulation/README.md) | Not yet authored | Not Started |
 | [29. Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | Medium | Bit Manipulation, Math | Recommended | 109 | [Lesson](../21-bit-manipulation/README.md) | Not yet authored | Not Started |
 | [67. Add Binary](https://leetcode.com/problems/add-binary/) | Easy | Bit Manipulation, Math, String, Simulation | Recommended | 110 | [Lesson](../21-bit-manipulation/README.md) | Not yet authored | Not Started |
-| [187. Repeated DNA Sequences](https://leetcode.com/problems/repeated-dna-sequences/) | Medium | Bit Manipulation, Hash Table, String, Sliding Window, Hash Function, Rolling Hash, Boyer–Moore, Extended KMP | Recommended | 105 | [Lesson](../21-bit-manipulation/README.md) | Not yet authored | Not Started |
+| [187. Repeated DNA Sequences](https://leetcode.com/problems/repeated-dna-sequences/) | Medium | Bit Manipulation, Hash Table, String, Sliding Window, Hash Function, Rolling Hash, Boyer–Moore, Extended KMP | Recommended | 105 | [Lesson](../02-strings/08-hashing-rabin-karp/README.md) | Not yet authored | Not Started |
 | [266. Palindrome Permutation 🔒](https://leetcode.com/problems/palindrome-permutation/) | Easy | Bit Manipulation, Hash Table, String | Recommended | 104 | [Lesson](../21-bit-manipulation/README.md) | Not yet authored | Not Started |
 | [342. Power of Four](https://leetcode.com/problems/power-of-four/) | Easy | Bit Manipulation, Recursion, Math | Recommended | 106 | [Lesson](../21-bit-manipulation/README.md) | Not yet authored | Not Started |
-| [389. Find the Difference](https://leetcode.com/problems/find-the-difference/) | Easy | Bit Manipulation, Hash Table, String, Sorting | Recommended | 103 | [Lesson](../21-bit-manipulation/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

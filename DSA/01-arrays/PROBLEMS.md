@@ -33,7 +33,6 @@
 | [262. Trips and Users](https://leetcode.com/problems/trips-and-users/) | Hard | Database | Advanced | 8 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
 | [284. Peeking Iterator](https://leetcode.com/problems/peeking-iterator/) | Medium | Design, Array, Iterator | Recommended | 1 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
 | [286. Walls and Gates 🔒](https://leetcode.com/problems/walls-and-gates/) | Medium | Breadth-First Search, Array, Matrix | Recommended | 9 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
-| [289. Game of Life](https://leetcode.com/problems/game-of-life/) | Medium | Array, Matrix, Simulation | Recommended | 10 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
-| [317. Shortest Distance from All Buildings 🔒](https://leetcode.com/problems/shortest-distance-from-all-buildings/) | Hard | Breadth-First Search, Array, Matrix | Advanced | 5 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
+| [317. Shortest Distance from All Buildings 🔒](https://leetcode.com/problems/shortest-distance-from-all-buildings/) | Hard | Breadth-First Search, Array, Matrix | Advanced | 10 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)
