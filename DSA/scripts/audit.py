@@ -49,6 +49,11 @@ for entry in coverage:
     if entry.get('lesson') and not (root/entry['lesson']).exists():errors.append('missing coverage lesson '+entry['topic_id'])
 schedule=(root/'STUDY_SCHEDULE.md').read_text()
 if [int(x) for x in re.findall(r'^## Day (\d+) —',schedule,re.M)]!=list(range(1,121)):errors.append('expected all 120 daily schedule headings')
+for duration in (30,60,90):
+    plan=root/'schedules'/f'{duration}-days.md'
+    if not plan.exists():errors.append(f'missing {duration}-day schedule');continue
+    heading_numbers=[int(x) for x in re.findall(r'^## Day (\d+) —',plan.read_text(),re.M)]
+    if heading_numbers!=list(range(1,duration+1)):errors.append(f'incomplete {duration}-day schedule headings')
 report={'chapters':len(chapters),'readmes':sum(p.name=='README.md' for p in markdown),
  'java_sources_including_tests_wrappers':len(list(root.rglob('*.java'))),
  'mermaid_blocks':sum(p.read_text().count('```mermaid') for p in markdown if p.name!='ORIGINAL_BRIEF.md'),

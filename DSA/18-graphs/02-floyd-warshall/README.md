@@ -67,10 +67,17 @@ Wrong loop order loses the intermediate-vertex invariant and may miss routes. Ov
 
 Parallel edges, zero self-loops, disconnected components and negative-cycle scope deserve distinct tests. Checked long arithmetic is not arbitrary precision.
 
-## K — Practice
+## K — Directly related practice candidates
 
-Use [the graph collection](../PROBLEMS.md); tags and difficulty are secondary-source candidates and await official confirmation. This specialized algorithm also has original exercises below, allowing practice without relying on inaccessible official metadata. Algorithm-to-problem mapping still needs editorial refinement in the coverage ledger.
+All title/ID/difficulty/tag/access fields remain **officially unverified**. The reported labels below come from the pinned secondary metadata in [problems.json](../../problems.json), not a current official-page check. Access/premium status is unknown; if a page is unavailable, use the original local exercises while checking a free alternative. Rows explicitly identify adaptations/prerequisites rather than claiming one unchanged algorithm solves every task.
 
+| Problem ID and title | Reported difficulty* | Pattern / adaptation | Priority | Suggested time | Status |
+|---|---|---|---|---|---|
+| [1334. Find the City With the Smallest Number of Neighbors at a Threshold Distance](https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) | Medium | All-pairs distance threshold | Recommended | 35 min | Not Started |
+| [1462. Course Schedule IV](https://leetcode.com/problems/course-schedule-iv/) | Medium | Boolean transitive closure | Recommended | 35 min | Not Started |
+| [399. Evaluate Division](https://leetcode.com/problems/evaluate-division/) | Medium | Ratio closure adaptation, not min-plus | Recommended | 35 min | Not Started |
+
+Attempt problems independently before reading [the separate chapter solutions](../SOLUTIONS.md). Official numeric constraints and judge acceptance are not claimed.
 ## L — Worked problem
 
 Original task: answer the distances in the normal example, indicating unreachable vertices; if a negative cycle is detected, report the flag instead of final distances. First consider exhaustive path/walk exploration, then identify repeated subproblems or distance ordering. Apply the state/invariant in B, execute F, and inspect the result flag before printing. Edge cases include null/invalid inputs (invalid identifiers rejected), empty graph where a source is required, isolated vertices and parallel edges. This is a local exercise, not a claimed LeetCode submission.
@@ -80,7 +87,7 @@ Original task: answer the distances in the normal example, indicating unreachabl
 1. Add a next-hop matrix to recover finite paths on cycle-free inputs; test 0→1→2 returns [0,1,2].
 2. Implement boolean transitive closure by replacing min-plus with OR/AND; distinguish reachability from finite weighted shortest distance.
 
-Full extension solutions remain to be authored in [separate solutions](../SOLUTIONS.md); the base algorithm and generated differential checks are present. These extensions remain outstanding rather than being counted as completed exercises.
+[Separate extension solutions](../SOLUTIONS.md) now include complete runnable code in `GraphExercises.java` and independent generated checks. Official metadata and practice-mapping refinement remain open.
 
 ## N — Interview questions
 

@@ -6,15 +6,11 @@
       "topic_id": "00-01",
       "topic": "DSA learning methodology.",
       "chapter_path": "00-foundations/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "00-foundations/04-problem-solving/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -22,15 +18,11 @@
       "topic_id": "00-02",
       "topic": "Algorithm characteristics.",
       "chapter_path": "00-foundations/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "00-foundations/01-analysis/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -38,15 +30,11 @@
       "topic_id": "00-03",
       "topic": "Time complexity.",
       "chapter_path": "00-foundations/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "00-foundations/01-analysis/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -54,15 +42,11 @@
       "topic_id": "00-04",
       "topic": "Space complexity.",
       "chapter_path": "00-foundations/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "00-foundations/01-analysis/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -70,15 +54,11 @@
       "topic_id": "00-05",
       "topic": "Big O, Omega and Theta.",
       "chapter_path": "00-foundations/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "00-foundations/01-analysis/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -86,15 +66,11 @@
       "topic_id": "00-06",
       "topic": "Best, average and worst-case analysis.",
       "chapter_path": "00-foundations/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "00-foundations/01-analysis/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -102,15 +78,11 @@
       "topic_id": "00-07",
       "topic": "Amortized complexity.",
       "chapter_path": "00-foundations/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "00-foundations/01-analysis/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -118,15 +90,11 @@
       "topic_id": "00-08",
       "topic": "Auxiliary space.",
       "chapter_path": "00-foundations/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "00-foundations/01-analysis/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -134,15 +102,11 @@
       "topic_id": "00-09",
       "topic": "Recurrence relations.",
       "chapter_path": "00-foundations/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "00-foundations/01-analysis/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -150,15 +114,11 @@
       "topic_id": "00-10",
       "topic": "Master Theorem.",
       "chapter_path": "00-foundations/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "00-foundations/01-analysis/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -166,15 +126,11 @@
       "topic_id": "00-11",
       "topic": "Constraint-based complexity estimation.",
       "chapter_path": "00-foundations/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "00-foundations/01-analysis/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -182,15 +138,11 @@
       "topic_id": "00-12",
       "topic": "Java Collections Framework.",
       "chapter_path": "00-foundations/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "00-foundations/02-java-collections/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -198,15 +150,11 @@
       "topic_id": "00-13",
       "topic": "Comparable and Comparator.",
       "chapter_path": "00-foundations/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "00-foundations/02-java-collections/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -214,15 +162,11 @@
       "topic_id": "00-14",
       "topic": "Generics relevant to DSA.",
       "chapter_path": "00-foundations/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "00-foundations/02-java-collections/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -230,15 +174,11 @@
       "topic_id": "00-15",
       "topic": "Integer overflow.",
       "chapter_path": "00-foundations/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "00-foundations/02-java-collections/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -246,15 +186,11 @@
       "topic_id": "00-16",
       "topic": "Primitive types versus wrapper classes.",
       "chapter_path": "00-foundations/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "00-foundations/02-java-collections/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -262,15 +198,11 @@
       "topic_id": "00-17",
       "topic": "Fast input and output.",
       "chapter_path": "00-foundations/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "00-foundations/03-fast-io/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -278,15 +210,11 @@
       "topic_id": "00-18",
       "topic": "Interview problem-solving methodology.",
       "chapter_path": "00-foundations/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "00-foundations/04-problem-solving/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -470,15 +398,11 @@
       "topic_id": "01-12",
       "topic": "Kadane's algorithm.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/03-subarray-extrema/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final instructional and practice-selection review",
+        "official metadata/access checks pending"
       ]
     },
     {
@@ -486,15 +410,11 @@
       "topic_id": "01-13",
       "topic": "Maximum product subarray.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/03-subarray-extrema/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final instructional and practice-selection review",
+        "official metadata/access checks pending"
       ]
     },
     {
@@ -502,15 +422,11 @@
       "topic_id": "01-14",
       "topic": "Boyer\u2013Moore majority voting algorithm.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/02-voting/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final instructional and practice-selection review",
+        "official metadata/access checks pending"
       ]
     },
     {
@@ -518,15 +434,11 @@
       "topic_id": "01-15",
       "topic": "Moore's voting algorithm generalization.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/02-voting/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final instructional and practice-selection review",
+        "official metadata/access checks pending"
       ]
     },
     {
@@ -550,15 +462,11 @@
       "topic_id": "01-17",
       "topic": "Merge intervals.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/04-intervals/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final instructional and practice-selection review",
+        "official metadata/access checks pending"
       ]
     },
     {
@@ -566,15 +474,11 @@
       "topic_id": "01-18",
       "topic": "Insert intervals.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/04-intervals/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final instructional and practice-selection review",
+        "official metadata/access checks pending"
       ]
     },
     {
@@ -582,15 +486,11 @@
       "topic_id": "01-19",
       "topic": "Interval intersection.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/04-intervals/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final instructional and practice-selection review",
+        "official metadata/access checks pending"
       ]
     },
     {
@@ -614,15 +514,11 @@
       "topic_id": "01-21",
       "topic": "Product of array except self.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/05-products-and-water/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final instructional and practice-selection review",
+        "official metadata/access checks pending"
       ]
     },
     {
@@ -630,15 +526,11 @@
       "topic_id": "01-22",
       "topic": "Trapping rainwater.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/05-products-and-water/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final instructional and practice-selection review",
+        "official metadata/access checks pending"
       ]
     },
     {
@@ -7069,9 +6961,8 @@
       "lesson": "18-graphs/01-bellman-ford/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated extension exercise solutions",
         "official problem metadata/access verification",
-        "related practice selection editorial review"
+        "final instructional review of adaptations and edge cases"
       ]
     },
     {
@@ -7082,9 +6973,8 @@
       "lesson": "18-graphs/02-floyd-warshall/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated extension exercise solutions",
         "official problem metadata/access verification",
-        "related practice selection editorial review"
+        "final instructional review of adaptations and edge cases"
       ]
     },
     {
@@ -7127,9 +7017,8 @@
       "lesson": "18-graphs/03-zero-one-bfs/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated extension exercise solutions",
         "official problem metadata/access verification",
-        "related practice selection editorial review"
+        "final instructional review of adaptations and edge cases"
       ]
     },
     {
@@ -7140,9 +7029,8 @@
       "lesson": "18-graphs/04-minimum-spanning-forests/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated extension exercise solutions",
         "official problem metadata/access verification",
-        "related practice selection editorial review"
+        "final instructional review of adaptations and edge cases"
       ]
     },
     {
@@ -7153,9 +7041,8 @@
       "lesson": "18-graphs/04-minimum-spanning-forests/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated extension exercise solutions",
         "official problem metadata/access verification",
-        "related practice selection editorial review"
+        "final instructional review of adaptations and edge cases"
       ]
     },
     {
@@ -7166,9 +7053,8 @@
       "lesson": "18-graphs/04-minimum-spanning-forests/README.md",
       "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated extension exercise solutions",
         "official problem metadata/access verification",
-        "related practice selection editorial review"
+        "final instructional review of adaptations and edge cases"
       ]
     },
     {

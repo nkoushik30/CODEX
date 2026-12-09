@@ -43,3 +43,12 @@ For n=100,000, an all-pairs algorithm has roughly 5×10^9 comparisons and is uns
 ## Reference
 
 Use [Java DSA reference](../JAVA_DSA_REFERENCE.md), [complexity sheet](../COMPLEXITY_CHEAT_SHEET.md), [pattern guide](../PATTERN_RECOGNITION_GUIDE.md) and the chapter problem ledger. LeetCode metadata remains unverified until source access is restored.
+
+## Detailed foundation lessons
+
+- [Algorithm characteristics, asymptotic cases, amortization and recurrences](01-analysis/README.md)
+- [Java collections, generics, ordering and numeric safety](02-java-collections/README.md)
+- [Fast input/output with exact sign, overflow and EOF handling](03-fast-io/README.md)
+- [Learning and interview problem-solving method](04-problem-solving/README.md)
+
+[Runnable examples](examples/FoundationsLab.java), [fast parser](examples/FastIO.java), [separate exercises/solutions](SOLUTIONS.md) and [checks](tests/FoundationsChecks.java) accompany these lessons.

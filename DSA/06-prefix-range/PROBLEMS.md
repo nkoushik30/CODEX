@@ -4,7 +4,7 @@
 
 | ID and title | Reported difficulty* | Pattern | Priority | First day | Lesson | Solution | Status |
 |---|---|---|---|---:|---|---|---|
-| [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Array, Prefix Sum | Must Do | 33 | [Lesson](../06-prefix-range/README.md) | Not yet authored | Not Started |
+| [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Array, Prefix Sum | Must Do | 33 | [Lesson](../06-prefix-range/README.md) | [Java](../01-arrays/leetcode-solutions/238/Solution.java) | Not Started |
 | [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | Array, Hash Table, Prefix Sum | Must Do | 34 | [Lesson](../06-prefix-range/README.md) | Not yet authored | Not Started |
 | [525. Contiguous Array](https://leetcode.com/problems/contiguous-array/) | Medium | Array, Hash Table, Prefix Sum | Must Do | 35 | [Lesson](../06-prefix-range/README.md) | Not yet authored | Not Started |
 | [724. Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array, Prefix Sum | Must Do | 36 | [Lesson](../06-prefix-range/README.md) | Not yet authored | Not Started |

@@ -67,10 +67,17 @@ Look for indivisible, nonreusable choices under an integer budget. Subset sum is
 
 Capacity-only memoization loses which items remain. Advancing i only after skip makes take reusable. Ascending capacities corrupt 0/1 semantics as shown in F. Using 0 for uncomputed conflicts with legitimate zero values; −1 is safe here because empty selection is allowed, but not for every DP. Zero/negative weights are rejected by this implementation; do not silently assume their semantics. int profits may sum above int range.
 
-## K — Practice
+## K — Directly related practice candidates
 
-Consult [the DP problem index](../PROBLEMS.md) for subset/partition/knapsack candidates, reported difficulty and planned study days. These fields are sourced from pinned secondary metadata; current official constraints, premium access and tags remain unverified. Original tasks below directly exercise the recurrence.
+All title/ID/difficulty/tag/access fields remain **officially unverified**. The reported labels below come from the pinned secondary metadata in [problems.json](../../problems.json), not a current official-page check. Access/premium status is unknown; if a page is unavailable, use the original local exercises while checking a free alternative. Rows explicitly identify adaptations/prerequisites rather than claiming one unchanged algorithm solves every task.
 
+| Problem ID and title | Reported difficulty* | Pattern / adaptation | Priority | Suggested time | Status |
+|---|---|---|---|---|---|
+| [416. Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium | Boolean subset capacity | Must Do | 35 min | Not Started |
+| [494. Target Sum](https://leetcode.com/problems/target-sum/) | Medium | Counting/sign reduction with altered semantics | Must Do | 35 min | Not Started |
+| [322. Coin Change](https://leetcode.com/problems/coin-change/) | Medium | Unbounded variant: update order differs | Must Do | 35 min | Not Started |
+
+Attempt problems independently before reading [the separate chapter solutions](../SOLUTIONS.md). Official numeric constraints and judge acceptance are not claimed.
 ## L — Worked representative task
 
 Maximize profit for the three items in F. Subset enumeration considers none, singles, pairs and all three; only pair weights 2+3 fits with profit 9, while 2+4 and 3+4 exceed C=5. The DP reaches the same optimum without enumerating every subset. Run `knapsackOneRow` for value only, or use the full table if chosen indices are required. The implementation does not mutate input arrays. The independent test oracle enumerates masks and sums weights/profits without using the production recurrence.

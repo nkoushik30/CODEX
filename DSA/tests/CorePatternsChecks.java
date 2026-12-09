@@ -48,6 +48,12 @@ public final class CorePatternsChecks {
         check(ArrayAlgorithms.maxSubarraySum(new int[]{Integer.MAX_VALUE,Integer.MAX_VALUE})==4294967294L);
         check(TwoPointerPatterns.hasPairSumSorted(new int[]{Integer.MAX_VALUE,Integer.MAX_VALUE},4294967294L));
         check(HashPatterns.twoSum(new int[]{Integer.MAX_VALUE,Integer.MAX_VALUE},-2).length==0);
+        long pairProduct=(long)Integer.MAX_VALUE*Integer.MAX_VALUE;
+        check(Arrays.equals(ArrayAlgorithms.productExceptSelf(new int[]{Integer.MAX_VALUE,Integer.MAX_VALUE,Integer.MAX_VALUE}),new long[]{pairProduct,pairProduct,pairProduct}));
+        check(Arrays.equals(ArrayAlgorithms.productExceptSelf(new int[]{Integer.MAX_VALUE,Integer.MAX_VALUE,Integer.MAX_VALUE,0,0}),new long[5]));
+        check(Arrays.equals(ArrayAlgorithms.productExceptSelf(new int[]{0}),new long[]{1}));
+        check(Arrays.equals(ArrayAlgorithms.productExceptSelf(new int[]{Integer.MIN_VALUE,Integer.MIN_VALUE,2,-1,0}),new long[]{0,0,0,0,Long.MIN_VALUE}));
+        check(Arrays.equals(ArrayAlgorithms.productExceptSelf(new int[]{Integer.MIN_VALUE,Integer.MIN_VALUE,2,-1,-1}),new long[]{-4294967296L,-4294967296L,4611686018427387904L,Long.MIN_VALUE,Long.MIN_VALUE}));
         System.out.println("Core differential assertions: "+checks+"; seeded cases: 500");
     }
 }

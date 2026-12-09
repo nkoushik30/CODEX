@@ -26,11 +26,7 @@
 | [254. Factor Combinations 🔒](https://leetcode.com/problems/factor-combinations/) | Medium | Backtracking, Prime Factorization | Recommended | 65 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
 | [267. Palindrome Permutation II 🔒](https://leetcode.com/problems/palindrome-permutation-ii/) | Medium | Hash Table, String, Backtracking | Recommended | 60 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
 | [282. Expression Add Operators](https://leetcode.com/problems/expression-add-operators/) | Hard | Math, String, Backtracking | Advanced | 59 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
-| [291. Word Pattern II 🔒](https://leetcode.com/problems/word-pattern-ii/) | Medium | Hash Table, String, Backtracking | Recommended | 61 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
-| [294. Flip Game II 🔒](https://leetcode.com/problems/flip-game-ii/) | Medium | Memoization, Minimax, Math, Dynamic Programming, Backtracking, Game Theory, Sprague–Grundy, Impartial Game | Recommended | 58 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
-| [301. Remove Invalid Parentheses](https://leetcode.com/problems/remove-invalid-parentheses/) | Hard | Breadth-First Search, String, Backtracking | Advanced | 62 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
-| [306. Additive Number](https://leetcode.com/problems/additive-number/) | Medium | String, Backtracking | Recommended | 57 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
-| [401. Binary Watch](https://leetcode.com/problems/binary-watch/) | Easy | Bit Manipulation, Backtracking | Recommended | 63 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
-| [411. Minimum Unique Word Abbreviation 🔒](https://leetcode.com/problems/minimum-unique-word-abbreviation/) | Hard | Bit Manipulation, Array, String, Backtracking | Advanced | 56 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
+| [301. Remove Invalid Parentheses](https://leetcode.com/problems/remove-invalid-parentheses/) | Hard | Breadth-First Search, String, Backtracking | Advanced | 61 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
+| [401. Binary Watch](https://leetcode.com/problems/binary-watch/) | Easy | Bit Manipulation, Backtracking | Recommended | 58 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

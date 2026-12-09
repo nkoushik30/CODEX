@@ -6,6 +6,8 @@ From the repository root:
 bash DSA/scripts/verify.sh
 python3 DSA/scripts/audit.py
 python3 DSA/scripts/build_problem_views.py
+python3 DSA/scripts/build_alternate_schedules.py
+python3 DSA/scripts/update_coverage_matrix.py
 ```
 
 `verify.sh` compiles isolated examples and judge wrappers in a temporary directory, executes the examples and explicit regression suites, then checks relative links and curriculum metadata. It probes `--release 17` first. If the runtime is stripped of release signatures it reports a fallback to Java 17 source/bytecode targeting against the installed JDK APIs. That fallback does **not** certify Java 17 platform API compatibility.
@@ -24,3 +26,13 @@ node DSA/scripts/verify_diagrams.mjs /tmp/dsa-mermaid-tools
 ```
 
 This parses every authored Mermaid block under DSA, excluding the preserved original brief. It checks syntax using Mermaid 11.12.2, not a screenshot of GitHub's deployed renderer. Keep diagrams within GitHub-supported core graph syntax even when the local parser supports more.
+
+## Explicit Java17 runtime
+
+Set `DSA_JAVA_HOME` to a local Java17 JDK home to select both its compiler and runtime:
+
+```bash
+DSA_JAVA_HOME=/path/to/jdk17 bash DSA/scripts/verify.sh
+```
+
+The actual Temurin17 release used for the current validation is recorded with its checked archive SHA-256 in [runtime provenance](../research/java17-runtime.json). The runtime binary is not committed. Full `--release 17` compilation and Java17 execution succeeded; older fallback reports are retained as history.

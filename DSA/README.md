@@ -1,6 +1,6 @@
 # Data Structures and Algorithms Engineering Handbook (Java)
 
-A self-contained path from complexity analysis and core data structures through interview patterns and selected competitive-programming techniques. The target implementation language is Java 17. Java 21 is available for local verification; examples must remain Java 17 compatible.
+A self-contained path from complexity analysis and core data structures through interview patterns and selected competitive-programming techniques. The target implementation language is Java 17. Examples are compiled with `--release 17` and executed on Temurin17 for the current validation; the script explicitly reports any fallback when a full Java17 JDK is unavailable.
 
 ## Navigation
 

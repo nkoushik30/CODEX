@@ -1,3 +1,55 @@
-# Chapter 18: Graphs and Graph Algorithms — Worked Solutions
+# Graph extension exercise solutions
 
-Attempt problems in [PROBLEMS.md](PROBLEMS.md) before reading a solution. Worked examples are added with the chapter lesson and corresponding runnable Java files.
+Attempt the exercises in the detailed [graph lessons](README.md#detailed-path-algorithms) first. [GraphExercises.java](examples/GraphExercises.java) contains all eight original executable answers, reusing the base path and forest implementations. [GraphExercisesChecks.java](tests/GraphExercisesChecks.java) tests them against path-cost, reachability, exhaustive-grid and forest checks.
+
+## Bellman–Ford 1 — Finite path reconstruction
+
+Run Bellman–Ford and inspect its reachable-negative-cycle flag. If true, `pathTo` throws instead of presenting provisional distances as final. Otherwise form the implicit tight-edge graph: u→v is tight when d[u]+weight(u,v)=d[v]. Every finite shortest path consists of tight edges, and every source-to-target path made entirely of tight edges has total weight d[target] by telescoping.
+
+BFS from the source on tight edges assigns one parent only on first discovery. This avoids cycles in the predecessor relation even when tight edges form zero-cost cycles. Reconstruct backward to source, then reverse. Unreachable targets return an empty list; source-to-source returns `[source]`. Invalid target is rejected. For 0→1=4, 0→2=5, 1→2=−2, path to2 is `[0,1,2]` with cost2; isolated3 has no path.
+
+The extra graph construction/BFS costs O(V+E) time/space beyond Bellman–Ford; reconstructing a path costs O(V) worst case and output length space. The record exposes mutable arrays, so callers must not mutate them before reconstruction. This method intentionally rejects all reconstruction when the source can reach a negative cycle, even if a particular target is unaffected; finer per-target cycle influence is a later extension.
+
+## Bellman–Ford 2 — Detect any negative cycle
+
+Add a synthetic source V with zero-cost directed edges to all original vertices. Run Bellman–Ford from it. Every original component becomes reachable, so a negative cycle anywhere is now in scope. The added edges cannot themselves form a cycle because no original edge leads into the synthetic source. Vertices1↔2 with weights−1 are detected even when original vertex0 is isolated. Empty original graph has no negative cycle.
+
+The graph has V+1 vertices and E+V edges; apply the base implementation's complexity to those counts. Its numeric-range validator also applies to the augmented graph; exceptionally large weights can be rejected rather than overflow.
+
+## Floyd–Warshall 1 — Next-hop paths
+
+Compute all-pairs distances and reject reconstruction if the global negative-cycle flag is true. For each destination t, start reverse BFS at t over incoming tight edges satisfying d[u,t]=w(u,v)+d[v,t]. On first discovery of u through v, assign next[u,t]=v. Because BFS discovery links point toward earlier-discovered vertices, repeated next hops reach t without looping through a zero-cost cycle.
+
+Example: d[0,2]=2, incoming tight edge1→2 with weight−2 discovers1; then0→1 with weight4 discovers0. next[0,2]=1 and next[1,2]=2, giving `[0,1,2]`. An unreachable pair has next=−1 and returns `[]`. A vertex reaches itself via its zero-length path.
+
+Distances cost the base O(V³) Floyd work; constructing all reverse tight-edge searches adds O(V(V+E)); the matrix is O(V²), and edge storage O(E). This avoids a second copy of the Floyd recurrence and explicitly handles zero-cost-cycle reconstruction. It is not a claim that next-hop reconstruction must always use BFS; maintaining next hops during Floyd relaxation is another standard design.
+
+## Floyd–Warshall 2 — Transitive closure
+
+Replace weighted min-plus by boolean OR/AND: reach[i,j] |= reach[i,k] && reach[k,j], with k outermost. Diagonal is true for zero-edge paths, even isolated nodes. Input edges set direct reachability. The invariant is reachability using only processed intermediate vertices, so the same two-case split proves correctness. Edge weights are ignored. Time O(V³), space O(V²). A graph with a negative cycle still has meaningful reachability even though some shortest distances do not exist.
+
+## 0–1 BFS 1 — Arrow-change grid
+
+Each cell is a vertex. For each legal move, edge cost is0 if the cell's arrow points that direction and1 otherwise. Directions are1=right,2=left,3=down,4=up. Run 0–1 BFS from top-left to bottom-right. A one-cell grid costs0. The grid `[[1,1,3],[3,2,2],[1,1,4]]` has a zero-cost route through all rows; a grid of up arrows generally needs paid moves.
+
+The edge cost charges the arrow at the departure cell. A nonnegative-cost shortest walk can have cycles removed without increasing cost, so an optimal simple path exists and no cell needs more than one departure change. This justifies interpreting cost as changed cells along the chosen route. Rectangular shape and every direction are validated; the input is not mutated. With R·C cells and at most four outgoing edges each, time/space are O(RC). The implementation builds explicit edges for clarity; an implicit-neighbor version can save edge-object allocation.
+
+## 0–1 BFS 2 — Distance budget
+
+Run one 0–1 BFS and count finite distances≤K, including the source when K≥0. Explicitly exclude the infinity sentinel even when K is a very large long. A negative budget counts nothing because all supported edges have nonnegative weights. For a zero-cost-connected set of three vertices plus one isolated node, budget0 counts3. Search plus scan costs O(V+E), O(V+E) retained graph/frontier workspace.
+
+## Spanning forests 1 — Verify membership, acyclicity and component coverage
+
+`verifiesForest` first checks that each selected edge occurrence exists in the undirected input multiset with the same weight, allowing reversed endpoint orientation. It removes matched occurrences so duplicates cannot be reused indefinitely. Build selected adjacency and label each selected connected component with BFS. Reject unless selected-edge count equals V−selectedComponents; an undirected connected subgraph is a tree exactly when it has vertices−1 edges, including the rejection of self-loops and parallel-edge cycles.
+
+Finally require every original edge's endpoints to have the same selected component label. Since selected edges are a subset, this proves that exactly each original connected component is spanned. This verifies spanning-forest validity, not minimum weight; use the independent optimum oracle or cut proof for minimality. The educational edge-multiset matching uses O(FE) time for F chosen edges, plus O(V+E+F) validation/adjacency work and storage. A normalized edge-count map can improve matching if needed.
+
+## Spanning forests 2 — Dense Prim
+
+Use a square symmetric `Long[][]` matrix, where null means missing edge. Zero/negative weights remain legitimate. Keep best crossing weight and parent for every unvisited vertex. Scan all V candidates to select the minimum best weight, accept its connecting edge if it has a parent, and relax its row. If no candidate has a finite best value, start another component at an unvisited vertex with artificial cost0; that seed is not a selected graph edge.
+
+This is the same cut-property greedy proof as heap Prim. A V-vertex graph uses O(V²) scanning/validation time, O(V) extra arrays plus result, and input matrix O(V²). Asymmetry is rejected, isolated vertices count as components, and an empty matrix returns an empty forest. Checked long accumulation rejects overflow. Tests compare it with Kruskal on generated symmetric matrices, including missing and negative-weight edges.
+
+## Local validation scope
+
+The extension suite checks250 generated path graphs with negative-edge DAGs/nonnegative cycles,200 tiny grids against exhaustive simple-path search, and200 dense forests against Kruskal plus independent selected-forest BFS verification. It includes source/global negative-cycle scope, zero-cost next-hop cycles and self-loop rejection. These are local executions; no online judge submissions are claimed.

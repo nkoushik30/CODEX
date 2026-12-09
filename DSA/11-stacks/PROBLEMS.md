@@ -9,7 +9,7 @@
 | [155. Min Stack](https://leetcode.com/problems/min-stack/) | Medium | Stack, Design | Must Do | 38 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
 | [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | Stack, Array, Monotonic Stack | Must Do | 31 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
 | [84. Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Hard | Stack, Array, Monotonic Stack, Range Query | Must Do | 39 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
-| [42. Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | Stack, Array, Two Pointers, Dynamic Programming, Monotonic Stack | Must Do | 40 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
+| [42. Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | Stack, Array, Two Pointers, Dynamic Programming, Monotonic Stack | Must Do | 40 | [Lesson](../11-stacks/README.md) | [Java](../01-arrays/leetcode-solutions/42/Solution.java) | Not Started |
 | [225. Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | Stack, Design, Queue | Recommended | 41 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
 | [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | Stack, Design, Queue | Recommended | 42 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
 | [394. Decode String](https://leetcode.com/problems/decode-string/) | Medium | Stack, Recursion, String | Recommended | 43 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |

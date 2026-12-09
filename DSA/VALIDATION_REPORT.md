@@ -8,14 +8,14 @@ The curriculum is in progress. The topic inventory is complete as a list; instru
 
 - 27 chapter directories and 677 required topic records exist.
 - 400 unique problem candidates are curated from pinned secondary metadata: reported 100 Easy, 220 Medium, 80 Hard. Official verification: 0; access/premium status unknown.
-- 13 standalone example files execute; 4 independent judge wrappers compile. Local suites cover core patterns, tree traversals, traversal exercises, shortest paths, spanning forests and two DP recurrences.
-- Dedicated instruction exists for four traversals, three shortest-path algorithms, minimum spanning forests, House Robber and 0/1 knapsack. It still needs expanded exercise/practice coverage; 665 required topic entries remain catalogued rather than taught in dedicated lessons.
-- All 120 day headings exist and refer to real problem/lesson records. The 30/60/90-day day-by-day variants remain outstanding.
-- Java 17 language/bytecode targets were compiled using JDK 21; genuine Java 17 API/runtime verification remains open.
+- 20 standalone example files execute; 13 isolated judge wrappers compile, and nine array-wrapper interface checks execute. Explicit local suites currently total 204,379 assertions.
+- Dedicated lessons now include four foundations lessons, four traversal lessons, graph/DP/trie lessons and four array-family lessons. The ledger still has 627 catalogued requirements without dedicated instructional coverage; no row is labeled fully complete.
+- Complete day-by-day 30/60/90/120-day schedules exist, reusing 100/200/300/400 unique problem candidates respectively. Official metadata/access remains unverified.
+- Actual Java17 platform compilation/runtime validation succeeded on Temurin17.0.21.1 with `--release 17`; historical JDK21 fallback reports below are superseded for the current code.
 
 ## Known environment limits
 
-- Local runtime: OpenJDK 21. Examples target Java 17 compatibility and are compiled with `--release 17` when the JDK signature archive supports it.
+- The managed default runtime is OpenJDK21. A published Temurin17 JDK was downloaded outside the repository, matched to its release asset SHA-256, and selected explicitly for the current successful compile/runtime run. See `research/java17-runtime.json`.
 - Network policy may prevent direct access to LeetCode. Any unreachable metadata must remain labeled unverified.
 - A local differential test validates local behavior only; it is not an online judge submission.
 
@@ -60,7 +60,7 @@ Executed `python3 DSA/scripts/audit.py` after strengthening the checker: **27 ch
 
 Executed `node DSA/scripts/verify_diagrams.mjs /tmp/dsa-mermaid-tools`: **11 Mermaid blocks parsed successfully using Mermaid 11.12.2**. This checks syntax, not rendered screenshots or GitHub's exact deployed version. npm first failed because its default cache was unavailable; rerunning with a temporary explicit cache succeeded. No repository dependency directory is needed for the handbook.
 
-## Outstanding requirements
+## Outstanding requirements at that historical checkpoint
 
 The handbook must not be presented as complete: most topic-specific A–O lessons, complete advanced structures/algorithms, many worked LeetCode solutions and separate exercises, direct lesson-level 3–8 problem mappings, optional visualizers where useful, full alternate schedules, genuine Java 17 platform verification, external metadata/access checks and final editorial review remain. The active completion goal is to work through these requirements and publish only with an honest coverage report. A passing structural audit does not waive any of them.
 
@@ -77,3 +77,34 @@ Executed the Mermaid parser after adding the trie diagram: **12 blocks parsed su
 Executed the entire verification script after adding `CountingTrie.autocomplete` and `CountingTrie.matches` and their separate exercise answers. All suites passed, including **1,007 new extension assertions** comparing 500 generated prefix/limit queries and 500 wildcard queries with independent sorted-word/pattern-scan oracles. Total explicit assertions across the integrated suite: **76,535**. Fifteen example programs execute; four isolated judge wrappers compile; 28 Java source files include examples/checks/wrappers.
 
 The structural audit passed **3,192 relative targets and five heading fragments** with zero errors after expanding the per-topic matrix. There are 42 READMEs and 400 unique metadata candidates, all officially unverified. Coverage currently records **654 catalogued entries, four traversal lesson/test entries and 19 base lesson/test entries**; none is labeled fully complete. All **12 Mermaid blocks** also parsed successfully again. These numbers are execution/inventory evidence, not a replacement for unfinished instructional requirements.
+
+## Actual Java17, graph extensions, foundations and arrays — 2026-12-09
+
+Executed `DSA_JAVA_HOME=/tmp/dsa-jdk17 bash DSA/scripts/verify.sh`. Temurin17.0.21.1+2 reported itself, `--release 17 -Xlint:all -Werror` succeeded, and all examples/tests below passed on that runtime. [Archive provenance](research/java17-runtime.json) records the release asset and matched SHA-256; the downloaded JDK is not committed. [Raw validation log](research/java17-validation.log) preserves the actual output.
+
+| Suite | Explicit assertions |
+|---|---:|
+| Tree traversals | 8,235 |
+| Traversal exercises | 25 |
+| Shortest paths | 7,442 |
+| Spanning forests | 1,254 |
+| DP patterns | 4,024 |
+| DP extensions | 4,667 |
+| Core patterns, including numeric edge corrections | 33,335 |
+| Counting trie | 16,551 |
+| Trie extensions | 1,007 |
+| Graph extension paths/grids/dense forests | 35,216 |
+| Foundations, copy accounting and parser | 44,037 |
+| Array families, matrices and permutations | 45,029 |
+| Product exact-or-overflow BigInteger oracle | 3,557 |
+| **Total** | **204,379** |
+
+The integrated script compiled/executed **20 standalone examples**, compiled **13 isolated judge wrappers**, and executed **nine local array-wrapper interface checks**. Local wrappers are not online submissions. There are **55 Java source files** including examples, suites and wrappers.
+
+The latest `audit.py` run checked **4,098 relative targets and seven heading fragments** with **zero errors**; it counted 27 chapters, 51 READMEs, 400 unique candidates with reported100/220/80 difficulty distribution, and677 distinct required topic records. There are428 external Markdown URLs not live-verified by that script. Coverage records627 catalogued,46 base-lesson/test and4 traversal-lesson/test entries; linked entries retain editorial/metadata/practice gaps. No topic is declared fully complete solely due to a test count.
+
+Executed `node DSA/scripts/verify_diagrams.mjs /tmp/dsa-mermaid-tools`: **15 authored Mermaid blocks parsed**. The shorter schedules have complete30/60/90 day headings and use the same catalog/lessons; their generators assert100/200/300 unique first-attempt assignments with2–4 attempt/review links per day.
+
+Two numeric/parser issues were corrected and regression-tested: repeated EOF reads no longer expose stale buffered bytes, and product-except-self no longer computes an unnecessary overflowing full product. The product method uses signed magnitude and explicit zero handling to permit legal Long.MIN_VALUE results;2,004 BigInteger oracle cases distinguish exact output from required overflow. Broader chapter coverage, additional worked problems and dedicated instruction for most required topics remain active work.
+
+After the report/provenance links were added, a final `audit.py` pass checked4,100 relative targets and seven heading fragments with zero errors. This link-count change reflects two added report links, not additional algorithm coverage.

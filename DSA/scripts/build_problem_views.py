@@ -19,6 +19,13 @@ chosen=[];counts=Counter()
 for i in selected+sorted(byid):
  x=byid[i]
  if i not in chosen and counts[x['difficulty']]<quota[x['difficulty']]:chosen.append(i);counts[x['difficulty']]+=1
+# Keep specific algorithm variants required by authored lessons without changing the quota.
+must_keep={229,986,144,105,114,297,94,98,230,173,99,145,104,543,124,102,107,199,103,787,743,1334,1462,1368,2290,1824,1584,1489,684,198,213,337,740,416,494,322,208,211,212,1268}
+for item in sorted(must_keep):
+    if item in chosen: continue
+    assert item in byid, item
+    replace=next(old for old in reversed(chosen) if old not in must_keep and byid[old]['difficulty']==byid[item]['difficulty'])
+    chosen[chosen.index(replace)]=item
 assert len(chosen)==400,counts
 chapters={int(p.name[:2]):p for p in root.iterdir() if p.is_dir() and p.name[:2].isdigit()}
 tag_chapters={'Binary Indexed Tree':23,'Segment Tree':23,'Union Find':18,'Graph':18,'Topological Sort':18,'Shortest Path':18,'Minimum Spanning Tree':18,'Trie':20,'Binary Search Tree':14,'Binary Tree':13,'Tree':13,'Linked List':10,'Monotonic Stack':11,'Stack':11,'Monotonic Queue':12,'Queue':12,'Heap (Priority Queue)':15,'Backtracking':16,'Dynamic Programming':19,'Bit Manipulation':21,'Math':22,'Number Theory':22,'Geometry':24,'Sliding Window':5,'Two Pointers':4,'Prefix Sum':6,'Binary Search':7,'Sorting':8,'Greedy':17,'Hash Table':3,'String':2,'Array':1}
@@ -28,8 +35,8 @@ for rank,i in enumerate(chosen,1):
  row.update({'curation_rank':rank,'chapter':chapter,'lesson':str(chapters[chapter].relative_to(root))+'/README.md','pattern':', '.join(row['topics']),
  'priority':'Must Do' if rank<=150 else ('Advanced' if row['difficulty']=='Hard' else 'Recommended'),
  'prerequisites':'Chapter 00; '+str(chapters[chapter].relative_to(root)),'solution':None,'study_day':None,'learner_status':'Not Started'})
- wrappers={144:'144',94:'94',145:'145',102:'102'}
- if i in wrappers:row['solution']='13-trees/leetcode-solutions/'+wrappers[i]+'/Solution.java'
+ solution_candidates=list(root.glob(f'*/leetcode-solutions/{i}/Solution.java'))
+ if solution_candidates:row['solution']=str(solution_candidates[0].relative_to(root))
  records.append(row)
 # Build the requested phase allocation; assign each first attempt near its chapter block.
 blocks=[(1,10,[0,1,2]),(11,20,[3,4,5,6]),(21,30,[7,8]),(31,40,[9,10,11,12]),(41,55,[13,14,15]),(56,65,[16,17]),(66,80,[18]),(81,100,[19]),(101,110,[20,21,22]),(111,115,[23,24]),(116,120,[25,26])]
@@ -74,6 +81,6 @@ for day in range(1,121):
  schedule += [f'## Day {day} — '+', '.join(f'[{chapters[n].name[3:].replace("-"," ")}]({chapters[n].name}/README.md)' for n in chapter_ids),'',f"Study **{topic['topic']}** and **{topic2['topic']}**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.",'','Practice (2–4 assigned/review problems): '+ '; '.join(link(r) for r in assigned)+'.','', 'Revisions due: '+(', '.join(f'day {day-gap}' for gap in (1,3,7,14,30) if day>gap) or 'start a mistake journal')+'. Record the incorrect assumption, failed method, corrected invariant and next review date.', '', 'Completion criteria: explain the chosen approach and complexity without notes, implement and test it, attempt the listed problems, and update your own tracker. Expected outcome: reproduce today’s state updates and explain an edge case. Time: 3–4 hours.']
  if day%7==0:schedule+=['','Weekly checkpoint: reattempt two prior mistakes, run one 45-minute mixed timed session inside the 90-minute practice block, review incomplete theory/code, measure independent solves versus hinted solves, and use the implementation block for catch-up if needed.']
  schedule+=['']
-schedule+=['## Alternate durations','','Use [interview preparation](INTERVIEW_PREPARATION.md) for 30/60/90-day allocations; those day-by-day variants are still awaiting expansion. They reuse this index and the same chapter files.']
+schedule+=['## Alternate durations','','Use the complete [30-day](schedules/30-days.md), [60-day](schedules/60-days.md) and [90-day](schedules/90-days.md) variants. They reuse this index and the same chapter files; regenerate them with `python3 DSA/scripts/build_alternate_schedules.py`.']
 (root/'STUDY_SCHEDULE.md').write_text('\n'.join(schedule)+'\n')
 print('Generated',len(records),'records, distribution',dict(Counter(r['difficulty'] for r in records)),'collections',len(views))

@@ -77,14 +77,18 @@ Returning the intermediate buffer without reversal produces root-right-left. Pus
 
 All methods return empty output for null. Duplicate and negative values are ordinary payloads; no arithmetic comparison is needed. The test suite checks every binary shape through eight nodes, comparing recursion and iteration, and a deep iterative chain. That does not promise recursive safety at arbitrary depth.
 
-## K — Practice immediately after the algorithm
+## K — Directly related practice candidates
 
-| Problem ID and title | Reported difficulty (unverified) | Pattern | Priority | Suggested time | Status |
+All title/ID/difficulty/tag/access fields remain **officially unverified**. The reported labels below come from the pinned secondary metadata in [problems.json](../../problems.json), not a current official-page check. Access/premium status is unknown; if a page is unavailable, use the original local exercises while checking a free alternative. Rows explicitly identify adaptations/prerequisites rather than claiming one unchanged algorithm solves every task.
+
+| Problem ID and title | Reported difficulty* | Pattern / adaptation | Priority | Suggested time | Status |
 |---|---|---|---|---|---|
-| [145. Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | Easy | Postorder traversal | Must Do | 25 min | Not Started |
+| [145. Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | Easy | Direct postorder | Must Do | 20 min | Not Started |
+| [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | Child-height aggregation | Must Do | 20 min | Not Started |
+| [543. Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Easy | Bottom-up diameter | Recommended | 20 min | Not Started |
+| [124. Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard | Tree DP over child gains | Must Do | 55 min | Not Started |
 
-Official ID/title/difficulty/access metadata is **unverified in this environment**: a direct official-source request was blocked by the proxy on 2026-12-09. These canonical candidate links come from the user's brief. They do not count as verified problem metadata. Further related problems and required 3–8 problem selections remain in the chapter coverage backlog.
-
+Attempt problems independently before reading [the separate chapter solutions](../SOLUTIONS.md). Official numeric constraints and judge acceptance are not claimed.
 ## L — Worked representative problem
 
 For candidate problem 145, the original task summary is: produce postorder traversal values/groups for a binary tree. Constraints affecting this implementation: finite tree, arbitrary integer payloads, possible empty root, and depth potentially unsafe for recursive Java calls. Use `postorderIterative` from the shared source and the corresponding wrapper for the judge's TreeNode. The six-node input and expected result are fully traced in F. Derivation: direct concatenating recursion risks repeated copying; a shared accumulator or explicit traversal state removes that cost. The invariant in B proves correctness. A null root is the first test; the sample, one-sided chain and duplicate-value trees test shape handling. Official current judge constraints remain unverified, so no accepted-submission claim is made.

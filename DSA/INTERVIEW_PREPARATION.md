@@ -34,3 +34,12 @@ Complete core chapters in 70 days, then use 10 days for advanced graph/DP patter
 | Tests | Includes normal and boundary examples. |
 | Complexity | Separates time, auxiliary/output and stack space. |
 | Collaboration | Communicates uncertainty, tradeoffs and progress. |
+
+## Complete day-by-day variants
+
+- [30-day crash course: 100 unique candidates](schedules/30-days.md)
+- [60-day intensive: 200 unique candidates](schedules/60-days.md)
+- [90-day balanced: 300 unique candidates](schedules/90-days.md)
+- [120-day comprehensive: 400 unique candidates](STUDY_SCHEDULE.md)
+
+The shorter plans reuse chapter files and central problem data. They are curated selections with explicit first-attempt/review queues, not a claim of mastering all advanced material within a compressed calendar.

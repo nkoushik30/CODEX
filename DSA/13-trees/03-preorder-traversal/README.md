@@ -76,14 +76,18 @@ Pushing left before right makes the right subtree execute first, producing `[1,3
 
 All methods return empty output for null. Duplicate and negative values are ordinary payloads; no arithmetic comparison is needed. The test suite checks every binary shape through eight nodes, comparing recursion and iteration, and a deep iterative chain. That does not promise recursive safety at arbitrary depth.
 
-## K — Practice immediately after the algorithm
+## K — Directly related practice candidates
 
-| Problem ID and title | Reported difficulty (unverified) | Pattern | Priority | Suggested time | Status |
+All title/ID/difficulty/tag/access fields remain **officially unverified**. The reported labels below come from the pinned secondary metadata in [problems.json](../../problems.json), not a current official-page check. Access/premium status is unknown; if a page is unavailable, use the original local exercises while checking a free alternative. Rows explicitly identify adaptations/prerequisites rather than claiming one unchanged algorithm solves every task.
+
+| Problem ID and title | Reported difficulty* | Pattern / adaptation | Priority | Suggested time | Status |
 |---|---|---|---|---|---|
-| [144. Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | Easy | Preorder traversal | Must Do | 25 min | Not Started |
+| [144. Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | Easy | Direct preorder | Must Do | 20 min | Not Started |
+| [105. Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium | Construct from preorder/inorder | Must Do | 35 min | Not Started |
+| [114. Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/) | Medium | Preorder-preserving flatten | Recommended | 35 min | Not Started |
+| [297. Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | Hard | Traversal with shape encoding | Must Do | 55 min | Not Started |
 
-Official ID/title/difficulty/access metadata is **unverified in this environment**: a direct official-source request was blocked by the proxy on 2026-12-09. These canonical candidate links come from the user's brief. They do not count as verified problem metadata. Further related problems and required 3–8 problem selections remain in the chapter coverage backlog.
-
+Attempt problems independently before reading [the separate chapter solutions](../SOLUTIONS.md). Official numeric constraints and judge acceptance are not claimed.
 ## L — Worked representative problem
 
 For candidate problem 144, the original task summary is: produce preorder traversal values/groups for a binary tree. Constraints affecting this implementation: finite tree, arbitrary integer payloads, possible empty root, and depth potentially unsafe for recursive Java calls. Use `preorderIterative` from the shared source and the corresponding wrapper for the judge's TreeNode. The six-node input and expected result are fully traced in F. Derivation: direct concatenating recursion risks repeated copying; a shared accumulator or explicit traversal state removes that cost. The invariant in B proves correctness. A null root is the first test; the sample, one-sided chain and duplicate-value trees test shape handling. Official current judge constraints remain unverified, so no accepted-submission claim is made.

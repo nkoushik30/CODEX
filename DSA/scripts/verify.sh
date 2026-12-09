@@ -4,11 +4,16 @@ handbook_dir=$(cd "$(dirname "$0")/.." && pwd)
 build_dir=$(mktemp -d)
 trap 'rm -rf "$build_dir"' EXIT
 # Prefer genuine Java 17 API checks. Some managed images omit ct.sym.
-if command -v javac >/dev/null 2>&1; then
+java_command=(java)
+if [[ -n "${DSA_JAVA_HOME:-}" ]]; then
+    compiler=("$DSA_JAVA_HOME/bin/javac")
+    java_command=("$DSA_JAVA_HOME/bin/java")
+elif command -v javac >/dev/null 2>&1; then
     compiler=(javac)
 else
     compiler=(java -m jdk.compiler/com.sun.tools.javac.Main)
 fi
+"${java_command[@]}" -version
 printf 'class CompilerProbe {}\n' > "$build_dir/CompilerProbe.java"
 if "${compiler[@]}" --release 17 -d "$build_dir" "$build_dir/CompilerProbe.java" 2>"$build_dir/probe.log"; then
     flags=(--release 17 -Xlint:all -Werror)
@@ -25,7 +30,7 @@ while IFS= read -r -d '' file; do
         destination="$build_dir/$name"
         mkdir -p "$destination"
         "${compiler[@]}" "${flags[@]}" -sourcepath "$(dirname "$file")" -d "$destination" "$file"
-        java -cp "$destination" "$name"
+        "${java_command[@]}" -cp "$destination" "$name"
         sources=$((sources+1))
         ;;
     esac
@@ -36,26 +41,26 @@ mkdir "$build_dir/trees"
  "$handbook_dir/13-trees/tests/TreeTraversalsChecks.java" \
  "$handbook_dir/13-trees/examples/TraversalExercises.java" \
  "$handbook_dir/13-trees/tests/TraversalExercisesChecks.java"
-java -cp "$build_dir/trees" TreeTraversalsChecks
-java -cp "$build_dir/trees" TraversalExercisesChecks
+"${java_command[@]}" -cp "$build_dir/trees" TreeTraversalsChecks
+"${java_command[@]}" -cp "$build_dir/trees" TraversalExercisesChecks
 mkdir "$build_dir/graph-paths"
 "${compiler[@]}" "${flags[@]}" -d "$build_dir/graph-paths" \
  "$handbook_dir/18-graphs/examples/GraphPaths.java" \
  "$handbook_dir/18-graphs/tests/GraphPathsChecks.java"
-java -cp "$build_dir/graph-paths" GraphPathsChecks
+"${java_command[@]}" -cp "$build_dir/graph-paths" GraphPathsChecks
 mkdir "$build_dir/mst"
 "${compiler[@]}" "${flags[@]}" -d "$build_dir/mst" \
  "$handbook_dir/18-graphs/examples/MinimumSpanningForest.java" \
  "$handbook_dir/18-graphs/tests/MinimumSpanningForestChecks.java"
-java -cp "$build_dir/mst" MinimumSpanningForestChecks
+"${java_command[@]}" -cp "$build_dir/mst" MinimumSpanningForestChecks
 mkdir "$build_dir/dp"
 "${compiler[@]}" "${flags[@]}" -d "$build_dir/dp" \
  "$handbook_dir/19-dynamic-programming/examples/DpPatterns.java" \
  "$handbook_dir/19-dynamic-programming/tests/DpPatternsChecks.java" \
  "$handbook_dir/19-dynamic-programming/examples/DpExercises.java" \
  "$handbook_dir/19-dynamic-programming/tests/DpExercisesChecks.java"
-java -cp "$build_dir/dp" DpPatternsChecks
-java -cp "$build_dir/dp" DpExercisesChecks
+"${java_command[@]}" -cp "$build_dir/dp" DpPatternsChecks
+"${java_command[@]}" -cp "$build_dir/dp" DpExercisesChecks
 mkdir "$build_dir/core"
 core_sources=(
  "$handbook_dir/01-arrays/examples/ArrayAlgorithms.java"
@@ -68,18 +73,41 @@ core_sources=(
  "$handbook_dir/tests/CorePatternsChecks.java"
 )
 "${compiler[@]}" "${flags[@]}" -d "$build_dir/core" "${core_sources[@]}"
-java -cp "$build_dir/core" CorePatternsChecks
+"${java_command[@]}" -cp "$build_dir/core" CorePatternsChecks
 mkdir "$build_dir/trie"
 "${compiler[@]}" "${flags[@]}" -d "$build_dir/trie" \
  "$handbook_dir/20-tries/examples/CountingTrie.java" \
  "$handbook_dir/20-tries/tests/CountingTrieChecks.java" \
  "$handbook_dir/20-tries/tests/TrieExtensionsChecks.java"
-java -cp "$build_dir/trie" CountingTrieChecks
-java -cp "$build_dir/trie" TrieExtensionsChecks
+"${java_command[@]}" -cp "$build_dir/trie" CountingTrieChecks
+"${java_command[@]}" -cp "$build_dir/trie" TrieExtensionsChecks
+mkdir "$build_dir/graph-exercises"
+"${compiler[@]}" "${flags[@]}" -d "$build_dir/graph-exercises" \
+ "$handbook_dir/18-graphs/examples/GraphPaths.java" \
+ "$handbook_dir/18-graphs/examples/MinimumSpanningForest.java" \
+ "$handbook_dir/18-graphs/examples/GraphExercises.java" \
+ "$handbook_dir/18-graphs/tests/GraphExercisesChecks.java"
+"${java_command[@]}" -cp "$build_dir/graph-exercises" GraphExercisesChecks
+mkdir "$build_dir/foundations"
+"${compiler[@]}" "${flags[@]}" -d "$build_dir/foundations" \
+ "$handbook_dir/00-foundations/examples/FoundationsLab.java" \
+ "$handbook_dir/00-foundations/examples/FastIO.java" \
+ "$handbook_dir/00-foundations/examples/FoundationsExercises.java" \
+ "$handbook_dir/00-foundations/tests/FoundationsChecks.java"
+"${java_command[@]}" -cp "$build_dir/foundations" FoundationsChecks
+mkdir "$build_dir/array-families"
+"${compiler[@]}" "${flags[@]}" -d "$build_dir/array-families" \
+ "$handbook_dir/01-arrays/examples/ArrayFamilies.java" \
+ "$handbook_dir/01-arrays/examples/ArrayAlgorithms.java" \
+ "$handbook_dir/01-arrays/tests/ProductExceptSelfChecks.java" \
+ "$handbook_dir/01-arrays/tests/ArrayFamiliesChecks.java"
+"${java_command[@]}" -cp "$build_dir/array-families" ArrayFamiliesChecks
+"${java_command[@]}" -cp "$build_dir/array-families" ProductExceptSelfChecks
 # Isolate duplicate Solution classes and the judge fixture per problem.
-for problem in 144 94 145 102; do
-    isolated="$build_dir/judge-$problem"
-    mkdir "$isolated"
+wrappers=0
+while IFS= read -r -d '' solution; do
+    problem=$(basename "$(dirname "$solution")")
+    isolated=$(mktemp -d "$build_dir/judge-$problem.XXXXXX")
     cat > "$isolated/TreeNode.java" <<'JAVA'
 class TreeNode {
     int val;
@@ -88,8 +116,12 @@ class TreeNode {
     TreeNode(int val) { this.val = val; }
 }
 JAVA
-    "${compiler[@]}" "${flags[@]}" -d "$isolated" "$isolated/TreeNode.java" \
-        "$handbook_dir/13-trees/leetcode-solutions/$problem/Solution.java"
-done
-printf 'Standalone examples compiled and executed: %s; isolated judge wrappers compiled: 4\n' "$sources"
+    "${compiler[@]}" "${flags[@]}" -d "$isolated" "$isolated/TreeNode.java" "$solution"
+    if [[ -f "$(dirname "$solution")/JudgeChecks.java" ]]; then
+        "${compiler[@]}" "${flags[@]}" -cp "$isolated" -d "$isolated" "$(dirname "$solution")/JudgeChecks.java"
+        "${java_command[@]}" -cp "$isolated" JudgeChecks
+    fi
+    wrappers=$((wrappers+1))
+done < <(find "$handbook_dir" -path '*/leetcode-solutions/*/Solution.java' -print0 | sort -z)
+printf 'Standalone examples compiled and executed: %s; isolated judge wrappers compiled: %s\n' "$sources" "$wrappers"
 python3 "$handbook_dir/scripts/audit.py"

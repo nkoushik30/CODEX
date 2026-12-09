@@ -52,3 +52,13 @@ For `[7,2,5,2,9]`, k=2 (third smallest), pivot 7 partitions into `<7: [2,5,2]`, 
 For every array problem, explicitly decide whether mutation is allowed, whether duplicates matter, whether empty input is valid, whether arithmetic can overflow, whether stable order is required, and whether the output indexes refer to original or sorted order. Compare a simple O(n²) oracle against optimized methods on small generated arrays.
 
 - [Problem ledger](PROBLEMS.md) · [worked solutions](SOLUTIONS.md) · [cheat sheet](CHEAT_SHEET.md) · [revision](REVISION.md)
+
+## Detailed array-family lessons
+
+- [Boyer–Moore and generalized threshold voting](02-voting/README.md)
+- [Maximum-sum and maximum-product endpoint states](03-subarray-extrema/README.md)
+- [Closed-interval merge, insert and intersection](04-intervals/README.md)
+
+[ArrayFamilies.java](examples/ArrayFamilies.java) adds voting, cyclic placement, next permutation, product extrema, interval operations, trapping water, matrix traversal/rotation/search and two-dimensional prefixes. Not all of these methods have their full dedicated lesson yet; the coverage ledger keeps code-only families open. [Generated family checks](tests/ArrayFamiliesChecks.java) cover their local behavior.
+
+- [Product exclusion, zero/overflow handling and water-boundary methods](05-products-and-water/README.md)

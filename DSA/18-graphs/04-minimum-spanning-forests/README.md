@@ -81,10 +81,17 @@ Look for undirected minimum total connection cost covering every component or ve
 - Requiring V−1 edges on disconnected input is impossible; return V−C and a forest.
 - Assuming one unique edge set under ties makes valid answers look incorrect; test weight and spanning/cycle properties.
 
-## K — Practice
+## K — Directly related practice candidates
 
-Candidates in [the graph collection](../PROBLEMS.md) include reported MST/Union-Find topics. Every official metadata field remains unverified in this environment; access status is unknown. Two original local tasks below provide direct practice independent of site access.
+All title/ID/difficulty/tag/access fields remain **officially unverified**. The reported labels below come from the pinned secondary metadata in [problems.json](../../problems.json), not a current official-page check. Access/premium status is unknown; if a page is unavailable, use the original local exercises while checking a free alternative. Rows explicitly identify adaptations/prerequisites rather than claiming one unchanged algorithm solves every task.
 
+| Problem ID and title | Reported difficulty* | Pattern / adaptation | Priority | Suggested time | Status |
+|---|---|---|---|---|---|
+| [1584. Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) | Medium | Minimum geometric connection cost | Must Do | 35 min | Not Started |
+| [1489. Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree](https://leetcode.com/problems/find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/) | Hard | Critical/pseudo-critical MST edges; advanced extension | Advanced | 55 min | Not Started |
+| [684. Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Medium | DSU cycle detection prerequisite, not an MST optimization task | Must Do | 35 min | Not Started |
+
+Attempt problems independently before reading [the separate chapter solutions](../SOLUTIONS.md). Official numeric constraints and judge acceptance are not claimed.
 ## L — Worked representative task
 
 Given the five-vertex graph in C, compute the minimum total edge cost to connect every original component and report how many components remain. Brute-force subsets expose the connectivity/cycle conditions but are exponential. Sort-and-union selects the three edges in F; the cut proof establishes minimality; the result is cost 0, three chosen edges, two components. Empty input and parallel/self-loop cases are handled in F. Use either provided implementation and verify selected forest size V−C in addition to cost.
@@ -94,7 +101,7 @@ Given the five-vertex graph in C, compute the minimum total edge cost to connect
 1. Reconstruct component membership from the returned forest using BFS and verify that every input edge's endpoints remain in the same forest component. Expected sample groups are {0,1,2} and {3,4}.
 2. Implement dense Prim on a matrix of nullable/missing edges and compare cost with Kruskal on generated graphs. Do not use zero as a missing-edge sentinel because legitimate zero-cost edges exist.
 
-These extension solutions remain pending; they must be added to [separate answers](../SOLUTIONS.md) before this lesson is marked fully complete.
+[Separate runnable answers](../SOLUTIONS.md) now implement BFS forest verification and dense Prim, with generated checks. Official metadata and practice-mapping review remain open.
 
 ## N — Interview questions
 

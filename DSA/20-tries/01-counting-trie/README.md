@@ -84,10 +84,18 @@ Frequent prefix queries, progressive character exploration and dictionary prunin
 
 A path-existence test is insufficient for exact word search. A boolean terminal flag loses multiplicity. Decrementing before confirming terminal existence corrupts counts on failed deletion. Pruning a branch after deleting one duplicate loses remaining copies. Invalid alphabet indexing can produce negative/out-of-range indices or partial mutation. Empty string behavior and empty dictionary prefix semantics need explicit contracts.
 
-## K — Practice
+## K — Directly related practice candidates
 
-Candidate problems: [208. Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/), [211. Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/), [212. Word Search II](https://leetcode.com/problems/word-search-ii/). The latter two add wildcard branching and board backtracking; this exact-count implementation is a prerequisite, not a complete solution to them. Official metadata/access is unverified; see [the chapter collection](../PROBLEMS.md).
+All title/ID/difficulty/tag/access fields remain **officially unverified**. The reported labels below come from the pinned secondary metadata in [problems.json](../../problems.json), not a current official-page check. Access/premium status is unknown; if a page is unavailable, use the original local exercises while checking a free alternative. Rows explicitly identify adaptations/prerequisites rather than claiming one unchanged algorithm solves every task.
 
+| Problem ID and title | Reported difficulty* | Pattern / adaptation | Priority | Suggested time | Status |
+|---|---|---|---|---|---|
+| [208. Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | Medium | Exact/prefix lookup | Must Do | 35 min | Not Started |
+| [211. Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | Medium | Dot wildcard branching | Must Do | 35 min | Not Started |
+| [212. Word Search II](https://leetcode.com/problems/word-search-ii/) | Hard | Trie plus board backtracking | Must Do | 55 min | Not Started |
+| [1268. Search Suggestions System](https://leetcode.com/problems/search-suggestions-system/) | Medium | Lexicographic prefix suggestions | Recommended | 35 min | Not Started |
+
+Attempt problems independently before reading [the separate chapter solutions](../SOLUTIONS.md). Official numeric constraints and judge acceptance are not claimed.
 ## L — Worked local problem
 
 Maintain a word multiset supporting total occurrences with prefix `ca`, and delete one exact word without deleting unrelated shared branches. Insert cat,cap,cat; answer prefixCount(ca)=3 and wordCount(cat)=2. Delete cat once; answers become2 and1. The detailed mutation tables in F are the complete trace. The invariant in B proves correctness, including duplicates and empty strings. The standalone main prints 3,2,1 for the three requested queries. No judge acceptance is claimed.

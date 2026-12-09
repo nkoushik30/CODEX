@@ -5,7 +5,7 @@
 | ID and title | Reported difficulty* | Pattern | Priority | First day | Lesson | Solution | Status |
 |---|---|---|---|---:|---|---|---|
 | [733. Flood Fill](https://leetcode.com/problems/flood-fill/) | Easy | Depth-First Search, Breadth-First Search, Array, Matrix | Must Do | 5 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
-| [57. Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | Array | Must Do | 4 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
+| [57. Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | Array | Must Do | 4 | [Lesson](../01-arrays/README.md) | [Java](../01-arrays/leetcode-solutions/57/Solution.java) | Not Started |
 | [994. Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | Medium | Breadth-First Search, Array, Matrix | Must Do | 6 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
 | [417. Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Medium | Depth-First Search, Breadth-First Search, Array, Matrix | Must Do | 3 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
 | [54. Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Array, Matrix, Simulation | Must Do | 7 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |

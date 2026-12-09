@@ -12,7 +12,5 @@
 | [253. Meeting Rooms II 🔒](https://leetcode.com/problems/meeting-rooms-ii/) | Medium | Greedy, Array, Two Pointers, Prefix Sum, Sorting, Heap (Priority Queue) | Recommended | 64 | [Lesson](../15-heaps/README.md) | Not yet authored | Not Started |
 | [264. Ugly Number II](https://leetcode.com/problems/ugly-number-ii/) | Medium | Hash Table, Math, Dynamic Programming, Heap (Priority Queue) | Recommended | 65 | [Lesson](../15-heaps/README.md) | Not yet authored | Not Started |
 | [358. Rearrange String k Distance Apart 🔒](https://leetcode.com/problems/rearrange-string-k-distance-apart/) | Hard | Greedy, Hash Table, String, Counting, Sorting, Heap (Priority Queue) | Advanced | 66 | [Lesson](../15-heaps/README.md) | Not yet authored | Not Started |
-| [407. Trapping Rain Water II](https://leetcode.com/problems/trapping-rain-water-ii/) | Hard | Breadth-First Search, Array, Matrix, Heap (Priority Queue) | Advanced | 67 | [Lesson](../15-heaps/README.md) | Not yet authored | Not Started |
-| [420. Strong Password Checker](https://leetcode.com/problems/strong-password-checker/) | Hard | Greedy, String, Heap (Priority Queue) | Advanced | 68 | [Lesson](../15-heaps/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

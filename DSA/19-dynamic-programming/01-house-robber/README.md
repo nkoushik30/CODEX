@@ -72,10 +72,18 @@ Use this state for linear neighbor exclusion. A circular version must prevent ch
 
 Initializing from a first element without considering empty selection returns a negative value on all-negative input. Updating afterNext before using it can reuse the wrong dependency. Sorting values destroys adjacency. A greedy counterexample is `[6,10,6]`. Using int can overflow: `[Integer.MAX_VALUE,0,Integer.MAX_VALUE]` sums to 4294967294 and is in the tests.
 
-## K — Practice
+## K — Directly related practice candidates
 
-[198. House Robber](https://leetcode.com/problems/house-robber/), [213. House Robber II](https://leetcode.com/problems/house-robber-ii/), [337. House Robber III](https://leetcode.com/problems/house-robber-iii/) are candidate related problems. Their metadata and access must be checked officially when reachable; the current catalog uses attributed secondary data. Use [the DP problem collection](../PROBLEMS.md) for reported difficulty/priority/day assignments.
+All title/ID/difficulty/tag/access fields remain **officially unverified**. The reported labels below come from the pinned secondary metadata in [problems.json](../../problems.json), not a current official-page check. Access/premium status is unknown; if a page is unavailable, use the original local exercises while checking a free alternative. Rows explicitly identify adaptations/prerequisites rather than claiming one unchanged algorithm solves every task.
 
+| Problem ID and title | Reported difficulty* | Pattern / adaptation | Priority | Suggested time | Status |
+|---|---|---|---|---|---|
+| [198. House Robber](https://leetcode.com/problems/house-robber/) | Medium | Linear neighbor exclusion | Must Do | 35 min | Not Started |
+| [213. House Robber II](https://leetcode.com/problems/house-robber-ii/) | Medium | Circular boundary | Must Do | 35 min | Not Started |
+| [337. House Robber III](https://leetcode.com/problems/house-robber-iii/) | Medium | Tree-dependent exclusion; needs new state | Recommended | 35 min | Not Started |
+| [740. Delete and Earn](https://leetcode.com/problems/delete-and-earn/) | Medium | Aggregate values then neighbor exclusion | Recommended | 35 min | Not Started |
+
+Attempt problems independently before reading [the separate chapter solutions](../SOLUTIONS.md). Official numeric constraints and judge acceptance are not claimed.
 ## L — Worked representative problem
 
 For the original linear task `[2,7,9,3,1]`, start with exhaustive valid subsets. The repeated question is “what can I gain from this suffix?” Derive F(i), evaluate the table in F, and return 12. Correctness follows from the take/skip exhaustive split. The optimized implementation uses constant workspace, but use tabulation plus a separate reconstruction walk if chosen indices are requested. This is local validation, not an accepted online submission; official current constraints remain unverified.

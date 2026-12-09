@@ -1,0 +1,18 @@
+{
+  "publisher": "Eclipse Temurin / Adoptium",
+  "release_tag": "jdk-17.0.21.1+2",
+  "release_api": "https://api.github.com/repos/adoptium/temurin17-binaries/releases/latest",
+  "asset": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-jdk_x64_linux_hotspot_17.0.21.1_2.tar.gz",
+  "sha256": "0b0ac5eab6db6abaec68c9913bcddb31321e5da411c45073d520d9c125e6f7b4",
+  "archive_digest_matched": true,
+  "verified_on": "2026-12-09",
+  "runtime_version": "17.0.21.1+2",
+  "compiler_flags": [
+    "--release",
+    "17",
+    "-Xlint:all",
+    "-Werror"
+  ],
+  "local_home_used": "/tmp/dsa-jdk17",
+  "binary_committed": false
+}
