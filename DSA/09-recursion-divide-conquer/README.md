@@ -1,51 +1,39 @@
 # Chapter 09 — Recursion and Divide and Conquer
 
-> **Coverage state: catalogued, instructional expansion in progress.** The checklist below records every minimum topic named in the supplied brief. It is not a claim that each item is already fully taught. Completed lessons, runnable code and verification are linked as they are authored.
+Six A–O lessons cover the23 required topics with explicit contracts/base/progress, call frames/trees, recurrence and space analysis, recursive/iterative Java17 examples, paired traces and separate exercises/answers. Canonical recursive search/sorting sources remain in their substantive chapters. These are base lessons pending final per-topic audit.
 
-## Learning outcomes
+| Route | Scope | Complete Java |
+|---|---|---|
+| [1. Functions/frames](01-functions-frames/README.md) | Bases, direct/indirect/tail, accumulators, stack resources | [RecursionLab](examples/RecursionLab.java) |
+| [2. Trees/recurrences](02-trees-recurrences/README.md) | Multiple children, call counts, local work versus live depth | [RecursionLab](examples/RecursionLab.java), [shared sorts](../08-sorting/README.md) |
+| [3. Arrays/strings](03-arrays-strings/README.md) | Functional/parameterized sums, max, unit reverse/palindrome | [RecursionLab](examples/RecursionLab.java) |
+| [4. Pick/not-pick](04-pick-not-pick/README.md) | Positional subsequences/subsets, copies/undo, output budgets | [RecursionLab](examples/RecursionLab.java) |
+| [5. Divide/conquer](05-divide-conquer/README.md) | Balanced sum, recursive binary/merge/quick contracts | [RecursionLab](examples/RecursionLab.java), [search](../07-searching/examples/SearchExtensions.java), [sort](../08-sorting/README.md) |
+| [6. Iteration/stack](06-iteration-stack/README.md) | Loop conversions, explicit continuation/return frames | [RecursionLab](examples/RecursionLab.java) |
 
-By the end of this chapter, explain when its structures and patterns apply, derive correctness from an invariant or recurrence, implement the core operations in Java 17, dry-run normal and boundary inputs, compare brute-force and optimized approaches, and justify time, auxiliary-space and recursion-stack costs.
+```mermaid
+flowchart TD
+    A[Define recursive contract] --> B[Correct base and decreasing measure]
+    B --> C[State before and after child calls]
+    C --> D[Prove result and recurrence]
+    D --> E[Separate total work from live stack and output]
+    E --> F[Choose recursion, loop or explicit frames]
+```
 
-## Complete minimum topic inventory
+Inputs are non-null. Factorial/parity require nonnegative n; exact BigInteger arithmetic does not remove stack/numeric resource costs. Ordinary Java does not guarantee tail-call elimination. Recursive chain examples are intended for bounded learning inputs; iterative/balanced methods handle deep cases safely without guessing a universal recursion threshold. Text operates on raw UTF-16 units. Generation is positional/exclude-first, retains equal-content multiplicity, returns immutable copies and checks a positive output-count budget before traversal; a count budget is not a guarantee of available bytes.
 
-- [ ] Recursive functions.
-- [ ] Base cases.
-- [ ] Recursive cases.
-- [ ] Call stack.
-- [ ] Stack frames.
-- [ ] Recursion trees.
-- [ ] Direct and indirect recursion.
-- [ ] Tail recursion.
-- [ ] Multiple recursive calls.
-- [ ] Parameterized recursion.
-- [ ] Functional recursion.
-- [ ] Recursive array problems.
-- [ ] Recursive string problems.
-- [ ] Subsequence generation.
-- [ ] Subset generation.
-- [ ] Pick and not-pick approach.
-- [ ] Divide and conquer.
-- [ ] Recursive binary search.
-- [ ] Merge sort recursion.
-- [ ] Quick sort recursion.
-- [ ] Recurrence complexity.
-- [ ] Stack overflow.
-- [ ] Converting recursion into iteration.
+From repository root:
 
-## Lesson workflow
+```sh
+mkdir -p /tmp/dsa-recursion-build
+javac --release 17 -Xlint:all -Werror -d /tmp/dsa-recursion-build DSA/09-recursion-divide-conquer/examples/*.java DSA/09-recursion-divide-conquer/tests/*.java
+java -cp /tmp/dsa-recursion-build RecursionChecks
+```
 
-1. **Model the problem.** Record input size, constraints, required output, mutation rules and edge behavior. Write a small example and draw its state.
-2. **Establish a baseline.** Describe a direct solution first; identify the operation that dominates its cost.
-3. **Choose an invariant.** State what must remain true before/after each loop, recursion step or data-structure operation. Prove termination and correctness.
-4. **Implement and trace.** The `examples/` directory contains standalone Java 17 programs. Match every dry-run table to executable behavior.
-5. **Validate.** Cover empty/singleton/duplicate/extreme cases and compare optimized code with a brute-force oracle on generated small inputs when practical.
-6. **Practice and review.** Use [chapter problems](PROBLEMS.md), separate [worked solutions](SOLUTIONS.md), [cheat sheet](CHEAT_SHEET.md) and [revision prompts](REVISION.md).
+The [full validator](../scripts/README.md) also checks shared search/sorts and [two judge adapters](leetcode-solutions/README.md): subset generation and an iterative reverse conversion for long char arrays. Independent checks use product loops, parity arithmetic, direct range/max/unit mappings and positional masks; safely test20,000-element explicit/balanced/iterative alternatives. They do not deliberately overflow the JVM stack or claim a universal safe depth.
 
-## Correctness and complexity checklist
+[Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice](PROBLEMS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md).
 
-For each algorithm, state assumptions and a loop/recursion invariant; explain why every valid candidate is considered and why no invalid candidate is returned. Derive the runtime from loop counts or recurrence. Separate auxiliary storage from output storage and count recursive frames. Use `long` when intermediate integer operations can exceed the 32-bit range; do not compare integers by subtraction in a comparator.
+References retrieved2026-12-09: OpenJDK17 StackOverflowError plus shared CP binary and Princeton Merge/Quick sources. [Receipts](../research/source-checks.json); [actual local Java17 bytecode](../research/recursion-bytecode.txt) shows recursive invokes/returns without making a universal JIT claim. Code/proofs/traces/diagrams are original. Official LeetCode metadata/access/online acceptance remain unverified; [research limits](../REFERENCES.md).
 
-## Practice and navigation
-
-- [Problems](PROBLEMS.md) · [Solutions](SOLUTIONS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md)
-- [Chapter home](README.md) · [Main handbook](../README.md)
+[Previous: sorting](../08-sorting/README.md) · [Handbook](../README.md) · [Next: linked lists](../10-linked-lists/README.md)

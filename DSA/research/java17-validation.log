@@ -10,7 +10,7 @@ size=9, capacity=16, copied=15
 [Job[priority=-2147483648, name=a], Job[priority=2147483647, name=z]]
 Pair[left=count, right=9]
 ArrayAlgorithms checks passed
-{2=1, 3=1, 4=1, -5=1, -2=1, -1=1}
+{-5=1, -2=1, -1=1, 2=1, 3=1, 4=1}
 [3, -1, 2, -5, 4, -2]
 [1, 3, 12, 0, 0]
 2
@@ -115,6 +115,12 @@ OptionalInt[0]
 [2, 1, 3, 4, 5]
 [1, 1, 3, 4]
 [1, 2, 3]
+120/120/120
+true
+5/5
+cba/true
+[, b, a, ab]
+[[], [2], [1], [1, 2]]
 [Visit[value=1, depth=0], Visit[value=2, depth=1], Visit[value=4, depth=2], Visit[value=5, depth=2], Visit[value=3, depth=1], Visit[value=6, depth=2]]
 1,2,4,#,#,5,#,#,3,#,6,#,#
 [1, 5, 15]
@@ -160,6 +166,7 @@ Greedy answer-search exhaustive partition / placement checks passed: 6276
 Search bound / rotated / peak / predicate / sqrt oracle checks passed: 311077
 Partition invariants / inversion / reverse-pair oracle checks passed: 34365
 Sorting / observable stability / library contract checks passed: 22848
+Recursion / positional-generation / explicit-frame oracle checks passed: 4740
 Traversal exercise assertions: 25
 Tree traversal assertions: 8235; exhaustive shapes: 2056
 Graph extension assertions: 35216; path graphs 250, grids 200, dense forests 200
@@ -252,12 +259,14 @@ Search adapter 704 interface checks passed
 Search adapter 81 interface checks passed
 Sort adapter 493 interface checks passed
 Sort adapter 912 interface checks passed
-Standalone examples compiled and executed: 42; isolated judge wrappers compiled: 86
+Recursion adapter 344 interface checks passed
+Recursion adapter 78 interface checks passed
+Standalone examples compiled and executed: 43; isolated judge wrappers compiled: 88
 {
   "chapters": 27,
-  "readmes": 111,
-  "java_sources_including_tests_wrappers": 239,
-  "mermaid_blocks": 24,
+  "readmes": 118,
+  "java_sources_including_tests_wrappers": 245,
+  "mermaid_blocks": 25,
   "unique_problems": 400,
   "reported_difficulty_counts": {
     "Easy": 100,
@@ -265,13 +274,13 @@ Standalone examples compiled and executed: 42; isolated judge wrappers compiled:
     "Hard": 80
   },
   "officially_verified_problems": 0,
-  "relative_targets_checked": 5371,
+  "relative_targets_checked": 5499,
   "heading_fragments_checked": 7,
   "external_markdown_urls_not_live_verified_by_this_script": 438,
   "required_topics": 677,
   "coverage_status_counts": {
-    "base-lesson-and-tests-present": 182,
-    "catalogued": 491,
+    "base-lesson-and-tests-present": 207,
+    "catalogued": 466,
     "lesson-and-tests-present": 4
   },
   "errors": 0

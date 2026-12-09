@@ -4,5 +4,7 @@
 
 | ID and title | Reported difficulty* | Pattern | Priority | First day | Lesson | Solution | Status |
 |---|---|---|---|---:|---|---|---|
+| [78. Subsets](https://leetcode.com/problems/subsets/) | Medium | Bit Manipulation, Array, Backtracking | Must Do | 35 | [Lesson](../09-recursion-divide-conquer/04-pick-not-pick/README.md) | [Java](../09-recursion-divide-conquer/leetcode-solutions/78/Solution.java) | Not Started |
+| [344. Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers, String | Recommended | 34 | [Lesson](../09-recursion-divide-conquer/03-arrays-strings/README.md) | [Java](../09-recursion-divide-conquer/leetcode-solutions/344/Solution.java) | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)
