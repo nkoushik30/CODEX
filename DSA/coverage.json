@@ -3716,15 +3716,11 @@
       "topic_id": "13-26",
       "topic": "Morris traversal.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/08-morris-traversal/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3732,15 +3728,14 @@
       "topic_id": "13-27",
       "topic": "Zigzag traversal.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/09-tree-views/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
+      ],
+      "related_lessons": [
+        "13-trees/06-level-order-traversal/README.md"
       ]
     },
     {
@@ -3748,15 +3743,11 @@
       "topic_id": "13-28",
       "topic": "Boundary traversal.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/09-tree-views/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3764,15 +3755,11 @@
       "topic_id": "13-29",
       "topic": "Vertical traversal.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/09-tree-views/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3780,15 +3767,11 @@
       "topic_id": "13-30",
       "topic": "Top view.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/09-tree-views/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3796,15 +3779,11 @@
       "topic_id": "13-31",
       "topic": "Bottom view.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/09-tree-views/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3812,15 +3791,11 @@
       "topic_id": "13-32",
       "topic": "Left view.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/09-tree-views/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3828,15 +3803,11 @@
       "topic_id": "13-33",
       "topic": "Right view.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/09-tree-views/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4032,15 +4003,11 @@
       "topic_id": "13-47",
       "topic": "Maximum width.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/10-positional-width/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {

@@ -19,7 +19,7 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | [10-linked-lists](10-linked-lists/README.md) | 26 | 26 | 0 |
 | [11-stacks](11-stacks/README.md) | 23 | 23 | 0 |
 | [12-queues-deques](12-queues-deques/README.md) | 15 | 15 | 0 |
-| [13-trees](13-trees/README.md) | 56 | 27 | 0 |
+| [13-trees](13-trees/README.md) | 56 | 36 | 0 |
 | [14-binary-search-trees](14-binary-search-trees/README.md) | 22 | 0 | 0 |
 | [15-heaps](15-heaps/README.md) | 22 | 0 | 0 |
 | [16-backtracking](16-backtracking/README.md) | 21 | 0 | 0 |
@@ -338,14 +338,14 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | 13-23 | Recursive DFS. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 13-24 | Iterative DFS. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 13-25 | BFS. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-26 | Morris traversal. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-27 | Zigzag traversal. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-28 | Boundary traversal. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-29 | Vertical traversal. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-30 | Top view. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-31 | Bottom view. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-32 | Left view. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-33 | Right view. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 13-26 | Morris traversal. | [Lesson](13-trees/08-morris-traversal/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 13-27 | Zigzag traversal. | [Lesson](13-trees/09-tree-views/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 13-28 | Boundary traversal. | [Lesson](13-trees/09-tree-views/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 13-29 | Vertical traversal. | [Lesson](13-trees/09-tree-views/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 13-30 | Top view. | [Lesson](13-trees/09-tree-views/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 13-31 | Bottom view. | [Lesson](13-trees/09-tree-views/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 13-32 | Left view. | [Lesson](13-trees/09-tree-views/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 13-33 | Right view. | [Lesson](13-trees/09-tree-views/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 13-34 | Maximum depth. | [Lesson](13-trees/07-bottom-up-metrics/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 13-35 | Minimum depth. | [Lesson](13-trees/07-bottom-up-metrics/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 13-36 | Height-balanced tree. | [Lesson](13-trees/07-bottom-up-metrics/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
@@ -359,7 +359,7 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | 13-44 | Lowest common ancestor. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 13-45 | Nodes at distance K. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 13-46 | Burning tree problem. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-47 | Maximum width. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 13-47 | Maximum width. | [Lesson](13-trees/10-positional-width/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 13-48 | Tree inversion. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 13-49 | Flatten binary tree. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 13-50 | Tree serialization. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |

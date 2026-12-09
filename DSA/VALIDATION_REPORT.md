@@ -8,8 +8,8 @@ The curriculum is in progress. The topic inventory is complete as a list; instru
 
 - 27 chapter directories and 677 required topic records exist.
 - 400 unique problem candidates are curated from pinned secondary metadata: reported 100 Easy, 220 Medium, 80 Hard. Official verification: 0; access/premium status unknown.
-- 56 standalone example files execute; 122 isolated judge adapters compile, and 118 adapter interface programs execute. Explicit local suites currently total 3,751,604 assertions.
-- Dedicated lessons include all base requirements in Chapters00–12, four traversal lessons and graph/DP/trie lessons. The ledger has 356 catalogued requirements without dedicated instructional coverage; 321 linked lesson/test entries remain subject to final audit. No row is labeled fully complete.
+- 58 standalone example files execute; 126 isolated judge adapters compile, and 122 adapter interface programs execute. Explicit local suites currently total 4,108,049 assertions.
+- Dedicated lessons include all base requirements in Chapters00–12, four traversal lessons and graph/DP/trie lessons. The ledger has 347 catalogued requirements without dedicated instructional coverage; 330 linked lesson/test entries remain subject to final audit. No row is labeled fully complete.
 - Complete day-by-day 30/60/90/120-day schedules exist, reusing 100/200/300/400 unique problem candidates respectively. Official metadata/access remains unverified.
 - Actual Java17 platform compilation/runtime validation succeeded on Temurin17.0.21.1 with `--release 17`; historical JDK21 fallback reports below are superseded for the current code.
 
@@ -232,3 +232,9 @@ Coverage356catalogued+317base-lesson/test+4traversal-lesson/test=677;321/677≈4
 ## In-progress Morris/views focused checks — 2026-12-09
 
 GenuineJava17 `--release 17 -Xlint:all -Werror` focused compilation/execution passed335,429TreeMorrisChecks and21,016TreeViewChecks assertions. Tested prototypes were copied unchanged into chapter examples/tests. Morris compares explicit-stack output and exact original left/right references after every traversal/repeated run,including a20000-node chain. View oracle independently gathers DFS coordinates/absolute positions/root-to-leaf paths,checks vertical/tie/top/bottom/side/boundary outputs,andwidth2^130. Dedicated view instruction and full integration remain pending;these figures are separate from the56-example full snapshot above. Coverage remains321linked.
+
+## Morris/views/width full integration — 2026-12-09
+
+Full genuineJava17 command `DSA_JAVA_HOME=/tmp/dsa-jdk17 bash DSA/scripts/verify.sh` passed58 examples,126 isolated judge sources,122 interface programs,348Java/145READMEs. New335,429Morris+21,016view assertions raise total to **4,108,049**. All28Mermaid blocks parsed(syntax only). The first integrated attempt caught unqualifiedNodein a copied level-order judge helper;fixed the adapter transform to TreeNode,reran all four new interface checks successfully,then repeated the full command successfully. Canonical traversal/view algorithms were unchanged.
+
+Morris,views and exact positional-width lessons include paired traces,proofs,separate exercises/answers and four adapters103/199/662/987. Exact link restoration,coordinate tie rules,root-to-leaf boundary oracle and width2^130are checked independently. Coverage347catalogued+326base-lesson/test+4traversal-lesson/test,330/677≈48.7%linked instruction,nonefullycomplete.705secondaryrecords/400curated candidates still0officialverified/accessunknown;44reference receipts. TreeRelations111,507/TreeIndex771,293prototype checks remain outside repository and this full snapshot. [Raw log](research/java17-validation.log).

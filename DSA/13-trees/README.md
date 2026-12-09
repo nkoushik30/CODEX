@@ -55,3 +55,7 @@ The topic matrix enumerates tree views, Morris traversal, height/depth, diameter
 ## Morris traversal
 
 [Constant-workspace inorder/preorder with temporary threads](08-morris-traversal/README.md) includes normal-completion restoration proof,paired traces and335,429focused output/link-identity checks. [Exercises](MORRIS_EXERCISES.md) and[answers](MORRIS_SOLUTIONS.md) are separate. TreeViews source/tests are also under development;their dedicated instruction/integration remains pending.
+
+## Views and positional width
+
+[Vertical/top/bottom/side/zigzag/boundary views](09-tree-views/README.md) and[exact sparse positional width](10-positional-width/README.md) include explicit tie policies,paired traces and independent DFS-coordinate/path oracles. [Exercises](VIEW_EXERCISES.md),[separate answers](VIEW_SOLUTIONS.md),[full source](examples/TreeViews.java) and judge adapters103/199/987/662 accompany them.

@@ -18,8 +18,7 @@
 | [71. Simplify Path](https://leetcode.com/problems/simplify-path/) | Medium | Stack, String | Recommended | 74 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
 | [85. Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) | Hard | Stack, Array, Dynamic Programming, Matrix, Monotonic Stack | Advanced | 75 | [Lesson](../11-stacks/05-rectangles/README.md) | [Java](../11-stacks/leetcode-solutions/85/Solution.java) | Not Started |
 | [224. Basic Calculator](https://leetcode.com/problems/basic-calculator/) | Hard | Stack, Recursion, Math, String | Advanced | 76 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
-| [227. Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/) | Medium | Stack, Math, String | Recommended | 77 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
-| [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | Medium | Stack, Array, Simulation | Recommended | 78 | [Lesson](../11-stacks/06-simulations-decoding/README.md) | [Java](../11-stacks/leetcode-solutions/735/Solution.java) | Not Started |
-| [321. Create Maximum Number](https://leetcode.com/problems/create-maximum-number/) | Hard | Stack, Greedy, Array, Two Pointers, Monotonic Stack | Advanced | 79 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
+| [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | Medium | Stack, Array, Simulation | Recommended | 77 | [Lesson](../11-stacks/06-simulations-decoding/README.md) | [Java](../11-stacks/leetcode-solutions/735/Solution.java) | Not Started |
+| [321. Create Maximum Number](https://leetcode.com/problems/create-maximum-number/) | Hard | Stack, Greedy, Array, Two Pointers, Monotonic Stack | Advanced | 78 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

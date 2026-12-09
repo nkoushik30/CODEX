@@ -10333,6 +10333,25 @@
       "header_sha256": "49b0be66d1f267726e12272182d5762d70f3f92e574cae19b8cc1ee349c64ac1"
     },
     {
+      "id": 662,
+      "title": "Maximum Width of Binary Tree",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/maximum-width-of-binary-tree",
+      "topics": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0600-0699/0662.Maximum%20Width%20of%20Binary%20Tree/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "f01d9bbc157b7b31c606211d350bd3a344d12202f0d7bbac3599e470b90e54b7"
+    },
+    {
       "id": 673,
       "title": "Number of Longest Increasing Subsequence",
       "difficulty": "Medium",
@@ -11630,6 +11649,27 @@
       "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
       "source_checked": "2026-12-09",
       "header_sha256": "41e8fa38c81c9f345cece1a104ab5940b5d30e0119de430f3b7bdaafc091536c"
+    },
+    {
+      "id": 987,
+      "title": "Vertical Order Traversal of a Binary Tree",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree",
+      "topics": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Hash Table",
+        "Binary Tree",
+        "Sorting"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0900-0999/0987.Vertical%20Order%20Traversal%20of%20a%20Binary%20Tree/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "9f18e91e7eb9b85d3c5488b0b5d0ed2bbf2fcba846cd99fac39cfe65b16193f5"
     },
     {
       "id": 992,
