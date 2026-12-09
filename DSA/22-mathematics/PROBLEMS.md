@@ -28,9 +28,10 @@
 | [273. Integer to English Words](https://leetcode.com/problems/integer-to-english-words/) | Hard | Recursion, Math, String | Advanced | 115 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
 | [292. Nim Game](https://leetcode.com/problems/nim-game/) | Easy | Brainteaser, Minimax, Math, Game Theory, Nim Game, Impartial Game | Recommended | 116 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
 | [296. Best Meeting Point 🔒](https://leetcode.com/problems/best-meeting-point/) | Hard | Array, Math, Matrix, Sorting | Advanced | 117 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [326. Power of Three](https://leetcode.com/problems/power-of-three/) | Easy | Recursion, Math | Recommended | 118 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [335. Self Crossing](https://leetcode.com/problems/self-crossing/) | Hard | Geometry, Array, Math | Advanced | 119 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [367. Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | Easy | Math, Binary Search | Recommended | 120 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [381. Insert Delete GetRandom O(1) - Duplicates allowed](https://leetcode.com/problems/insert-delete-getrandom-o1-duplicates-allowed/) | Hard | Design, Array, Hash Table, Math, Randomized | Advanced | 111 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [380. Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/) | Medium | Design, Array, Hash Table, Math, Randomized | Recommended | 118 | [Lesson](../03-hashing/08-hash-designs/README.md) | [Java](../03-hashing/leetcode-solutions/380/RandomizedSet.java) | Not Started |
+| [326. Power of Three](https://leetcode.com/problems/power-of-three/) | Easy | Recursion, Math | Recommended | 119 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [335. Self Crossing](https://leetcode.com/problems/self-crossing/) | Hard | Geometry, Array, Math | Advanced | 120 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [367. Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | Easy | Math, Binary Search | Recommended | 111 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [381. Insert Delete GetRandom O(1) - Duplicates allowed](https://leetcode.com/problems/insert-delete-getrandom-o1-duplicates-allowed/) | Hard | Design, Array, Hash Table, Math, Randomized | Advanced | 112 | [Lesson](../03-hashing/08-hash-designs/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

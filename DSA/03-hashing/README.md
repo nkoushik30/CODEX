@@ -1,17 +1,41 @@
 # Chapter 03 — Hashing
 
-A hash table maps keys to buckets using a hash function. Collisions are unavoidable because key space is larger than bucket space; implementations resolve them and resize as load factor changes. Java `HashMap`/`HashSet` give expected constant-time operations under well-behaved keys, not a universal worst-case guarantee. Key equality and `hashCode` must agree; never mutate fields participating in either while a key is stored.
+Eight dedicated A–O lessons cover the22 required hashing topics with Java17 code, proofs, matched normal/boundary traces, comparisons, exercises and separate answers. This is base instruction pending the final per-topic audit. A problem candidate or passing test does not certify final curriculum completion or online acceptance.
 
-## Complement lookup invariant
+| Lesson | Scope | Java |
+|---|---|---|
+| [1. Tables/chaining](01-tables-chaining/README.md) | Functions, collisions, buckets, load factor, growth, expected/worst costs | [HashTables](examples/HashTables.java) |
+| [2. Open addressing](02-open-addressing/README.md) | Linear, triangular quadratic, double hashing, tombstones, cleanup | [HashTables](examples/HashTables.java) |
+| [3. Java keys/order](03-java-keys-order/README.md) | HashMap/Set, linked collections, TreeMap, equals/hashCode/custom keys | [HashDesign](examples/HashDesign.java) |
+| [4. Frequencies/complements](04-frequency-complements/README.md) | Counts, Two Sum, index-pair counts, canonical value triplets | [HashApplications](examples/HashApplications.java), [HashPatterns](examples/HashPatterns.java) |
+| [5. Prefix relations](05-prefix-relations/README.md) | Exact-sum counts, earliest-balance longest ranges | [HashApplications](examples/HashApplications.java) |
+| [6. Anagram groups](06-anagram-groups/README.md) | Canonical count keys, stable group/member order | [HashApplications](examples/HashApplications.java) |
+| [7. Consecutive runs](07-consecutive-runs/README.md) | Start-only set expansion, duplicate/extreme-value handling | [HashPatterns](examples/HashPatterns.java) |
+| [8. Designs](08-hash-designs/README.md) | Access-order LRU, dense-array/index randomized set | [HashDesign](examples/HashDesign.java) |
 
-For each value x, query whether target−x has appeared, then store x. Query-before-insert prevents an item from pairing with itself; using `long` for subtraction avoids overflow and range-checking before narrowing. The expected O(n) algorithm in [HashPatterns.java](examples/HashPatterns.java) keeps the first index so duplicate values work.
+```mermaid
+flowchart LR
+    K[Key] --> H[Hash and bucket reduction]
+    H --> C{Collision policy}
+    C --> L[Chaining: exact equality in bucket]
+    C --> P[Probing: same route for every operation]
+    P --> T[Deletion preserves route with tombstone]
+```
 
-## Prefix with hashing
+All examples require non-null arguments; primitive maps accept every int key/value and use OptionalInt for absence. The anagram grouping method explicitly restricts words to lowercase a..z. Hash lookup bounds are expected under appropriate distribution and key-cost assumptions; deterministic collision-heavy worst cases remain documented. LRU/randomized designs are single-threaded.
 
-For running prefix sum P, a subarray ending at r sums to target iff an earlier prefix equals `P-target`. Seed frequency map with prefix 0 occurring once, then query before inserting the current prefix. This supports negative values, unlike a monotone sliding window. Expected O(n) time and O(n) extra space.
+From the repository root:
 
-## Consecutive run
+```sh
+mkdir -p /tmp/dsa-hash-build
+javac --release 17 -Xlint:all -Werror -d /tmp/dsa-hash-build DSA/03-hashing/examples/*.java DSA/03-hashing/tests/*.java
+java -cp /tmp/dsa-hash-build HashTableChecks
+java -cp /tmp/dsa-hash-build HashApplicationChecks
+java -cp /tmp/dsa-hash-build HashDesignChecks
+```
 
-Convert to a set, then begin a run only at x if x−1 is absent. Each value is visited a constant number of times overall, yielding expected O(n). Guard integer boundaries before `x-1`/`x+1`; the included example does. In Java, `HashMap` tree bins/implementation details can improve collision behavior, but never rely on unspecified internal implementation as an API guarantee.
+[Full verification](../scripts/README.md) also compiles [eight isolated judge adapters](leetcode-solutions/README.md). [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Problems](PROBLEMS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md).
 
-Separate chaining and open-addressed schemes (linear/quadratic probing, double hashing) are useful implementation concepts. Probe sequences must handle clustering and guarantee a reachable empty slot; deletion in open addressing needs tombstones or reorganization. See official Java API documentation in [references](../REFERENCES.md).
+References retrieved2026-12-09: pinned OpenJDK17u HashMap/HashSet/LinkedHashMap/LinkedHashSet/TreeMap/Map source docs; Princeton LinearProbingHashST/SeparateChainingHashST. [Exact URLs, revisions and hashes](../research/source-checks.json), [research limits](../REFERENCES.md). Implementations/explanations here are original; Princeton linear deletion repairs clusters while our implementation uses tombstones. Official LeetCode metadata/access remain unverified.
+
+[Previous: strings](../02-strings/README.md) · [Handbook](../README.md) · [Next: two pointers](../04-two-pointers/README.md)

@@ -4,7 +4,7 @@
 
 | ID and title | Reported difficulty* | Pattern | Priority | First day | Lesson | Solution | Status |
 |---|---|---|---|---:|---|---|---|
-| [128. Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Union Find, Array, Hash Table | Must Do | 73 | [Lesson](../18-graphs/README.md) | Not yet authored | Not Started |
+| [128. Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Union Find, Array, Hash Table | Must Do | 73 | [Lesson](../03-hashing/07-consecutive-runs/README.md) | [Java](../03-hashing/leetcode-solutions/128/Solution.java) | Not Started |
 | [200. Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Array, Matrix | Must Do | 72 | [Lesson](../18-graphs/README.md) | Not yet authored | Not Started |
 | [133. Clone Graph](https://leetcode.com/problems/clone-graph/) | Medium | Depth-First Search, Breadth-First Search, Graph, Hash Table | Must Do | 74 | [Lesson](../18-graphs/README.md) | Not yet authored | Not Started |
 | [207. Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | Depth-First Search, Breadth-First Search, Graph, Topological Sort, Directed Acyclic Graph | Must Do | 71 | [Lesson](../18-graphs/README.md) | Not yet authored | Not Started |

@@ -10457,6 +10457,46 @@
       "header_sha256": "43b296fec864c469e4a873e29ee2fcb340004a0730f1e6881bc5c6a898c55a21"
     },
     {
+      "id": 705,
+      "title": "Design HashSet",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/design-hashset/",
+      "topics": [
+        "Design",
+        "Array",
+        "Hash Table",
+        "Linked List",
+        "Hash Function"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0700-0799/0705.Design%20HashSet/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "c6fd7f0234f5157ba8306c472e01bc1a2dc117e3a2f3302b478b0fa717a6344c"
+    },
+    {
+      "id": 706,
+      "title": "Design HashMap",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/design-hashmap/",
+      "topics": [
+        "Design",
+        "Array",
+        "Hash Table",
+        "Linked List",
+        "Hash Function"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0700-0799/0706.Design%20HashMap/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "9218782d3000f943ef4a64b3de3a18b240f1142ffd1211d5c580307ac99b974d"
+    },
+    {
       "id": 707,
       "title": "Design Linked List",
       "difficulty": "Medium",
@@ -11444,6 +11484,24 @@
       "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
       "source_checked": "2026-12-09",
       "header_sha256": "17ac64eeaeb0ec0a87e6986670791833e0ee84e51f52709d81797dd7833a0037"
+    },
+    {
+      "id": 974,
+      "title": "Subarray Sums Divisible by K",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/subarray-sums-divisible-by-k/",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Prefix Sum"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0900-0999/0974.Subarray%20Sums%20Divisible%20by%20K/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "4da991bd3deb4f50fd091ad92bb3f673eedc2565897920c34ab06e3ada75f65f"
     },
     {
       "id": 977,

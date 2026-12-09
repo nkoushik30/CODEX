@@ -20,12 +20,12 @@
       "header_sha256": "713a2e4d665d8048c9ac324817baa78ec8fb183334642608925ac4e2e056a491",
       "curation_rank": 1,
       "chapter": 3,
-      "lesson": "03-hashing/README.md",
+      "lesson": "03-hashing/04-frequency-complements/README.md",
       "pattern": "Array, Hash Table",
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 03-hashing",
-      "solution": null,
-      "study_day": 16,
+      "solution": "03-hashing/leetcode-solutions/1/Solution.java",
+      "study_day": 15,
       "learner_status": "Not Started"
     },
     {
@@ -52,7 +52,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 11-stacks",
       "solution": "02-strings/leetcode-solutions/20/Solution.java",
-      "study_day": 32,
+      "study_day": 31,
       "learner_status": "Not Started"
     },
     {
@@ -130,7 +130,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": null,
-      "study_day": 18,
+      "study_day": 17,
       "learner_status": "Not Started"
     },
     {
@@ -185,7 +185,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 08-sorting",
       "solution": "02-strings/leetcode-solutions/242/Solution.java",
-      "study_day": 29,
+      "study_day": 21,
       "learner_status": "Not Started"
     },
     {
@@ -325,7 +325,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 08-sorting",
       "solution": "01-arrays/leetcode-solutions/169/Solution.java",
-      "study_day": 30,
+      "study_day": 29,
       "learner_status": "Not Started"
     },
     {
@@ -540,7 +540,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 08-sorting",
       "solution": "01-arrays/leetcode-solutions/56/Solution.java",
-      "study_day": 25,
+      "study_day": 30,
       "learner_status": "Not Started"
     },
     {
@@ -562,12 +562,12 @@
       "header_sha256": "129dc4a5586eb167da1e0464182b10177507af8f4a4037750b3fab39b86abf60",
       "curation_rank": 21,
       "chapter": 4,
-      "lesson": "04-two-pointers/README.md",
+      "lesson": "03-hashing/04-frequency-complements/README.md",
       "pattern": "Array, Two Pointers, Sorting",
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 04-two-pointers",
-      "solution": null,
-      "study_day": 11,
+      "solution": "03-hashing/leetcode-solutions/15/Solution.java",
+      "study_day": 12,
       "learner_status": "Not Started"
     },
     {
@@ -594,7 +594,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": null,
-      "study_day": 19,
+      "study_day": 18,
       "learner_status": "Not Started"
     },
     {
@@ -621,7 +621,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 05-sliding-window",
       "solution": "02-strings/leetcode-solutions/3/Solution.java",
-      "study_day": 28,
+      "study_day": 26,
       "learner_status": "Not Started"
     },
     {
@@ -648,7 +648,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 05-sliding-window",
       "solution": null,
-      "study_day": 29,
+      "study_day": 27,
       "learner_status": "Not Started"
     },
     {
@@ -675,7 +675,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 05-sliding-window",
       "solution": "02-strings/leetcode-solutions/76/Solution.java",
-      "study_day": 30,
+      "study_day": 28,
       "learner_status": "Not Started"
     },
     {
@@ -698,12 +698,12 @@
       "header_sha256": "440c22746b9e0e08c69964b876cd11d62413945cad2d9f1e39c680e81483d888",
       "curation_rank": 26,
       "chapter": 8,
-      "lesson": "02-strings/02-frequency-order/README.md",
+      "lesson": "03-hashing/06-anagram-groups/README.md",
       "pattern": "Array, Hash Table, String, Sorting",
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 08-sorting",
-      "solution": null,
-      "study_day": 24,
+      "solution": "03-hashing/leetcode-solutions/49/Solution.java",
+      "study_day": 25,
       "learner_status": "Not Started"
     },
     {
@@ -729,7 +729,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 06-prefix-range",
       "solution": "01-arrays/leetcode-solutions/238/Solution.java",
-      "study_day": 37,
+      "study_day": 35,
       "learner_status": "Not Started"
     },
     {
@@ -751,11 +751,11 @@
       "header_sha256": "1c4ae94cc0717f80683205d0e4d8260c9d07e5f4aec5fdfbdc1c7720acce4ddd",
       "curation_rank": 28,
       "chapter": 18,
-      "lesson": "18-graphs/README.md",
+      "lesson": "03-hashing/07-consecutive-runs/README.md",
       "pattern": "Union Find, Array, Hash Table",
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 18-graphs",
-      "solution": null,
+      "solution": "03-hashing/leetcode-solutions/128/Solution.java",
       "study_day": 73,
       "learner_status": "Not Started"
     },
@@ -890,7 +890,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 11-stacks",
       "solution": null,
-      "study_day": 38,
+      "study_day": 39,
       "learner_status": "Not Started"
     },
     {
@@ -916,7 +916,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 11-stacks",
       "solution": null,
-      "study_day": 31,
+      "study_day": 40,
       "learner_status": "Not Started"
     },
     {
@@ -943,7 +943,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 11-stacks",
       "solution": null,
-      "study_day": 39,
+      "study_day": 43,
       "learner_status": "Not Started"
     },
     {
@@ -971,7 +971,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 11-stacks",
       "solution": null,
-      "study_day": 40,
+      "study_day": 44,
       "learner_status": "Not Started"
     },
     {
@@ -1320,11 +1320,11 @@
       "header_sha256": "8f62c0940de99ed6bb423dee0987ece346569d09776e583d09067c2d2ac0d1c4",
       "curation_rank": 49,
       "chapter": 10,
-      "lesson": "10-linked-lists/README.md",
+      "lesson": "03-hashing/08-hash-designs/README.md",
       "pattern": "Design, Hash Table, Linked List, Doubly-Linked List",
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 10-linked-lists",
-      "solution": null,
+      "solution": "03-hashing/leetcode-solutions/146/LRUCache.java",
       "study_day": 31,
       "learner_status": "Not Started"
     },
@@ -1777,7 +1777,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 15-heaps",
       "solution": "01-arrays/leetcode-solutions/215/Solution.java",
-      "study_day": 61,
+      "study_day": 55,
       "learner_status": "Not Started"
     },
     {
@@ -2069,7 +2069,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 03-hashing",
       "solution": null,
-      "study_day": 17,
+      "study_day": 14,
       "learner_status": "Not Started"
     },
     {
@@ -3043,7 +3043,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 12-queues-deques",
       "solution": null,
-      "study_day": 57,
+      "study_day": 58,
       "learner_status": "Not Started"
     },
     {
@@ -3069,7 +3069,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": "01-arrays/leetcode-solutions/283/Solution.java",
-      "study_day": 20,
+      "study_day": 11,
       "learner_status": "Not Started"
     },
     {
@@ -3095,7 +3095,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": null,
-      "study_day": 15,
+      "study_day": 19,
       "learner_status": "Not Started"
     },
     {
@@ -3121,7 +3121,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": "01-arrays/leetcode-solutions/27/Solution.java",
-      "study_day": 14,
+      "study_day": 20,
       "learner_status": "Not Started"
     },
     {
@@ -3281,7 +3281,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 03-hashing",
       "solution": null,
-      "study_day": 18,
+      "study_day": 16,
       "learner_status": "Not Started"
     },
     {
@@ -3310,7 +3310,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": "01-arrays/leetcode-solutions/75/Solution.java",
-      "study_day": 16,
+      "study_day": 15,
       "learner_status": "Not Started"
     },
     {
@@ -3337,7 +3337,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": null,
-      "study_day": 13,
+      "study_day": 14,
       "learner_status": "Not Started"
     },
     {
@@ -3393,7 +3393,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 11-stacks",
       "solution": "01-arrays/leetcode-solutions/42/Solution.java",
-      "study_day": 44,
+      "study_day": 45,
       "learner_status": "Not Started"
     },
     {
@@ -3415,12 +3415,12 @@
       "header_sha256": "d6b556584f3280f585cda6da5cdb1663b5bb6469a07d458257ad5527329ab144",
       "curation_rank": 124,
       "chapter": 6,
-      "lesson": "06-prefix-range/README.md",
+      "lesson": "03-hashing/05-prefix-relations/README.md",
       "pattern": "Array, Hash Table, Prefix Sum",
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 06-prefix-range",
-      "solution": null,
-      "study_day": 38,
+      "solution": "03-hashing/leetcode-solutions/560/Solution.java",
+      "study_day": 36,
       "learner_status": "Not Started"
     },
     {
@@ -3442,12 +3442,12 @@
       "header_sha256": "3d9000168e982d9546518e7e287c24f52a9b6f68a802051a2c19b1d57959f720",
       "curation_rank": 125,
       "chapter": 6,
-      "lesson": "06-prefix-range/README.md",
+      "lesson": "03-hashing/05-prefix-relations/README.md",
       "pattern": "Array, Hash Table, Prefix Sum",
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 06-prefix-range",
-      "solution": null,
-      "study_day": 39,
+      "solution": "03-hashing/leetcode-solutions/525/Solution.java",
+      "study_day": 37,
       "learner_status": "Not Started"
     },
     {
@@ -3473,7 +3473,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 06-prefix-range",
       "solution": null,
-      "study_day": 40,
+      "study_day": 38,
       "learner_status": "Not Started"
     },
     {
@@ -3500,7 +3500,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 06-prefix-range",
       "solution": null,
-      "study_day": 41,
+      "study_day": 39,
       "learner_status": "Not Started"
     },
     {
@@ -3528,7 +3528,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 06-prefix-range",
       "solution": "01-arrays/leetcode-solutions/304/NumMatrix.java",
-      "study_day": 42,
+      "study_day": 40,
       "learner_status": "Not Started"
     },
     {
@@ -3590,7 +3590,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 23-advanced-data-structures",
       "solution": null,
-      "study_day": 112,
+      "study_day": 114,
       "learner_status": "Not Started"
     },
     {
@@ -3622,7 +3622,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 23-advanced-data-structures",
       "solution": null,
-      "study_day": 114,
+      "study_day": 115,
       "learner_status": "Not Started"
     },
     {
@@ -3782,7 +3782,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": "01-arrays/leetcode-solutions/31/Solution.java",
-      "study_day": 17,
+      "study_day": 16,
       "learner_status": "Not Started"
     },
     {
@@ -3916,7 +3916,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 23-advanced-data-structures",
       "solution": null,
-      "study_day": 115,
+      "study_day": 113,
       "learner_status": "Not Started"
     },
     {
@@ -3971,7 +3971,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 08-sorting",
       "solution": null,
-      "study_day": 26,
+      "study_day": 24,
       "learner_status": "Not Started"
     },
     {
@@ -3999,7 +3999,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": null,
-      "study_day": 12,
+      "study_day": 13,
       "learner_status": "Not Started"
     },
     {
@@ -4669,7 +4669,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 11-stacks",
       "solution": null,
-      "study_day": 45,
+      "study_day": 46,
       "learner_status": "Not Started"
     },
     {
@@ -4696,7 +4696,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 11-stacks",
       "solution": null,
-      "study_day": 46,
+      "study_day": 47,
       "learner_status": "Not Started"
     },
     {
@@ -4723,7 +4723,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 11-stacks",
       "solution": null,
-      "study_day": 47,
+      "study_day": 48,
       "learner_status": "Not Started"
     },
     {
@@ -4751,7 +4751,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 11-stacks",
       "solution": null,
-      "study_day": 48,
+      "study_day": 49,
       "learner_status": "Not Started"
     },
     {
@@ -4778,7 +4778,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 11-stacks",
       "solution": null,
-      "study_day": 49,
+      "study_day": 50,
       "learner_status": "Not Started"
     },
     {
@@ -4806,7 +4806,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 11-stacks",
       "solution": null,
-      "study_day": 50,
+      "study_day": 51,
       "learner_status": "Not Started"
     },
     {
@@ -4837,7 +4837,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 12-queues-deques",
       "solution": null,
-      "study_day": 58,
+      "study_day": 59,
       "learner_status": "Not Started"
     },
     {
@@ -6144,7 +6144,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 02-strings",
       "solution": null,
-      "study_day": 5,
+      "study_day": 9,
       "learner_status": "Not Started"
     },
     {
@@ -6194,7 +6194,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 02-strings",
       "solution": "02-strings/leetcode-solutions/8/Solution.java",
-      "study_day": 4,
+      "study_day": 10,
       "learner_status": "Not Started"
     },
     {
@@ -6327,7 +6327,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": null,
-      "study_day": 18,
+      "study_day": 17,
       "learner_status": "Not Started"
     },
     {
@@ -6354,7 +6354,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": null,
-      "study_day": 11,
+      "study_day": 12,
       "learner_status": "Not Started"
     },
     {
@@ -6410,7 +6410,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": "02-strings/leetcode-solutions/28/Solution.java",
-      "study_day": 19,
+      "study_day": 18,
       "learner_status": "Not Started"
     },
     {
@@ -6463,7 +6463,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 05-sliding-window",
       "solution": null,
-      "study_day": 31,
+      "study_day": 29,
       "learner_status": "Not Started"
     },
     {
@@ -6491,7 +6491,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 11-stacks",
       "solution": null,
-      "study_day": 51,
+      "study_day": 52,
       "learner_status": "Not Started"
     },
     {
@@ -6518,7 +6518,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 03-hashing",
       "solution": null,
-      "study_day": 19,
+      "study_day": 17,
       "learner_status": "Not Started"
     },
     {
@@ -6543,7 +6543,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 02-strings",
       "solution": null,
-      "study_day": 6,
+      "study_day": 5,
       "learner_status": "Not Started"
     },
     {
@@ -6569,7 +6569,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 03-hashing",
       "solution": "01-arrays/leetcode-solutions/41/Solution.java",
-      "study_day": 20,
+      "study_day": 18,
       "learner_status": "Not Started"
     },
     {
@@ -6647,7 +6647,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 02-strings",
       "solution": null,
-      "study_day": 3,
+      "study_day": 4,
       "learner_status": "Not Started"
     },
     {
@@ -6725,7 +6725,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 02-strings",
       "solution": null,
-      "study_day": 7,
+      "study_day": 6,
       "learner_status": "Not Started"
     },
     {
@@ -6806,7 +6806,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 02-strings",
       "solution": null,
-      "study_day": 2,
+      "study_day": 3,
       "learner_status": "Not Started"
     },
     {
@@ -6859,7 +6859,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 11-stacks",
       "solution": null,
-      "study_day": 52,
+      "study_day": 53,
       "learner_status": "Not Started"
     },
     {
@@ -6885,7 +6885,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": null,
-      "study_day": 20,
+      "study_day": 11,
       "learner_status": "Not Started"
     },
     {
@@ -6991,7 +6991,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 11-stacks",
       "solution": null,
-      "study_day": 53,
+      "study_day": 54,
       "learner_status": "Not Started"
     },
     {
@@ -7395,7 +7395,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": "02-strings/leetcode-solutions/151/Solution.java",
-      "study_day": 15,
+      "study_day": 19,
       "learner_status": "Not Started"
     },
     {
@@ -7529,7 +7529,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 05-sliding-window",
       "solution": null,
-      "study_day": 32,
+      "study_day": 30,
       "learner_status": "Not Started"
     },
     {
@@ -7555,7 +7555,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": null,
-      "study_day": 14,
+      "study_day": 20,
       "learner_status": "Not Started"
     },
     {
@@ -7609,7 +7609,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 08-sorting",
       "solution": null,
-      "study_day": 23,
+      "study_day": 26,
       "learner_status": "Not Started"
     },
     {
@@ -7635,7 +7635,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": null,
-      "study_day": 16,
+      "study_day": 15,
       "learner_status": "Not Started"
     },
     {
@@ -7689,7 +7689,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": null,
-      "study_day": 13,
+      "study_day": 14,
       "learner_status": "Not Started"
     },
     {
@@ -7718,7 +7718,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": null,
-      "study_day": 17,
+      "study_day": 16,
       "learner_status": "Not Started"
     },
     {
@@ -7846,7 +7846,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 08-sorting",
       "solution": null,
-      "study_day": 27,
+      "study_day": 23,
       "learner_status": "Not Started"
     },
     {
@@ -8022,7 +8022,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": null,
-      "study_day": 12,
+      "study_day": 13,
       "learner_status": "Not Started"
     },
     {
@@ -8230,7 +8230,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 03-hashing",
       "solution": null,
-      "study_day": 15,
+      "study_day": 19,
       "learner_status": "Not Started"
     },
     {
@@ -8258,7 +8258,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 05-sliding-window",
       "solution": null,
-      "study_day": 33,
+      "study_day": 31,
       "learner_status": "Not Started"
     },
     {
@@ -8289,7 +8289,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 02-strings",
       "solution": null,
-      "study_day": 8,
+      "study_day": 7,
       "learner_status": "Not Started"
     },
     {
@@ -8311,12 +8311,12 @@
       "header_sha256": "d795db416c08dbf8b3564aa8ad8f540310bd6905b7f64cc5204f7e99b4d5482c",
       "curation_rank": 304,
       "chapter": 8,
-      "lesson": "08-sorting/README.md",
+      "lesson": "03-hashing/01-tables-chaining/README.md",
       "pattern": "Array, Hash Table, Sorting",
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 08-sorting",
       "solution": "01-arrays/leetcode-solutions/217/Solution.java",
-      "study_day": 22,
+      "study_day": 27,
       "learner_status": "Not Started"
     },
     {
@@ -8348,7 +8348,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 23-advanced-data-structures",
       "solution": null,
-      "study_day": 113,
+      "study_day": 112,
       "learner_status": "Not Started"
     },
     {
@@ -8370,12 +8370,12 @@
       "header_sha256": "d469d8d15fb8d919b941c9b8127ae6fcd34be3e0654c60e59ad6bdb3c9af612b",
       "curation_rank": 306,
       "chapter": 5,
-      "lesson": "05-sliding-window/README.md",
+      "lesson": "03-hashing/03-java-keys-order/README.md",
       "pattern": "Array, Hash Table, Sliding Window",
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 05-sliding-window",
       "solution": null,
-      "study_day": 34,
+      "study_day": 32,
       "learner_status": "Not Started"
     },
     {
@@ -8404,7 +8404,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 05-sliding-window",
       "solution": null,
-      "study_day": 35,
+      "study_day": 33,
       "learner_status": "Not Started"
     },
     {
@@ -8486,7 +8486,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 11-stacks",
       "solution": null,
-      "study_day": 54,
+      "study_day": 55,
       "learner_status": "Not Started"
     },
     {
@@ -8513,7 +8513,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 11-stacks",
       "solution": null,
-      "study_day": 55,
+      "study_day": 56,
       "learner_status": "Not Started"
     },
     {
@@ -8567,7 +8567,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 08-sorting",
       "solution": "01-arrays/leetcode-solutions/229/Solution.java",
-      "study_day": 28,
+      "study_day": 22,
       "learner_status": "Not Started"
     },
     {
@@ -8703,7 +8703,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 02-strings",
       "solution": null,
-      "study_day": 1,
+      "study_day": 2,
       "learner_status": "Not Started"
     },
     {
@@ -8732,7 +8732,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": null,
-      "study_day": 18,
+      "study_day": 17,
       "learner_status": "Not Started"
     },
     {
@@ -8758,7 +8758,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 02-strings",
       "solution": null,
-      "study_day": 9,
+      "study_day": 8,
       "learner_status": "Not Started"
     },
     {
@@ -8785,7 +8785,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": null,
-      "study_day": 11,
+      "study_day": 12,
       "learner_status": "Not Started"
     },
     {
@@ -8812,7 +8812,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 02-strings",
       "solution": null,
-      "study_day": 10,
+      "study_day": 1,
       "learner_status": "Not Started"
     },
     {
@@ -8839,7 +8839,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 02-strings",
       "solution": null,
-      "study_day": 11,
+      "study_day": 9,
       "learner_status": "Not Started"
     },
     {
@@ -8866,7 +8866,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 03-hashing",
       "solution": null,
-      "study_day": 14,
+      "study_day": 20,
       "learner_status": "Not Started"
     },
     {
@@ -8922,7 +8922,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": null,
-      "study_day": 19,
+      "study_day": 18,
       "learner_status": "Not Started"
     },
     {
@@ -8949,7 +8949,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 08-sorting",
       "solution": null,
-      "study_day": 21,
+      "study_day": 28,
       "learner_status": "Not Started"
     },
     {
@@ -9146,7 +9146,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": null,
-      "study_day": 20,
+      "study_day": 11,
       "learner_status": "Not Started"
     },
     {
@@ -9419,7 +9419,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 02-strings",
       "solution": null,
-      "study_day": 12,
+      "study_day": 10,
       "learner_status": "Not Started"
     },
     {
@@ -9504,7 +9504,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 08-sorting",
       "solution": null,
-      "study_day": 29,
+      "study_day": 21,
       "learner_status": "Not Started"
     },
     {
@@ -9635,7 +9635,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 08-sorting",
       "solution": null,
-      "study_day": 30,
+      "study_day": 29,
       "learner_status": "Not Started"
     },
     {
@@ -9663,7 +9663,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 12-queues-deques",
       "solution": null,
-      "study_day": 59,
+      "study_day": 60,
       "learner_status": "Not Started"
     },
     {
@@ -9694,88 +9694,6 @@
       "learner_status": "Not Started"
     },
     {
-      "id": 284,
-      "title": "Peeking Iterator",
-      "difficulty": "Medium",
-      "url": "https://leetcode.com/problems/peeking-iterator/",
-      "topics": [
-        "Design",
-        "Array",
-        "Iterator"
-      ],
-      "verified": false,
-      "metadata_status": "secondary-source-only; official verification pending",
-      "premium": null,
-      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0200-0299/0284.Peeking%20Iterator/README_EN.md",
-      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
-      "source_checked": "2026-12-09",
-      "header_sha256": "4b1ce12f1b91c229df6e095c6b27e0ab304555bc0ebd0641ad8b9f3f20762759",
-      "curation_rank": 355,
-      "chapter": 1,
-      "lesson": "01-arrays/README.md",
-      "pattern": "Design, Array, Iterator",
-      "priority": "Recommended",
-      "prerequisites": "Chapter 00; 01-arrays",
-      "solution": null,
-      "study_day": 1,
-      "learner_status": "Not Started"
-    },
-    {
-      "id": 285,
-      "title": "Inorder Successor in BST \ud83d\udd12",
-      "difficulty": "Medium",
-      "url": "https://leetcode.com/problems/inorder-successor-in-bst/",
-      "topics": [
-        "Tree",
-        "Depth-First Search",
-        "Binary Search Tree",
-        "Binary Tree"
-      ],
-      "verified": false,
-      "metadata_status": "secondary-source-only; official verification pending",
-      "premium": null,
-      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0200-0299/0285.Inorder%20Successor%20in%20BST/README_EN.md",
-      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
-      "source_checked": "2026-12-09",
-      "header_sha256": "6a39b085fee3f75946acff9df1f4e64de2721cba70e28be803635756b33873d5",
-      "curation_rank": 356,
-      "chapter": 14,
-      "lesson": "14-binary-search-trees/README.md",
-      "pattern": "Tree, Depth-First Search, Binary Search Tree, Binary Tree",
-      "priority": "Recommended",
-      "prerequisites": "Chapter 00; 14-binary-search-trees",
-      "solution": null,
-      "study_day": 55,
-      "learner_status": "Not Started"
-    },
-    {
-      "id": 286,
-      "title": "Walls and Gates \ud83d\udd12",
-      "difficulty": "Medium",
-      "url": "https://leetcode.com/problems/walls-and-gates/",
-      "topics": [
-        "Breadth-First Search",
-        "Array",
-        "Matrix"
-      ],
-      "verified": false,
-      "metadata_status": "secondary-source-only; official verification pending",
-      "premium": null,
-      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0200-0299/0286.Walls%20and%20Gates/README_EN.md",
-      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
-      "source_checked": "2026-12-09",
-      "header_sha256": "709eb3641d8f41f76c56bf1ec8b7c237c7e1469b8f17fb34b968832165a76d82",
-      "curation_rank": 357,
-      "chapter": 1,
-      "lesson": "01-arrays/README.md",
-      "pattern": "Breadth-First Search, Array, Matrix",
-      "priority": "Recommended",
-      "prerequisites": "Chapter 00; 01-arrays",
-      "solution": null,
-      "study_day": 9,
-      "learner_status": "Not Started"
-    },
-    {
       "id": 1824,
       "title": "Minimum Sideway Jumps",
       "difficulty": "Medium",
@@ -9792,7 +9710,7 @@
       "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
       "source_checked": "2026-12-09",
       "header_sha256": "597ab3587c39ef2e817c3aec3be19f6c1355e065cc123447c1595dee86fa1582",
-      "curation_rank": 358,
+      "curation_rank": 355,
       "chapter": 19,
       "lesson": "19-dynamic-programming/README.md",
       "pattern": "Greedy, Array, Dynamic Programming",
@@ -9820,7 +9738,7 @@
       "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
       "source_checked": "2026-12-09",
       "header_sha256": "d420f3fd51ff22113f95233b9fc50b822e0515665a2fca37995a9356cddbfea5",
-      "curation_rank": 359,
+      "curation_rank": 356,
       "chapter": 18,
       "lesson": "18-graphs/README.md",
       "pattern": "Depth-First Search, Breadth-First Search, Graph, Topological Sort",
@@ -9828,6 +9746,93 @@
       "prerequisites": "Chapter 00; 18-graphs",
       "solution": null,
       "study_day": 67,
+      "learner_status": "Not Started"
+    },
+    {
+      "id": 1334,
+      "title": "Find the City With the Smallest Number of Neighbors at a Threshold Distance",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/",
+      "topics": [
+        "Graph",
+        "Dynamic Programming",
+        "Shortest Path",
+        "Dijkstra",
+        "Floyd\u2013Warshall",
+        "Bellman\u2013Ford"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/1300-1399/1334.Find%20the%20City%20With%20the%20Smallest%20Number%20of%20Neighbors%20at%20a%20Threshold%20Distance/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "0918eb72ac6ce3d07e3b0be1f819d00d3238ad11aece9f6ecc19404eaafe94eb",
+      "curation_rank": 357,
+      "chapter": 18,
+      "lesson": "18-graphs/README.md",
+      "pattern": "Graph, Dynamic Programming, Shortest Path, Dijkstra, Floyd\u2013Warshall, Bellman\u2013Ford",
+      "priority": "Recommended",
+      "prerequisites": "Chapter 00; 18-graphs",
+      "solution": null,
+      "study_day": 79,
+      "learner_status": "Not Started"
+    },
+    {
+      "id": 1268,
+      "title": "Search Suggestions System",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/search-suggestions-system/",
+      "topics": [
+        "Trie",
+        "Array",
+        "String",
+        "Binary Search",
+        "Sorting",
+        "Heap (Priority Queue)"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/1200-1299/1268.Search%20Suggestions%20System/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "4c2745588c12a3e7e75681d59e3588c5588a5b6ae90ba0514d67d108639106ca",
+      "curation_rank": 358,
+      "chapter": 20,
+      "lesson": "20-tries/README.md",
+      "pattern": "Trie, Array, String, Binary Search, Sorting, Heap (Priority Queue)",
+      "priority": "Recommended",
+      "prerequisites": "Chapter 00; 20-tries",
+      "solution": null,
+      "study_day": 108,
+      "learner_status": "Not Started"
+    },
+    {
+      "id": 986,
+      "title": "Interval List Intersections",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/interval-list-intersections/",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Sweep Line"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0900-0999/0986.Interval%20List%20Intersections/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "41e8fa38c81c9f345cece1a104ab5940b5d30e0119de430f3b7bdaafc091536c",
+      "curation_rank": 359,
+      "chapter": 4,
+      "lesson": "04-two-pointers/README.md",
+      "pattern": "Array, Two Pointers, Sweep Line",
+      "priority": "Recommended",
+      "prerequisites": "Chapter 00; 04-two-pointers",
+      "solution": "01-arrays/leetcode-solutions/986/Solution.java",
+      "study_day": 19,
       "learner_status": "Not Started"
     },
     {
@@ -9853,37 +9858,34 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 03-hashing",
       "solution": null,
-      "study_day": 16,
+      "study_day": 15,
       "learner_status": "Not Started"
     },
     {
-      "id": 1334,
-      "title": "Find the City With the Smallest Number of Neighbors at a Threshold Distance",
+      "id": 974,
+      "title": "Subarray Sums Divisible by K",
       "difficulty": "Medium",
-      "url": "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/",
+      "url": "https://leetcode.com/problems/subarray-sums-divisible-by-k/",
       "topics": [
-        "Graph",
-        "Dynamic Programming",
-        "Shortest Path",
-        "Dijkstra",
-        "Floyd\u2013Warshall",
-        "Bellman\u2013Ford"
+        "Array",
+        "Hash Table",
+        "Prefix Sum"
       ],
       "verified": false,
       "metadata_status": "secondary-source-only; official verification pending",
       "premium": null,
-      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/1300-1399/1334.Find%20the%20City%20With%20the%20Smallest%20Number%20of%20Neighbors%20at%20a%20Threshold%20Distance/README_EN.md",
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0900-0999/0974.Subarray%20Sums%20Divisible%20by%20K/README_EN.md",
       "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
       "source_checked": "2026-12-09",
-      "header_sha256": "0918eb72ac6ce3d07e3b0be1f819d00d3238ad11aece9f6ecc19404eaafe94eb",
+      "header_sha256": "4da991bd3deb4f50fd091ad92bb3f673eedc2565897920c34ab06e3ada75f65f",
       "curation_rank": 361,
-      "chapter": 18,
-      "lesson": "18-graphs/README.md",
-      "pattern": "Graph, Dynamic Programming, Shortest Path, Dijkstra, Floyd\u2013Warshall, Bellman\u2013Ford",
+      "chapter": 6,
+      "lesson": "03-hashing/05-prefix-relations/README.md",
+      "pattern": "Array, Hash Table, Prefix Sum",
       "priority": "Recommended",
-      "prerequisites": "Chapter 00; 18-graphs",
+      "prerequisites": "Chapter 00; 06-prefix-range",
       "solution": null,
-      "study_day": 79,
+      "study_day": 41,
       "learner_status": "Not Started"
     },
     {
@@ -9938,37 +9940,34 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 02-strings",
       "solution": null,
-      "study_day": 13,
+      "study_day": 11,
       "learner_status": "Not Started"
     },
     {
-      "id": 1268,
-      "title": "Search Suggestions System",
+      "id": 740,
+      "title": "Delete and Earn",
       "difficulty": "Medium",
-      "url": "https://leetcode.com/problems/search-suggestions-system/",
+      "url": "https://leetcode.com/problems/delete-and-earn/",
       "topics": [
-        "Trie",
         "Array",
-        "String",
-        "Binary Search",
-        "Sorting",
-        "Heap (Priority Queue)"
+        "Hash Table",
+        "Dynamic Programming"
       ],
       "verified": false,
       "metadata_status": "secondary-source-only; official verification pending",
       "premium": null,
-      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/1200-1299/1268.Search%20Suggestions%20System/README_EN.md",
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0700-0799/0740.Delete%20and%20Earn/README_EN.md",
       "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
       "source_checked": "2026-12-09",
-      "header_sha256": "4c2745588c12a3e7e75681d59e3588c5588a5b6ae90ba0514d67d108639106ca",
+      "header_sha256": "bfd162200875c697645fc8c157281720d96420251092486045d6f47129d7cc59",
       "curation_rank": 364,
-      "chapter": 20,
-      "lesson": "20-tries/README.md",
-      "pattern": "Trie, Array, String, Binary Search, Sorting, Heap (Priority Queue)",
+      "chapter": 19,
+      "lesson": "19-dynamic-programming/README.md",
+      "pattern": "Array, Hash Table, Dynamic Programming",
       "priority": "Recommended",
-      "prerequisites": "Chapter 00; 20-tries",
+      "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 108,
+      "study_day": 83,
       "learner_status": "Not Started"
     },
     {
@@ -10000,57 +9999,55 @@
       "learner_status": "Not Started"
     },
     {
-      "id": 986,
-      "title": "Interval List Intersections",
+      "id": 454,
+      "title": "4Sum II",
       "difficulty": "Medium",
-      "url": "https://leetcode.com/problems/interval-list-intersections/",
+      "url": "https://leetcode.com/problems/4sum-ii/",
       "topics": [
         "Array",
-        "Two Pointers",
-        "Sweep Line"
+        "Hash Table"
       ],
       "verified": false,
       "metadata_status": "secondary-source-only; official verification pending",
       "premium": null,
-      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0900-0999/0986.Interval%20List%20Intersections/README_EN.md",
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0400-0499/0454.4Sum%20II/README_EN.md",
       "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
       "source_checked": "2026-12-09",
-      "header_sha256": "41e8fa38c81c9f345cece1a104ab5940b5d30e0119de430f3b7bdaafc091536c",
+      "header_sha256": "612ecb82a6eca7d43154749d6c4f475840be7692ba5df68b2cd842d7ce1fb183",
       "curation_rank": 366,
-      "chapter": 4,
-      "lesson": "04-two-pointers/README.md",
-      "pattern": "Array, Two Pointers, Sweep Line",
+      "chapter": 3,
+      "lesson": "03-hashing/04-frequency-complements/README.md",
+      "pattern": "Array, Hash Table",
       "priority": "Recommended",
-      "prerequisites": "Chapter 00; 04-two-pointers",
-      "solution": "01-arrays/leetcode-solutions/986/Solution.java",
-      "study_day": 21,
+      "prerequisites": "Chapter 00; 03-hashing",
+      "solution": null,
+      "study_day": 14,
       "learner_status": "Not Started"
     },
     {
-      "id": 740,
-      "title": "Delete and Earn",
+      "id": 443,
+      "title": "String Compression",
       "difficulty": "Medium",
-      "url": "https://leetcode.com/problems/delete-and-earn/",
+      "url": "https://leetcode.com/problems/string-compression/",
       "topics": [
-        "Array",
-        "Hash Table",
-        "Dynamic Programming"
+        "Two Pointers",
+        "String"
       ],
       "verified": false,
       "metadata_status": "secondary-source-only; official verification pending",
       "premium": null,
-      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0700-0799/0740.Delete%20and%20Earn/README_EN.md",
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0400-0499/0443.String%20Compression/README_EN.md",
       "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
       "source_checked": "2026-12-09",
-      "header_sha256": "bfd162200875c697645fc8c157281720d96420251092486045d6f47129d7cc59",
+      "header_sha256": "5fb669b153d8018d66eafd61172658b22f82983211012907acdc15cc0114fb5b",
       "curation_rank": 367,
-      "chapter": 19,
-      "lesson": "19-dynamic-programming/README.md",
-      "pattern": "Array, Hash Table, Dynamic Programming",
+      "chapter": 4,
+      "lesson": "02-strings/04-parsing-framing/README.md",
+      "pattern": "Two Pointers, String",
       "priority": "Recommended",
-      "prerequisites": "Chapter 00; 19-dynamic-programming",
-      "solution": null,
-      "study_day": 83,
+      "prerequisites": "Chapter 00; 04-two-pointers",
+      "solution": "02-strings/leetcode-solutions/443/Solution.java",
+      "study_day": 20,
       "learner_status": "Not Started"
     },
     {
@@ -10137,29 +10134,32 @@
       "learner_status": "Not Started"
     },
     {
-      "id": 443,
-      "title": "String Compression",
+      "id": 380,
+      "title": "Insert Delete GetRandom O(1)",
       "difficulty": "Medium",
-      "url": "https://leetcode.com/problems/string-compression/",
+      "url": "https://leetcode.com/problems/insert-delete-getrandom-o1/",
       "topics": [
-        "Two Pointers",
-        "String"
+        "Design",
+        "Array",
+        "Hash Table",
+        "Math",
+        "Randomized"
       ],
       "verified": false,
       "metadata_status": "secondary-source-only; official verification pending",
       "premium": null,
-      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0400-0499/0443.String%20Compression/README_EN.md",
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0300-0399/0380.Insert%20Delete%20GetRandom%20O%281%29/README_EN.md",
       "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
       "source_checked": "2026-12-09",
-      "header_sha256": "5fb669b153d8018d66eafd61172658b22f82983211012907acdc15cc0114fb5b",
+      "header_sha256": "85e2ca8894109c48f917cda139975aaad62ce2c319ac1dd0f19c5fc5e9ec3e63",
       "curation_rank": 371,
-      "chapter": 4,
-      "lesson": "02-strings/04-parsing-framing/README.md",
-      "pattern": "Two Pointers, String",
+      "chapter": 22,
+      "lesson": "03-hashing/08-hash-designs/README.md",
+      "pattern": "Design, Array, Hash Table, Math, Randomized",
       "priority": "Recommended",
-      "prerequisites": "Chapter 00; 04-two-pointers",
-      "solution": "02-strings/leetcode-solutions/443/Solution.java",
-      "study_day": 22,
+      "prerequisites": "Chapter 00; 22-mathematics",
+      "solution": "03-hashing/leetcode-solutions/380/RandomizedSet.java",
+      "study_day": 118,
       "learner_status": "Not Started"
     },
     {
@@ -10215,7 +10215,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 01-arrays",
       "solution": null,
-      "study_day": 10,
+      "study_day": 1,
       "learner_status": "Not Started"
     },
     {
@@ -10244,7 +10244,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 11-stacks",
       "solution": null,
-      "study_day": 56,
+      "study_day": 57,
       "learner_status": "Not Started"
     },
     {
@@ -10270,7 +10270,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 22-mathematics",
       "solution": null,
-      "study_day": 118,
+      "study_day": 119,
       "learner_status": "Not Started"
     },
     {
@@ -10297,7 +10297,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 22-mathematics",
       "solution": null,
-      "study_day": 119,
+      "study_day": 120,
       "learner_status": "Not Started"
     },
     {
@@ -10379,7 +10379,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": null,
-      "study_day": 23,
+      "study_day": 21,
       "learner_status": "Not Started"
     },
     {
@@ -10405,7 +10405,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": null,
-      "study_day": 24,
+      "study_day": 22,
       "learner_status": "Not Started"
     },
     {
@@ -10433,7 +10433,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 12-queues-deques",
       "solution": null,
-      "study_day": 60,
+      "study_day": 61,
       "learner_status": "Not Started"
     },
     {
@@ -10462,7 +10462,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": null,
-      "study_day": 25,
+      "study_day": 23,
       "learner_status": "Not Started"
     },
     {
@@ -10491,7 +10491,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": null,
-      "study_day": 26,
+      "study_day": 24,
       "learner_status": "Not Started"
     },
     {
@@ -10578,7 +10578,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 03-hashing",
       "solution": null,
-      "study_day": 13,
+      "study_day": 16,
       "learner_status": "Not Started"
     },
     {
@@ -10607,7 +10607,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 06-prefix-range",
       "solution": null,
-      "study_day": 43,
+      "study_day": 42,
       "learner_status": "Not Started"
     },
     {
@@ -10633,33 +10633,33 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 22-mathematics",
       "solution": null,
-      "study_day": 120,
+      "study_day": 111,
       "learner_status": "Not Started"
     },
     {
-      "id": 374,
-      "title": "Guess Number Higher or Lower",
+      "id": 796,
+      "title": "Rotate String",
       "difficulty": "Easy",
-      "url": "https://leetcode.com/problems/guess-number-higher-or-lower/",
+      "url": "https://leetcode.com/problems/rotate-string/",
       "topics": [
-        "Binary Search",
-        "Interactive"
+        "String",
+        "String Matching"
       ],
       "verified": false,
       "metadata_status": "secondary-source-only; official verification pending",
       "premium": null,
-      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0300-0399/0374.Guess%20Number%20Higher%20or%20Lower/README_EN.md",
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0700-0799/0796.Rotate%20String/README_EN.md",
       "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
       "source_checked": "2026-12-09",
-      "header_sha256": "13aab10346f9fffdbbf0d4f4f461031d4504851de03111bcd02f716fcd26132c",
+      "header_sha256": "aba0ae7e3293f3eb4149583f58dcef5894afdfe4c26fdb3a066efaa0b2f640dd",
       "curation_rank": 389,
-      "chapter": 7,
-      "lesson": "07-searching/README.md",
-      "pattern": "Binary Search, Interactive",
+      "chapter": 2,
+      "lesson": "02-strings/03-sequences-transformations/README.md",
+      "pattern": "String, String Matching",
       "priority": "Recommended",
-      "prerequisites": "Chapter 00; 07-searching",
-      "solution": null,
-      "study_day": 21,
+      "prerequisites": "Chapter 00; 02-strings",
+      "solution": "02-strings/leetcode-solutions/796/Solution.java",
+      "study_day": 12,
       "learner_status": "Not Started"
     },
     {
@@ -10683,65 +10683,70 @@
       "header_sha256": "92502382a1bccc5e1d04eeccaa165a759aacaa7c8771285bbc3628ae8beb4c21",
       "curation_rank": 390,
       "chapter": 22,
-      "lesson": "22-mathematics/README.md",
+      "lesson": "03-hashing/08-hash-designs/README.md",
       "pattern": "Design, Array, Hash Table, Math, Randomized",
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 22-mathematics",
       "solution": null,
-      "study_day": 111,
+      "study_day": 112,
       "learner_status": "Not Started"
     },
     {
-      "id": 383,
-      "title": "Ransom Note",
+      "id": 706,
+      "title": "Design HashMap",
       "difficulty": "Easy",
-      "url": "https://leetcode.com/problems/ransom-note/",
+      "url": "https://leetcode.com/problems/design-hashmap/",
       "topics": [
+        "Design",
+        "Array",
         "Hash Table",
-        "String",
-        "Counting"
+        "Linked List",
+        "Hash Function"
       ],
       "verified": false,
       "metadata_status": "secondary-source-only; official verification pending",
       "premium": null,
-      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0300-0399/0383.Ransom%20Note/README_EN.md",
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0700-0799/0706.Design%20HashMap/README_EN.md",
       "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
       "source_checked": "2026-12-09",
-      "header_sha256": "cb78964e59fa852b884a909af1fd034e4c6d02ba5a3fd6e3e4f89a9addc5cd6d",
+      "header_sha256": "9218782d3000f943ef4a64b3de3a18b240f1142ffd1211d5c580307ac99b974d",
       "curation_rank": 391,
-      "chapter": 3,
-      "lesson": "03-hashing/README.md",
-      "pattern": "Hash Table, String, Counting",
+      "chapter": 10,
+      "lesson": "03-hashing/01-tables-chaining/README.md",
+      "pattern": "Design, Array, Hash Table, Linked List, Hash Function",
       "priority": "Recommended",
-      "prerequisites": "Chapter 00; 03-hashing",
+      "prerequisites": "Chapter 00; 10-linked-lists",
       "solution": null,
-      "study_day": 17,
+      "study_day": 32,
       "learner_status": "Not Started"
     },
     {
-      "id": 796,
-      "title": "Rotate String",
+      "id": 705,
+      "title": "Design HashSet",
       "difficulty": "Easy",
-      "url": "https://leetcode.com/problems/rotate-string/",
+      "url": "https://leetcode.com/problems/design-hashset/",
       "topics": [
-        "String",
-        "String Matching"
+        "Design",
+        "Array",
+        "Hash Table",
+        "Linked List",
+        "Hash Function"
       ],
       "verified": false,
       "metadata_status": "secondary-source-only; official verification pending",
       "premium": null,
-      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0700-0799/0796.Rotate%20String/README_EN.md",
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0700-0799/0705.Design%20HashSet/README_EN.md",
       "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
       "source_checked": "2026-12-09",
-      "header_sha256": "aba0ae7e3293f3eb4149583f58dcef5894afdfe4c26fdb3a066efaa0b2f640dd",
+      "header_sha256": "c6fd7f0234f5157ba8306c472e01bc1a2dc117e3a2f3302b478b0fa717a6344c",
       "curation_rank": 392,
-      "chapter": 2,
-      "lesson": "02-strings/03-sequences-transformations/README.md",
-      "pattern": "String, String Matching",
+      "chapter": 10,
+      "lesson": "03-hashing/01-tables-chaining/README.md",
+      "pattern": "Design, Array, Hash Table, Linked List, Hash Function",
       "priority": "Recommended",
-      "prerequisites": "Chapter 00; 02-strings",
-      "solution": "02-strings/leetcode-solutions/796/Solution.java",
-      "study_day": 14,
+      "prerequisites": "Chapter 00; 10-linked-lists",
+      "solution": null,
+      "study_day": 38,
       "learner_status": "Not Started"
     },
     {
@@ -10767,7 +10772,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 04-two-pointers",
       "solution": null,
-      "study_day": 27,
+      "study_day": 25,
       "learner_status": "Not Started"
     },
     {
@@ -10854,7 +10859,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 02-strings",
       "solution": "02-strings/leetcode-solutions/459/Solution.java",
-      "study_day": 15,
+      "study_day": 13,
       "learner_status": "Not Started"
     },
     {
@@ -10880,7 +10885,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 03-hashing",
       "solution": "01-arrays/leetcode-solutions/448/Solution.java",
-      "study_day": 12,
+      "study_day": 13,
       "learner_status": "Not Started"
     },
     {
@@ -10978,7 +10983,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 05-sliding-window",
       "solution": null,
-      "study_day": 36,
+      "study_day": 34,
       "learner_status": "Not Started"
     }
   ]

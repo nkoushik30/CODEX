@@ -899,15 +899,12 @@
       "topic_id": "03-01",
       "topic": "Hash functions.",
       "chapter_path": "03-hashing/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "03-hashing/01-tables-chaining/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "manual list-plus-map LRU and broader design/practice extensions",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -915,15 +912,12 @@
       "topic_id": "03-02",
       "topic": "Hash tables.",
       "chapter_path": "03-hashing/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "03-hashing/01-tables-chaining/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "manual list-plus-map LRU and broader design/practice extensions",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -931,15 +925,12 @@
       "topic_id": "03-03",
       "topic": "HashMap and HashSet.",
       "chapter_path": "03-hashing/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "03-hashing/03-java-keys-order/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "manual list-plus-map LRU and broader design/practice extensions",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -947,15 +938,12 @@
       "topic_id": "03-04",
       "topic": "LinkedHashMap and LinkedHashSet.",
       "chapter_path": "03-hashing/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "03-hashing/03-java-keys-order/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "manual list-plus-map LRU and broader design/practice extensions",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -963,15 +951,12 @@
       "topic_id": "03-05",
       "topic": "TreeMap versus HashMap.",
       "chapter_path": "03-hashing/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "03-hashing/03-java-keys-order/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "manual list-plus-map LRU and broader design/practice extensions",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -979,15 +964,12 @@
       "topic_id": "03-06",
       "topic": "Hash collisions.",
       "chapter_path": "03-hashing/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "03-hashing/01-tables-chaining/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "manual list-plus-map LRU and broader design/practice extensions",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -995,15 +977,12 @@
       "topic_id": "03-07",
       "topic": "Separate chaining.",
       "chapter_path": "03-hashing/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "03-hashing/01-tables-chaining/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "manual list-plus-map LRU and broader design/practice extensions",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -1011,15 +990,12 @@
       "topic_id": "03-08",
       "topic": "Open addressing.",
       "chapter_path": "03-hashing/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "03-hashing/02-open-addressing/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "manual list-plus-map LRU and broader design/practice extensions",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -1027,15 +1003,12 @@
       "topic_id": "03-09",
       "topic": "Linear probing.",
       "chapter_path": "03-hashing/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "03-hashing/02-open-addressing/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "manual list-plus-map LRU and broader design/practice extensions",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -1043,15 +1016,12 @@
       "topic_id": "03-10",
       "topic": "Quadratic probing.",
       "chapter_path": "03-hashing/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "03-hashing/02-open-addressing/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "manual list-plus-map LRU and broader design/practice extensions",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -1059,15 +1029,12 @@
       "topic_id": "03-11",
       "topic": "Double hashing.",
       "chapter_path": "03-hashing/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "03-hashing/02-open-addressing/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "manual list-plus-map LRU and broader design/practice extensions",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -1075,15 +1042,12 @@
       "topic_id": "03-12",
       "topic": "Load factor and rehashing.",
       "chapter_path": "03-hashing/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "03-hashing/01-tables-chaining/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "manual list-plus-map LRU and broader design/practice extensions",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -1091,15 +1055,12 @@
       "topic_id": "03-13",
       "topic": "Frequency maps.",
       "chapter_path": "03-hashing/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "03-hashing/04-frequency-complements/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "manual list-plus-map LRU and broader design/practice extensions",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -1107,15 +1068,12 @@
       "topic_id": "03-14",
       "topic": "Complement lookup.",
       "chapter_path": "03-hashing/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "03-hashing/04-frequency-complements/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "manual list-plus-map LRU and broader design/practice extensions",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -1123,15 +1081,12 @@
       "topic_id": "03-15",
       "topic": "Pair and triplet sum problems.",
       "chapter_path": "03-hashing/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "03-hashing/04-frequency-complements/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "manual list-plus-map LRU and broader design/practice extensions",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -1139,15 +1094,12 @@
       "topic_id": "03-16",
       "topic": "Prefix sum with hashing.",
       "chapter_path": "03-hashing/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "03-hashing/05-prefix-relations/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "manual list-plus-map LRU and broader design/practice extensions",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -1155,15 +1107,12 @@
       "topic_id": "03-17",
       "topic": "Grouping anagrams.",
       "chapter_path": "03-hashing/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "03-hashing/06-anagram-groups/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "manual list-plus-map LRU and broader design/practice extensions",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -1171,15 +1120,12 @@
       "topic_id": "03-18",
       "topic": "Longest consecutive sequence.",
       "chapter_path": "03-hashing/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "03-hashing/07-consecutive-runs/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "manual list-plus-map LRU and broader design/practice extensions",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -1187,15 +1133,12 @@
       "topic_id": "03-19",
       "topic": "Custom key hashing.",
       "chapter_path": "03-hashing/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "03-hashing/03-java-keys-order/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "manual list-plus-map LRU and broader design/practice extensions",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -1203,15 +1146,12 @@
       "topic_id": "03-20",
       "topic": "Java equals() and hashCode().",
       "chapter_path": "03-hashing/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "03-hashing/03-java-keys-order/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "manual list-plus-map LRU and broader design/practice extensions",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -1219,15 +1159,12 @@
       "topic_id": "03-21",
       "topic": "Average-case and worst-case complexity.",
       "chapter_path": "03-hashing/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "03-hashing/01-tables-chaining/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "manual list-plus-map LRU and broader design/practice extensions",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -1235,15 +1172,12 @@
       "topic_id": "03-22",
       "topic": "Hash-based data structure design.",
       "chapter_path": "03-hashing/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "03-hashing/08-hash-designs/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "manual list-plus-map LRU and broader design/practice extensions",
+        "official metadata/access verification where available"
       ]
     },
     {

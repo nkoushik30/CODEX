@@ -129,5 +129,69 @@
     "http_status": 200,
     "bytes": 24908,
     "sha256": "f049314231dab0688917c13b57aa2dd39cfbc1218333666710198f98735d3101"
+  },
+  {
+    "label": "OpenJDK17 HashMap",
+    "url": "https://raw.githubusercontent.com/openjdk/jdk17u/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/util/HashMap.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 97207,
+    "sha256": "064460fdae590efb2046beee631b3de8c9232b8b99f2b4b16607a7dbce1315cc"
+  },
+  {
+    "label": "OpenJDK17 HashSet",
+    "url": "https://raw.githubusercontent.com/openjdk/jdk17u/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/util/HashSet.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 14574,
+    "sha256": "4042ede5817ef6a03895c9e1af285a105e9192e7962131dcccb3239b3c9edd4e"
+  },
+  {
+    "label": "OpenJDK17 LinkedHashMap",
+    "url": "https://raw.githubusercontent.com/openjdk/jdk17u/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/util/LinkedHashMap.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 31301,
+    "sha256": "2ef6f6709032f5c4c65c5ecd16245ae2ec6fd24f7db12f3a7bc166735e25a5e9"
+  },
+  {
+    "label": "OpenJDK17 LinkedHashSet",
+    "url": "https://raw.githubusercontent.com/openjdk/jdk17u/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/util/LinkedHashSet.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 8846,
+    "sha256": "f1c17a916affb3fbca8b97b53732955a01c9d0660fa397d3944c2a812f150650"
+  },
+  {
+    "label": "OpenJDK17 TreeMap",
+    "url": "https://raw.githubusercontent.com/openjdk/jdk17u/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/util/TreeMap.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 121126,
+    "sha256": "1016788a06193415ac5e5e11ce2f5ba1d3888d2296d3518f2a413ad0c6e5eea6"
+  },
+  {
+    "label": "OpenJDK17 Map",
+    "url": "https://raw.githubusercontent.com/openjdk/jdk17u/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/util/Map.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 80476,
+    "sha256": "1ac0f1f08203be73dd76d8e5f994da9ab1944d815374cec1604c25ef96cb2cb0"
+  },
+  {
+    "label": "Princeton LinearProbingHashST",
+    "url": "https://raw.githubusercontent.com/kevin-wayne/algs4/7bb62c32f03fec900f0cc796a548ab992feffe4e/src/main/java/edu/princeton/cs/algs4/LinearProbingHashST.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 10353,
+    "sha256": "2fed56f35d60c5d372b2ee9491296d587a543d64c4ed2787fa6e33f8ee423431"
+  },
+  {
+    "label": "Princeton SeparateChainingHashST",
+    "url": "https://raw.githubusercontent.com/kevin-wayne/algs4/7bb62c32f03fec900f0cc796a548ab992feffe4e/src/main/java/edu/princeton/cs/algs4/SeparateChainingHashST.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 8733,
+    "sha256": "189ecf8591bdf38fbe0f73013611c801ab8fdf9bdcb66b9f00a4ff09b813bb11"
   }
 ]

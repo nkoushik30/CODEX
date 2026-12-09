@@ -17,6 +17,5 @@
 | [255. Verify Preorder Sequence in Binary Search Tree 🔒](https://leetcode.com/problems/verify-preorder-sequence-in-binary-search-tree/) | Medium | Stack, Tree, Binary Search Tree, Recursion, Array, Binary Tree, Monotonic Stack | Recommended | 42 | [Lesson](../14-binary-search-trees/README.md) | Not yet authored | Not Started |
 | [270. Closest Binary Search Tree Value 🔒](https://leetcode.com/problems/closest-binary-search-tree-value/) | Easy | Tree, Depth-First Search, Binary Search Tree, Binary Search, Binary Tree | Recommended | 54 | [Lesson](../14-binary-search-trees/README.md) | Not yet authored | Not Started |
 | [272. Closest Binary Search Tree Value II 🔒](https://leetcode.com/problems/closest-binary-search-tree-value-ii/) | Hard | Stack, Tree, Depth-First Search, Binary Search Tree, Two Pointers, Binary Tree, Heap (Priority Queue) | Advanced | 41 | [Lesson](../14-binary-search-trees/README.md) | Not yet authored | Not Started |
-| [285. Inorder Successor in BST 🔒](https://leetcode.com/problems/inorder-successor-in-bst/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | Recommended | 55 | [Lesson](../14-binary-search-trees/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)
