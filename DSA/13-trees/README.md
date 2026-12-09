@@ -47,3 +47,7 @@ The topic matrix enumerates tree views, Morris traversal, height/depth, diameter
 ## Bottom-up metrics
 
 [Depths,balance,diameter and maximum path sum](07-bottom-up-metrics/README.md) adds an original iterative ownership-validating implementation,paired normal/boundary traces and18,016independent checks. [Exercises](METRIC_EXERCISES.md) and[separate answers](METRIC_SOLUTIONS.md) complement the traversal exercises. Other advanced tree topics remain in progress.
+
+## Structure and construction
+
+[Rooted terminology/N-ary trees/shape predicates](01-structure-terminology/README.md) and[positional representations with recursive/iterative construction](02-representations-construction/README.md) add original Java17 implementations and46,036independent checks. [Exercises](STRUCTURE_EXERCISES.md) and[answers](STRUCTURE_SOLUTIONS.md) are separate. These lessons distinguish identity from payload,child degree from graph degree,and positional slots from compressed BFS tokens.

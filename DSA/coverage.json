@@ -3400,15 +3400,11 @@
       "topic_id": "13-01",
       "topic": "Tree terminology.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/01-structure-terminology/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3416,15 +3412,11 @@
       "topic_id": "13-02",
       "topic": "Nodes, edges and roots.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/01-structure-terminology/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3432,15 +3424,11 @@
       "topic_id": "13-03",
       "topic": "Parent, child and siblings.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/01-structure-terminology/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3448,15 +3436,11 @@
       "topic_id": "13-04",
       "topic": "Ancestors and descendants.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/01-structure-terminology/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3464,15 +3448,11 @@
       "topic_id": "13-05",
       "topic": "Leaf and internal nodes.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/01-structure-terminology/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3480,15 +3460,11 @@
       "topic_id": "13-06",
       "topic": "Depth, height and level.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/01-structure-terminology/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3496,15 +3472,11 @@
       "topic_id": "13-07",
       "topic": "Degree of a node.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/01-structure-terminology/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3512,15 +3484,11 @@
       "topic_id": "13-08",
       "topic": "Subtrees and forests.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/01-structure-terminology/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3528,15 +3496,11 @@
       "topic_id": "13-09",
       "topic": "General trees and N-ary trees.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/01-structure-terminology/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3544,15 +3508,11 @@
       "topic_id": "13-10",
       "topic": "Binary trees.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/01-structure-terminology/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3560,15 +3520,11 @@
       "topic_id": "13-11",
       "topic": "Full binary trees.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/01-structure-terminology/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3576,15 +3532,11 @@
       "topic_id": "13-12",
       "topic": "Complete binary trees.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/01-structure-terminology/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3592,15 +3544,11 @@
       "topic_id": "13-13",
       "topic": "Perfect binary trees.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/01-structure-terminology/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3608,15 +3556,11 @@
       "topic_id": "13-14",
       "topic": "Balanced binary trees.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/01-structure-terminology/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3624,15 +3568,11 @@
       "topic_id": "13-15",
       "topic": "Skewed and degenerate trees.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/01-structure-terminology/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3640,15 +3580,11 @@
       "topic_id": "13-16",
       "topic": "Tree representations.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/02-representations-construction/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3656,15 +3592,11 @@
       "topic_id": "13-17",
       "topic": "Recursive tree construction.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/02-representations-construction/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3672,15 +3604,11 @@
       "topic_id": "13-18",
       "topic": "Iterative tree construction.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/02-representations-construction/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3916,15 +3844,11 @@
       "topic_id": "13-34",
       "topic": "Maximum depth.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/07-bottom-up-metrics/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3932,15 +3856,11 @@
       "topic_id": "13-35",
       "topic": "Minimum depth.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/07-bottom-up-metrics/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3948,15 +3868,11 @@
       "topic_id": "13-36",
       "topic": "Height-balanced tree.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/07-bottom-up-metrics/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3964,15 +3880,11 @@
       "topic_id": "13-37",
       "topic": "Tree diameter.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/07-bottom-up-metrics/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -3980,15 +3892,11 @@
       "topic_id": "13-38",
       "topic": "Maximum path sum.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/07-bottom-up-metrics/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {

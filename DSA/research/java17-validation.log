@@ -10,7 +10,7 @@ size=9, capacity=16, copied=15
 [Job[priority=-2147483648, name=a], Job[priority=2147483647, name=z]]
 Pair[left=count, right=9]
 ArrayAlgorithms checks passed
-{4=1, -5=1, -2=1, -1=1, 2=1, 3=1}
+{-5=1, -2=1, -1=1, 2=1, 3=1, 4=1}
 [3, -1, 2, -5, 4, -2]
 [1, 3, 12, 0, 0]
 2
@@ -126,7 +126,7 @@ true/[1, 2, 2, 1]
 [1, 1, 3, 4]
 [1, 5, 2, 4, 3]
 [1, 3]
-{3=1, 1=2}
+{1=2, 3=1}
 true/true/true
 1 3 2
 [1, 3]
@@ -153,6 +153,12 @@ two stacks OptionalInt[2] OptionalInt[3]
 1,2,4,#,#,5,#,#,3,#,6,#,#
 [1, 5, 15]
 [[1], [3, 2], [4, 5, 6]]
+Metrics[nodes=6, maximumDepth=3, minimumDepth=3, balanced=true, diameterEdges=4, maximumPathSum=OptionalLong[17]]
+Metrics[nodes=2, maximumDepth=2, minimumDepth=2, balanced=true, diameterEdges=1, maximumPathSum=OptionalLong[-3]]
+Metrics[nodes=0, maximumDepth=0, minimumDepth=0, balanced=true, diameterEdges=0, maximumPathSum=OptionalLong.empty]
+Shape[full=false, complete=false, perfect=false, degenerate=false, leaves=3, maximumChildDegree=2]
+[1, 2, 4, 5, 3, 6]
+NaryStats[nodes=4, edges=3, leaves=3, maximumChildDegree=3, levelSizes=[1, 3]]
 [1, 2, 4, 5, 3, 6]
 [4, 2, 5, 1, 3, 6]
 [4, 5, 2, 6, 3, 1]
@@ -204,6 +210,8 @@ Expression tree / BigInteger / conversion / budgeted decoding independent checks
 Unit graph BFS / Floyd distance / zero-grid Manhattan oracle checks passed: 22911
 Queue / circular deque / adapter / stream / scheduling reference-model checks passed: 437924
 Traversal exercise assertions: 25
+Tree metrics / all-pairs path / level-depth independent checks passed: 18016
+Tree representation / shape / N-ary identity independent checks passed: 46036
 Tree traversal assertions: 8235; exhaustive shapes: 2056
 Graph extension assertions: 35216; path graphs 250, grids 200, dense forests 200
 Shortest path assertions: 7442; random graphs: 700
@@ -326,11 +334,16 @@ Queue adapter 232 interface checks passed
 Queue adapter 542 interface checks passed
 Queue adapter 622 interface checks passed
 Queue adapter 641 interface checks passed
-Standalone examples compiled and executed: 54; isolated judge wrappers compiled: 117
+Tree metric adapter 104 interface checks passed
+Tree metric adapter 110 interface checks passed
+Tree metric adapter 111 interface checks passed
+Tree metric adapter 124 interface checks passed
+Tree metric adapter 543 interface checks passed
+Standalone examples compiled and executed: 56; isolated judge wrappers compiled: 122
 {
   "chapters": 27,
-  "readmes": 139,
-  "java_sources_including_tests_wrappers": 322,
+  "readmes": 142,
+  "java_sources_including_tests_wrappers": 336,
   "mermaid_blocks": 28,
   "unique_problems": 400,
   "reported_difficulty_counts": {
@@ -339,13 +352,13 @@ Standalone examples compiled and executed: 54; isolated judge wrappers compiled:
     "Hard": 80
   },
   "officially_verified_problems": 0,
-  "relative_targets_checked": 5933,
-  "heading_fragments_checked": 18,
-  "external_markdown_urls_not_live_verified_by_this_script": 442,
+  "relative_targets_checked": 6011,
+  "heading_fragments_checked": 19,
+  "external_markdown_urls_not_live_verified_by_this_script": 444,
   "required_topics": 677,
   "coverage_status_counts": {
-    "base-lesson-and-tests-present": 279,
-    "catalogued": 394,
+    "base-lesson-and-tests-present": 294,
+    "catalogued": 379,
     "lesson-and-tests-present": 4
   },
   "errors": 0
