@@ -1,0 +1,37 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/graph/bellman_ford.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 15716,
+    "sha256": "2e6c2557d32e12072152cc8b93468066d959be0d662c493a77399057944d29dd"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/graph/all-pair-shortest-path-floyd-warshall.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 11795,
+    "sha256": "c2e81b5fe9fdbbf024f28cc6bf7dfe0f20b83000ea807aabafc12aad89511fe8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/graph/01_bfs.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 6091,
+    "sha256": "da78775f3812ddd7d7673bcce92141ae8f2e8513e5b6fe77f47970baf8c196c6"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/graph/mst_kruskal.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 9440,
+    "sha256": "858f2b7b59a03dc264bff9296805b70dd5e67b036108fd8caff36afe00db0ee9"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/openjdk/jdk17u/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/util/ArrayDeque.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 43433,
+    "sha256": "b0e6051ed0ea7e95e3b66b1a7747d27763afa4dfb1c8785f0c0122e987081581"
+  }
+]

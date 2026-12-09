@@ -1,0 +1,45 @@
+# Chapter 13 — Trees
+
+A tree is a connected acyclic graph. For a rooted binary tree, each node has at most two ordered children. Depth counts edges from the root; height counts the longest downward edge path (state convention explicitly; some sources count nodes). A subtree is itself a tree rooted at a node. General trees allow arbitrary children; N-ary trees bound or leave the number of children open.
+
+## Binary tree forms
+
+A full/proper tree has zero or two children per node; a complete tree fills levels left-to-right except possibly the last; a perfect tree has all internal nodes with two children and all leaves on one level. Balanced usually means height O(log n) under a specified balance invariant. A skewed tree can have height n−1. These definitions are distinct. Array representation is efficient for complete trees/heaps; object nodes are convenient for sparse general binary trees.
+
+## Four essential traversals
+
+For the example tree below, recursive DFS visits each node once:
+
+```text
+        1
+       / \\
+      2   3
+     / \\   \\
+    4   5   6
+```
+
+- Preorder: process node, left, right → `1,2,4,5,3,6`.
+- Inorder: left, node, right → `4,2,5,1,3,6`.
+- Postorder: left, right, node → `4,5,2,6,3,1`.
+- Level order: FIFO by depth → `1 | 2,3 | 4,5,6`.
+
+Each is O(n) time because each node is processed once. Recursive DFS uses O(h) call frames; h=O(log n) for balanced trees and O(n) for a skewed tree. Iterative DFS uses an explicit stack, similarly O(h) for standard traversal; BFS queue can hold O(w), where w is maximum level width (worst O(n)).
+
+Preorder call-stack trace begins `pre(1) → pre(2) → pre(4) → pre(null) → pre(null) → pre(5)...`; return from each null base case resumes the parent's next call. Inorder's explicit stack pushes `1,2,4`, then pops/visits `4`, then `2`, then reaches `5`; the invariant is that the stack holds ancestors whose left subtree is explored but node/right work remains. Postorder here reverses a root-right-left-style stack output; alternative one-stack algorithms need a last-visited marker. Level order captures queue size before processing each level so child nodes are placed in the next level, not current.
+
+The exact executable code and all four expected sequences are in [TreeTraversals.java](examples/TreeTraversals.java). Empty tree produces empty outputs. For deeply skewed input, recursive traversal may overflow the Java call stack; use iterative traversal when depth is not bounded.
+
+## Broader tree curriculum
+
+The topic matrix enumerates tree views, Morris traversal, height/depth, diameter, path sums, LCA, distance-K/burning, width, invert/flatten, serialization, reconstruction, Euler tours, binary lifting, tree DP and rerooting DP. These require separate lessons and tests, not extrapolated claims from the four foundational traversals.
+
+- [Problems](PROBLEMS.md) · [solutions](SOLUTIONS.md) · [cheat sheet](CHEAT_SHEET.md) · [revision](REVISION.md)
+
+## Detailed traversal lessons
+
+- [Preorder: root before descendants](03-preorder-traversal/README.md)
+- [Inorder: explicit left-spine invariant](04-inorder-traversal/README.md)
+- [Postorder: child dependencies and reverse-output iteration](05-postorder-traversal/README.md)
+- [Level order: frontier boundaries and recursive depth grouping](06-level-order-traversal/README.md)
+
+[Isolated judge wrappers](leetcode-solutions/README.md) and [exercise solutions](SOLUTIONS.md) accompany these lessons.

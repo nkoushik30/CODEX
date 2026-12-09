@@ -11,5 +11,6 @@ This repository contains the generated engineering curricula, runnable examples,
 | System Design Engineering | [Handbook index](system-design-engineering-handbook/README.md) | 20 phases; includes LLD/HLD, distributed systems, security, reliability and AWS design. |
 | AI Engineer | [Handbook index](AI%20Engineer/README.md) | 14 phases. |
 | DevOps Engineer | [Handbook index](Devops%20Engineer/README.md) | 14 phases. |
+| Data Structures and Algorithms Engineering | [DSA handbook](DSA/README.md) | Java 17 curriculum; detailed phase coverage and validation status are tracked in the handbook. |
 
 Each handbook records which examples were executed and which provider, framework or production integrations remain outside the local validation scope.

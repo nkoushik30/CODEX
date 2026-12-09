@@ -1,0 +1,15 @@
+# Chapter problem collection
+
+*All titles, IDs, difficulty labels, URLs and tags below were extracted from a pinned **secondary reference**, not verified against the current official LeetCode page. Official access/premium status is unknown. Do not assume every item is freely accessible. The direct official endpoint was blocked by the environment proxy; use the recorded canonical link to check access. None is counted as officially verified. Study priority is our editorial choice, not an official ranking.*
+
+| ID and title | Reported difficulty* | Pattern | Priority | First day | Lesson | Solution | Status |
+|---|---|---|---|---:|---|---|---|
+| [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Array, Prefix Sum | Must Do | 33 | [Lesson](../06-prefix-range/README.md) | Not yet authored | Not Started |
+| [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | Array, Hash Table, Prefix Sum | Must Do | 34 | [Lesson](../06-prefix-range/README.md) | Not yet authored | Not Started |
+| [525. Contiguous Array](https://leetcode.com/problems/contiguous-array/) | Medium | Array, Hash Table, Prefix Sum | Must Do | 35 | [Lesson](../06-prefix-range/README.md) | Not yet authored | Not Started |
+| [724. Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array, Prefix Sum | Must Do | 36 | [Lesson](../06-prefix-range/README.md) | Not yet authored | Not Started |
+| [303. Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Easy | Design, Array, Prefix Sum | Must Do | 37 | [Lesson](../06-prefix-range/README.md) | Not yet authored | Not Started |
+| [304. Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/) | Medium | Design, Array, Matrix, Prefix Sum | Must Do | 38 | [Lesson](../06-prefix-range/README.md) | Not yet authored | Not Started |
+| [363. Max Sum of Rectangle No Larger Than K](https://leetcode.com/problems/max-sum-of-rectangle-no-larger-than-k/) | Hard | Array, Binary Search, Matrix, Ordered Set, Prefix Sum | Advanced | 39 | [Lesson](../06-prefix-range/README.md) | Not yet authored | Not Started |
+
+[Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

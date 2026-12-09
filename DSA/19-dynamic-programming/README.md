@@ -1,0 +1,91 @@
+# Chapter 19 — Dynamic Programming
+
+> **Coverage state: catalogued, instructional expansion in progress.** The checklist below records every minimum topic named in the supplied brief. It is not a claim that each item is already fully taught. Completed lessons, runnable code and verification are linked as they are authored.
+
+## Learning outcomes
+
+By the end of this chapter, explain when its structures and patterns apply, derive correctness from an invariant or recurrence, implement the core operations in Java 17, dry-run normal and boundary inputs, compare brute-force and optimized approaches, and justify time, auxiliary-space and recursion-stack costs.
+
+## Complete minimum topic inventory
+
+- [ ] Overlapping subproblems.
+- [ ] Optimal substructure.
+- [ ] State definition.
+- [ ] State transitions.
+- [ ] Base cases.
+- [ ] Memoization.
+- [ ] Tabulation.
+- [ ] Space optimization.
+- [ ] Recursion to DP conversion.
+- [ ] Pick and not-pick technique.
+- [ ] One-dimensional DP.
+- [ ] Two-dimensional DP.
+- [ ] Multi-dimensional DP.
+- [ ] Fibonacci.
+- [ ] Climbing stairs.
+- [ ] Frog jump.
+- [ ] House Robber variations.
+- [ ] Grid path problems.
+- [ ] Minimum path sum.
+- [ ] Unique paths.
+- [ ] Triangle DP.
+- [ ] Falling path sum.
+- [ ] Subset sum.
+- [ ] Equal partition.
+- [ ] Target sum.
+- [ ] 0/1 knapsack.
+- [ ] Unbounded knapsack.
+- [ ] Bounded knapsack.
+- [ ] Coin change.
+- [ ] Rod cutting.
+- [ ] Longest common subsequence.
+- [ ] Longest common substring.
+- [ ] Longest increasing subsequence.
+- [ ] Patience sorting approach for LIS.
+- [ ] Longest decreasing subsequence.
+- [ ] Edit distance.
+- [ ] Distinct subsequences.
+- [ ] Wildcard matching.
+- [ ] Regular expression matching.
+- [ ] Palindrome DP.
+- [ ] Stock buying and selling variations.
+- [ ] Matrix chain multiplication.
+- [ ] Interval DP.
+- [ ] Burst balloons.
+- [ ] Partition DP.
+- [ ] DP on trees.
+- [ ] DP on DAGs.
+- [ ] DP on graphs where applicable.
+- [ ] Digit DP.
+- [ ] Bitmask DP.
+- [ ] Traveling Salesman using bitmask DP.
+- [ ] State-machine DP.
+- [ ] Probability DP.
+- [ ] Game theory DP.
+- [ ] Rerooting DP.
+- [ ] DP optimization techniques.
+
+## Lesson workflow
+
+1. **Model the problem.** Record input size, constraints, required output, mutation rules and edge behavior. Write a small example and draw its state.
+2. **Establish a baseline.** Describe a direct solution first; identify the operation that dominates its cost.
+3. **Choose an invariant.** State what must remain true before/after each loop, recursion step or data-structure operation. Prove termination and correctness.
+4. **Implement and trace.** The `examples/` directory contains standalone Java 17 programs. Match every dry-run table to executable behavior.
+5. **Validate.** Cover empty/singleton/duplicate/extreme cases and compare optimized code with a brute-force oracle on generated small inputs when practical.
+6. **Practice and review.** Use [chapter problems](PROBLEMS.md), separate [worked solutions](SOLUTIONS.md), [cheat sheet](CHEAT_SHEET.md) and [revision prompts](REVISION.md).
+
+## Correctness and complexity checklist
+
+For each algorithm, state assumptions and a loop/recursion invariant; explain why every valid candidate is considered and why no invalid candidate is returned. Derive the runtime from loop counts or recurrence. Separate auxiliary storage from output storage and count recursive frames. Use `long` when intermediate integer operations can exceed the 32-bit range; do not compare integers by subtraction in a comparator.
+
+## Practice and navigation
+
+- [Problems](PROBLEMS.md) · [Solutions](SOLUTIONS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md)
+- [Chapter home](README.md) · [Main handbook](../README.md)
+
+## Detailed lessons with four executable approaches
+
+- [House Robber: suffix states and bounded dependency compression](01-house-robber/README.md)
+- [0/1 knapsack: two-dimensional state and descending one-row updates](02-zero-one-knapsack/README.md)
+
+[DpPatterns.java](examples/DpPatterns.java) and [independent subset-oracle tests](tests/DpPatternsChecks.java) cover the base recurrences. The remaining chapter inventory and extension exercises still require dedicated instruction and validation.

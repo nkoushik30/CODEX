@@ -1,0 +1,34 @@
+# Chapter 18 — Graphs
+
+A graph G=(V,E) models entities and relationships. Adjacency lists use O(V+E) space and make neighbor traversal O(degree); matrices use O(V²) space and give O(1) edge lookup. Choose directed/undirected and weighted/unweighted representation to match the problem. In a grid, cells can be vertices and legal moves edges; encode the full state if location alone is insufficient.
+
+## BFS / DFS
+
+BFS uses FIFO layers; mark visited at enqueue to avoid duplicate queue entries. On unweighted graphs, first discovery gives minimum edge-count distance. O(V+E) time, O(V) space. Disconnected graphs require an outer loop over unvisited vertices. DFS supports reachability, components and cycle/topological patterns, but recursive depth can be O(V).
+
+## Shortest path selection
+
+| Algorithm | Valid conditions | Time (common implementation) | Negative edges? |
+|---|---|---:|---|
+| BFS | Unweighted/equal positive edge cost | O(V+E) | No weighted negatives |
+| DAG relaxation | Directed acyclic graph | O(V+E) after topo order | Yes |
+| Dijkstra | Nonnegative edge weights | O((V+E)log V) with binary heap | No |
+| Bellman–Ford | General single-source graph | O(VE) | Yes; detects reachable negative cycle |
+| Floyd–Warshall | All-pairs; small dense V | O(V³), O(V²) | Yes; negative-cycle diagonal check |
+| 0–1 BFS | Edge weights exactly 0 or 1 | O(V+E) deque | No other weights |
+
+For Dijkstra, the shortest unsettled distance is finalized because all remaining edge costs are nonnegative. A stale-priority-queue entry must be skipped. The example checks negative edges and uses `Math.addExact` for overflow. It stores distances as `long`; unreachable vertices retain `Long.MAX_VALUE`.
+
+## Connectivity and ordering
+
+DSU uses path compression and union by size; amortized operations are O(α(n)). It handles edge additions, not arbitrary deletions. Topological order exists iff a directed graph is acyclic; Kahn's algorithm emits indegree-zero vertices, and fewer than V emissions signals a cycle.
+
+[GraphAlgorithms.java](examples/GraphAlgorithms.java) tests Dijkstra, BFS across a disconnected component, and DSU union. The full coverage inventory includes cycle tests, bipartite coloring, topo sort, Bellman–Ford, Floyd–Warshall, MST, SCC, bridges, Euler, flow, matching, A*, TSP and functional graphs; each remains a distinct lesson/testing obligation.
+
+## Detailed path algorithms
+
+- [Bellman–Ford](01-bellman-ford/README.md)
+- [Floyd–Warshall](02-floyd-warshall/README.md)
+- [0–1 BFS](03-zero-one-bfs/README.md)
+
+- [Kruskal and Prim minimum spanning forests](04-minimum-spanning-forests/README.md)

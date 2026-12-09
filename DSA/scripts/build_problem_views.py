@@ -1,0 +1,79 @@
+#!/usr/bin/env python3
+"""Build a reproducible 400-problem provisional curriculum from attributed metadata.
+No external source is promoted to officially verified by this script.
+"""
+from pathlib import Path
+from collections import Counter
+import json
+root=Path(__file__).resolve().parents[1]
+pool=json.loads((root/'research/secondary-problem-pool.json').read_text())['records']
+# Interview-priority seed, then deterministic breadth and difficulty fill.
+seed=[1,20,21,121,125,226,242,704,733,235,206,169,70,110,338,141,104,53,57,56,15,11,3,424,76,49,238,128,33,153,74,981,150,155,739,84,22,46,78,39,40,79,131,51,2,19,143,23,146,138,144,94,145,102,199,98,230,105,124,236,297,208,211,212,215,347,295,621,973,200,133,207,210,994,127,417,130,684,743,787,1631,1584,1192,547,416,322,300,1143,139,198,213,91,62,64,72,115,97,10,44,312,309,188,518,494,152,5,647,221,279,239,283,26,27,35,34,48,54,59,73,75,88,189,42,560,525,724,303,304,307,315,327,162,875,1011,410,4,31,45,55,134,135,406,435,452,763,90,47,77,216,37,17,140,93,113,437,543,572,101,100,112,116,117,114,129,654,450,173,108,109,99,225,232,394,496,503,901,862,460,203,160,142,148,25,61,234,328,287,202,136,137,260,190,191,268,371,201,231,50,204,172,168,171,89,96,95,120,123,174,354,368,377,403,464,486,375,330,329,332,399,721,778,834,847,943,847]
+byid={x['id']:x for x in pool}
+selected=[]
+for i in seed:
+ if i in byid and i not in selected:selected.append(i)
+quota={'Easy':100,'Medium':220,'Hard':80}
+# Reserve exact distribution while preserving early seed order.
+chosen=[];counts=Counter()
+for i in selected+sorted(byid):
+ x=byid[i]
+ if i not in chosen and counts[x['difficulty']]<quota[x['difficulty']]:chosen.append(i);counts[x['difficulty']]+=1
+assert len(chosen)==400,counts
+chapters={int(p.name[:2]):p for p in root.iterdir() if p.is_dir() and p.name[:2].isdigit()}
+tag_chapters={'Binary Indexed Tree':23,'Segment Tree':23,'Union Find':18,'Graph':18,'Topological Sort':18,'Shortest Path':18,'Minimum Spanning Tree':18,'Trie':20,'Binary Search Tree':14,'Binary Tree':13,'Tree':13,'Linked List':10,'Monotonic Stack':11,'Stack':11,'Monotonic Queue':12,'Queue':12,'Heap (Priority Queue)':15,'Backtracking':16,'Dynamic Programming':19,'Bit Manipulation':21,'Math':22,'Number Theory':22,'Geometry':24,'Sliding Window':5,'Two Pointers':4,'Prefix Sum':6,'Binary Search':7,'Sorting':8,'Greedy':17,'Hash Table':3,'String':2,'Array':1}
+records=[]
+for rank,i in enumerate(chosen,1):
+ row=byid[i].copy();tags=set(row['topics']);chapter=next((n for t,n in tag_chapters.items() if t in tags),1)
+ row.update({'curation_rank':rank,'chapter':chapter,'lesson':str(chapters[chapter].relative_to(root))+'/README.md','pattern':', '.join(row['topics']),
+ 'priority':'Must Do' if rank<=150 else ('Advanced' if row['difficulty']=='Hard' else 'Recommended'),
+ 'prerequisites':'Chapter 00; '+str(chapters[chapter].relative_to(root)),'solution':None,'study_day':None,'learner_status':'Not Started'})
+ wrappers={144:'144',94:'94',145:'145',102:'102'}
+ if i in wrappers:row['solution']='13-trees/leetcode-solutions/'+wrappers[i]+'/Solution.java'
+ records.append(row)
+# Build the requested phase allocation; assign each first attempt near its chapter block.
+blocks=[(1,10,[0,1,2]),(11,20,[3,4,5,6]),(21,30,[7,8]),(31,40,[9,10,11,12]),(41,55,[13,14,15]),(56,65,[16,17]),(66,80,[18]),(81,100,[19]),(101,110,[20,21,22]),(111,115,[23,24]),(116,120,[25,26])]
+days={d:[] for d in range(1,121)}
+for row in sorted(records,key=lambda r:(r['chapter'],r['curation_rank'])):
+ start,end,_=next((b for b in blocks if row['chapter'] in b[2]),blocks[0])
+ preferred=list(range(start,end+1))
+ available=[d for d in preferred if len(days[d])<4]
+ if not available:available=[d for d in range(1,121) if len(days[d])<4]
+ d=min(available,key=lambda d:(len(days[d]),abs(d-(start+end)//2),d));days[d].append(row);row['study_day']=d
+(root/'problems.json').write_text(json.dumps({'schema_version':1,'metadata_source':'Pinned doocs/leetcode secondary snapshot; official verification pending','problems':records},indent=2)+'\n')
+def link(row,prefix=''):
+ return f"[{row['id']}. {row['title']}]({row['url']})"
+def table(rows,prefix=''):
+ result=['| ID and title | Reported difficulty* | Pattern | Priority | First day | Lesson | Solution | Status |','|---|---|---|---|---:|---|---|---|']
+ for row in rows:
+  solution=f"[Java]({prefix}{row['solution']})" if row['solution'] else 'Not yet authored'
+  result.append(f"| {link(row)} | {row['difficulty']} | {row['pattern']} | {row['priority']} | {row['study_day']} | [Lesson]({prefix}{row['lesson']}) | {solution} | Not Started |")
+ return '\n'.join(result)
+notice='''*All titles, IDs, difficulty labels, URLs and tags below were extracted from a pinned **secondary reference**, not verified against the current official LeetCode page. Official access/premium status is unknown. Do not assume every item is freely accessible. The direct official endpoint was blocked by the environment proxy; use the recorded canonical link to check access. None is counted as officially verified. Study priority is our editorial choice, not an official ranking.*'''
+index=['# Central Problem Index','',notice,'',f"Curated unique records: **{len(records)}**. Reported distribution: **100 Easy / 220 Medium / 80 Hard**. Officially verified records: **0**.",'','[Machine-readable data](problems.json) includes per-record provenance, source revision, checked date, topic tags, lesson, prerequisites, day assignment and available solution paths. Rebuild derived views with `python3 DSA/scripts/build_problem_views.py`. Learner statuses remain untouched: this generator initializes authored curriculum records, not a learner progress database.','', '## Collections','', '[Top 50](collections/TOP_50.md) · [Top 100](collections/TOP_100.md) · [Top 150](collections/TOP_150.md) · [Easy](collections/EASY.md) · [Medium](collections/MEDIUM.md) · [Hard](collections/HARD.md) · [Mixed](collections/MIXED.md) · [Final revision](collections/FINAL_REVISION.md)','', 'These are original curated lists; they are not official LeetCode 75 or Top Interview 150 study plans.','',table(records)]
+(root/'PROBLEM_INDEX.md').write_text('\n'.join(index)+'\n')
+collections=root/'collections';collections.mkdir(exist_ok=True)
+views={'TOP_50':records[:50],'TOP_100':records[:100],'TOP_150':records[:150],'EASY':[r for r in records if r['difficulty']=='Easy'],'MEDIUM':[r for r in records if r['difficulty']=='Medium'],'HARD':[r for r in records if r['difficulty']=='Hard'],'MIXED':sorted(records[:100],key=lambda r:(r['id']*37)%101),'FINAL_REVISION':records[:50]}
+for name,rows in views.items():(collections/(name+'.md')).write_text('# '+name.replace('_',' ').title()+'\n\n'+notice+'\n\nOriginal curated selection; '+str(len(rows))+' unique candidate problems.\n\n'+table(rows,'../')+'\n')
+for chapter,path in chapters.items():
+ rows=[r for r in records if r['chapter']==chapter]
+ (path/'PROBLEMS.md').write_text('# Chapter problem collection\n\n'+notice+'\n\n'+table(rows,'../')+'\n\n[Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)\n')
+coverage=json.loads((root/'coverage.json').read_text())['coverage']
+schedule=['# 120-Day Study Schedule','',notice,'','Daily baseline: 45 minutes theory, 20 minutes visual trace, 40 minutes implementation, 90 minutes practice, 15 minutes revision: **210 minutes (3.5 hours)**. Hard-problem days may use a guided second attempt within four hours; defer unfinished work to the weekly catch-up session. Four hundred unique first attempts are assigned below; extra links are spaced reattempts, not extra unique-count claims. Optional advanced material can require an extension beyond 120 days.','']
+for day in range(1,121):
+ a,b,chapter_ids=next(block for block in blocks if block[0]<=day<=block[1])
+ pooltopics=[c for c in coverage if c['chapter'] in chapter_ids]
+ topic=pooltopics[(day-a)*2%len(pooltopics)]
+ topic2=pooltopics[((day-a)*2+1)%len(pooltopics)]
+ assigned=days[day].copy()
+ if len(assigned)<2:
+  for row in records:
+   if row['study_day']<day and row not in assigned:assigned.append(row)
+   if len(assigned)>=2:break
+ # Early days are populated with at least two first attempts, so reviews can fill late empty days.
+ schedule += [f'## Day {day} — '+', '.join(f'[{chapters[n].name[3:].replace("-"," ")}]({chapters[n].name}/README.md)' for n in chapter_ids),'',f"Study **{topic['topic']}** and **{topic2['topic']}**. Explain the invariant or recurrence; implement the associated operation with one ordinary and one boundary test. Sketch a trace before coding. If the dedicated lesson is still being authored, consult the coverage ledger rather than assuming this schedule marks it finished.",'','Practice (2–4 assigned/review problems): '+ '; '.join(link(r) for r in assigned)+'.','', 'Revisions due: '+(', '.join(f'day {day-gap}' for gap in (1,3,7,14,30) if day>gap) or 'start a mistake journal')+'. Record the incorrect assumption, failed method, corrected invariant and next review date.', '', 'Completion criteria: explain the chosen approach and complexity without notes, implement and test it, attempt the listed problems, and update your own tracker. Expected outcome: reproduce today’s state updates and explain an edge case. Time: 3–4 hours.']
+ if day%7==0:schedule+=['','Weekly checkpoint: reattempt two prior mistakes, run one 45-minute mixed timed session inside the 90-minute practice block, review incomplete theory/code, measure independent solves versus hinted solves, and use the implementation block for catch-up if needed.']
+ schedule+=['']
+schedule+=['## Alternate durations','','Use [interview preparation](INTERVIEW_PREPARATION.md) for 30/60/90-day allocations; those day-by-day variants are still awaiting expansion. They reuse this index and the same chapter files.']
+(root/'STUDY_SCHEDULE.md').write_text('\n'.join(schedule)+'\n')
+print('Generated',len(records),'records, distribution',dict(Counter(r['difficulty'] for r in records)),'collections',len(views))

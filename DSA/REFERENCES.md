@@ -1,0 +1,40 @@
+# References and Research Notes
+
+External metadata is treated as volatile. Verify title, ID, difficulty, tags, access requirements and canonical URL at the official source before marking a problem verified. No LeetCode problem should be called verified merely because its URL looks plausible.
+
+## Primary problem source
+
+- [LeetCode Problemset](https://leetcode.com/problemset/)
+- [LeetCode 75](https://leetcode.com/studyplan/leetcode-75/)
+- [Top Interview 150](https://leetcode.com/studyplan/top-interview-150/)
+- [Binary Search study plan](https://leetcode.com/studyplan/binary-search/)
+- [Graph Theory study plan](https://leetcode.com/studyplan/graph-theory/)
+- [Dynamic Programming study plan](https://leetcode.com/studyplan/dynamic-programming/)
+
+## Algorithm and data-structure references
+
+- [CP-Algorithms](https://cp-algorithms.com/)
+- [Princeton Algorithms, 4th edition resources](https://algs4.cs.princeton.edu/)
+- [VisuAlgo](https://visualgo.net/en)
+- [GeeksforGeeks DSA portal](https://www.geeksforgeeks.org/)
+- [NeetCode roadmap](https://neetcode.io/roadmap)
+
+## Java and Markdown
+
+- [Java 17 API documentation](https://docs.oracle.com/en/java/javase/17/docs/api/)
+- [OpenJDK Java language and library documentation](https://docs.oracle.com/en/java/)
+- [GitHub Markdown diagrams](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)
+
+## Verification log
+
+| Source/data | Checked on | Result |
+|---|---|---|
+| External links and live LeetCode metadata | Not yet checked in this generation | Unverified; do not infer live availability or difficulty from local files. |
+
+## Retrieved reference snapshots — 2026-12-09
+
+- [Pinned CP-Algorithms repository revision](https://github.com/cp-algorithms/cp-algorithms/tree/9392ad98aabadd2bc2feab65b91881918dfe560e): Bellman–Ford, Floyd–Warshall, 0–1 BFS and Kruskal source articles were retrieved through raw GitHub and read to cross-check the graph lessons' recurrence/ordering assumptions. Direct cp-algorithms.com access returned proxy HTTP 403.
+- [Pinned OpenJDK 17u ArrayDeque source](https://github.com/openjdk/jdk17u/blob/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/util/ArrayDeque.java): retrieved and read. It corroborates null rejection, lack of thread safety, amortized endpoint costs and linear arbitrary-search/removal exceptions. Direct Oracle documentation access returned proxy HTTP 403.
+- [Pinned doocs/leetcode revision](https://github.com/doocs/leetcode/tree/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527): 675 secondary metadata records were retrieved; 400 were curated into the handbook. Only identifiers, titles, URLs, tags, reported difficulties and provenance are retained. Explanations and implementations here are original. Current official LeetCode verification remains pending for every record; unknown access/premium status is recorded as null.
+
+[Source retrieval receipts](research/source-checks.json) store HTTP result, byte count and SHA-256 for research snapshots. [Secondary metadata pool](research/secondary-problem-pool.json) and [curated problem data](problems.json) preserve the source revision and checked date. These receipts are successful retrievals, not proof that every live external link or metadata field was verified officially.

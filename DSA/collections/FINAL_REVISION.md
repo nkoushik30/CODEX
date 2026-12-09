@@ -1,0 +1,58 @@
+# Final Revision
+
+*All titles, IDs, difficulty labels, URLs and tags below were extracted from a pinned **secondary reference**, not verified against the current official LeetCode page. Official access/premium status is unknown. Do not assume every item is freely accessible. The direct official endpoint was blocked by the environment proxy; use the recorded canonical link to check access. None is counted as officially verified. Study priority is our editorial choice, not an official ranking.*
+
+Original curated selection; 50 unique candidate problems.
+
+| ID and title | Reported difficulty* | Pattern | Priority | First day | Lesson | Solution | Status |
+|---|---|---|---|---:|---|---|---|
+| [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Table | Must Do | 15 | [Lesson](../03-hashing/README.md) | Not yet authored | Not Started |
+| [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack, String, Parentheses | Must Do | 37 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
+| [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Recursion, Linked List | Must Do | 40 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
+| [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array, Dynamic Programming | Must Do | 90 | [Lesson](../19-dynamic-programming/README.md) | Not yet authored | Not Started |
+| [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers, String | Must Do | 18 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
+| [226. Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Must Do | 48 | [Lesson](../13-trees/README.md) | Not yet authored | Not Started |
+| [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table, String, Sorting | Must Do | 29 | [Lesson](../08-sorting/README.md) | Not yet authored | Not Started |
+| [704. Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Array, Binary Search | Must Do | 25 | [Lesson](../07-searching/README.md) | Not yet authored | Not Started |
+| [733. Flood Fill](https://leetcode.com/problems/flood-fill/) | Easy | Depth-First Search, Breadth-First Search, Array, Matrix | Must Do | 5 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
+| [235. Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree, Lowest Common Ancestor, Binary Lifting | Must Do | 49 | [Lesson](../14-binary-search-trees/README.md) | Not yet authored | Not Started |
+| [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | Recursion, Linked List | Must Do | 35 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
+| [169. Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array, Hash Table, Divide and Conquer, Counting, Sorting, Boyer-Moore Voting | Must Do | 30 | [Lesson](../08-sorting/README.md) | Not yet authored | Not Started |
+| [70. Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Memoization, Math, Dynamic Programming | Must Do | 89 | [Lesson](../19-dynamic-programming/README.md) | Not yet authored | Not Started |
+| [110. Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy | Tree, Depth-First Search, Binary Tree | Must Do | 47 | [Lesson](../13-trees/README.md) | Not yet authored | Not Started |
+| [338. Counting Bits](https://leetcode.com/problems/counting-bits/) | Easy | Bit Manipulation, Dynamic Programming | Must Do | 91 | [Lesson](../19-dynamic-programming/README.md) | Not yet authored | Not Started |
+| [141. Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | Hash Table, Linked List, Two Pointers, Floyd Cycle Detection | Must Do | 34 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
+| [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Must Do | 49 | [Lesson](../13-trees/README.md) | Not yet authored | Not Started |
+| [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Array, Divide and Conquer, Dynamic Programming | Must Do | 88 | [Lesson](../19-dynamic-programming/README.md) | Not yet authored | Not Started |
+| [57. Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | Array | Must Do | 4 | [Lesson](../01-arrays/README.md) | Not yet authored | Not Started |
+| [56. Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | Array, Sorting, Quick Sort | Must Do | 25 | [Lesson](../08-sorting/README.md) | Not yet authored | Not Started |
+| [15. 3Sum](https://leetcode.com/problems/3sum/) | Medium | Array, Two Pointers, Sorting | Must Do | 11 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
+| [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Greedy, Array, Two Pointers | Must Do | 19 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
+| [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Hash Table, String, Sliding Window | Must Do | 25 | [Lesson](../05-sliding-window/README.md) | Not yet authored | Not Started |
+| [424. Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | Hash Table, String, Sliding Window | Must Do | 26 | [Lesson](../05-sliding-window/README.md) | Not yet authored | Not Started |
+| [76. Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | Hard | Hash Table, String, Sliding Window | Must Do | 27 | [Lesson](../05-sliding-window/README.md) | Not yet authored | Not Started |
+| [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Array, Hash Table, String, Sorting | Must Do | 24 | [Lesson](../08-sorting/README.md) | Not yet authored | Not Started |
+| [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Array, Prefix Sum | Must Do | 33 | [Lesson](../06-prefix-range/README.md) | Not yet authored | Not Started |
+| [128. Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Union Find, Array, Hash Table | Must Do | 73 | [Lesson](../18-graphs/README.md) | Not yet authored | Not Started |
+| [33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | Array, Binary Search | Must Do | 24 | [Lesson](../07-searching/README.md) | Not yet authored | Not Started |
+| [153. Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | Array, Binary Search | Must Do | 26 | [Lesson](../07-searching/README.md) | Not yet authored | Not Started |
+| [74. Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | Array, Binary Search, Matrix | Must Do | 23 | [Lesson](../07-searching/README.md) | Not yet authored | Not Started |
+| [981. Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/) | Medium | Design, Hash Table, String, Binary Search | Must Do | 27 | [Lesson](../07-searching/README.md) | Not yet authored | Not Started |
+| [150. Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | Stack, Array, Math | Must Do | 32 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
+| [155. Min Stack](https://leetcode.com/problems/min-stack/) | Medium | Stack, Design | Must Do | 38 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
+| [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | Stack, Array, Monotonic Stack | Must Do | 31 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
+| [84. Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Hard | Stack, Array, Monotonic Stack, Range Query | Must Do | 39 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
+| [22. Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | String, Dynamic Programming, Backtracking, Parentheses | Must Do | 60 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
+| [46. Permutations](https://leetcode.com/problems/permutations/) | Medium | Array, Backtracking | Must Do | 59 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
+| [78. Subsets](https://leetcode.com/problems/subsets/) | Medium | Bit Manipulation, Array, Backtracking | Must Do | 61 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
+| [39. Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium | Array, Backtracking | Must Do | 58 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
+| [40. Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | Medium | Array, Backtracking | Must Do | 62 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
+| [79. Word Search](https://leetcode.com/problems/word-search/) | Medium | Depth-First Search, Array, String, Backtracking, Matrix | Must Do | 57 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
+| [131. Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | Medium | String, Dynamic Programming, Backtracking | Must Do | 63 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
+| [51. N-Queens](https://leetcode.com/problems/n-queens/) | Hard | Array, Backtracking, Algorithm X | Must Do | 56 | [Lesson](../16-backtracking/README.md) | Not yet authored | Not Started |
+| [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Recursion, Linked List, Math | Must Do | 36 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
+| [19. Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Linked List, Two Pointers | Must Do | 33 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
+| [143. Reorder List](https://leetcode.com/problems/reorder-list/) | Medium | Stack, Recursion, Linked List, Two Pointers | Must Do | 37 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
+| [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort | Must Do | 32 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
+| [146. LRU Cache](https://leetcode.com/problems/lru-cache/) | Medium | Design, Hash Table, Linked List, Doubly-Linked List | Must Do | 38 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
+| [138. Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | Hash Table, Linked List | Must Do | 31 | [Lesson](../10-linked-lists/README.md) | Not yet authored | Not Started |
