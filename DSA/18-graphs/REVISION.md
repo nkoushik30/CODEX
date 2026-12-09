@@ -7,3 +7,5 @@ Self-check: Can you state the invariant? derive complexity? reproduce code from 
 ## Foundation review — all Not Started
 
 Reproduce model multiplicities, BFS/DFS order, parent-edge cycles, disconnected components, bipartite parity, gray/black topo, exact signed DAG/nonnegative Dijkstra boundaries, implicit-grid state, bidirectional stopping and both DSU policies. Review1/3/7/14/30days after first attempts; retain the global schedule's dates. Answer exercises before consulting separate solutions. Advanced graph lessons remain open in the coverage ledger.
+
+New review items, all Not Started: SCC labels as equivalence rather than numeric identity; two Tarjan stacks; strict/nonstrict low-link tests/root exception; Euler edge IDs/directions/disconnected leftovers; functional tail-versus-ring queries and first-repeat oracle. Hamiltonian shared proofs/tests remain in Chapter16.

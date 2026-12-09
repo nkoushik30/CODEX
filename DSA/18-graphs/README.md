@@ -47,3 +47,13 @@ DSU uses path compression and union by size; amortized operations are O(α(n)). 
 GraphCore is an immutable directed/undirected multigraph with explicit edge IDs, loops and parallel edges. New exact DAG/Dijkstra APIs use BigInteger distances/null unreachable; prior introductory/fixed-width examples remain preserved with their own contracts. GridGraphs provides copy-preserving implicit-grid algorithms. DisjointSets provides both rank and size balancing. All sources have mains; compile examples/tests together with genuine Java17.
 
 [Foundation exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Judge adapters](leetcode-solutions/README.md). Other advanced graph topics remain explicit coverage-ledger obligations; these additions do not claim all55 graph topics are complete.
+
+## Strong connectivity, cuts and edge traversal
+
+- [Kosaraju and iterative Tarjan](13-strong-components/README.md)
+- [Bridges and articulation points](14-bridges-articulation/README.md)
+- [Euler trails and Hierholzer](15-euler-trails/README.md)
+- [Functional graphs](16-functional-graphs/README.md)
+- [Hamiltonian path and exact branch-and-bound paths](../16-backtracking/08-graph-constraints-bound/README.md): shared full vertex-once search/proofs/traces/tests. For a GraphCore instance, boolean adjacency records whether at least one arc exists; parallel edges do not change vertex-once existence. Hamiltonian paths may omit edges, while Euler uses every edge; exact TSP cycles still require a distinct closing-edge treatment.
+
+[GraphConnectivity.java](examples/GraphConnectivity.java) uses GraphCore and explicit frames; [FunctionalGraph.java](examples/FunctionalGraph.java) is standalone. All returned lists are snapshots; SCC arrays are fresh caller-owned.55 graph inventory rows remain tracked in the global ledger; flow/matching/A*/TSP/selection expansion is pending.

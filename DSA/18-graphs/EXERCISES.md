@@ -12,3 +12,10 @@ All Not Started. Prior Bellman/Floyd/0–1/MST worked tasks remain in their dedi
 12. **DSU(40min):** Trace rank/size/compression, prove doubling and compare the amortized theorem with single-operation cost.
 
 [Separate answers](SOLUTIONS.md) · [Chapter](README.md)
+
+13. **SCC(60min):** Trace both algorithms on0↔1→2↔3, add3→0, and distinguish DFS and active-component stack lifetimes.
+14. **Cuts(50min):** Join two triangles at one vertex, derive bridge/articulation equality cases, then test parallel parent edges.
+15. **Euler(50min):** Trace directed0→1→2→0 plus0→3. Explain all-edge consumption on disconnected cycles and compare Hamiltonian.
+16. **Functional(50min):** For next[1,2,3,1,3,5], compute kth4 for k0..6 and all forward distances. Explain longMAX arithmetic and why basin labels are not SCCs.
+
+All new items Not Started. [Separate answers](SOLUTIONS.md).

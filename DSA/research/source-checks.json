@@ -397,5 +397,37 @@
     "http_status": 200,
     "bytes": 12954,
     "sha256": "3a575e168cc4ed753252a2e2e3d2f7e6bf486eb19260ccdece952b261b06674d"
+  },
+  {
+    "label": "CP strongly-connected-components.md",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/graph/strongly-connected-components.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 28182,
+    "sha256": "aa436123f19cd85053fd02bab2d08a750d6097fbbe622781af73d363ccded56a"
+  },
+  {
+    "label": "CP bridge-searching.md",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/graph/bridge-searching.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 6512,
+    "sha256": "67d08ca9d48a4e8f3364b6fc3793bf63312e66ab86d2e7871eee449cd325faa5"
+  },
+  {
+    "label": "CP cutpoints.md",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/graph/cutpoints.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 4665,
+    "sha256": "18b17560bdce8d675f337137511bc53961f0efa6ffa3546ec38be33153f80ab4"
+  },
+  {
+    "label": "CP euler_path.md",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/graph/euler_path.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 6567,
+    "sha256": "7004eb1948716a245c4bbae278235564488a26c092ad3b17c995b2ffedca6074"
   }
 ]

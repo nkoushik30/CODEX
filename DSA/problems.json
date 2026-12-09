@@ -2300,11 +2300,11 @@
       "header_sha256": "938a5f4b581b1dbeffacacfdb212c6e04350709bef4504b93932348548a437ac",
       "curation_rank": 83,
       "chapter": 18,
-      "lesson": "18-graphs/README.md",
+      "lesson": "18-graphs/14-bridges-articulation/README.md",
       "pattern": "Depth-First Search, Graph, Bridge, Biconnected Component",
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 18-graphs",
-      "solution": null,
+      "solution": "18-graphs/leetcode-solutions/1192/Solution.java",
       "study_day": 67,
       "learner_status": "Not Started"
     },

@@ -24,7 +24,7 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | [15-heaps](15-heaps/README.md) | 22 | 22 | 0 |
 | [16-backtracking](16-backtracking/README.md) | 21 | 21 | 0 |
 | [17-greedy](17-greedy/README.md) | 20 | 20 | 0 |
-| [18-graphs](18-graphs/README.md) | 55 | 38 | 0 |
+| [18-graphs](18-graphs/README.md) | 55 | 47 | 0 |
 | [19-dynamic-programming](19-dynamic-programming/README.md) | 56 | 2 | 0 |
 | [20-tries](20-tries/README.md) | 27 | 11 | 0 |
 | [21-bit-manipulation](21-bit-manipulation/README.md) | 21 | 0 | 0 |
@@ -492,15 +492,15 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | 18-36 | Union by rank. | [Lesson](18-graphs/12-dsu/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
 | 18-37 | Union by size. | [Lesson](18-graphs/12-dsu/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
 | 18-38 | Path compression. | [Lesson](18-graphs/12-dsu/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
-| 18-39 | Strongly connected components. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 18-40 | Kosaraju's algorithm. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 18-41 | Tarjan's SCC algorithm. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 18-42 | Bridges. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 18-43 | Articulation points. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 18-44 | Eulerian paths and circuits. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 18-45 | Hierholzer's algorithm. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 18-46 | Hamiltonian paths. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 18-47 | Functional graphs. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 18-39 | Strongly connected components. | [Lesson](18-graphs/13-strong-components/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 18-40 | Kosaraju's algorithm. | [Lesson](18-graphs/13-strong-components/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 18-41 | Tarjan's SCC algorithm. | [Lesson](18-graphs/13-strong-components/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 18-42 | Bridges. | [Lesson](18-graphs/14-bridges-articulation/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 18-43 | Articulation points. | [Lesson](18-graphs/14-bridges-articulation/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 18-44 | Eulerian paths and circuits. | [Lesson](18-graphs/15-euler-trails/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 18-45 | Hierholzer's algorithm. | [Lesson](18-graphs/15-euler-trails/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 18-46 | Hamiltonian paths. | [Lesson](16-backtracking/08-graph-constraints-bound/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 18-47 | Functional graphs. | [Lesson](18-graphs/16-functional-graphs/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
 | 18-48 | Network flow fundamentals. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 18-49 | Ford–Fulkerson algorithm. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 18-50 | Edmonds–Karp algorithm. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |

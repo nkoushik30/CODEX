@@ -85,3 +85,19 @@ On0→1→2→3, the smaller-frontier tie chooses forward each time, discovering
 ## 12. DSU
 
 Rank merges0/1 and2/3 make ranks0=1,2=1; merge0/2 attaches2 to0 and increments rank0 to2. Parent3 remains2 until find3 follows3→2→0 and compresses3 directly to0. Rank stays2 as a historical upper bound. Validate both endpoints before find so an invalid union cannot even cause partial compression. A node attached by size enters a group at least twice as large, so it changes ancestor height O(log n) times; the stronger α(n) amortized theorem also uses compression and a deeper analysis. DSU merges undirected equivalence classes and does not discover directed SCCs.
+
+## 13. Strong components
+
+Kosaraju finishes3/2/1/0 and reversed traversal finds0/1 then2/3. Tarjan pops3/2 first and1/0 second; numeric IDs differ but pairwise membership agrees. Adding3→0 closes a directed cycle through both groups, making all four mutually reachable. A DFS frame ends when a vertex's outgoing scan finishes; Tarjan's active component membership may persist beyond that frame until the SCC root pops it.
+
+## 14. Cuts
+
+Two triangles sharing v have no bridge: every edge lies on a cycle. Removing v separates the two remaining pairs, so v is articulation. A child subtree that can return to v has low==tin[v], preventing its entering edge from being a bridge, but that return disappears when v itself is removed. Parent-edge ID skipping permits a second parallel edge to lower low[child]; parent-vertex skipping would lose it. Root articulation depends on more than one DFS child, not ordinary degree.
+
+## 15. Euler
+
+For directed0→1→2→0 plus0→3, out−in is+1 at0 and−1 at3, so use0. Under insertion order traversal builds the cycle before tail and reversed finish output is0,1,2,0,3. Two disconnected cycles satisfy degree balance but only one is consumed; edge-count verification rejects. Euler may revisit0 and must use all edges. Hamiltonian instead uses each vertex once and can leave edges unused, so the cycle+tail has different feasible requirements.
+
+## 16. Functional graphs
+
+From4, successive vertices for k0..6 are4,3,1,2,3,1,2. Its entry is3 at tail depth1. Vertex1 cannot reach4 because successor motion never leaves the cycle for an incoming branch. Vertices0 and4 share a basin/cycle but neither can reach the other; cycle equality alone is insufficient for tail targets. The tail jump uses O(log n) bits, while remaining long steps are reduced modulo cycle length before indexing. Empty topology has no queryable vertex; self-loops are rings of length1.

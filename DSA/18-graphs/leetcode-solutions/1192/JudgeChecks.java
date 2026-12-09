@@ -1,0 +1,2 @@
+import java.util.*;
+public final class JudgeChecks {public static void main(String[] args){Solution s=new Solution();if(!s.criticalConnections(4,List.of(List.of(0,1),List.of(1,2),List.of(2,0),List.of(1,3))).equals(List.of(List.of(1,3)))||!s.criticalConnections(2,List.of(List.of(0,1),List.of(0,1))).isEmpty())throw new AssertionError();System.out.println("Graph bridge1192 interface checks passed");}}
