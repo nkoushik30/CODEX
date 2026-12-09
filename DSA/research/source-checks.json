@@ -350,5 +350,12 @@
     "http_status": 200,
     "bytes": 15082,
     "sha256": "3aa52b8f9467c4ed256c1645ef6e506ee59504ff25578b3bf41421742a3b9a96"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/data_structures/treap.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 23036,
+    "sha256": "aad177e5558d9093c0ae32d4acbce3ab232d6e9f2f07f2abe13a95e156c34574"
   }
 ]
