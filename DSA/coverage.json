@@ -3668,15 +3668,16 @@
       "topic_id": "13-23",
       "topic": "Recursive DFS.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/03-preorder-traversal/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
+      ],
+      "related_lessons": [
+        "13-trees/03-preorder-traversal/README.md",
+        "13-trees/04-inorder-traversal/README.md",
+        "13-trees/05-postorder-traversal/README.md"
       ]
     },
     {
@@ -3684,15 +3685,16 @@
       "topic_id": "13-24",
       "topic": "Iterative DFS.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/04-inorder-traversal/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
+      ],
+      "related_lessons": [
+        "13-trees/03-preorder-traversal/README.md",
+        "13-trees/04-inorder-traversal/README.md",
+        "13-trees/05-postorder-traversal/README.md"
       ]
     },
     {
@@ -3700,15 +3702,14 @@
       "topic_id": "13-25",
       "topic": "BFS.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/06-level-order-traversal/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
+      ],
+      "related_lessons": [
+        "12-queues-deques/05-breadth-first-frontiers/README.md"
       ]
     },
     {
@@ -4007,15 +4008,11 @@
       "topic_id": "13-50",
       "topic": "Tree serialization.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/16-serialization-codec/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4023,15 +4020,11 @@
       "topic_id": "13-51",
       "topic": "Tree deserialization.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/16-serialization-codec/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4039,15 +4032,11 @@
       "topic_id": "13-52",
       "topic": "Tree construction using traversal sequences.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/17-traversal-reconstruction/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4079,15 +4068,11 @@
       "topic_id": "13-55",
       "topic": "Tree DP.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/18-tree-dynamic-programming/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {
@@ -4095,15 +4080,11 @@
       "topic_id": "13-56",
       "topic": "Rerooting DP.",
       "chapter_path": "13-trees/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "13-trees/19-rerooting-distance-sums/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "official metadata/access verification where available"
       ]
     },
     {

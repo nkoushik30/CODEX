@@ -18,7 +18,7 @@ null/nonnull pair -> false even when every present value equals1
 
 ## D — Steps
 
-Validate proper ownership;push initialPair. Repeatedly pop,handle null/value cases,then push the appropriate child obligations. Symmetric accepts nullroot or comparesitsleft/rightmirrored. Subtree handles nullcandidatefirst,then traverses every root node and invokes nonmirrored compare,stopping on a complete match. Never identify a candidate solely by equal root value.
+Validate proper ownership and push the initial pair. Pop obligations, handle null/value cases, then push corresponding or reflected children. Symmetry accepts an empty root or compares its left/right trees with mirrored pairing. Subtree matching handles an empty candidate first, traverses every possible root, and requires a complete ordinary match. Equal root values alone do not establish a subtree.
 
 ## E — Complete Java
 
@@ -26,11 +26,11 @@ Validate proper ownership;push initialPair. Repeatedly pop,handle null/value cas
 
 ## F — Normal and boundary dry runs
 
-Equality normal separately allocated2(left1,right3)trees:compare2/2,1/1,null/nullpairs,3/3,nullpairs→true. Boundary1(left2)versus1(right2)fails at(left2,null)even though preorders[1,2]match. Null/nulltrue,null/nonemptyfalse.
+Equality normal: separately allocated trees2(left1,right3) compare2/2,1/1,3/3 and all corresponding null slots, returning true. Boundary trees1(left2) and1(right2) fail at(left2,null) even though both preorders are[1,2]. Two null roots compare equal; one null and one nonnull do not.
 
-Symmetry normalroot1,left2(left3),right2(right3):mirrorpairs2/2then3/3onouteredges→true. Boundaryput3underbothLEFTedges:mirrorleft3versusright-nullfails. Null and singleton symmetric.
+Symmetry normal: root1 has left2(left3) and right2(right3). Opposite outer child pairs3/3 match. Boundary: putting3 on the LEFT of both2nodes is not symmetric, because reflection compares the left3 with the other node's absent right child. Empty and singleton trees are symmetric.
 
-Subtree normalroot1(left2,right3),candidate2leaf:root1failsvalue,root2matchesallnullchildren→true. Boundarycandidate1leafdoesnotmatchroot1's extra children;allotherrootsvaluediffer→false. Nullcandidatealways true,nonemptycandidatein nullrootfalse.
+Subtree normal: root1(left2,right3), candidate2leaf, succeeds at node2. Boundary candidate1leaf fails because root1 has extra descendants and the other roots have different values. An empty candidate is accepted; a nonempty candidate in an empty root is not.
 
 ## G — Approaches
 
@@ -54,7 +54,7 @@ Must Do[100.Same Tree](https://leetcode.com/problems/same-tree/),[101.Symmetric 
 
 ## L — Worked task
 
-572root1(left2),candidate1leafreturnsfalse:matching1values do not erase the root's child. Candidate2leafreturnstrue.100root1(left2)versusroot1(right2)isfalse;101root1(left2,right2)is true because the comparison intentionally reflects.
+For572, root1(left2) does not contain a candidate1leaf: matching the value1 does not erase the root's child. Candidate2leaf does match. For100, root1(left2) and root1(right2) differ. For101, root1(left2,right2) is symmetric because the comparison intentionally reflects child positions.
 
 ## M — Exercises
 

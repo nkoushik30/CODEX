@@ -9,3 +9,7 @@ Standalone104/111/110/543/124use original iterative validated bottom-up metrics 
 ## Path, relation, transformation and ancestor interfaces
 
 Eleven new standalone interfaces100/101/112/113/437/572/226/114/236/863/2385 compile with independent local checks. Core validation is omitted only where the judge guarantees proper trees.112has a direct early-return path-existence stack;113returns immutable path snapshots;437checks int count conversion.100/101compare ordinary/mirrored shape-value pairs;572is explicitly worst-caseO(nm).226/114mutate original identities.236/863/2385build a snapshot engine withO(nlog n)preprocessing;K/burning queries areO(n),notlogarithmic.2385uses its unique-value judge contract to locate start;the core accepts identity.1483is practice only under its different parent-array general-tree interface. No online acceptance is claimed.
+
+## Codec, reconstruction and tree-DP interfaces
+
+Five standalone interfaces105/106/297/337/834 pass local isolated checks. Codec.java is a conventional primary class supported by the validator/index generator; its deserialize budget is100000nonnull nodes.105/106validate distinct traversal sets and consistency.337uses checked weighted-independent-set result conversion;834supports general-degree trees with graph validation and checked int distances. Core sources retain stronger ownership validation where applicable; judge copies trust the documented proper-tree domain. No online acceptance is claimed.

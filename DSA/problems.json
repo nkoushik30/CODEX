@@ -104,7 +104,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 91,
+      "study_day": 92,
       "learner_status": "Not Started"
     },
     {
@@ -269,7 +269,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 14-binary-search-trees",
       "solution": null,
-      "study_day": 45,
+      "study_day": 51,
       "learner_status": "Not Started"
     },
     {
@@ -352,7 +352,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 92,
+      "study_day": 93,
       "learner_status": "Not Started"
     },
     {
@@ -405,7 +405,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 93,
+      "study_day": 94,
       "learner_status": "Not Started"
     },
     {
@@ -488,7 +488,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": "01-arrays/leetcode-solutions/53/Solution.java",
-      "study_day": 94,
+      "study_day": 95,
       "learner_status": "Not Started"
     },
     {
@@ -1518,7 +1518,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 14-binary-search-trees",
       "solution": null,
-      "study_day": 51,
+      "study_day": 44,
       "learner_status": "Not Started"
     },
     {
@@ -1546,7 +1546,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 14-binary-search-trees",
       "solution": null,
-      "study_day": 44,
+      "study_day": 52,
       "learner_status": "Not Started"
     },
     {
@@ -1570,11 +1570,11 @@
       "header_sha256": "09b8f41040dc79e4cce7cdc440a55f6f1ef9d66a0a7ce15ad8a6f10ade8766b4",
       "curation_rank": 58,
       "chapter": 13,
-      "lesson": "13-trees/README.md",
+      "lesson": "13-trees/17-traversal-reconstruction/README.md",
       "pattern": "Tree, Array, Hash Table, Divide and Conquer, Binary Tree",
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 13-trees",
-      "solution": null,
+      "solution": "13-trees/leetcode-solutions/105/Solution.java",
       "study_day": 52,
       "learner_status": "Not Started"
     },
@@ -1658,11 +1658,11 @@
       "header_sha256": "8214901f6b2d4abadc1f7cc2a8be211fc0b3b1eeb9c9468e27e7a06fdb763e47",
       "curation_rank": 61,
       "chapter": 13,
-      "lesson": "13-trees/README.md",
+      "lesson": "13-trees/16-serialization-codec/README.md",
       "pattern": "Tree, Depth-First Search, Breadth-First Search, Design, String, Binary Tree",
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 13-trees",
-      "solution": null,
+      "solution": "13-trees/leetcode-solutions/297/Codec.java",
       "study_day": 42,
       "learner_status": "Not Started"
     },
@@ -1777,7 +1777,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 15-heaps",
       "solution": "01-arrays/leetcode-solutions/215/Solution.java",
-      "study_day": 86,
+      "study_day": 87,
       "learner_status": "Not Started"
     },
     {
@@ -1809,7 +1809,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 15-heaps",
       "solution": null,
-      "study_day": 87,
+      "study_day": 88,
       "learner_status": "Not Started"
     },
     {
@@ -1838,7 +1838,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 15-heaps",
       "solution": null,
-      "study_day": 88,
+      "study_day": 89,
       "learner_status": "Not Started"
     },
     {
@@ -1868,7 +1868,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 15-heaps",
       "solution": null,
-      "study_day": 89,
+      "study_day": 90,
       "learner_status": "Not Started"
     },
     {
@@ -1900,7 +1900,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 15-heaps",
       "solution": null,
-      "study_day": 90,
+      "study_day": 91,
       "learner_status": "Not Started"
     },
     {
@@ -2361,7 +2361,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 95,
+      "study_day": 96,
       "learner_status": "Not Started"
     },
     {
@@ -2390,7 +2390,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 96,
+      "study_day": 97,
       "learner_status": "Not Started"
     },
     {
@@ -2418,7 +2418,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 97,
+      "study_day": 98,
       "learner_status": "Not Started"
     },
     {
@@ -2445,7 +2445,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 98,
+      "study_day": 99,
       "learner_status": "Not Started"
     },
     {
@@ -2502,7 +2502,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 99,
+      "study_day": 100,
       "learner_status": "Not Started"
     },
     {
@@ -2528,7 +2528,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 100,
+      "study_day": 90,
       "learner_status": "Not Started"
     },
     {
@@ -2554,7 +2554,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 90,
+      "study_day": 89,
       "learner_status": "Not Started"
     },
     {
@@ -2581,7 +2581,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 89,
+      "study_day": 91,
       "learner_status": "Not Started"
     },
     {
@@ -2608,7 +2608,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 91,
+      "study_day": 88,
       "learner_status": "Not Started"
     },
     {
@@ -2634,7 +2634,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 88,
+      "study_day": 92,
       "learner_status": "Not Started"
     },
     {
@@ -2660,7 +2660,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 92,
+      "study_day": 87,
       "learner_status": "Not Started"
     },
     {
@@ -2686,7 +2686,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 87,
+      "study_day": 93,
       "learner_status": "Not Started"
     },
     {
@@ -2713,7 +2713,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 93,
+      "study_day": 86,
       "learner_status": "Not Started"
     },
     {
@@ -2741,7 +2741,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 86,
+      "study_day": 94,
       "learner_status": "Not Started"
     },
     {
@@ -2767,7 +2767,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 94,
+      "study_day": 85,
       "learner_status": "Not Started"
     },
     {
@@ -2793,7 +2793,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 85,
+      "study_day": 95,
       "learner_status": "Not Started"
     },
     {
@@ -2819,7 +2819,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 95,
+      "study_day": 84,
       "learner_status": "Not Started"
     },
     {
@@ -2847,7 +2847,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 84,
+      "study_day": 96,
       "learner_status": "Not Started"
     },
     {
@@ -2902,7 +2902,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": "01-arrays/leetcode-solutions/152/Solution.java",
-      "study_day": 96,
+      "study_day": 83,
       "learner_status": "Not Started"
     },
     {
@@ -2984,7 +2984,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 83,
+      "study_day": 97,
       "learner_status": "Not Started"
     },
     {
@@ -3013,7 +3013,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 97,
+      "study_day": 82,
       "learner_status": "Not Started"
     },
     {
@@ -3809,7 +3809,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 82,
+      "study_day": 98,
       "learner_status": "Not Started"
     },
     {
@@ -3836,7 +3836,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 98,
+      "study_day": 81,
       "learner_status": "Not Started"
     },
     {
@@ -3944,7 +3944,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 81,
+      "study_day": 99,
       "learner_status": "Not Started"
     },
     {
@@ -4555,7 +4555,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 14-binary-search-trees",
       "solution": null,
-      "study_day": 52,
+      "study_day": 43,
       "learner_status": "Not Started"
     },
     {
@@ -4585,7 +4585,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 14-binary-search-trees",
       "solution": null,
-      "study_day": 43,
+      "study_day": 53,
       "learner_status": "Not Started"
     },
     {
@@ -4614,7 +4614,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 14-binary-search-trees",
       "solution": null,
-      "study_day": 53,
+      "study_day": 42,
       "learner_status": "Not Started"
     },
     {
@@ -4643,7 +4643,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 14-binary-search-trees",
       "solution": null,
-      "study_day": 42,
+      "study_day": 54,
       "learner_status": "Not Started"
     },
     {
@@ -4671,7 +4671,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 14-binary-search-trees",
       "solution": null,
-      "study_day": 54,
+      "study_day": 41,
       "learner_status": "Not Started"
     },
     {
@@ -5595,7 +5595,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 14-binary-search-trees",
       "solution": null,
-      "study_day": 41,
+      "study_day": 55,
       "learner_status": "Not Started"
     },
     {
@@ -5624,7 +5624,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 14-binary-search-trees",
       "solution": null,
-      "study_day": 55,
+      "study_day": 84,
       "learner_status": "Not Started"
     },
     {
@@ -5650,7 +5650,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 99,
+      "study_day": 100,
       "learner_status": "Not Started"
     },
     {
@@ -5676,7 +5676,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 100,
+      "study_day": 90,
       "learner_status": "Not Started"
     },
     {
@@ -5703,7 +5703,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 90,
+      "study_day": 89,
       "learner_status": "Not Started"
     },
     {
@@ -5732,7 +5732,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 89,
+      "study_day": 91,
       "learner_status": "Not Started"
     },
     {
@@ -5760,7 +5760,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 91,
+      "study_day": 88,
       "learner_status": "Not Started"
     },
     {
@@ -5786,7 +5786,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 88,
+      "study_day": 92,
       "learner_status": "Not Started"
     },
     {
@@ -5812,7 +5812,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 92,
+      "study_day": 87,
       "learner_status": "Not Started"
     },
     {
@@ -5842,7 +5842,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 87,
+      "study_day": 93,
       "learner_status": "Not Started"
     },
     {
@@ -5873,7 +5873,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 93,
+      "study_day": 86,
       "learner_status": "Not Started"
     },
     {
@@ -5901,7 +5901,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 86,
+      "study_day": 94,
       "learner_status": "Not Started"
     },
     {
@@ -6113,13 +6113,13 @@
       "source_checked": "2026-12-09",
       "header_sha256": "1ced1aa4af81a33f36dd4b9e6dc00df0076d8c636b5cd93eb0ee8fa914eda254",
       "curation_rank": 221,
-      "chapter": 18,
-      "lesson": "18-graphs/README.md",
+      "chapter": 13,
+      "lesson": "13-trees/19-rerooting-distance-sums/README.md",
       "pattern": "Tree, Depth-First Search, Graph, Dynamic Programming, Tree DP",
       "priority": "Advanced",
-      "prerequisites": "Chapter 00; 18-graphs",
-      "solution": null,
-      "study_day": 74,
+      "prerequisites": "Chapter 00; 13-trees",
+      "solution": "13-trees/leetcode-solutions/834/Solution.java",
+      "study_day": 52,
       "learner_status": "Not Started"
     },
     {
@@ -6148,7 +6148,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 18-graphs",
       "solution": null,
-      "study_day": 71,
+      "study_day": 74,
       "learner_status": "Not Started"
     },
     {
@@ -6729,7 +6729,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 94,
+      "study_day": 85,
       "learner_status": "Not Started"
     },
     {
@@ -7072,7 +7072,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 85,
+      "study_day": 95,
       "learner_status": "Not Started"
     },
     {
@@ -7124,7 +7124,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 13-trees",
       "solution": "13-trees/leetcode-solutions/103/Solution.java",
-      "study_day": 52,
+      "study_day": 43,
       "learner_status": "Not Started"
     },
     {
@@ -7148,12 +7148,12 @@
       "header_sha256": "954fcf053c663d2bd5138b946918d83357296964173d2715d64160cfec3b84e6",
       "curation_rank": 260,
       "chapter": 13,
-      "lesson": "13-trees/README.md",
+      "lesson": "13-trees/17-traversal-reconstruction/README.md",
       "pattern": "Tree, Array, Hash Table, Divide and Conquer, Binary Tree",
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 13-trees",
-      "solution": null,
-      "study_day": 43,
+      "solution": "13-trees/leetcode-solutions/106/Solution.java",
+      "study_day": 53,
       "learner_status": "Not Started"
     },
     {
@@ -7180,7 +7180,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 13-trees",
       "solution": null,
-      "study_day": 53,
+      "study_day": 42,
       "learner_status": "Not Started"
     },
     {
@@ -7208,7 +7208,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 13-trees",
       "solution": "13-trees/leetcode-solutions/111/Solution.java",
-      "study_day": 42,
+      "study_day": 54,
       "learner_status": "Not Started"
     },
     {
@@ -7234,7 +7234,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 95,
+      "study_day": 84,
       "learner_status": "Not Started"
     },
     {
@@ -7260,7 +7260,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 84,
+      "study_day": 96,
       "learner_status": "Not Started"
     },
     {
@@ -7287,7 +7287,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 96,
+      "study_day": 83,
       "learner_status": "Not Started"
     },
     {
@@ -7342,7 +7342,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 83,
+      "study_day": 97,
       "learner_status": "Not Started"
     },
     {
@@ -7477,7 +7477,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 13-trees",
       "solution": null,
-      "study_day": 54,
+      "study_day": 41,
       "learner_status": "Not Started"
     },
     {
@@ -8489,7 +8489,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 13-trees",
       "solution": "13-trees/leetcode-solutions/2385/Solution.java",
-      "study_day": 41,
+      "study_day": 55,
       "learner_status": "Not Started"
     },
     {
@@ -8544,7 +8544,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 97,
+      "study_day": 82,
       "learner_status": "Not Started"
     },
     {
@@ -8625,7 +8625,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 82,
+      "study_day": 98,
       "learner_status": "Not Started"
     },
     {
@@ -8708,7 +8708,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 18-graphs",
       "solution": null,
-      "study_day": 75,
+      "study_day": 71,
       "learner_status": "Not Started"
     },
     {
@@ -8847,7 +8847,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 18-graphs",
       "solution": null,
-      "study_day": 70,
+      "study_day": 75,
       "learner_status": "Not Started"
     },
     {
@@ -9127,7 +9127,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 13-trees",
       "solution": null,
-      "study_day": 55,
+      "study_day": 48,
       "learner_status": "Not Started"
     },
     {
@@ -9316,7 +9316,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 98,
+      "study_day": 81,
       "learner_status": "Not Started"
     },
     {
@@ -9401,7 +9401,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 18-graphs",
       "solution": null,
-      "study_day": 76,
+      "study_day": 70,
       "learner_status": "Not Started"
     },
     {
@@ -9430,7 +9430,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 14-binary-search-trees",
       "solution": null,
-      "study_day": 84,
+      "study_day": 85,
       "learner_status": "Not Started"
     },
     {
@@ -9459,7 +9459,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 13-trees",
       "solution": "13-trees/leetcode-solutions/863/Solution.java",
-      "study_day": 48,
+      "study_day": 47,
       "learner_status": "Not Started"
     },
     {
@@ -9490,7 +9490,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 14-binary-search-trees",
       "solution": null,
-      "study_day": 85,
+      "study_day": 86,
       "learner_status": "Not Started"
     },
     {
@@ -9571,7 +9571,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 81,
+      "study_day": 99,
       "learner_status": "Not Started"
     },
     {
@@ -9706,7 +9706,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 13-trees",
       "solution": "13-trees/leetcode-solutions/662/Solution.java",
-      "study_day": 47,
+      "study_day": 49,
       "learner_status": "Not Started"
     },
     {
@@ -10171,7 +10171,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 18-graphs",
       "solution": null,
-      "study_day": 69,
+      "study_day": 76,
       "learner_status": "Not Started"
     },
     {
@@ -10224,12 +10224,12 @@
       "header_sha256": "33aff55942eab693be21d1f9f1dd3fe63d4871354373d9e40d04db495e7b8dd2",
       "curation_rank": 373,
       "chapter": 13,
-      "lesson": "13-trees/README.md",
+      "lesson": "13-trees/18-tree-dynamic-programming/README.md",
       "pattern": "Tree, Depth-First Search, Dynamic Programming, Binary Tree, Tree DP",
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 13-trees",
-      "solution": null,
-      "study_day": 49,
+      "solution": "13-trees/leetcode-solutions/337/Solution.java",
+      "study_day": 46,
       "learner_status": "Not Started"
     },
     {
@@ -10370,7 +10370,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 18-graphs",
       "solution": null,
-      "study_day": 77,
+      "study_day": 69,
       "learner_status": "Not Started"
     },
     {
@@ -10565,7 +10565,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 18-graphs",
       "solution": null,
-      "study_day": 68,
+      "study_day": 77,
       "learner_status": "Not Started"
     },
     {
@@ -10597,7 +10597,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 13-trees",
       "solution": null,
-      "study_day": 46,
+      "study_day": 50,
       "learner_status": "Not Started"
     },
     {
@@ -10658,7 +10658,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 18-graphs",
       "solution": null,
-      "study_day": 78,
+      "study_day": 68,
       "learner_status": "Not Started"
     },
     {
@@ -10793,7 +10793,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 99,
+      "study_day": 100,
       "learner_status": "Not Started"
     },
     {
@@ -10966,7 +10966,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 13-trees",
       "solution": "13-trees/leetcode-solutions/987/Solution.java",
-      "study_day": 50,
+      "study_day": 45,
       "learner_status": "Not Started"
     },
     {

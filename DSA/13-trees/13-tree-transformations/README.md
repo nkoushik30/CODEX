@@ -19,7 +19,7 @@ Inversion processes each original node once;swapping its children reflects that 
 
 ## D — Steps
 
-Validate usingTreeMetrics. Invert stack popsnode,swapsleft/right,schedulespresentchildren. Flatten stack beginsroot;popnode,scheduleitsoriginalright/left;linkpreviousifpresent;setprevious=node. Finalclearleft/rightremoves stale terminal links. Validation can reject malformed ownership before any input edit. Normalallocation/runtimefailureatomicityduringmutation is not separately guaranteed.
+Validate using TreeMetrics before editing. Invert pops a node, swaps its children and schedules present children. Flatten begins with root; pop a node, save its ORIGINAL right/left children on the stack, link the previous node to it, then advance previous. Clear both links on the final node. Validation rejects malformed ownership before any mutation; failure atomicity during later allocation/runtime interruptions is not separately guaranteed.
 
 ## E — Complete Java
 
@@ -27,9 +27,9 @@ Validate usingTreeMetrics. Invert stack popsnode,swapsleft/right,schedulespresen
 
 ## F — Normal and boundary dry runs
 
-Invert normal samplepreorder1/2/4/5/3/6becomes1/3/6/2/5/4;second inversionrestoresallordering. Boundarysingleton7swapsnull/nullandreturnssame7;nullreturnssame null. A leftchain1→2→3becomesrightchain1→2→3andback.
+Inversion normal: sample preorder1/2/4/5/3/6 becomes1/3/6/2/5/4. A second inversion restores the original order. Boundary singleton7 swaps null/null and keeps its identity; null returns null. A left chain1→2→3 becomes a right chain and then returns to its original links after another inversion.
 
-Flatten normal:stack1;pop1push3then2;pop2push5then4,link1→2;pop4link2→4;pop5link4→5;pop3push6,link5→3;pop6link3→6,cleartail. Boundaryroot1(left2)ends1.right=2,allleftnull,2.rightnull;singletonkeepssameidentity/allnull. Repeatedequalvaluesmustnotcollapse distinctnodes. The iterative implementation handles20000-nodechains.
+Flatten normal: pop1 and save3then2; pop2 and save5then4, link1→2; pop4 links2→4; pop5 links4→5; pop3 saves6 and links5→3; pop6 links3→6, then clear its tail. Boundary root1(left2) ends as1.right=2 with both left links null and2.right=null. A singleton keeps its identity with null links. Equal values must not collapse distinct nodes. The iterative implementation handles a20000-node chain.
 
 ## G — Approaches
 
@@ -37,7 +37,7 @@ Recursive inversion is concise but linear-depth trees can exhaust JVM frames. Fl
 
 ## H — Complexity
 
-Both O(n)time. The actual validatedcore usesO(n)total auxiliary memory becauseTreeMetrics retains ownership/summarymaps;mutationstackaloneO(h). Judgeadapters omit validation underproper-treepreconditions,so retainO(h)explicitstackworkspace. Flatten returnsnoallocatednode/listoutput. Invert involution guarantees exact originaltopologyaftertwo successful complete calls.
+Both operations take O(n) time. The validated core uses O(n) total auxiliary memory because TreeMetrics retains ownership/summary maps; the mutation stack alone is O(h). Judge adapters omit validation under proper-tree preconditions and retain O(h) explicit stack space. Flatten allocates no replacement nodes or output list. Two successful inversions restore every original ordered link.
 
 ## I — Recognition
 
@@ -53,7 +53,7 @@ Must Do[226.Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree
 
 ## L — Worked task
 
-114root1(left2,right3)must reuse identities[1,2,3],not just printvalues. Push3then2beforelinking;afterpop2,pending3stillowns the originalrightsubtreeeven when1.rightis overwritten to2. Finalchain1→2→3hasallleftnulland3.rightnull.
+For114, root1(left2,right3) must reuse identities[1,2,3]. Push3then2 before overwriting links. After popping2, the pending3 still preserves the original right subtree even when1.right is changed to2. The final chain1→2→3 has every left link null and3.right null.
 
 ## M — Exercises
 
@@ -62,10 +62,10 @@ Must Do[226.Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree
 
 ## N — Interview checks
 
-Why right-before-left pushes? LIFO visitsleftfirst. Why tailclear? Preventstaleedgesfromsurvivingthelastrewrite. Is inversionthe same as reversingpreorderoutput? No,it reflectseverylocalchildpair. Can the coreclaimO(h)totalspace? No,itsvalidationmapsarelinear.
+Why push right before left? LIFO must process left first. Why clear the tail? A stale original edge must not survive the last rewrite. Is inversion merely reversing preorder output? No; it reflects every local child pair. Can the validated core claim O(h) total space? No, its ownership maps are linear.
 
 ## O — Revision and references
 
-Original Java17transformchecksinclude randomtreeidentityordering,mirroredserialization/involution,anddeep20000-nodecaseswithin111,507combinedchecks. SharedJava identity/deque references:[receipts](../../research/source-checks.json);noonlineacceptanceclaim.
+Original Java17 tests compare random-tree flattening identities, independent mirrored serialization, inversion involution and deep20000-node cases within111,507 combined checks. Shared identity/deque references are in the [receipts](../../research/source-checks.json). No online acceptance is claimed.
 
 [Chapter](../README.md) · [Exercises](../RELATION_EXERCISES.md) · [Separate answers](../RELATION_SOLUTIONS.md)

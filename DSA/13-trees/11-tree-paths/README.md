@@ -27,9 +27,9 @@ Use explicit enter/exit PathFrame(node,parentSum,exit). Enter computes checked s
 
 ## F — Normal and boundary dry runs
 
-Normal sample:enter1→[1],enter2→[1,2],enter4→[1,2,4]copy,exit4→[1,2],enter5copies[1,2,5],exit5/2restore[1],then3/6copy[1,3,6]. Target8retains only[1,2,5]. Downwardtarget7atnode4sum7finds virtualprefix0;atnode5sum8finds ancestor-prefix1,representing2→5;total2. Root2's prefix is removed before exploring3.
+Normal sample: enter1 gives[1], enter2 gives[1,2], enter4 copies[1,2,4]. Exit4 restores[1,2]; enter5 copies[1,2,5]. Exiting5/2 restores[1], then3/6 produces[1,3,6]. Target8 retains only[1,2,5]. For downward target7, node4's sum7 matches the virtual prefix0; node5's sum8 matches ancestor prefix1, representing2→5. Total2. The prefix for node2 is removed before exploring node3.
 
-Boundary threezerochain,target0:initialfreq0=1;rootquery1→answer1,insertfreq2;secondquery2→answer3,freq3;thirdquery3→answer6,freq4. Exitsrestore3/2/1. Nulltarget0returns0paths/count0;singleton0hasone path/count1. Chain2→−2→2target2hasthree downward paths(firstnode,wholechain,lastnode),showing why positivity pruning is invalid. Extreme targetMIN with nonnegative prefixes has no match when S−target overflows;zero is correct.
+Boundary three-zero chain with target0: initial frequency0=1. Root queries1 match, then frequency becomes2; second queries2 matches, cumulative3, frequency3; third queries3, cumulative6. Exit rollback restores frequencies3/2/1. Null target0 has no paths and count0; singleton0 has one. Signed chain2→−2→2 has three downward target2 paths, so positivity pruning is invalid. If sum−target overflows, no representable stored prefix can match it.
 
 ## G — Approaches
 

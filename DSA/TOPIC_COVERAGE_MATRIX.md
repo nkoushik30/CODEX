@@ -19,7 +19,7 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | [10-linked-lists](10-linked-lists/README.md) | 26 | 26 | 0 |
 | [11-stacks](11-stacks/README.md) | 23 | 23 | 0 |
 | [12-queues-deques](12-queues-deques/README.md) | 15 | 15 | 0 |
-| [13-trees](13-trees/README.md) | 56 | 48 | 0 |
+| [13-trees](13-trees/README.md) | 56 | 56 | 0 |
 | [14-binary-search-trees](14-binary-search-trees/README.md) | 22 | 0 | 0 |
 | [15-heaps](15-heaps/README.md) | 22 | 0 | 0 |
 | [16-backtracking](16-backtracking/README.md) | 21 | 0 | 0 |
@@ -335,9 +335,9 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | 13-20 | Inorder traversal. | [Lesson](13-trees/04-inorder-traversal/README.md) | lesson-and-tests-present; official LeetCode metadata verification; expand related practice selection to 3–8 where applicable; editorial depth review |
 | 13-21 | Postorder traversal. | [Lesson](13-trees/05-postorder-traversal/README.md) | lesson-and-tests-present; official LeetCode metadata verification; expand related practice selection to 3–8 where applicable; editorial depth review |
 | 13-22 | Level-order traversal. | [Lesson](13-trees/06-level-order-traversal/README.md) | lesson-and-tests-present; official LeetCode metadata verification; expand related practice selection to 3–8 where applicable; editorial depth review |
-| 13-23 | Recursive DFS. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-24 | Iterative DFS. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-25 | BFS. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 13-23 | Recursive DFS. | [Lesson](13-trees/03-preorder-traversal/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 13-24 | Iterative DFS. | [Lesson](13-trees/04-inorder-traversal/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 13-25 | BFS. | [Lesson](13-trees/06-level-order-traversal/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 13-26 | Morris traversal. | [Lesson](13-trees/08-morris-traversal/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 13-27 | Zigzag traversal. | [Lesson](13-trees/09-tree-views/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 13-28 | Boundary traversal. | [Lesson](13-trees/09-tree-views/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
@@ -362,13 +362,13 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | 13-47 | Maximum width. | [Lesson](13-trees/10-positional-width/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 13-48 | Tree inversion. | [Lesson](13-trees/13-tree-transformations/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 13-49 | Flatten binary tree. | [Lesson](13-trees/13-tree-transformations/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
-| 13-50 | Tree serialization. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-51 | Tree deserialization. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-52 | Tree construction using traversal sequences. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 13-50 | Tree serialization. | [Lesson](13-trees/16-serialization-codec/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 13-51 | Tree deserialization. | [Lesson](13-trees/16-serialization-codec/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 13-52 | Tree construction using traversal sequences. | [Lesson](13-trees/17-traversal-reconstruction/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 13-53 | Euler tour. | [Lesson](13-trees/15-euler-binary-lifting/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 13-54 | Binary lifting. | [Lesson](13-trees/15-euler-binary-lifting/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
-| 13-55 | Tree DP. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 13-56 | Rerooting DP. | [Chapter catalog](13-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 13-55 | Tree DP. | [Lesson](13-trees/18-tree-dynamic-programming/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
+| 13-56 | Rerooting DP. | [Lesson](13-trees/19-rerooting-distance-sums/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; official metadata/access verification where available |
 | 14-01 | BST properties. | [Chapter catalog](14-binary-search-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 14-02 | BST insertion. | [Chapter catalog](14-binary-search-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 14-03 | BST deletion. | [Chapter catalog](14-binary-search-trees/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |

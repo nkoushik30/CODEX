@@ -469,7 +469,7 @@ Understand **Bottom view.**; read the linked chapter, draw its changing state, a
 | [724. Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array, Prefix Sum | Not Started |
 | [236. Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | Medium | Tree, Depth-First Search, Binary Tree, Lowest Common Ancestor, Binary Lifting | Not Started |
 | [129. Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers/) | Medium | Tree, Depth-First Search, Binary Tree | Not Started |
-| [109. Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | Medium | Tree, Binary Search Tree, Linked List, Divide and Conquer, Binary Tree | Not Started |
+| [108. Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | Easy | Tree, Binary Search Tree, Array, Divide and Conquer, Binary Tree | Not Started |
 
 Revision: day 30 notes/problems, day 28 notes/problems, day 24 notes/problems, day 17 notes/problems, day 1 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -484,7 +484,7 @@ Understand **Left view.**; read the linked chapter, draw its changing state, and
 | [303. Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Easy | Design, Array, Prefix Sum | Not Started |
 | [105. Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium | Tree, Array, Hash Table, Divide and Conquer, Binary Tree | Not Started |
 | [117. Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/) | Medium | Tree, Depth-First Search, Breadth-First Search, Linked List, Binary Tree | Not Started |
-| [173. Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | Medium | Stack, Tree, Design, Binary Search Tree, Binary Tree, Iterator | Not Started |
+| [450. Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/) | Medium | Tree, Binary Search Tree, Binary Tree | Not Started |
 
 Revision: day 31 notes/problems, day 29 notes/problems, day 25 notes/problems, day 18 notes/problems, day 2 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -499,7 +499,7 @@ Understand **Right view.**; read the linked chapter, draw its changing state, an
 | [304. Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/) | Medium | Design, Array, Matrix, Prefix Sum | Not Started |
 | [102. Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Medium | Tree, Breadth-First Search, Binary Tree | Not Started |
 | [112. Path Sum](https://leetcode.com/problems/path-sum/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Not Started |
-| [230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | Not Started |
+| [98. Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | Not Started |
 
 Revision: day 32 notes/problems, day 30 notes/problems, day 26 notes/problems, day 19 notes/problems, day 3 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -514,7 +514,7 @@ Understand **Maximum depth.**; read the linked chapter, draw its changing state,
 | [92. Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Medium | Linked List | Not Started |
 | [94. Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | Easy | Stack, Tree, Depth-First Search, Binary Tree | Not Started |
 | [101. Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Not Started |
-| [235. Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree, Lowest Common Ancestor, Binary Lifting | Not Started |
+| [156. Binary Tree Upside Down 🔒](https://leetcode.com/problems/binary-tree-upside-down/) | Medium | Tree, Depth-First Search, Binary Tree | Not Started |
 
 Revision: day 33 notes/problems, day 31 notes/problems, day 27 notes/problems, day 20 notes/problems, day 4 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -529,7 +529,7 @@ Understand **Minimum depth.**; read the linked chapter, draw its changing state,
 | [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack, String, Parentheses | Not Started |
 | [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Not Started |
 | [543. Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Easy | Tree, Depth-First Search, Binary Tree, Tree DP | Not Started |
-| [111. Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Not Started |
+| [107. Binary Tree Level Order Traversal II](https://leetcode.com/problems/binary-tree-level-order-traversal-ii/) | Medium | Tree, Breadth-First Search, Binary Tree | Not Started |
 
 Revision: day 34 notes/problems, day 32 notes/problems, day 28 notes/problems, day 21 notes/problems, day 5 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -546,7 +546,7 @@ Understand **Height-balanced tree.**; read the linked chapter, draw its changing
 | [150. Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | Stack, Array, Math | Not Started |
 | [226. Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Not Started |
 | [113. Path Sum II](https://leetcode.com/problems/path-sum-ii/) | Medium | Tree, Depth-First Search, Backtracking, Binary Tree | Not Started |
-| [106. Construct Binary Tree from Inorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium | Tree, Array, Hash Table, Divide and Conquer, Binary Tree | Not Started |
+| [103. Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) | Medium | Tree, Breadth-First Search, Binary Tree | Not Started |
 
 Revision: day 35 notes/problems, day 33 notes/problems, day 29 notes/problems, day 22 notes/problems, day 6 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -561,7 +561,7 @@ Understand **Tree diameter.**; read the linked chapter, draw its changing state,
 | [155. Min Stack](https://leetcode.com/problems/min-stack/) | Medium | Stack, Design | Not Started |
 | [110. Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy | Tree, Depth-First Search, Binary Tree | Not Started |
 | [437. Path Sum III](https://leetcode.com/problems/path-sum-iii/) | Medium | Tree, Depth-First Search, Binary Tree | Not Started |
-| [107. Binary Tree Level Order Traversal II](https://leetcode.com/problems/binary-tree-level-order-traversal-ii/) | Medium | Tree, Breadth-First Search, Binary Tree | Not Started |
+| [106. Construct Binary Tree from Inorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium | Tree, Array, Hash Table, Divide and Conquer, Binary Tree | Not Started |
 
 Revision: day 36 notes/problems, day 34 notes/problems, day 30 notes/problems, day 23 notes/problems, day 7 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -576,7 +576,7 @@ Understand **Maximum path sum.**; read the linked chapter, draw its changing sta
 | [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | Stack, Array, Monotonic Stack | Not Started |
 | [144. Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | Easy | Stack, Tree, Depth-First Search, Binary Tree | Not Started |
 | [572. Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree) | Easy | Tree, Depth-First Search, Binary Tree, String Matching, Hash Function | Not Started |
-| [156. Binary Tree Upside Down 🔒](https://leetcode.com/problems/binary-tree-upside-down/) | Medium | Tree, Depth-First Search, Binary Tree | Not Started |
+| [111. Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Not Started |
 
 Revision: day 37 notes/problems, day 35 notes/problems, day 31 notes/problems, day 24 notes/problems, day 8 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -591,7 +591,7 @@ Understand **Root-to-leaf paths.**; read the linked chapter, draw its changing s
 | [84. Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Hard | Stack, Array, Monotonic Stack, Range Query | Not Started |
 | [145. Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | Easy | Stack, Tree, Depth-First Search, Binary Tree | Not Started |
 | [100. Same Tree](https://leetcode.com/problems/same-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Not Started |
-| [98. Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | Not Started |
+| [235. Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree, Lowest Common Ancestor, Binary Lifting | Not Started |
 
 Revision: day 38 notes/problems, day 36 notes/problems, day 32 notes/problems, day 25 notes/problems, day 9 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -606,7 +606,7 @@ Understand **Path sum variations.**; read the linked chapter, draw its changing 
 | [42. Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | Stack, Array, Two Pointers, Dynamic Programming, Monotonic Stack | Not Started |
 | [199. Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | Medium | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Not Started |
 | [116. Populating Next Right Pointers in Each Node](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/) | Medium | Tree, Depth-First Search, Breadth-First Search, Linked List, Binary Tree | Not Started |
-| [450. Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/) | Medium | Tree, Binary Search Tree, Binary Tree | Not Started |
+| [230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | Not Started |
 
 Revision: day 39 notes/problems, day 37 notes/problems, day 33 notes/problems, day 26 notes/problems, day 10 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -621,7 +621,7 @@ Understand **Symmetric trees.**; read the linked chapter, draw its changing stat
 | [394. Decode String](https://leetcode.com/problems/decode-string/) | Medium | Stack, Recursion, String | Not Started |
 | [124. Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard | Tree, Depth-First Search, Dynamic Programming, Binary Tree, Tree DP | Not Started |
 | [114. Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/) | Medium | Stack, Tree, Depth-First Search, Linked List, Binary Tree | Not Started |
-| [108. Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | Easy | Tree, Binary Search Tree, Array, Divide and Conquer, Binary Tree | Not Started |
+| [173. Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | Medium | Stack, Tree, Design, Binary Search Tree, Binary Tree, Iterator | Not Started |
 
 Revision: day 40 notes/problems, day 38 notes/problems, day 34 notes/problems, day 27 notes/problems, day 11 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -635,8 +635,8 @@ Understand **Decision trees.**; read the linked chapter, draw its changing state
 |---|---|---|---|
 | [496. Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | Stack, Array, Hash Table, Monotonic Stack | Not Started |
 | [297. Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | Hard | Tree, Depth-First Search, Breadth-First Search, Design, String, Binary Tree | Not Started |
-| [103. Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) | Medium | Tree, Breadth-First Search, Binary Tree | Not Started |
-| [99. Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | Not Started |
+| [834. Sum of Distances in Tree](https://leetcode.com/problems/sum-of-distances-in-tree/) | Hard | Tree, Depth-First Search, Graph, Dynamic Programming, Tree DP | Not Started |
+| [109. Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | Medium | Tree, Binary Search Tree, Linked List, Divide and Conquer, Binary Tree | Not Started |
 
 Revision: day 41 notes/problems, day 39 notes/problems, day 35 notes/problems, day 28 notes/problems, day 12 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -757,8 +757,8 @@ Understand **Edmonds–Karp algorithm.**; read the linked chapter, draw its chan
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [96. Unique Binary Search Trees](https://leetcode.com/problems/unique-binary-search-trees/) | Medium | Tree, Binary Search Tree, Math, Dynamic Programming, Binary Tree | Not Started |
-| [332. Reconstruct Itinerary](https://leetcode.com/problems/reconstruct-itinerary/) | Hard | Depth-First Search, Graph, Array, String, Sorting, Eulerian Path, Eulerian Circuit, Heap (Priority Queue), Semi-Eulerian Graph | Not Started |
+| [99. Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | Not Started |
+| [329. Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/) | Hard | Depth-First Search, Breadth-First Search, Graph, Topological Sort, Memoization, Array, Dynamic Programming, Directed Acyclic Graph, Matrix | Not Started |
 
 Revision: day 49 notes/problems, day 47 notes/problems, day 43 notes/problems, day 36 notes/problems, day 20 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -770,21 +770,21 @@ Understand **Dinic's algorithm.**; read the linked chapter, draw its changing st
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [95. Unique Binary Search Trees II](https://leetcode.com/problems/unique-binary-search-trees-ii/) | Medium | Tree, Binary Search Tree, Dynamic Programming, Backtracking, Binary Tree | Not Started |
-| [547. Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Graph | Not Started |
+| [96. Unique Binary Search Trees](https://leetcode.com/problems/unique-binary-search-trees/) | Medium | Tree, Binary Search Tree, Math, Dynamic Programming, Binary Tree | Not Started |
+| [1192. Critical Connections in a Network](https://leetcode.com/problems/critical-connections-in-a-network/) | Hard | Depth-First Search, Graph, Bridge, Biconnected Component | Not Started |
 
 Revision: day 50 notes/problems, day 48 notes/problems, day 44 notes/problems, day 37 notes/problems, day 21 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
 Expected outcome and completion: reproduce one correct method and trace without notes, explain an edge case, attempt the queue within available time, and set your own progress state honestly. Estimated time: 3–4 hours.
 
-## Day 52 — [heaps](../15-heaps/README.md), [graphs](../18-graphs/README.md)
+## Day 52 — [binary search trees](../14-binary-search-trees/README.md), [graphs](../18-graphs/README.md)
 
 Understand **Bipartite matching.**; read the linked chapter, draw its changing state, and implement the relevant operation with a normal and boundary test. Explain the invariant and derive time/auxiliary-space cost. Use [the coverage ledger](../TOPIC_COVERAGE_MATRIX.md) to find the exact lesson or its outstanding authoring status.
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | Array, Divide and Conquer, Quickselect, Sorting, Heap (Priority Queue) | Not Started |
-| [1584. Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) | Medium | Union Find, Graph, Array, Kruskal, Minimum Spanning Tree, Prim, Borůvka | Not Started |
+| [95. Unique Binary Search Trees II](https://leetcode.com/problems/unique-binary-search-trees-ii/) | Medium | Tree, Binary Search Tree, Dynamic Programming, Backtracking, Binary Tree | Not Started |
+| [1631. Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Array, Binary Search, Matrix, Dijkstra, Heap (Priority Queue) | Not Started |
 
 Revision: day 51 notes/problems, day 49 notes/problems, day 45 notes/problems, day 38 notes/problems, day 22 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -796,8 +796,8 @@ Understand **A* search.**; read the linked chapter, draw its changing state, and
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [347. Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | Array, Hash Table, Divide and Conquer, Bucket Sort, Counting, Quickselect, Sorting, Heap (Priority Queue) | Not Started |
-| [787. Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium | Depth-First Search, Breadth-First Search, Graph, Dynamic Programming, Shortest Path, Heap (Priority Queue) | Not Started |
+| [215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | Array, Divide and Conquer, Quickselect, Sorting, Heap (Priority Queue) | Not Started |
+| [743. Network Delay Time](https://leetcode.com/problems/network-delay-time/) | Medium | Depth-First Search, Breadth-First Search, Graph, Shortest Path, Dijkstra, Heap (Priority Queue) | Not Started |
 | [847. Shortest Path Visiting All Nodes](https://leetcode.com/problems/shortest-path-visiting-all-nodes/) | Hard | Bit Manipulation, Breadth-First Search, Graph, Dynamic Programming, Bitmask | Not Started |
 
 Revision: day 52 notes/problems, day 50 notes/problems, day 46 notes/problems, day 39 notes/problems, day 23 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
@@ -810,9 +810,9 @@ Understand **Traveling Salesman Problem.**; read the linked chapter, draw its ch
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [295. Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | Hard | Design, Two Pointers, Data Stream, Sorting, Heap (Priority Queue) | Not Started |
-| [684. Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Graph | Not Started |
-| [778. Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/) | Hard | Depth-First Search, Breadth-First Search, Union Find, Minimax, Array, Binary Search, Matrix, Dijkstra, Heap (Priority Queue) | Not Started |
+| [347. Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | Array, Hash Table, Divide and Conquer, Bucket Sort, Counting, Quickselect, Sorting, Heap (Priority Queue) | Not Started |
+| [130. Surrounded Regions](https://leetcode.com/problems/surrounded-regions/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Array, Matrix | Not Started |
+| [721. Accounts Merge](https://leetcode.com/problems/accounts-merge/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Array, Hash Table, String, Sorting | Not Started |
 
 Revision: day 53 notes/problems, day 51 notes/problems, day 47 notes/problems, day 40 notes/problems, day 24 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -824,9 +824,9 @@ Understand **Graph algorithm selection based on constraints.**; read the linked 
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [621. Task Scheduler](https://leetcode.com/problems/task-scheduler/) | Medium | Greedy, Array, Hash Table, Counting, Sorting, Heap (Priority Queue) | Not Started |
-| [130. Surrounded Regions](https://leetcode.com/problems/surrounded-regions/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Array, Matrix | Not Started |
-| [721. Accounts Merge](https://leetcode.com/problems/accounts-merge/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Array, Hash Table, String, Sorting | Not Started |
+| [295. Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | Hard | Design, Two Pointers, Data Stream, Sorting, Heap (Priority Queue) | Not Started |
+| [210. Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Medium | Depth-First Search, Breadth-First Search, Graph, Topological Sort | Not Started |
+| [399. Evaluate Division](https://leetcode.com/problems/evaluate-division/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Graph, Array, String, Shortest Path, Floyd–Warshall, Bellman–Ford | Not Started |
 
 Revision: day 54 notes/problems, day 52 notes/problems, day 48 notes/problems, day 41 notes/problems, day 25 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -838,9 +838,9 @@ Understand **Graph terminology.**; read the linked chapter, draw its changing st
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [973. K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium | Geometry, Array, Math, Divide and Conquer, Quickselect, Sorting, Heap (Priority Queue), K-D Tree | Not Started |
-| [743. Network Delay Time](https://leetcode.com/problems/network-delay-time/) | Medium | Depth-First Search, Breadth-First Search, Graph, Shortest Path, Dijkstra, Heap (Priority Queue) | Not Started |
-| [834. Sum of Distances in Tree](https://leetcode.com/problems/sum-of-distances-in-tree/) | Hard | Tree, Depth-First Search, Graph, Dynamic Programming, Tree DP | Not Started |
+| [621. Task Scheduler](https://leetcode.com/problems/task-scheduler/) | Medium | Greedy, Array, Hash Table, Counting, Sorting, Heap (Priority Queue) | Not Started |
+| [684. Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Graph | Not Started |
+| [778. Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/) | Hard | Depth-First Search, Breadth-First Search, Union Find, Minimax, Array, Binary Search, Matrix, Dijkstra, Heap (Priority Queue) | Not Started |
 
 Revision: day 55 notes/problems, day 53 notes/problems, day 49 notes/problems, day 42 notes/problems, day 26 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -848,14 +848,14 @@ Expected outcome and completion: reproduce one correct method and trace without 
 
 Weekly assessment: use 45 minutes of the practice block for a timed mixed problem, reattempt two earlier errors, list the weakest pattern and use the implementation block for catch-up. Measure independent versus hinted solves; schedule the next revision before moving on.
 
-## Day 57 — [graphs](../18-graphs/README.md)
+## Day 57 — [heaps](../15-heaps/README.md), [graphs](../18-graphs/README.md)
 
 Understand **Directed and undirected graphs.**; read the linked chapter, draw its changing state, and implement the relevant operation with a normal and boundary test. Explain the invariant and derive time/auxiliary-space cost. Use [the coverage ledger](../TOPIC_COVERAGE_MATRIX.md) to find the exact lesson or its outstanding authoring status.
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [200. Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Array, Matrix | Not Started |
-| [1631. Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Array, Binary Search, Matrix, Dijkstra, Heap (Priority Queue) | Not Started |
+| [973. K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium | Geometry, Array, Math, Divide and Conquer, Quickselect, Sorting, Heap (Priority Queue), K-D Tree | Not Started |
+| [787. Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium | Depth-First Search, Breadth-First Search, Graph, Dynamic Programming, Shortest Path, Heap (Priority Queue) | Not Started |
 
 Revision: day 56 notes/problems, day 54 notes/problems, day 50 notes/problems, day 43 notes/problems, day 27 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -867,8 +867,8 @@ Understand **Weighted and unweighted graphs.**; read the linked chapter, draw it
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [133. Clone Graph](https://leetcode.com/problems/clone-graph/) | Medium | Depth-First Search, Breadth-First Search, Graph, Hash Table | Not Started |
-| [1192. Critical Connections in a Network](https://leetcode.com/problems/critical-connections-in-a-network/) | Hard | Depth-First Search, Graph, Bridge, Biconnected Component | Not Started |
+| [200. Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Array, Matrix | Not Started |
+| [1584. Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) | Medium | Union Find, Graph, Array, Kruskal, Minimum Spanning Tree, Prim, Borůvka | Not Started |
 
 Revision: day 57 notes/problems, day 55 notes/problems, day 51 notes/problems, day 44 notes/problems, day 28 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -880,8 +880,8 @@ Understand **Cyclic and acyclic graphs.**; read the linked chapter, draw its cha
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [207. Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | Depth-First Search, Breadth-First Search, Graph, Topological Sort, Directed Acyclic Graph | Not Started |
-| [329. Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/) | Hard | Depth-First Search, Breadth-First Search, Graph, Topological Sort, Memoization, Array, Dynamic Programming, Directed Acyclic Graph, Matrix | Not Started |
+| [133. Clone Graph](https://leetcode.com/problems/clone-graph/) | Medium | Depth-First Search, Breadth-First Search, Graph, Hash Table | Not Started |
+| [547. Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Graph | Not Started |
 
 Revision: day 58 notes/problems, day 56 notes/problems, day 52 notes/problems, day 45 notes/problems, day 29 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -893,8 +893,8 @@ Understand **Connected and disconnected graphs.**; read the linked chapter, draw
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [210. Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Medium | Depth-First Search, Breadth-First Search, Graph, Topological Sort | Not Started |
-| [399. Evaluate Division](https://leetcode.com/problems/evaluate-division/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Graph, Array, String, Shortest Path, Floyd–Warshall, Bellman–Ford | Not Started |
+| [207. Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | Depth-First Search, Breadth-First Search, Graph, Topological Sort, Directed Acyclic Graph | Not Started |
+| [332. Reconstruct Itinerary](https://leetcode.com/problems/reconstruct-itinerary/) | Hard | Depth-First Search, Graph, Array, String, Sorting, Eulerian Path, Eulerian Circuit, Heap (Priority Queue), Semi-Eulerian Graph | Not Started |
 
 Revision: day 59 notes/problems, day 57 notes/problems, day 53 notes/problems, day 46 notes/problems, day 30 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 

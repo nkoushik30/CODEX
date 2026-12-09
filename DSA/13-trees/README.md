@@ -69,3 +69,16 @@ The topic matrix enumerates tree views, Morris traversal, height/depth, diameter
 - [Euler subtree intervals and binary lifting](15-euler-binary-lifting/README.md)
 
 [Exercises](RELATION_EXERCISES.md), [separate answers](RELATION_SOLUTIONS.md), [TreeRelations](examples/TreeRelations.java) and [TreeIndex](examples/TreeIndex.java) accompany these lessons. The index captures topology once and deliberately ignores later child-link edits. Focused suites passed111,507 and771,293 independent assertions; integrated evidence is maintained in the validation report.
+
+## Codec, reconstruction, tree DP and rerooting
+
+- [Explicit-null iterative serialization/deserialization](16-serialization-codec/README.md)
+- [Preorder/inorder and postorder/inorder reconstruction](17-traversal-reconstruction/README.md)
+- [Independent-set and vertex-cover tree DP](18-tree-dynamic-programming/README.md)
+- [All-source distance sums through rerooting](19-rerooting-distance-sums/README.md)
+
+[Exercises](CODEC_DP_EXERCISES.md), [separate answers](CODEC_DP_SOLUTIONS.md), [TreeCodec](examples/TreeCodec.java) and [TreeDynamic](examples/TreeDynamic.java) accompany the lessons. The general rerooting method supports arbitrary-degree undirected trees and validates their structure. Reconstruction requires unique payloads; the explicit-null codec supports duplicates.
+
+## Recursive DFS, iterative DFS and BFS routes
+
+The [preorder lesson](03-preorder-traversal/README.md) proves recursive/explicit-stack DFS and call order; [inorder](04-inorder-traversal/README.md) explains the pending-ancestor stack, while [postorder](05-postorder-traversal/README.md) handles child-before-parent dependencies. Together they cover recursive/iterative DFS independently of numeric BST ordering. [Level order](06-level-order-traversal/README.md) proves FIFO frontier boundaries, shows both a normal sparse tree and empty/singleton cases, and distinguishes true BFS from DFS grouped by depth. Canonical recursive/iterative implementations and exhaustive-shape tests remain shared rather than duplicated. Related [general unit/multi-source BFS](../12-queues-deques/05-breadth-first-frontiers/README.md) demonstrates the queue-order counterexample.
