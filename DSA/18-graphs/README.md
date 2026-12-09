@@ -56,4 +56,14 @@ GraphCore is an immutable directed/undirected multigraph with explicit edge IDs,
 - [Functional graphs](16-functional-graphs/README.md)
 - [Hamiltonian path and exact branch-and-bound paths](../16-backtracking/08-graph-constraints-bound/README.md): shared full vertex-once search/proofs/traces/tests. For a GraphCore instance, boolean adjacency records whether at least one arc exists; parallel edges do not change vertex-once existence. Hamiltonian paths may omit edges, while Euler uses every edge; exact TSP cycles still require a distinct closing-edge treatment.
 
-[GraphConnectivity.java](examples/GraphConnectivity.java) uses GraphCore and explicit frames; [FunctionalGraph.java](examples/FunctionalGraph.java) is standalone. All returned lists are snapshots; SCC arrays are fresh caller-owned.55 graph inventory rows remain tracked in the global ledger; flow/matching/A*/TSP/selection expansion is pending.
+[GraphConnectivity.java](examples/GraphConnectivity.java) uses GraphCore and explicit frames; [FunctionalGraph.java](examples/FunctionalGraph.java) is standalone. All returned lists are snapshots; SCC arrays are fresh caller-owned.55 graph inventory rows remain tracked in the global ledger; flow/matching/A*/TSP/selection lessons are now linked below; final audits remain open.
+
+## Capacity and exact optimization
+
+- [Residual flow, Ford–Fulkerson and Edmonds–Karp](17-residual-flow/README.md)
+- [Dinic, bipartite matching and minimum vertex cover](18-dinic-matching/README.md)
+- [A* with consistent exact potentials](19-a-star/README.md)
+- [Held–Karp exact Traveling Salesman cycles](20-traveling-salesman/README.md)
+- [Algorithm selection by objective and constraints](21-algorithm-selection/README.md)
+
+[GraphFlows.java](examples/GraphFlows.java) is standalone. [GraphOptimization.java](examples/GraphOptimization.java) uses GraphCore. Flow exposes exact total/per-edge/cut witnesses and configured augmentation exceptions; self-loops reject and parallel/antiparallel capacities remain separate. Matching is a unit-capacity reduction with a cover witness. A* requires globally consistent h; exact TSP is capped at18 vertices. The chapter now has base lessons for its complete55-topic inventory, subject to final per-topic depth/reference/practice/editorial audit.

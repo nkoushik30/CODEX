@@ -19,3 +19,11 @@ All Not Started. Prior Bellman/Floyd/0–1/MST worked tasks remain in their dedi
 16. **Functional(50min):** For next[1,2,3,1,3,5], compute kth4 for k0..6 and all forward distances. Explain longMAX arithmetic and why basin labels are not SCCs.
 
 All new items Not Started. [Separate answers](SOLUTIONS.md).
+
+17. **Flow(60min):** Trace the three DFS and BFS augmentations in lesson17, verify edge bounds/conservation and source cut5. Construct a reverse-rerouting case and distinguish budget exhaustion from optimality.
+18. **Dinic/matching(60min):** Trace the4+1 blocking phases, build the2×2 unit reduction, reroute the first match, derive the equal-size minimum cover.
+19. **A*(50min):** Trace exact f/g heap values and prove potential telescoping. Explain why h[2,0] rejects on a cost1 edge.
+20. **TSP(60min):** Derive DP[mask][last], trace70+10 closure and remove closing edges to contrast Hamiltonian path/cycle.
+21. **Selection(45min):** Classify a signed DAG, reachable negative cycle, capacity network and all-tickets-once route. State exact assumptions and required witness for each.
+
+All new items Not Started. [Worked answers](SOLUTIONS.md).

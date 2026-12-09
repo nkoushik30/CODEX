@@ -10,7 +10,7 @@ size=9, capacity=16, copied=15
 [Job[priority=-2147483648, name=a], Job[priority=2147483647, name=z]]
 Pair[left=count, right=9]
 ArrayAlgorithms checks passed
-{2=1, -1=1, -2=1, -5=1, 4=1, 3=1}
+{-2=1, -5=1, 4=1, 3=1, 2=1, -1=1}
 [3, -1, 2, -5, 4, -2]
 [1, 3, 12, 0, 0]
 2
@@ -271,6 +271,12 @@ OptionalInt[2]
 [0, 1, 2]
 [0, 1, 2]
 0
+FORD_FULKERSON_DFS Result[value=5, edgeFlows=[3, 2, 1, 2, 3], sourceSide=[0], cutCapacity=5]
+EDMONDS_KARP Result[value=5, edgeFlows=[3, 2, 1, 2, 3], sourceSide=[0], cutCapacity=5]
+DINIC Result[value=5, edgeFlows=[3, 2, 1, 2, 3], sourceSide=[0], cutCapacity=5]
+Matching[pairs=[Pair[left=0, right=1], Pair[left=1, right=0]], coverLeft=[0, 1], coverRight=[]]
+Optional[Path[cost=4, vertices=[0, 1, 2, 3]]]
+Optional[Path[cost=80, vertices=[0, 2, 3, 1, 0]]]
 [0, 4, 2, 2305843009213693951]
 [[0, 4, 2, 2305843009213693951], [2305843009213693951, 0, -2, 2305843009213693951], [2305843009213693951, 2305843009213693951, 0, 2305843009213693951], [2305843009213693951, 2305843009213693951, 2305843009213693951, 0]]
 [0, 0, 0]
@@ -342,12 +348,14 @@ Greedy exact LP-vertex / prefix-tree DP / codec roundtrip checks passed: 11012
 Greedy paths BFS / circular-start / constraint-relaxation checks passed: 87484
 Greedy schedule subset / endpoint-depth / feasible-job checks passed: 26152
 SCC closure / remove-edge-vertex / edge-subset Euler DP checks passed: 201682
+Flow exhaustive min-cut / conservation / matching assignment checks passed: 85259
 Functional graph first-repeat / forward-distance / large-jump checks passed: 754849
 Graph construction / Floyd reach / topo / coloring / exact-distance checks passed: 604265
 Graph extension assertions: 35216; path graphs 250, grids 200, dense forests 200
 Shortest path assertions: 7442; random graphs: 700
 Grid fixed-point / distance relaxation / DSU label-model checks passed: 4714383
 Minimum spanning forest assertions: 1254; exhaustive-subset graphs: 250
+A-star exact Floyd / Hamiltonian-cycle permutation checks passed: 180124
 DP extension assertions: 4667; generated cases: 500
 DP assertions: 4024; randomized paired cases: 500
 Counting trie assertions: 16551; generated operations: 3000
@@ -535,11 +543,11 @@ Graph foundation adapter 684 interface checks passed
 Graph foundation adapter 733 interface checks passed
 Graph foundation adapter 743 interface checks passed
 Graph foundation adapter 785 interface checks passed
-Standalone examples compiled and executed: 84; isolated judge wrappers compiled: 186
+Standalone examples compiled and executed: 86; isolated judge wrappers compiled: 186
 {
   "chapters": 27,
-  "readmes": 201,
-  "java_sources_including_tests_wrappers": 517,
+  "readmes": 206,
+  "java_sources_including_tests_wrappers": 521,
   "mermaid_blocks": 32,
   "unique_problems": 400,
   "reported_difficulty_counts": {
@@ -548,14 +556,14 @@ Standalone examples compiled and executed: 84; isolated judge wrappers compiled:
     "Hard": 80
   },
   "officially_verified_problems": 0,
-  "relative_targets_checked": 7019,
-  "heading_fragments_checked": 70,
+  "relative_targets_checked": 7067,
+  "heading_fragments_checked": 75,
   "external_markdown_urls_not_live_verified_by_this_script": 462,
   "required_topics": 677,
   "coverage_status_counts": {
-    "base-lesson-and-tests-present": 463,
+    "base-lesson-and-tests-present": 472,
     "lesson-and-tests-present": 4,
-    "catalogued": 210
+    "catalogued": 201
   },
   "errors": 0
 }

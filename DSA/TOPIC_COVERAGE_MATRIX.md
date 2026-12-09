@@ -24,7 +24,7 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | [15-heaps](15-heaps/README.md) | 22 | 22 | 0 |
 | [16-backtracking](16-backtracking/README.md) | 21 | 21 | 0 |
 | [17-greedy](17-greedy/README.md) | 20 | 20 | 0 |
-| [18-graphs](18-graphs/README.md) | 55 | 47 | 0 |
+| [18-graphs](18-graphs/README.md) | 55 | 55 | 0 |
 | [19-dynamic-programming](19-dynamic-programming/README.md) | 56 | 2 | 0 |
 | [20-tries](20-tries/README.md) | 27 | 11 | 0 |
 | [21-bit-manipulation](21-bit-manipulation/README.md) | 21 | 0 | 0 |
@@ -501,14 +501,14 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | 18-45 | Hierholzer's algorithm. | [Lesson](18-graphs/15-euler-trails/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
 | 18-46 | Hamiltonian paths. | [Lesson](16-backtracking/08-graph-constraints-bound/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
 | 18-47 | Functional graphs. | [Lesson](18-graphs/16-functional-graphs/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
-| 18-48 | Network flow fundamentals. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 18-49 | Ford–Fulkerson algorithm. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 18-50 | Edmonds–Karp algorithm. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 18-51 | Dinic's algorithm. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 18-52 | Bipartite matching. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 18-53 | A* search. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 18-54 | Traveling Salesman Problem. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 18-55 | Graph algorithm selection based on constraints. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 18-48 | Network flow fundamentals. | [Lesson](18-graphs/17-residual-flow/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 18-49 | Ford–Fulkerson algorithm. | [Lesson](18-graphs/17-residual-flow/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 18-50 | Edmonds–Karp algorithm. | [Lesson](18-graphs/17-residual-flow/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 18-51 | Dinic's algorithm. | [Lesson](18-graphs/18-dinic-matching/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 18-52 | Bipartite matching. | [Lesson](18-graphs/18-dinic-matching/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 18-53 | A* search. | [Lesson](18-graphs/19-a-star/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 18-54 | Traveling Salesman Problem. | [Lesson](18-graphs/20-traveling-salesman/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 18-55 | Graph algorithm selection based on constraints. | [Lesson](18-graphs/21-algorithm-selection/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
 | 19-01 | Overlapping subproblems. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 19-02 | Optimal substructure. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 19-03 | State definition. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |

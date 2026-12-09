@@ -429,5 +429,29 @@
     "http_status": 200,
     "bytes": 6567,
     "sha256": "7004eb1948716a245c4bbae278235564488a26c092ad3b17c995b2ffedca6074"
+  },
+  {
+    "label": "CP edmonds_karp.md",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/graph/edmonds_karp.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 11780,
+    "sha256": "72b09fb4bc68b065d9b1052e9518ca8ed2cd8f2f5044ef47ae4da8385f5c461b"
+  },
+  {
+    "label": "CP dinic.md",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/graph/dinic.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 8059,
+    "sha256": "5f0b60f22161f8c13475ff4a17277bbe4938e647d638ee07feec4bc92e61741f"
+  },
+  {
+    "label": "CP kuhn_maximum_bipartite_matching.md",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/graph/kuhn_maximum_bipartite_matching.md",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 15323,
+    "sha256": "10446c13f311d5accf9b2cf986f7c121b002c3e0f32bdf5dc411f6d9f963fb8d"
   }
 ]

@@ -5705,15 +5705,11 @@
       "topic_id": "18-48",
       "topic": "Network flow fundamentals.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/17-residual-flow/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5721,15 +5717,11 @@
       "topic_id": "18-49",
       "topic": "Ford\u2013Fulkerson algorithm.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/17-residual-flow/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5737,15 +5729,11 @@
       "topic_id": "18-50",
       "topic": "Edmonds\u2013Karp algorithm.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/17-residual-flow/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5753,15 +5741,11 @@
       "topic_id": "18-51",
       "topic": "Dinic's algorithm.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/18-dinic-matching/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5769,15 +5753,11 @@
       "topic_id": "18-52",
       "topic": "Bipartite matching.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/18-dinic-matching/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5785,15 +5765,11 @@
       "topic_id": "18-53",
       "topic": "A* search.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/19-a-star/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5801,15 +5777,11 @@
       "topic_id": "18-54",
       "topic": "Traveling Salesman Problem.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/20-traveling-salesman/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5817,15 +5789,11 @@
       "topic_id": "18-55",
       "topic": "Graph algorithm selection based on constraints.",
       "chapter_path": "18-graphs/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "18-graphs/21-algorithm-selection/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {

@@ -101,3 +101,23 @@ For directed0→1→2→0 plus0→3, out−in is+1 at0 and−1 at3, so use0. Und
 ## 16. Functional graphs
 
 From4, successive vertices for k0..6 are4,3,1,2,3,1,2. Its entry is3 at tail depth1. Vertex1 cannot reach4 because successor motion never leaves the cycle for an incoming branch. Vertices0 and4 share a basin/cycle but neither can reach the other; cycle equality alone is insufficient for tail targets. The tail jump uses O(log n) bits, while remaining long steps are reduced modulo cycle length before indexing. Empty topology has no queryable vertex; self-loops are rings of length1.
+
+## 17. Flow
+
+DFS uses paths0–1–2–3 at1,0–1–3 at2,0–2–3 at2; Edmonds–Karp uses0–1–3 at2,0–2–3 at2,0–1–2–3 at1. Both produce original edge flows[3,2,1,2,3]. Vertex1 receives3 and sends1+2; vertex2 receives2+1 and sends3; total5. Residual source cannot leave0, so cut{0} has capacity3+2=5, matching flow and proving optimality. Two parallel MAX edges need two augmentations; a cap1 throws while the input list remains unchanged. No result is returned with an unproved optimum. To expose reverse rerouting, source→L0/L1, L0→R0/R1, L1→R0, R0/R1→sink all capacity1: first choosing L0–R0 needs the reverse R0→L0 later to reach matching size2.
+
+## 18. Dinic and matching
+
+First BFS levels[0,1,1,2] admit only0–1–3 and0–2–3, pushing2+2=4. Remaining0–1–2–3 has length3, appears in the next level graph and pushes1. Each blocking phase removes all shortest residual routes, so the next sink level increases. In the matching example, augment L1→R0→L0→R1 cancels(0,0) and selects(1,0)/(0,1). Final coverLeft{0,1} covers all pairs and has size2, equal to the matching. More generally C=(L outside Z)∪(R inside Z): an uncovered unmatched edge would extend residual reachability, while matched endpoints have coupled reachability through alternating edges. Every matching needs at least one distinct cover vertex per edge, so equality certifies both optima.
+
+## 19. A-star
+
+For h[4,2,1,0], optimal route edges have reduced cost w+h[v]−h[u]=0. Source f4; after0 heap contains1(g2,f4),2(g5,f6);1 improves2(g3,f4) and3(g7,f7);2 improves3(g4,f4); extracting3 returns cost4. Reduced path costs telescope to g+h[end]−h[start], so consistent h yields Dijkstra on nonnegative reduced edges. On0→1 cost1, h[2,0] violates2≤1+0 and is rejected. Zero h is a valid baseline. Full graph validation remains part of runtime even when a heuristic prunes search.
+
+## 20. TSP
+
+DP[{0}][0]=0; transition to an unused vertex adds its edge and updates the cheapest prefix with the same visited set/last. For the sample optimum0→2→3→1, cost15+30+25=70; adding1→0=10 gives80. Omitting closure would solve a path problem and could accept a tour that cannot return home. A cheaper prefix for identical(mask,last) can replace any more expensive one without changing suffix feasibility, proving optimal substructure. Parent bytes fit because n≤18; total cost still needs BigInteger. n1 has a zero-edge tour[0], not a required self-loop.
+
+## 21. Selection
+
+Signed DAG→topological relaxation, with an exact distance array and no cycle. Reachable negative cycle→Bellman flag that invalidates unqualified finite shortest distances; a global query needs all-component scope. Capacity network→flow with conservation, original edge bounds and an equal cut witness. All tickets once→Euler with edge IDs, direction/degree/connectivity plus any fixed-start/lexical rules required by the caller. DSU does not replace SCC, MST does not replace shortest path, and a Hamiltonian cycle is not an Euler trail.
