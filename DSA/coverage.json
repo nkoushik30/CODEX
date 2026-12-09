@@ -2026,15 +2026,11 @@
       "topic_id": "08-01",
       "topic": "Bubble sort.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/01-elementary-shell/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2042,15 +2038,11 @@
       "topic_id": "08-02",
       "topic": "Selection sort.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/01-elementary-shell/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2058,15 +2050,11 @@
       "topic_id": "08-03",
       "topic": "Insertion sort.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/01-elementary-shell/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2074,15 +2062,11 @@
       "topic_id": "08-04",
       "topic": "Merge sort.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/02-merge-stability/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2090,15 +2074,11 @@
       "topic_id": "08-05",
       "topic": "Quick sort.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/03-quick-partitions/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2106,15 +2086,11 @@
       "topic_id": "08-06",
       "topic": "Heap sort.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/04-heap-sort/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2122,15 +2098,11 @@
       "topic_id": "08-07",
       "topic": "Counting sort.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/05-distribution-sorts/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2138,15 +2110,11 @@
       "topic_id": "08-08",
       "topic": "Radix sort.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/05-distribution-sorts/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2154,15 +2122,11 @@
       "topic_id": "08-09",
       "topic": "Bucket sort.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/05-distribution-sorts/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2170,15 +2134,11 @@
       "topic_id": "08-10",
       "topic": "Shell sort.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/01-elementary-shell/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2186,15 +2146,14 @@
       "topic_id": "08-11",
       "topic": "Cyclic sort patterns.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/08-cyclic-patterns/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
+      ],
+      "related_lessons": [
+        "01-arrays/08-cyclic-and-permutation/README.md"
       ]
     },
     {
@@ -2202,15 +2161,14 @@
       "topic_id": "08-12",
       "topic": "Sorting stability.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/02-merge-stability/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
+      ],
+      "related_lessons": [
+        "08-sorting/07-java-selection/README.md"
       ]
     },
     {
@@ -2218,15 +2176,11 @@
       "topic_id": "08-13",
       "topic": "In-place versus out-of-place sorting.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/02-merge-stability/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2234,15 +2188,14 @@
       "topic_id": "08-14",
       "topic": "Adaptive sorting.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/02-merge-stability/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
+      ],
+      "related_lessons": [
+        "08-sorting/07-java-selection/README.md"
       ]
     },
     {
@@ -2250,15 +2203,11 @@
       "topic_id": "08-15",
       "topic": "Partition algorithms.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/03-quick-partitions/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2266,15 +2215,11 @@
       "topic_id": "08-16",
       "topic": "Lomuto partition.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/03-quick-partitions/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2282,15 +2227,11 @@
       "topic_id": "08-17",
       "topic": "Hoare partition.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/03-quick-partitions/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2298,15 +2239,11 @@
       "topic_id": "08-18",
       "topic": "Three-way partition.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/03-quick-partitions/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2314,15 +2251,11 @@
       "topic_id": "08-19",
       "topic": "Randomized quicksort.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/03-quick-partitions/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2330,15 +2263,11 @@
       "topic_id": "08-20",
       "topic": "Inversion counting.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/06-order-pair-counts/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2346,15 +2275,11 @@
       "topic_id": "08-21",
       "topic": "Reverse pairs.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/06-order-pair-counts/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2362,15 +2287,11 @@
       "topic_id": "08-22",
       "topic": "Java Arrays.sort().",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/07-java-selection/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2378,15 +2299,11 @@
       "topic_id": "08-23",
       "topic": "Collections.sort().",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/07-java-selection/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2394,15 +2311,11 @@
       "topic_id": "08-24",
       "topic": "Custom comparator sorting.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/07-java-selection/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {
@@ -2410,15 +2323,11 @@
       "topic_id": "08-25",
       "topic": "Sorting algorithm selection.",
       "chapter_path": "08-sorting/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "08-sorting/07-java-selection/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete practice breadth and official metadata/access checks where available"
       ]
     },
     {

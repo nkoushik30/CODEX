@@ -9,10 +9,11 @@
 | [56. Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | Array, Sorting, Quick Sort | Must Do | 25 | [Lesson](../08-sorting/README.md) | [Java](../01-arrays/leetcode-solutions/56/Solution.java) | Not Started |
 | [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Array, Hash Table, String, Sorting | Must Do | 24 | [Lesson](../03-hashing/06-anagram-groups/README.md) | [Java](../03-hashing/leetcode-solutions/49/Solution.java) | Not Started |
 | [452. Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium | Greedy, Array, Sorting | Must Do | 26 | [Lesson](../08-sorting/README.md) | Not yet authored | Not Started |
-| [164. Maximum Gap](https://leetcode.com/problems/maximum-gap/) | Medium | Array, Bucket Sort, Radix Sort, Sorting, Pigeonhole Principle | Recommended | 23 | [Lesson](../08-sorting/README.md) | Not yet authored | Not Started |
-| [179. Largest Number](https://leetcode.com/problems/largest-number/) | Medium | Greedy, Array, String, Sorting | Recommended | 27 | [Lesson](../08-sorting/README.md) | Not yet authored | Not Started |
+| [164. Maximum Gap](https://leetcode.com/problems/maximum-gap/) | Medium | Array, Bucket Sort, Radix Sort, Sorting, Pigeonhole Principle | Recommended | 23 | [Lesson](../08-sorting/05-distribution-sorts/README.md) | Not yet authored | Not Started |
+| [179. Largest Number](https://leetcode.com/problems/largest-number/) | Medium | Greedy, Array, String, Sorting | Recommended | 27 | [Lesson](../08-sorting/07-java-selection/README.md) | Not yet authored | Not Started |
 | [217. Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Array, Hash Table, Sorting | Recommended | 22 | [Lesson](../03-hashing/01-tables-chaining/README.md) | [Java](../01-arrays/leetcode-solutions/217/Solution.java) | Not Started |
 | [229. Majority Element II](https://leetcode.com/problems/majority-element-ii/) | Medium | Array, Hash Table, Counting, Sorting, Boyer-Moore Voting | Recommended | 28 | [Lesson](../08-sorting/README.md) | [Java](../01-arrays/leetcode-solutions/229/Solution.java) | Not Started |
 | [252. Meeting Rooms 🔒](https://leetcode.com/problems/meeting-rooms/) | Easy | Array, Sorting, Quick Sort | Recommended | 21 | [Lesson](../08-sorting/README.md) | Not yet authored | Not Started |
+| [1122. Relative Sort Array](https://leetcode.com/problems/relative-sort-array/) | Easy | Array, Hash Table, Bubble Sort, Counting Sort, Sorting, Quick Sort | Recommended | 29 | [Lesson](../08-sorting/05-distribution-sorts/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

@@ -26,11 +26,10 @@
 | [186. Reverse Words in a String II 🔒](https://leetcode.com/problems/reverse-words-in-a-string-ii/) | Medium | Two Pointers, String | Recommended | 14 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
 | [244. Shortest Word Distance II 🔒](https://leetcode.com/problems/shortest-word-distance-ii/) | Medium | Design, Array, Hash Table, Two Pointers, String | Recommended | 16 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
 | [246. Strobogrammatic Number 🔒](https://leetcode.com/problems/strobogrammatic-number/) | Easy | Hash Table, Two Pointers, String | Recommended | 13 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
-| [251. Flatten 2D Vector 🔒](https://leetcode.com/problems/flatten-2d-vector/) | Medium | Design, Array, Two Pointers, Iterator | Recommended | 17 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
-| [986. Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/) | Medium | Array, Two Pointers, Sweep Line | Recommended | 12 | [Lesson](../04-two-pointers/README.md) | [Java](../01-arrays/leetcode-solutions/986/Solution.java) | Not Started |
-| [443. String Compression](https://leetcode.com/problems/string-compression/) | Medium | Two Pointers, String | Recommended | 18 | [Lesson](../02-strings/04-parsing-framing/README.md) | [Java](../02-strings/leetcode-solutions/443/Solution.java) | Not Started |
-| [344. Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers, String | Recommended | 11 | [Lesson](../02-strings/01-java-text/README.md) | Not yet authored | Not Started |
-| [345. Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Easy | Two Pointers, String | Recommended | 19 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
-| [541. Reverse String II](https://leetcode.com/problems/reverse-string-ii/) | Easy | Two Pointers, String | Recommended | 20 | [Lesson](../02-strings/01-java-text/README.md) | Not yet authored | Not Started |
+| [986. Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/) | Medium | Array, Two Pointers, Sweep Line | Recommended | 17 | [Lesson](../04-two-pointers/README.md) | [Java](../01-arrays/leetcode-solutions/986/Solution.java) | Not Started |
+| [443. String Compression](https://leetcode.com/problems/string-compression/) | Medium | Two Pointers, String | Recommended | 12 | [Lesson](../02-strings/04-parsing-framing/README.md) | [Java](../02-strings/leetcode-solutions/443/Solution.java) | Not Started |
+| [344. Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers, String | Recommended | 18 | [Lesson](../02-strings/01-java-text/README.md) | Not yet authored | Not Started |
+| [345. Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Easy | Two Pointers, String | Recommended | 11 | [Lesson](../04-two-pointers/README.md) | Not yet authored | Not Started |
+| [541. Reverse String II](https://leetcode.com/problems/reverse-string-ii/) | Easy | Two Pointers, String | Recommended | 19 | [Lesson](../02-strings/01-java-text/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

@@ -11784,6 +11784,27 @@
       "header_sha256": "9c7c0c9d56df28c23db1c22058396e5a73338fb7c65906e7fcfd184d41107d84"
     },
     {
+      "id": 1122,
+      "title": "Relative Sort Array",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/relative-sort-array/",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Bubble Sort",
+        "Counting Sort",
+        "Sorting",
+        "Quick Sort"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/1100-1199/1122.Relative%20Sort%20Array/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "0aa5a3d5c50684ab8173a128c06234bb845919cd32ec24e86f307a632029a224"
+    },
+    {
       "id": 1135,
       "title": "Connecting Cities With Minimum Cost \ud83d\udd12",
       "difficulty": "Medium",

@@ -6,21 +6,21 @@
 |---|---|---|---|---:|---|---|---|
 | [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack, String, Parentheses | Must Do | 39 | [Lesson](../02-strings/04-parsing-framing/README.md) | [Java](../02-strings/leetcode-solutions/20/Solution.java) | Not Started |
 | [150. Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | Stack, Array, Math | Must Do | 40 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
-| [155. Min Stack](https://leetcode.com/problems/min-stack/) | Medium | Stack, Design | Must Do | 49 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
-| [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | Stack, Array, Monotonic Stack | Must Do | 50 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
-| [84. Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Hard | Stack, Array, Monotonic Stack, Range Query | Must Do | 51 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
-| [42. Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | Stack, Array, Two Pointers, Dynamic Programming, Monotonic Stack | Must Do | 52 | [Lesson](../11-stacks/README.md) | [Java](../01-arrays/leetcode-solutions/42/Solution.java) | Not Started |
-| [225. Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | Stack, Design, Queue | Recommended | 53 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
-| [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | Stack, Design, Queue | Recommended | 54 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
-| [394. Decode String](https://leetcode.com/problems/decode-string/) | Medium | Stack, Recursion, String | Recommended | 55 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
-| [496. Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | Stack, Array, Hash Table, Monotonic Stack | Recommended | 56 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
-| [503. Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) | Medium | Stack, Array, Monotonic Stack | Recommended | 57 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
-| [901. Online Stock Span](https://leetcode.com/problems/online-stock-span/) | Medium | Stack, Design, Data Stream, Monotonic Stack | Recommended | 58 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
-| [32. Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | Hard | Stack, String, Dynamic Programming, Parentheses | Advanced | 59 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
-| [71. Simplify Path](https://leetcode.com/problems/simplify-path/) | Medium | Stack, String | Recommended | 60 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
-| [85. Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) | Hard | Stack, Array, Dynamic Programming, Matrix, Monotonic Stack | Advanced | 61 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
-| [224. Basic Calculator](https://leetcode.com/problems/basic-calculator/) | Hard | Stack, Recursion, Math, String | Advanced | 62 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
-| [227. Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/) | Medium | Stack, Math, String | Recommended | 63 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
-| [321. Create Maximum Number](https://leetcode.com/problems/create-maximum-number/) | Hard | Stack, Greedy, Array, Two Pointers, Monotonic Stack | Advanced | 64 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
+| [155. Min Stack](https://leetcode.com/problems/min-stack/) | Medium | Stack, Design | Must Do | 48 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
+| [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | Stack, Array, Monotonic Stack | Must Do | 49 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
+| [84. Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Hard | Stack, Array, Monotonic Stack, Range Query | Must Do | 50 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
+| [42. Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | Stack, Array, Two Pointers, Dynamic Programming, Monotonic Stack | Must Do | 51 | [Lesson](../11-stacks/README.md) | [Java](../01-arrays/leetcode-solutions/42/Solution.java) | Not Started |
+| [225. Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | Stack, Design, Queue | Recommended | 52 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
+| [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | Stack, Design, Queue | Recommended | 53 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
+| [394. Decode String](https://leetcode.com/problems/decode-string/) | Medium | Stack, Recursion, String | Recommended | 54 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
+| [496. Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | Stack, Array, Hash Table, Monotonic Stack | Recommended | 55 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
+| [503. Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) | Medium | Stack, Array, Monotonic Stack | Recommended | 56 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
+| [901. Online Stock Span](https://leetcode.com/problems/online-stock-span/) | Medium | Stack, Design, Data Stream, Monotonic Stack | Recommended | 57 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
+| [32. Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | Hard | Stack, String, Dynamic Programming, Parentheses | Advanced | 58 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
+| [71. Simplify Path](https://leetcode.com/problems/simplify-path/) | Medium | Stack, String | Recommended | 59 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
+| [85. Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) | Hard | Stack, Array, Dynamic Programming, Matrix, Monotonic Stack | Advanced | 60 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
+| [224. Basic Calculator](https://leetcode.com/problems/basic-calculator/) | Hard | Stack, Recursion, Math, String | Advanced | 61 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
+| [227. Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/) | Medium | Stack, Math, String | Recommended | 62 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
+| [321. Create Maximum Number](https://leetcode.com/problems/create-maximum-number/) | Hard | Stack, Greedy, Array, Two Pointers, Monotonic Stack | Advanced | 63 | [Lesson](../11-stacks/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

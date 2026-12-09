@@ -233,5 +233,77 @@
     "http_status": 200,
     "bytes": 8666,
     "sha256": "383970eb3d8f7119d2324d0ee62711a674c58580220aeecaa6c7dc7a9932926b"
+  },
+  {
+    "label": "JDK Arrays",
+    "url": "https://raw.githubusercontent.com/openjdk/jdk17u/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/util/Arrays.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 390824,
+    "sha256": "feeefae6bdece6ba09c966304b54b1cfe3e3fef593a9968552b911cc3188fbb0"
+  },
+  {
+    "label": "JDK DualPivotQuicksort",
+    "url": "https://raw.githubusercontent.com/openjdk/jdk17u/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/util/DualPivotQuicksort.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 145657,
+    "sha256": "50745be6f1d1170719ec6c3183b88bb87db1a43734b22ab5c10fc6afa0b85842"
+  },
+  {
+    "label": "JDK TimSort",
+    "url": "https://raw.githubusercontent.com/openjdk/jdk17u/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/util/TimSort.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 37205,
+    "sha256": "f147bfc6470b811546384b17b7fd3ed278586db806f445d66151a34f617c0d19"
+  },
+  {
+    "label": "JDK List",
+    "url": "https://raw.githubusercontent.com/openjdk/jdk17u/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/util/List.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 47084,
+    "sha256": "f160265bfc7c5a87b2096984b851d5322fee68552f50642f4d0fb58cd3431b91"
+  },
+  {
+    "label": "JDK Collections",
+    "url": "https://raw.githubusercontent.com/openjdk/jdk17u/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/util/Collections.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 227002,
+    "sha256": "c0ef1a59c0d49a2349886060d9da81aa70523715a40baff8ab0cf2ca1f45b823"
+  },
+  {
+    "label": "Princeton Quick3way",
+    "url": "https://raw.githubusercontent.com/kevin-wayne/algs4/7bb62c32f03fec900f0cc796a548ab992feffe4e/src/main/java/edu/princeton/cs/algs4/Quick3way.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 4873,
+    "sha256": "19ab85b9978a70ded683710afbfe4ca85518350e860980c16ae14189da023382"
+  },
+  {
+    "label": "Princeton Merge",
+    "url": "https://raw.githubusercontent.com/kevin-wayne/algs4/7bb62c32f03fec900f0cc796a548ab992feffe4e/src/main/java/edu/princeton/cs/algs4/Merge.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 7504,
+    "sha256": "7aeaca1216a8101c72134f187de3ca3c04c4f82250c24e39c31a3799cdd4e3fe"
+  },
+  {
+    "label": "Princeton Heap",
+    "url": "https://raw.githubusercontent.com/kevin-wayne/algs4/7bb62c32f03fec900f0cc796a548ab992feffe4e/src/main/java/edu/princeton/cs/algs4/Heap.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 4716,
+    "sha256": "253e9ed85cd1c2734e16f8b22c03526981e38590c337d7c455d86296f2a87264"
+  },
+  {
+    "label": "OpenJDK17 StackOverflowError",
+    "url": "https://raw.githubusercontent.com/openjdk/jdk17u/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/lang/StackOverflowError.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 1866,
+    "sha256": "502d4008453715582a19429a3d1ac17e3da273c69185c7ee51e4cf32811109c8"
   }
 ]

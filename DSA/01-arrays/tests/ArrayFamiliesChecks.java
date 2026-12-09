@@ -67,6 +67,8 @@ public final class ArrayFamiliesChecks {
             Set<List<Integer>> all=new TreeSet<>((a,b)->{for(int i=0;i<a.size();i++){int cmp=Integer.compare(a.get(i),b.get(i));if(cmp!=0)return cmp;}return 0;});
             permutations(distinct,0,all);List<List<Integer>> ordered=new ArrayList<>(all);
             for(int i=0;i<ordered.size();i++){
+                int[] cyclic=ordered.get(i).stream().mapToInt(value->value+1).toArray();
+                ArrayFamilies.cyclicSortPermutation(cyclic);check(Arrays.equals(cyclic,java.util.stream.IntStream.rangeClosed(1,n).toArray()));
                 int[] current=ordered.get(i).stream().mapToInt(Integer::intValue).toArray();boolean advanced=ArrayFamilies.nextPermutation(current);
                 check(Arrays.stream(current).boxed().toList().equals(ordered.get((i+1)%ordered.size())));check(advanced==(i+1<ordered.size()));
             }
@@ -75,6 +77,12 @@ public final class ArrayFamiliesChecks {
         check(sequence.size()==3);check(Arrays.equals(sequence.get(0),new int[]{1,1,2}));check(Arrays.equals(sequence.get(1),new int[]{1,2,1}));check(Arrays.equals(sequence.get(2),new int[]{2,1,1}));
         check(ArrayFamilies.allDistinctPermutations(new int[]{}).size()==1);
         boolean rejected=false;try{ArrayFamilies.cyclicSortPermutation(new int[]{1,1});}catch(IllegalArgumentException expected){rejected=true;}check(rejected);
+        int[] partialDuplicate={2,3,2};rejected=false;
+        try{ArrayFamilies.cyclicSortPermutation(partialDuplicate);}catch(IllegalArgumentException expected){rejected=true;}
+        check(rejected);check(Arrays.equals(partialDuplicate,new int[]{2,2,3}));
+        int[] outsideDomain={2,0};rejected=false;
+        try{ArrayFamilies.cyclicSortPermutation(outsideDomain);}catch(IllegalArgumentException expected){rejected=true;}
+        check(rejected);check(Arrays.equals(outsideDomain,new int[]{2,0}));
         int[] duplicates={1,1,2};check(ArrayFamilies.nextPermutation(duplicates)&&Arrays.equals(duplicates,new int[]{1,2,1}));
         check(ArrayFamilies.nextPermutation(duplicates)&&Arrays.equals(duplicates,new int[]{2,1,1}));check(!ArrayFamilies.nextPermutation(duplicates)&&Arrays.equals(duplicates,new int[]{1,1,2}));
         for(int trial=0;trial<100;trial++){
