@@ -3803,13 +3803,13 @@
       "source_checked": "2026-12-09",
       "header_sha256": "8eeb8b1db0230934cd0dcc4ebd73ba497284cd288a276fdddb07aab896a0ef68",
       "curation_rank": 138,
-      "chapter": 19,
-      "lesson": "19-dynamic-programming/README.md",
+      "chapter": 17,
+      "lesson": "17-greedy/05-jump-frontiers/README.md",
       "pattern": "Greedy, Array, Dynamic Programming",
       "priority": "Must Do",
-      "prerequisites": "Chapter 00; 19-dynamic-programming",
-      "solution": null,
-      "study_day": 81,
+      "prerequisites": "Chapter 00; 17-greedy",
+      "solution": "17-greedy/leetcode-solutions/45/Solution.java",
+      "study_day": 61,
       "learner_status": "Not Started"
     },
     {
@@ -3830,13 +3830,13 @@
       "source_checked": "2026-12-09",
       "header_sha256": "c665713bd8089b612f7796634e3dacee564f6fbfbd0f2e388088776544db921e",
       "curation_rank": 139,
-      "chapter": 19,
-      "lesson": "19-dynamic-programming/README.md",
+      "chapter": 17,
+      "lesson": "17-greedy/05-jump-frontiers/README.md",
       "pattern": "Greedy, Array, Dynamic Programming",
       "priority": "Must Do",
-      "prerequisites": "Chapter 00; 19-dynamic-programming",
-      "solution": null,
-      "study_day": 99,
+      "prerequisites": "Chapter 00; 17-greedy",
+      "solution": "17-greedy/leetcode-solutions/55/Solution.java",
+      "study_day": 58,
       "learner_status": "Not Started"
     },
     {
@@ -3857,12 +3857,12 @@
       "header_sha256": "086a4db23eea8becff46713fae1b3f99fc7e94e8ee7c14faa373caed8f7e2f11",
       "curation_rank": 140,
       "chapter": 17,
-      "lesson": "17-greedy/README.md",
+      "lesson": "17-greedy/06-gas-candy/README.md",
       "pattern": "Greedy, Array",
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 17-greedy",
-      "solution": null,
-      "study_day": 61,
+      "solution": "17-greedy/leetcode-solutions/134/Solution.java",
+      "study_day": 62,
       "learner_status": "Not Started"
     },
     {
@@ -3883,12 +3883,12 @@
       "header_sha256": "db7fd7ba19b09cfba175da85137542f57124400d828b73ae0fd5265b95ff7bfd",
       "curation_rank": 141,
       "chapter": 17,
-      "lesson": "17-greedy/README.md",
+      "lesson": "17-greedy/06-gas-candy/README.md",
       "pattern": "Greedy, Array",
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 17-greedy",
-      "solution": null,
-      "study_day": 58,
+      "solution": "17-greedy/leetcode-solutions/135/Solution.java",
+      "study_day": 57,
       "learner_status": "Not Started"
     },
     {
@@ -3938,13 +3938,13 @@
       "source_checked": "2026-12-09",
       "header_sha256": "0e9261857b13a47d74bf3b4458f36ff3f81ea7a1f66a2d552ed04ae8ecef9c71",
       "curation_rank": 143,
-      "chapter": 19,
-      "lesson": "19-dynamic-programming/README.md",
+      "chapter": 17,
+      "lesson": "17-greedy/02-interval-resources/README.md",
       "pattern": "Greedy, Array, Dynamic Programming, Sorting",
       "priority": "Must Do",
-      "prerequisites": "Chapter 00; 19-dynamic-programming",
-      "solution": null,
-      "study_day": 100,
+      "prerequisites": "Chapter 00; 17-greedy",
+      "solution": "17-greedy/leetcode-solutions/435/Solution.java",
+      "study_day": 63,
       "learner_status": "Not Started"
     },
     {
@@ -5650,7 +5650,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 90,
+      "study_day": 81,
       "learner_status": "Not Started"
     },
     {
@@ -5676,7 +5676,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 89,
+      "study_day": 99,
       "learner_status": "Not Started"
     },
     {
@@ -5703,7 +5703,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 91,
+      "study_day": 100,
       "learner_status": "Not Started"
     },
     {
@@ -5732,7 +5732,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 88,
+      "study_day": 90,
       "learner_status": "Not Started"
     },
     {
@@ -5760,7 +5760,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 92,
+      "study_day": 89,
       "learner_status": "Not Started"
     },
     {
@@ -5786,7 +5786,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 87,
+      "study_day": 91,
       "learner_status": "Not Started"
     },
     {
@@ -5812,7 +5812,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 93,
+      "study_day": 88,
       "learner_status": "Not Started"
     },
     {
@@ -5842,7 +5842,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 86,
+      "study_day": 92,
       "learner_status": "Not Started"
     },
     {
@@ -5873,7 +5873,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 94,
+      "study_day": 87,
       "learner_status": "Not Started"
     },
     {
@@ -5901,7 +5901,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 85,
+      "study_day": 93,
       "learner_status": "Not Started"
     },
     {
@@ -5927,7 +5927,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 17-greedy",
       "solution": null,
-      "study_day": 62,
+      "study_day": 56,
       "learner_status": "Not Started"
     },
     {
@@ -6729,7 +6729,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 95,
+      "study_day": 86,
       "learner_status": "Not Started"
     },
     {
@@ -7072,7 +7072,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 84,
+      "study_day": 94,
       "learner_status": "Not Started"
     },
     {
@@ -7234,7 +7234,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 96,
+      "study_day": 85,
       "learner_status": "Not Started"
     },
     {
@@ -7260,7 +7260,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 83,
+      "study_day": 95,
       "learner_status": "Not Started"
     },
     {
@@ -7287,7 +7287,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 97,
+      "study_day": 84,
       "learner_status": "Not Started"
     },
     {
@@ -7342,7 +7342,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 82,
+      "study_day": 96,
       "learner_status": "Not Started"
     },
     {
@@ -8466,7 +8466,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 98,
+      "study_day": 83,
       "learner_status": "Not Started"
     },
     {
@@ -8630,7 +8630,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 81,
+      "study_day": 97,
       "learner_status": "Not Started"
     },
     {
@@ -9320,7 +9320,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 99,
+      "study_day": 82,
       "learner_status": "Not Started"
     },
     {
@@ -9548,7 +9548,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 100,
+      "study_day": 98,
       "learner_status": "Not Started"
     },
     {
@@ -10801,7 +10801,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 90,
+      "study_day": 81,
       "learner_status": "Not Started"
     },
     {

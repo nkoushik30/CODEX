@@ -357,5 +357,13 @@
     "http_status": 200,
     "bytes": 23036,
     "sha256": "aad177e5558d9093c0ae32d4acbce3ab232d6e9f2f07f2abe13a95e156c34574"
+  },
+  {
+    "label": "Princeton Huffman trie and greedy merge",
+    "url": "https://raw.githubusercontent.com/kevin-wayne/algs4/7bb62c32f03fec900f0cc796a548ab992feffe4e/src/main/java/edu/princeton/cs/algs4/Huffman.java",
+    "checked": "2026-12-09",
+    "http_status": 200,
+    "bytes": 7631,
+    "sha256": "f1005a06f339f1057920a1232b5dcb65674de2d27b92e93e31a67d3d6baf24db"
   }
 ]

@@ -23,7 +23,7 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | [14-binary-search-trees](14-binary-search-trees/README.md) | 22 | 22 | 0 |
 | [15-heaps](15-heaps/README.md) | 22 | 22 | 0 |
 | [16-backtracking](16-backtracking/README.md) | 21 | 21 | 0 |
-| [17-greedy](17-greedy/README.md) | 20 | 0 | 0 |
+| [17-greedy](17-greedy/README.md) | 20 | 20 | 0 |
 | [18-graphs](18-graphs/README.md) | 55 | 6 | 0 |
 | [19-dynamic-programming](19-dynamic-programming/README.md) | 56 | 2 | 0 |
 | [20-tries](20-tries/README.md) | 27 | 11 | 0 |
@@ -434,26 +434,26 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | 16-19 | Branch and bound. | [Lesson](16-backtracking/08-graph-constraints-bound/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
 | 16-20 | Constraint satisfaction. | [Lesson](16-backtracking/05-sudoku-csp/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
 | 16-21 | Backtracking optimization. | [Lesson](16-backtracking/01-state-undo-pruning/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
-| 17-01 | Greedy choice property. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 17-02 | Optimal substructure. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 17-03 | Exchange arguments. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 17-04 | Greedy correctness proofs. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 17-05 | Activity selection. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 17-06 | Interval scheduling. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 17-07 | Interval partitioning. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 17-08 | Fractional knapsack. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 17-09 | Job sequencing. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 17-10 | Jump Game. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 17-11 | Jump Game II. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 17-12 | Gas station. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 17-13 | Candy distribution. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 17-14 | Huffman coding. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 17-15 | Minimum number of platforms. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 17-16 | Scheduling using heaps. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 17-17 | Greedy with sorting. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 17-18 | Greedy with binary search. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 17-19 | Greedy versus dynamic programming. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 17-20 | Counterexamples where greedy fails. | [Chapter catalog](17-greedy/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 17-01 | Greedy choice property. | [Lesson](17-greedy/01-exchange-counterexamples/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 17-02 | Optimal substructure. | [Lesson](17-greedy/01-exchange-counterexamples/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 17-03 | Exchange arguments. | [Lesson](17-greedy/01-exchange-counterexamples/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 17-04 | Greedy correctness proofs. | [Lesson](17-greedy/01-exchange-counterexamples/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 17-05 | Activity selection. | [Lesson](17-greedy/02-interval-resources/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 17-06 | Interval scheduling. | [Lesson](17-greedy/02-interval-resources/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 17-07 | Interval partitioning. | [Lesson](17-greedy/02-interval-resources/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 17-08 | Fractional knapsack. | [Lesson](17-greedy/03-fractional-knapsack/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 17-09 | Job sequencing. | [Lesson](17-greedy/04-deadline-jobs/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 17-10 | Jump Game. | [Lesson](17-greedy/05-jump-frontiers/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 17-11 | Jump Game II. | [Lesson](17-greedy/05-jump-frontiers/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 17-12 | Gas station. | [Lesson](17-greedy/06-gas-candy/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 17-13 | Candy distribution. | [Lesson](17-greedy/06-gas-candy/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 17-14 | Huffman coding. | [Lesson](17-greedy/07-huffman/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 17-15 | Minimum number of platforms. | [Lesson](17-greedy/02-interval-resources/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 17-16 | Scheduling using heaps. | [Lesson](17-greedy/02-interval-resources/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 17-17 | Greedy with sorting. | [Lesson](17-greedy/02-interval-resources/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 17-18 | Greedy with binary search. | [Lesson](17-greedy/08-greedy-feasibility-search/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 17-19 | Greedy versus dynamic programming. | [Lesson](17-greedy/01-exchange-counterexamples/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 17-20 | Counterexamples where greedy fails. | [Lesson](17-greedy/01-exchange-counterexamples/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
 | 18-01 | Graph terminology. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 18-02 | Directed and undirected graphs. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 18-03 | Weighted and unweighted graphs. | [Chapter catalog](18-graphs/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |

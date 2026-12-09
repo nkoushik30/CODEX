@@ -4887,15 +4887,11 @@
       "topic_id": "17-01",
       "topic": "Greedy choice property.",
       "chapter_path": "17-greedy/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "17-greedy/01-exchange-counterexamples/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4903,15 +4899,11 @@
       "topic_id": "17-02",
       "topic": "Optimal substructure.",
       "chapter_path": "17-greedy/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "17-greedy/01-exchange-counterexamples/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4919,15 +4911,11 @@
       "topic_id": "17-03",
       "topic": "Exchange arguments.",
       "chapter_path": "17-greedy/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "17-greedy/01-exchange-counterexamples/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4935,15 +4923,11 @@
       "topic_id": "17-04",
       "topic": "Greedy correctness proofs.",
       "chapter_path": "17-greedy/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "17-greedy/01-exchange-counterexamples/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4951,15 +4935,11 @@
       "topic_id": "17-05",
       "topic": "Activity selection.",
       "chapter_path": "17-greedy/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "17-greedy/02-interval-resources/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4967,15 +4947,11 @@
       "topic_id": "17-06",
       "topic": "Interval scheduling.",
       "chapter_path": "17-greedy/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "17-greedy/02-interval-resources/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4983,15 +4959,11 @@
       "topic_id": "17-07",
       "topic": "Interval partitioning.",
       "chapter_path": "17-greedy/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "17-greedy/02-interval-resources/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -4999,15 +4971,11 @@
       "topic_id": "17-08",
       "topic": "Fractional knapsack.",
       "chapter_path": "17-greedy/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "17-greedy/03-fractional-knapsack/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5015,15 +4983,11 @@
       "topic_id": "17-09",
       "topic": "Job sequencing.",
       "chapter_path": "17-greedy/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "17-greedy/04-deadline-jobs/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5031,15 +4995,11 @@
       "topic_id": "17-10",
       "topic": "Jump Game.",
       "chapter_path": "17-greedy/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "17-greedy/05-jump-frontiers/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5047,15 +5007,11 @@
       "topic_id": "17-11",
       "topic": "Jump Game II.",
       "chapter_path": "17-greedy/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "17-greedy/05-jump-frontiers/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5063,15 +5019,11 @@
       "topic_id": "17-12",
       "topic": "Gas station.",
       "chapter_path": "17-greedy/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "17-greedy/06-gas-candy/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5079,15 +5031,11 @@
       "topic_id": "17-13",
       "topic": "Candy distribution.",
       "chapter_path": "17-greedy/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "17-greedy/06-gas-candy/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5095,15 +5043,11 @@
       "topic_id": "17-14",
       "topic": "Huffman coding.",
       "chapter_path": "17-greedy/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "17-greedy/07-huffman/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5111,15 +5055,11 @@
       "topic_id": "17-15",
       "topic": "Minimum number of platforms.",
       "chapter_path": "17-greedy/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "17-greedy/02-interval-resources/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5127,15 +5067,11 @@
       "topic_id": "17-16",
       "topic": "Scheduling using heaps.",
       "chapter_path": "17-greedy/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "17-greedy/02-interval-resources/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5143,15 +5079,11 @@
       "topic_id": "17-17",
       "topic": "Greedy with sorting.",
       "chapter_path": "17-greedy/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "17-greedy/02-interval-resources/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5159,15 +5091,11 @@
       "topic_id": "17-18",
       "topic": "Greedy with binary search.",
       "chapter_path": "17-greedy/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "17-greedy/08-greedy-feasibility-search/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5175,15 +5103,11 @@
       "topic_id": "17-19",
       "topic": "Greedy versus dynamic programming.",
       "chapter_path": "17-greedy/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "17-greedy/01-exchange-counterexamples/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5191,15 +5115,11 @@
       "topic_id": "17-20",
       "topic": "Counterexamples where greedy fails.",
       "chapter_path": "17-greedy/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "17-greedy/01-exchange-counterexamples/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {

@@ -605,8 +605,8 @@ Understand **Stock buying and selling variations.**; read the linked chapter, dr
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [973. K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium | Geometry, Array, Math, Divide and Conquer, Quickselect, Sorting, Heap (Priority Queue), K-D Tree | Not Started |
-| [115. Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/) | Hard | String, Dynamic Programming | Not Started |
-| [279. Perfect Squares](https://leetcode.com/problems/perfect-squares/) | Medium | Breadth-First Search, Math, Dynamic Programming, Knapsack, Unbounded Knapsack | Not Started |
+| [62. Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | Math, Dynamic Programming, Combinatorics | Not Started |
+| [518. Coin Change II](https://leetcode.com/problems/coin-change-ii/) | Medium | Array, Dynamic Programming, Knapsack, Unbounded Knapsack | Not Started |
 
 Revision: day 40 notes/problems, day 38 notes/problems, day 34 notes/problems, day 27 notes/problems, day 11 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -619,8 +619,8 @@ Understand **Matrix chain multiplication.**; read the linked chapter, draw its c
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [93. Restore IP Addresses](https://leetcode.com/problems/restore-ip-addresses/) | Medium | String, Backtracking | Not Started |
-| [64. Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | Medium | Array, Dynamic Programming, Matrix | Not Started |
-| [152. Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Medium | Array, Dynamic Programming | Not Started |
+| [213. House Robber II](https://leetcode.com/problems/house-robber-ii/) | Medium | Array, Dynamic Programming | Not Started |
+| [309. Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | Medium | Array, Dynamic Programming | Not Started |
 
 Revision: day 41 notes/problems, day 39 notes/problems, day 35 notes/problems, day 28 notes/problems, day 12 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -634,9 +634,9 @@ Understand **Interval DP.**; read the linked chapter, draw its changing state, a
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [134. Gas Station](https://leetcode.com/problems/gas-station/) | Medium | Greedy, Array | Not Started |
-| [91. Decode Ways](https://leetcode.com/problems/decode-ways/) | Medium | String, Dynamic Programming | Not Started |
-| [188. Best Time to Buy and Sell Stock IV](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/) | Hard | Array, Dynamic Programming | Not Started |
+| [45. Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | Greedy, Array, Dynamic Programming | Not Started |
+| [1143. Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium | String, Dynamic Programming, Longest Common Subsequence | Not Started |
+| [44. Wildcard Matching](https://leetcode.com/problems/wildcard-matching/) | Hard | Greedy, Recursion, String, Dynamic Programming | Not Started |
 
 Revision: day 42 notes/problems, day 40 notes/problems, day 36 notes/problems, day 29 notes/problems, day 13 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -648,53 +648,53 @@ Understand **Burst balloons.**; read the linked chapter, draw its changing state
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [135. Candy](https://leetcode.com/problems/candy/) | Hard | Greedy, Array | Not Started |
-| [198. House Robber](https://leetcode.com/problems/house-robber/) | Medium | Array, Dynamic Programming | Not Started |
-| [312. Burst Balloons](https://leetcode.com/problems/burst-balloons/) | Hard | Array, Dynamic Programming | Not Started |
+| [55. Jump Game](https://leetcode.com/problems/jump-game/) | Medium | Greedy, Array, Dynamic Programming | Not Started |
+| [322. Coin Change](https://leetcode.com/problems/coin-change/) | Medium | Breadth-First Search, Array, Dynamic Programming, Knapsack, Unbounded Knapsack | Not Started |
+| [97. Interleaving String](https://leetcode.com/problems/interleaving-string/) | Medium | String, Dynamic Programming | Not Started |
 
 Revision: day 43 notes/problems, day 41 notes/problems, day 37 notes/problems, day 30 notes/problems, day 14 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
 Expected outcome and completion: reproduce one correct method and trace without notes, explain an edge case, attempt the queue within available time, and set your own progress state honestly. Estimated time: 3–4 hours.
 
-## Day 45 — [dynamic programming](../19-dynamic-programming/README.md)
+## Day 45 — [greedy](../17-greedy/README.md), [dynamic programming](../19-dynamic-programming/README.md)
 
 Understand **Partition DP.**; read the linked chapter, draw its changing state, and implement the relevant operation with a normal and boundary test. Explain the invariant and derive time/auxiliary-space cost. Use [the coverage ledger](../TOPIC_COVERAGE_MATRIX.md) to find the exact lesson or its outstanding authoring status.
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array, Dynamic Programming | Not Started |
-| [300. Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium | Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence | Not Started |
-| [10. Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | Recursion, String, Dynamic Programming | Not Started |
-| [55. Jump Game](https://leetcode.com/problems/jump-game/) | Medium | Greedy, Array, Dynamic Programming | Not Started |
+| [134. Gas Station](https://leetcode.com/problems/gas-station/) | Medium | Greedy, Array | Not Started |
+| [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Array, Divide and Conquer, Dynamic Programming | Not Started |
+| [72. Edit Distance](https://leetcode.com/problems/edit-distance/) | Medium | String, Dynamic Programming | Not Started |
+| [221. Maximal Square](https://leetcode.com/problems/maximal-square/) | Medium | Array, Dynamic Programming, Matrix | Not Started |
 
 Revision: day 44 notes/problems, day 42 notes/problems, day 38 notes/problems, day 31 notes/problems, day 15 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
 Expected outcome and completion: reproduce one correct method and trace without notes, explain an edge case, attempt the queue within available time, and set your own progress state honestly. Estimated time: 3–4 hours.
 
-## Day 46 — [dynamic programming](../19-dynamic-programming/README.md)
+## Day 46 — [greedy](../17-greedy/README.md), [dynamic programming](../19-dynamic-programming/README.md)
 
 Understand **DP on trees.**; read the linked chapter, draw its changing state, and implement the relevant operation with a normal and boundary test. Explain the invariant and derive time/auxiliary-space cost. Use [the coverage ledger](../TOPIC_COVERAGE_MATRIX.md) to find the exact lesson or its outstanding authoring status.
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [70. Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Memoization, Math, Dynamic Programming | Not Started |
-| [1143. Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium | String, Dynamic Programming, Longest Common Subsequence | Not Started |
-| [44. Wildcard Matching](https://leetcode.com/problems/wildcard-matching/) | Hard | Greedy, Recursion, String, Dynamic Programming | Not Started |
-| [435. Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | Medium | Greedy, Array, Dynamic Programming, Sorting | Not Started |
+| [135. Candy](https://leetcode.com/problems/candy/) | Hard | Greedy, Array | Not Started |
+| [416. Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium | Array, Dynamic Programming, Knapsack, 0-1 Knapsack | Not Started |
+| [115. Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/) | Hard | String, Dynamic Programming | Not Started |
+| [279. Perfect Squares](https://leetcode.com/problems/perfect-squares/) | Medium | Breadth-First Search, Math, Dynamic Programming, Knapsack, Unbounded Knapsack | Not Started |
 
 Revision: day 45 notes/problems, day 43 notes/problems, day 39 notes/problems, day 32 notes/problems, day 16 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
 Expected outcome and completion: reproduce one correct method and trace without notes, explain an edge case, attempt the queue within available time, and set your own progress state honestly. Estimated time: 3–4 hours.
 
-## Day 47 — [dynamic programming](../19-dynamic-programming/README.md)
+## Day 47 — [greedy](../17-greedy/README.md), [dynamic programming](../19-dynamic-programming/README.md)
 
 Understand **DP on DAGs.**; read the linked chapter, draw its changing state, and implement the relevant operation with a normal and boundary test. Explain the invariant and derive time/auxiliary-space cost. Use [the coverage ledger](../TOPIC_COVERAGE_MATRIX.md) to find the exact lesson or its outstanding authoring status.
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [338. Counting Bits](https://leetcode.com/problems/counting-bits/) | Easy | Bit Manipulation, Dynamic Programming | Not Started |
-| [213. House Robber II](https://leetcode.com/problems/house-robber-ii/) | Medium | Array, Dynamic Programming | Not Started |
-| [309. Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | Medium | Array, Dynamic Programming | Not Started |
+| [435. Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | Medium | Greedy, Array, Dynamic Programming, Sorting | Not Started |
+| [300. Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium | Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence | Not Started |
+| [10. Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | Recursion, String, Dynamic Programming | Not Started |
 
 Revision: day 46 notes/problems, day 44 notes/problems, day 40 notes/problems, day 33 notes/problems, day 17 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -706,9 +706,9 @@ Understand **DP on graphs where applicable.**; read the linked chapter, draw its
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Array, Divide and Conquer, Dynamic Programming | Not Started |
-| [62. Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | Math, Dynamic Programming, Combinatorics | Not Started |
-| [518. Coin Change II](https://leetcode.com/problems/coin-change-ii/) | Medium | Array, Dynamic Programming, Knapsack, Unbounded Knapsack | Not Started |
+| [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array, Dynamic Programming | Not Started |
+| [198. House Robber](https://leetcode.com/problems/house-robber/) | Medium | Array, Dynamic Programming | Not Started |
+| [312. Burst Balloons](https://leetcode.com/problems/burst-balloons/) | Hard | Array, Dynamic Programming | Not Started |
 
 Revision: day 47 notes/problems, day 45 notes/problems, day 41 notes/problems, day 34 notes/problems, day 18 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -720,9 +720,9 @@ Understand **Digit DP.**; read the linked chapter, draw its changing state, and 
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [416. Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium | Array, Dynamic Programming, Knapsack, 0-1 Knapsack | Not Started |
-| [72. Edit Distance](https://leetcode.com/problems/edit-distance/) | Medium | String, Dynamic Programming | Not Started |
-| [221. Maximal Square](https://leetcode.com/problems/maximal-square/) | Medium | Array, Dynamic Programming, Matrix | Not Started |
+| [70. Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Memoization, Math, Dynamic Programming | Not Started |
+| [91. Decode Ways](https://leetcode.com/problems/decode-ways/) | Medium | String, Dynamic Programming | Not Started |
+| [188. Best Time to Buy and Sell Stock IV](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/) | Hard | Array, Dynamic Programming | Not Started |
 
 Revision: day 48 notes/problems, day 46 notes/problems, day 42 notes/problems, day 35 notes/problems, day 19 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -736,9 +736,9 @@ Understand **Bitmask DP.**; read the linked chapter, draw its changing state, an
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [322. Coin Change](https://leetcode.com/problems/coin-change/) | Medium | Breadth-First Search, Array, Dynamic Programming, Knapsack, Unbounded Knapsack | Not Started |
-| [97. Interleaving String](https://leetcode.com/problems/interleaving-string/) | Medium | String, Dynamic Programming | Not Started |
-| [45. Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | Greedy, Array, Dynamic Programming | Not Started |
+| [338. Counting Bits](https://leetcode.com/problems/counting-bits/) | Easy | Bit Manipulation, Dynamic Programming | Not Started |
+| [64. Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | Medium | Array, Dynamic Programming, Matrix | Not Started |
+| [152. Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Medium | Array, Dynamic Programming | Not Started |
 
 Revision: day 49 notes/problems, day 47 notes/problems, day 43 notes/problems, day 36 notes/problems, day 20 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 

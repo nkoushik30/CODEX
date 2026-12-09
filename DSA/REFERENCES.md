@@ -60,3 +60,7 @@ Retrieved/read pinned [CP-Algorithms LCA/binary lifting](https://github.com/cp-a
 ## Treap conventions and multiway teaching structures
 
 Retrieved/read pinned [CP-Algorithms treap](https://github.com/cp-algorithms/cp-algorithms/blob/9392ad98aabadd2bc2feab65b91881918dfe560e/src/data_structures/treap.md) concepts/split/merge/erase sections on2026-12-09. Its max-priority and inclusive split convention differ from the original Java implementation's unsigned min-priority and<p split. The private-node AVL/LLRB and in-memory B/B+ implementations have original proofs and independent TreeSet/structural tests;no disk-engine behavior or copied TreeMap implementation is claimed. [Receipt](research/source-checks.json).
+
+## Huffman greedy merge cross-check
+
+Retrieved/read pinned [Princeton Huffman](https://github.com/kevin-wayne/algs4/blob/7bb62c32f03fec900f0cc796a548ab992feffe4e/src/main/java/edu/princeton/cs/algs4/Huffman.java) on2026-12-09. It combines the two least frequent trees and encodes with a trie. The original handbook model instead exposes explicit textual bit strings, deterministic minimum-symbol ties, BigInteger frequency sums/costs, iterative code-table traversal and a decoded-output cap. Its one-symbol alphabet uses code0 so an external decoded-length field is unnecessary. It does not implement the reference's binary file framing. An independent full-prefix-tree subset DP checks optimal weighted length on small alphabets; roundtrips check model behavior. [Receipt](research/source-checks.json).

@@ -1,12 +1,36 @@
-# Chapter 17 — Greedy Algorithms
+# Chapter17 — Greedy algorithms
 
-> **Coverage state: catalogued, instructional expansion in progress.** The checklist below records every minimum topic named in the supplied brief. It is not a claim that each item is already fully taught. Completed lessons, runnable code and verification are linked as they are authored.
+Twenty minimum topics have base lessons below; final depth/reference/practice audits remain open. All learner checkboxes remain unmarked. Read the safe-choice proof before applying a rule to a changed problem.
 
-## Learning outcomes
+## Lessons
 
-By the end of this chapter, explain when its structures and patterns apply, derive correctness from an invariant or recurrence, implement the core operations in Java 17, dry-run normal and boundary inputs, compare brute-force and optimized approaches, and justify time, auxiliary-space and recursion-stack costs.
+1. [Greedy choices, optimal substructure and counterexamples](01-exchange-counterexamples/README.md)
+2. [Activity selection, interval partitioning and train platforms](02-interval-resources/README.md)
+3. [Divisible knapsack with exact density comparisons](03-fractional-knapsack/README.md)
+4. [Unit-time profit scheduling with latest free slots](04-deadline-jobs/README.md)
+5. [Reachability and minimum jumps as greedy frontier scans](05-jump-frontiers/README.md)
+6. [Circular gas starts and two-direction candy constraints](06-gas-candy/README.md)
+7. [Huffman prefix coding and optimal merge trees](07-huffman/README.md)
+8. [Greedy feasibility inside monotone binary search](08-greedy-feasibility-search/README.md)
+
+## Proof before commitment
+
+```mermaid
+flowchart LR
+ A[Precise objective and constraints] --> B[Candidate local rule]
+ B --> C[Search for counterexamples]
+ C --> D[Exchange or stays-ahead proof]
+ D --> E[Implement and compare with independent oracle]
+```
+
+## Java17 and ownership
+
+[Path scans](examples/GreedyPaths.java), [scheduling](examples/GreedyScheduling.java), [exact fractional knapsack](examples/FractionalKnapsack.java), [Huffman model](examples/HuffmanCodec.java). All four files have executable mains; inputs are preserved. Compile examples and tests together with `javac --release 17 -d /tmp/greedy DSA/17-greedy/examples/*.java DSA/17-greedy/tests/*.java`. Shared shipping code lives in Chapter07; shared merge/heap scheduling in Chapter15.
+
+Intervals are half-open unless platform touching-conflicts is explicitly true. Jobs take one slot. Knapsack is divisible. Huffman uses textual bits and a reusable in-memory model, not a binary file format. Numeric policies and returned ownership are documented in each lesson.
 
 ## Complete minimum topic inventory
+
 
 - [ ] Greedy choice property.
 - [ ] Optimal substructure.
@@ -29,20 +53,11 @@ By the end of this chapter, explain when its structures and patterns apply, deri
 - [ ] Greedy versus dynamic programming.
 - [ ] Counterexamples where greedy fails.
 
-## Lesson workflow
 
-1. **Model the problem.** Record input size, constraints, required output, mutation rules and edge behavior. Write a small example and draw its state.
-2. **Establish a baseline.** Describe a direct solution first; identify the operation that dominates its cost.
-3. **Choose an invariant.** State what must remain true before/after each loop, recursion step or data-structure operation. Prove termination and correctness.
-4. **Implement and trace.** The `examples/` directory contains standalone Java 17 programs. Match every dry-run table to executable behavior.
-5. **Validate.** Cover empty/singleton/duplicate/extreme cases and compare optimized code with a brute-force oracle on generated small inputs when practical.
-6. **Practice and review.** Use [chapter problems](PROBLEMS.md), separate [worked solutions](SOLUTIONS.md), [cheat sheet](CHEAT_SHEET.md) and [revision prompts](REVISION.md).
+## Practice and references
 
-## Correctness and complexity checklist
+[Exercises](EXERCISES.md) · [Worked answers](SOLUTIONS.md) · [Problems](PROBLEMS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md) · [Judge adapters](leetcode-solutions/README.md).
 
-For each algorithm, state assumptions and a loop/recursion invariant; explain why every valid candidate is considered and why no invalid candidate is returned. Derive the runtime from loop counts or recurrence. Separate auxiliary storage from output storage and count recursive frames. Use `long` when intermediate integer operations can exceed the 32-bit range; do not compare integers by subtraction in a comparator.
+Princeton's pinned Huffman implementation was retrieved/read on2026-12-09; the handbook's arithmetic/framing/tie contracts differ as documented. Original interval/exchange proofs are supported by independent exhaustive small-input tests. [References](../REFERENCES.md) · [retrieval receipts](../research/source-checks.json) · [validation](../VALIDATION_REPORT.md). Metadata stays secondary/unverified.
 
-## Practice and navigation
-
-- [Problems](PROBLEMS.md) · [Solutions](SOLUTIONS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md)
-- [Chapter home](README.md) · [Main handbook](../README.md)
+[Previous: backtracking](../16-backtracking/README.md) · [Next: graphs](../18-graphs/README.md) · [Main handbook](../README.md)
