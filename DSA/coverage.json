@@ -1375,15 +1375,11 @@
       "topic_id": "05-01",
       "topic": "Fixed-size sliding window.",
       "chapter_path": "05-sliding-window/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "05-sliding-window/01-fixed-variable/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access verification where available"
       ]
     },
     {
@@ -1391,15 +1387,11 @@
       "topic_id": "05-02",
       "topic": "Variable-size sliding window.",
       "chapter_path": "05-sliding-window/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "05-sliding-window/01-fixed-variable/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access verification where available"
       ]
     },
     {
@@ -1407,15 +1399,11 @@
       "topic_id": "05-03",
       "topic": "Window expansion and contraction.",
       "chapter_path": "05-sliding-window/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "05-sliding-window/01-fixed-variable/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access verification where available"
       ]
     },
     {
@@ -1423,15 +1411,14 @@
       "topic_id": "05-04",
       "topic": "Maximum and minimum window.",
       "chapter_path": "05-sliding-window/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "05-sliding-window/01-fixed-variable/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access verification where available"
+      ],
+      "related_lessons": [
+        "05-sliding-window/05-monotonic-deque/README.md"
       ]
     },
     {
@@ -1439,15 +1426,14 @@
       "topic_id": "05-05",
       "topic": "Longest valid window.",
       "chapter_path": "05-sliding-window/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "05-sliding-window/02-distinct-counts/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access verification where available"
+      ],
+      "related_lessons": [
+        "02-strings/05-sliding-windows/README.md"
       ]
     },
     {
@@ -1455,15 +1441,14 @@
       "topic_id": "05-06",
       "topic": "Shortest valid window.",
       "chapter_path": "05-sliding-window/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "05-sliding-window/01-fixed-variable/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access verification where available"
+      ],
+      "related_lessons": [
+        "05-sliding-window/06-failure-signed/README.md"
       ]
     },
     {
@@ -1471,15 +1456,11 @@
       "topic_id": "05-07",
       "topic": "Character-frequency windows.",
       "chapter_path": "05-sliding-window/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "05-sliding-window/03-frequency-windows/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access verification where available"
       ]
     },
     {
@@ -1487,15 +1468,11 @@
       "topic_id": "05-08",
       "topic": "Distinct elements.",
       "chapter_path": "05-sliding-window/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "05-sliding-window/02-distinct-counts/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access verification where available"
       ]
     },
     {
@@ -1503,15 +1480,11 @@
       "topic_id": "05-09",
       "topic": "Exactly K distinct elements.",
       "chapter_path": "05-sliding-window/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "05-sliding-window/02-distinct-counts/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access verification where available"
       ]
     },
     {
@@ -1519,15 +1492,11 @@
       "topic_id": "05-10",
       "topic": "At most K technique.",
       "chapter_path": "05-sliding-window/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "05-sliding-window/02-distinct-counts/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access verification where available"
       ]
     },
     {
@@ -1535,15 +1504,14 @@
       "topic_id": "05-11",
       "topic": "Window sum and product.",
       "chapter_path": "05-sliding-window/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "05-sliding-window/04-positive-products/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access verification where available"
+      ],
+      "related_lessons": [
+        "05-sliding-window/01-fixed-variable/README.md"
       ]
     },
     {
@@ -1551,15 +1519,14 @@
       "topic_id": "05-12",
       "topic": "Minimum window substring.",
       "chapter_path": "05-sliding-window/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "05-sliding-window/03-frequency-windows/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access verification where available"
+      ],
+      "related_lessons": [
+        "02-strings/05-sliding-windows/README.md"
       ]
     },
     {
@@ -1567,15 +1534,11 @@
       "topic_id": "05-13",
       "topic": "Permutation in string.",
       "chapter_path": "05-sliding-window/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "05-sliding-window/03-frequency-windows/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access verification where available"
       ]
     },
     {
@@ -1583,15 +1546,11 @@
       "topic_id": "05-14",
       "topic": "Monotonic deque.",
       "chapter_path": "05-sliding-window/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "05-sliding-window/05-monotonic-deque/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access verification where available"
       ]
     },
     {
@@ -1599,15 +1558,11 @@
       "topic_id": "05-15",
       "topic": "Sliding window maximum.",
       "chapter_path": "05-sliding-window/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "05-sliding-window/05-monotonic-deque/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access verification where available"
       ]
     },
     {
@@ -1615,15 +1570,11 @@
       "topic_id": "05-16",
       "topic": "Cases where sliding window fails.",
       "chapter_path": "05-sliding-window/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "05-sliding-window/06-failure-signed/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "complete lesson-level practice breadth and official metadata/access verification where available"
       ]
     },
     {

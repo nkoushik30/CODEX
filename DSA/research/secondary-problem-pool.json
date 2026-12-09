@@ -10241,6 +10241,23 @@
       "header_sha256": "45084b6017c1c0363fd2889b87eafdabd184121d43bbd60fcbe2eb6b59ee79eb"
     },
     {
+      "id": 643,
+      "title": "Maximum Average Subarray I",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/maximum-average-subarray-i/",
+      "topics": [
+        "Array",
+        "Sliding Window"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0600-0699/0643.Maximum%20Average%20Subarray%20I/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "d0305e8ada0903eba0c879c11a41ca65c8795da58e7f70a08ffb420a0deb7638"
+    },
+    {
       "id": 647,
       "title": "Palindromic Substrings",
       "difficulty": "Medium",
@@ -11559,6 +11576,25 @@
       "header_sha256": "41e8fa38c81c9f345cece1a104ab5940b5d30e0119de430f3b7bdaafc091536c"
     },
     {
+      "id": 992,
+      "title": "Subarrays with K Different Integers",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/subarrays-with-k-different-integers/",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Counting",
+        "Sliding Window"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0900-0999/0992.Subarrays%20with%20K%20Different%20Integers/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "8876a015da57a9c7922401e9409c56d7fd037124857b2a86917cdbb787bb7efd"
+    },
+    {
       "id": 994,
       "title": "Rotting Oranges",
       "difficulty": "Medium",
@@ -12088,6 +12124,27 @@
       "header_sha256": "882ca785a0eba722d2dee2db91ecf6eb329a907f847df0e33f437ee578e4b8bc"
     },
     {
+      "id": 1438,
+      "title": "Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/",
+      "topics": [
+        "Queue",
+        "Array",
+        "Ordered Set",
+        "Sliding Window",
+        "Monotonic Queue",
+        "Heap (Priority Queue)"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/1400-1499/1438.Longest%20Continuous%20Subarray%20With%20Absolute%20Diff%20Less%20Than%20or%20Equal%20to%20Limit/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "0b0479931572acd72a3b59e991666faf278ce4b550e0c2f414ad596fc8a5a1d7"
+    },
+    {
       "id": 1444,
       "title": "Number of Ways of Cutting a Pizza",
       "difficulty": "Hard",
@@ -12106,6 +12163,23 @@
       "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
       "source_checked": "2026-12-09",
       "header_sha256": "56bb58dfa23ea871e92ff777999190144956ff598000d31af43258fd280f44f5"
+    },
+    {
+      "id": 1456,
+      "title": "Maximum Number of Vowels in a Substring of Given Length",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/",
+      "topics": [
+        "String",
+        "Sliding Window"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/1400-1499/1456.Maximum%20Number%20of%20Vowels%20in%20a%20Substring%20of%20Given%20Length/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-09",
+      "header_sha256": "704f02dcf8a885d4adaa7d88fbd4cc1c8e449ccc2d174f4d73c5129b0c7ad769"
     },
     {
       "id": 1462,

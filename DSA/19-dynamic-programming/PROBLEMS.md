@@ -55,9 +55,8 @@
 | [241. Different Ways to Add Parentheses](https://leetcode.com/problems/different-ways-to-add-parentheses/) | Medium | Recursion, Memoization, Math, String, Dynamic Programming, Parentheses | Recommended | 94 | [Lesson](../19-dynamic-programming/README.md) | Not yet authored | Not Started |
 | [256. Paint House 🔒](https://leetcode.com/problems/paint-house/) | Medium | Array, Dynamic Programming | Recommended | 85 | [Lesson](../19-dynamic-programming/README.md) | Not yet authored | Not Started |
 | [265. Paint House II 🔒](https://leetcode.com/problems/paint-house-ii/) | Hard | Array, Dynamic Programming | Advanced | 95 | [Lesson](../19-dynamic-programming/README.md) | Not yet authored | Not Started |
-| [276. Paint Fence 🔒](https://leetcode.com/problems/paint-fence/) | Medium | Dynamic Programming | Recommended | 84 | [Lesson](../19-dynamic-programming/README.md) | Not yet authored | Not Started |
-| [1824. Minimum Sideway Jumps](https://leetcode.com/problems/minimum-sideway-jumps/) | Medium | Greedy, Array, Dynamic Programming | Recommended | 96 | [Lesson](../19-dynamic-programming/README.md) | Not yet authored | Not Started |
-| [740. Delete and Earn](https://leetcode.com/problems/delete-and-earn/) | Medium | Array, Hash Table, Dynamic Programming | Recommended | 83 | [Lesson](../19-dynamic-programming/README.md) | Not yet authored | Not Started |
-| [392. Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | Two Pointers, String, Dynamic Programming | Recommended | 97 | [Lesson](../02-strings/03-sequences-transformations/README.md) | [Java](../02-strings/leetcode-solutions/392/Solution.java) | Not Started |
+| [1824. Minimum Sideway Jumps](https://leetcode.com/problems/minimum-sideway-jumps/) | Medium | Greedy, Array, Dynamic Programming | Recommended | 84 | [Lesson](../19-dynamic-programming/README.md) | Not yet authored | Not Started |
+| [740. Delete and Earn](https://leetcode.com/problems/delete-and-earn/) | Medium | Array, Hash Table, Dynamic Programming | Recommended | 96 | [Lesson](../19-dynamic-programming/README.md) | Not yet authored | Not Started |
+| [392. Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | Two Pointers, String, Dynamic Programming | Recommended | 83 | [Lesson](../02-strings/03-sequences-transformations/README.md) | [Java](../02-strings/leetcode-solutions/392/Solution.java) | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

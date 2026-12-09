@@ -18,8 +18,7 @@
 | [81. Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) | Medium | Array, Binary Search | Recommended | 24 | [Lesson](../07-searching/README.md) | Not yet authored | Not Started |
 | [154. Find Minimum in Rotated Sorted Array II](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/) | Hard | Array, Binary Search | Advanced | 26 | [Lesson](../07-searching/README.md) | Not yet authored | Not Started |
 | [240. Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/) | Medium | Array, Binary Search, Divide and Conquer, Matrix | Recommended | 23 | [Lesson](../07-searching/README.md) | [Java](../01-arrays/leetcode-solutions/240/Solution.java) | Not Started |
-| [275. H-Index II](https://leetcode.com/problems/h-index-ii/) | Medium | Array, Binary Search | Recommended | 27 | [Lesson](../07-searching/README.md) | Not yet authored | Not Started |
-| [278. First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | Binary Search, Interactive | Recommended | 22 | [Lesson](../07-searching/README.md) | Not yet authored | Not Started |
-| [302. Smallest Rectangle Enclosing Black Pixels 🔒](https://leetcode.com/problems/smallest-rectangle-enclosing-black-pixels/) | Hard | Depth-First Search, Breadth-First Search, Array, Binary Search, Matrix | Advanced | 28 | [Lesson](../07-searching/README.md) | Not yet authored | Not Started |
+| [278. First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | Binary Search, Interactive | Recommended | 27 | [Lesson](../07-searching/README.md) | Not yet authored | Not Started |
+| [302. Smallest Rectangle Enclosing Black Pixels 🔒](https://leetcode.com/problems/smallest-rectangle-enclosing-black-pixels/) | Hard | Depth-First Search, Breadth-First Search, Array, Binary Search, Matrix | Advanced | 22 | [Lesson](../07-searching/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

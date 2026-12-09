@@ -10,7 +10,7 @@ size=9, capacity=16, copied=15
 [Job[priority=-2147483648, name=a], Job[priority=2147483647, name=z]]
 Pair[left=count, right=9]
 ArrayAlgorithms checks passed
-{-2=1, -1=1, 2=1, 3=1, 4=1, -5=1}
+{4=1, 3=1, 2=1, -1=1, -2=1, -5=1}
 [3, -1, 2, -5, 4, -2]
 [1, 3, 12, 0, 0]
 2
@@ -72,6 +72,12 @@ DOUBLE_HASH: OptionalInt[20]/OptionalInt[30]; size=2
 [1, 2, 3, 4]
 49
 TwoPointerPatterns checks passed
+2
+3
+8
+true
+[3, 3, 5, 5, 6, 7]
+1
 WindowPatterns checks passed
 PrefixPatterns checks passed
 SearchAlgorithms checks passed
@@ -113,6 +119,7 @@ Hash collection / design model checks passed: 48056
 Hash table differential / probe coverage checks passed: 967943
 Fast/slow identity-oracle checks passed: 6642
 Two-pointer sum / compaction / merge / area oracle checks passed: 13530
+Sliding-window / prefix-deque independent oracle checks passed: 30820
 Traversal exercise assertions: 25
 Tree traversal assertions: 8235; exhaustive shapes: 2056
 Graph extension assertions: 35216; path graphs 250, grids 200, dense forests 200
@@ -178,12 +185,20 @@ Pointer adapter 26 interface checks passed
 Pointer adapter 80 interface checks passed
 Pointer adapter 876 interface checks passed
 Pointer adapter 88 interface checks passed
-Standalone examples compiled and executed: 32; isolated judge wrappers compiled: 59
+Window adapter 209 interface checks passed
+Window adapter 239 interface checks passed
+Window adapter 438 interface checks passed
+Window adapter 567 interface checks passed
+Window adapter 643 interface checks passed
+Window adapter 713 interface checks passed
+Window adapter 862 interface checks passed
+Window adapter 992 interface checks passed
+Standalone examples compiled and executed: 33; isolated judge wrappers compiled: 67
 {
   "chapters": 27,
-  "readmes": 81,
-  "java_sources_including_tests_wrappers": 168,
-  "mermaid_blocks": 20,
+  "readmes": 88,
+  "java_sources_including_tests_wrappers": 186,
+  "mermaid_blocks": 21,
   "unique_problems": 400,
   "reported_difficulty_counts": {
     "Easy": 100,
@@ -191,13 +206,13 @@ Standalone examples compiled and executed: 32; isolated judge wrappers compiled:
     "Hard": 80
   },
   "officially_verified_problems": 0,
-  "relative_targets_checked": 4798,
+  "relative_targets_checked": 4939,
   "heading_fragments_checked": 7,
   "external_markdown_urls_not_live_verified_by_this_script": 438,
   "required_topics": 677,
   "coverage_status_counts": {
-    "base-lesson-and-tests-present": 115,
-    "catalogued": 558,
+    "base-lesson-and-tests-present": 130,
+    "catalogued": 543,
     "lesson-and-tests-present": 4
   },
   "errors": 0

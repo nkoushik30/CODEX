@@ -8,8 +8,8 @@ The curriculum is in progress. The topic inventory is complete as a list; instru
 
 - 27 chapter directories and 677 required topic records exist.
 - 400 unique problem candidates are curated from pinned secondary metadata: reported 100 Easy, 220 Medium, 80 Hard. Official verification: 0; access/premium status unknown.
-- 32 standalone example files execute; 59 isolated judge adapters compile, and 55 adapter interface programs execute. Explicit local suites currently total 1,569,235 assertions.
-- Dedicated lessons include all foundation/array/string/hash/two-pointer base topics, four traversal lessons and graph/DP/trie lessons. The ledger has 543 catalogued requirements without dedicated instructional coverage; 134 linked lesson/test entries remain subject to final audit. No row is labeled fully complete.
+- 33 standalone example files execute; 67 isolated judge adapters compile, and 63 adapter interface programs execute. Explicit local suites currently total 1,600,055 assertions.
+- Dedicated lessons include all foundation/array/string/hash/two-pointer/window base topics, four traversal lessons and graph/DP/trie lessons. The ledger has 527 catalogued requirements without dedicated instructional coverage; 150 linked lesson/test entries remain subject to final audit. No row is labeled fully complete.
 - Complete day-by-day 30/60/90/120-day schedules exist, reusing 100/200/300/400 unique problem candidates respectively. Official metadata/access remains unverified.
 - Actual Java17 platform compilation/runtime validation succeeded on Temurin17.0.21.1 with `--release 17`; historical JDK21 fallback reports below are superseded for the current code.
 
@@ -154,3 +154,11 @@ Executed `DSA_JAVA_HOME=/tmp/dsa-jdk17 bash DSA/scripts/verify.sh` successfully:
 Five A–O lessons cover15 topics, sharing existing substantive array/string partition/water/palindrome sources with explicit cross-links. Generic copied/sorted k-sum is tested against exhaustive subsets for k2..5, merging against concatenate/sort and area against every endpoint pair. Floyd/middle tests cover all last-link targets through80 nodes using an independent visited-identity oracle, repeated payloads, cycles/self-loops and upper-even middle. Nine conventional adapters have separate interface programs. One CP Floyd reference was retrieved/read,26 receipts total. Curated metadata remains400 official-unverified records; source pool689.
 
 Coverage543 catalogued+130 base-lesson/test+4 traversal-lesson/test;134/677≈19.8% linked instruction with final audit/practice gaps open, no fully complete claim. Raw Java results are saved in [the validation log](research/java17-validation.log).
+
+## Sliding-window instruction and validation checkpoint — 2026-12-09
+
+Executed `DSA_JAVA_HOME=/tmp/dsa-jdk17 bash DSA/scripts/verify.sh` successfully:33 example programs,67 isolated judge sources,63 interface programs,186 Java files and88 READMEs. New WindowChecks passed30,820 assertions, raising total explicit suites to **1,600,055**. All21 Mermaid diagrams parsed with11.12.2 (syntax only). No online submissions are claimed.
+
+Six A–O lessons cover16 topics, sharing minimum-cover instruction/tests with Strings. Original methods include fixed sums, shortest nonnegative sums, at-most/exact distinct counts, first/all permutation starts, positive overflow-guarded product counts, fixed extrema and signed shortest-prefix deque. Oracles enumerate every short range/width, use independent sets/sorted substrings, and use BigInteger for exact product boundaries with several MAX_VALUE factors/Long.MAX_VALUE threshold. Different empty/nonempty API policies and conventional missing-result translations are explicit.
+
+One CP minimum-stack/queue reference retrieved/read;27 source receipts total. Source metadata pool693, curated400 at100/220/80 reported difficulties remain0 officially verified with access unknown. Coverage527 catalogued+146 base-lesson/test+4 traversal-lesson/test;150/677≈22.2% linked topics, no fully complete claim. Final audit/practice breadth still open. Raw execution: [log](research/java17-validation.log).

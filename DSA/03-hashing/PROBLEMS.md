@@ -13,7 +13,6 @@
 | [249. Group Shifted Strings 🔒](https://leetcode.com/problems/group-shifted-strings/) | Medium | Array, Hash Table, String | Recommended | 20 | [Lesson](../03-hashing/README.md) | Not yet authored | Not Started |
 | [290. Word Pattern](https://leetcode.com/problems/word-pattern/) | Easy | Hash Table, String | Recommended | 15 | [Lesson](../03-hashing/README.md) | Not yet authored | Not Started |
 | [454. 4Sum II](https://leetcode.com/problems/4sum-ii/) | Medium | Array, Hash Table | Recommended | 14 | [Lesson](../03-hashing/04-frequency-complements/README.md) | Not yet authored | Not Started |
-| [359. Logger Rate Limiter 🔒](https://leetcode.com/problems/logger-rate-limiter/) | Easy | Design, Hash Table, Data Stream | Recommended | 16 | [Lesson](../03-hashing/README.md) | Not yet authored | Not Started |
-| [448. Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | Array, Hash Table | Recommended | 13 | [Lesson](../03-hashing/README.md) | [Java](../01-arrays/leetcode-solutions/448/Solution.java) | Not Started |
+| [448. Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | Array, Hash Table | Recommended | 16 | [Lesson](../03-hashing/README.md) | [Java](../01-arrays/leetcode-solutions/448/Solution.java) | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)
