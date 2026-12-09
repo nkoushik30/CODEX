@@ -8,8 +8,8 @@ The curriculum is in progress. The topic inventory is complete as a list; instru
 
 - 27 chapter directories and 677 required topic records exist.
 - 400 unique problem candidates are curated from pinned secondary metadata: reported 100 Easy, 220 Medium, 80 Hard. Official verification: 0; access/premium status unknown.
-- 20 standalone example files execute; 13 isolated judge wrappers compile, and nine array-wrapper interface checks execute. Explicit local suites currently total 204,379 assertions.
-- Dedicated lessons now include four foundations lessons, four traversal lessons, graph/DP/trie lessons and four array-family lessons. The ledger still has 627 catalogued requirements without dedicated instructional coverage; no row is labeled fully complete.
+- 20 standalone example files execute; 21 isolated judge adapters compile, and 17 array-adapter interface checks execute. Explicit local suites currently total 211,186 assertions.
+- Dedicated lessons now include four foundations lessons, four traversal lessons, graph/DP/trie lessons and four array-family lessons. The ledger still has 618 catalogued requirements without dedicated instructional coverage; no row is labeled fully complete.
 - Complete day-by-day 30/60/90/120-day schedules exist, reusing 100/200/300/400 unique problem candidates respectively. Official metadata/access remains unverified.
 - Actual Java17 platform compilation/runtime validation succeeded on Temurin17.0.21.1 with `--release 17`; historical JDK21 fallback reports below are superseded for the current code.
 
@@ -108,3 +108,13 @@ Executed `node DSA/scripts/verify_diagrams.mjs /tmp/dsa-mermaid-tools`: **15 aut
 Two numeric/parser issues were corrected and regression-tested: repeated EOF reads no longer expose stale buffered bytes, and product-except-self no longer computes an unnecessary overflowing full product. The product method uses signed magnitude and explicit zero handling to permit legal Long.MIN_VALUE results;2,004 BigInteger oracle cases distinguish exact output from required overflow. Broader chapter coverage, additional worked problems and dedicated instruction for most required topics remain active work.
 
 After the report/provenance links were added, a final `audit.py` pass checked4,100 relative targets and seven heading fragments with zero errors. This link-count change reflects two added report links, not additional algorithm coverage.
+
+## Cyclic placement and matrix checkpoint — 2026-12-09
+
+Executed `DSA_JAVA_HOME=/tmp/dsa-jdk17 bash DSA/scripts/verify.sh` after adding cyclic permutation sorting, all-missing-home output, unique permutation enumeration, sorted-row/column staircase search, rectangular rotation copies and coordinate-emitting spiral traversal. **All suites passed on Java17 with --release17 and strict warnings.** Array-family assertions increased to51,836; the complete explicit suite sum is **211,186**. Twenty standalone examples execute; **21 isolated judge adapters compile**, with17 local array interface-check programs executed. There are71 Java source files including suites/adapters.
+
+A strict-compiler failure in an initial adapter attempt was fixed: NumMatrix was an auxiliary class in Solution.java, causing -Xlint:all/-Werror to reject the separate test access. It now resides as public NumMatrix in **NumMatrix.java**, and adapter discovery/index generation supports the conventional class name. The successful full run validates the corrected packaging; warnings were not disabled.
+
+Two new A–O lessons document cyclic placement/permutation and matrices, including value versus coordinate traversal, exact mutation contracts, search-order counterexamples and half-open prefix queries. Practical extension code reuses one primitive-coordinate boundary walker instead of duplicating spiral logic. The tests independently compare coordinates/values with visited-cell traversal, map copy rotations, check monotone-grid membership and enumerate all rectangles.
+
+The structural scan before the last two lesson-navigation links counted4,153 relative targets/seven heading fragments with zero errors,53 READMEs,400 unique candidates and677 requirement rows. Coverage now has **618 catalogued,55 base-lesson/test and4 traversal-lesson/test entries**; none is promoted to fully complete. All15 Mermaid blocks parsed successfully. Official LeetCode metadata remains unverified; referenced local adapters have not been submitted online.

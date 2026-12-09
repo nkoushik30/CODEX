@@ -45,3 +45,27 @@ The brute oracle scans left/right maxima for each bar, O(n²). `trappedWaterPref
 ## Submission wrappers
 
 [The numbered wrapper directories](leetcode-solutions/README.md) contain self-contained Solution classes for candidates42,53,56,57,152,169,229,238,986. Each directory has its own local interface check; they must be compiled independently. Computational helpers are copied from the shared original code so the submission does not depend on repository-only classes. The root data index links available solution paths. No online acceptance is claimed.
+
+## Cyclic/permutation 1 — Homes, duplicates and missing members
+
+`cyclicSortPermutation` validates every value is in1..n, then swaps each value to its home until the current index is correct. A destination already holding the same value proves a duplicate; rejection may follow earlier mutations. Valid `[3,1,2]` becomes `[1,2,3]`; `[3,3,1]` is rejected after becoming `[1,3,3]`. The missing-home variant permits arbitrary integers and duplicates, ignores values outside1..n and avoids swapping a value into an identical home. `missingInRange([1,1])` returns `[2]`; `firstMissingPositive` returns the first such home or n+1. The family tests compare all missing members against an independent full membership map on generated signed arrays.
+
+## Cyclic/permutation 2 — Unique enumeration
+
+`allDistinctPermutations` clones/sorts the input, emits a clone of the first arrangement, then calls nextPermutation until it wraps. The lexicographic successor proof ensures all distinct arrangements appear exactly once before returning to the first. `[1,1,2]` yields `[1,1,2]`, `[1,2,1]`, `[2,1,1]`; empty input yields one empty arrangement. Returned arrays are independent snapshots, though callers may still mutate each array; the outer list is immutable. P arrangements require O(Pn) output, so bound n according to the memory/time budget. The tests compare individual successor operations against a separate recursive enumeration/sorted-set oracle through six distinct values and check duplicate enumeration explicitly.
+
+## Matrices 1 — Spiral comparison
+
+`spiral` peels guarded boundaries, while `spiralOracle` in the family tests keeps visited cells and changes a direction vector when blocked. Both yield `[1,2,3,6,9,8,7,4,5]` on the3×3 example and never repeat a one-row/column cell. The independent mechanisms help detect boundary mistakes. `spiralCoordinates(rows,cols)` now emits Cell(row,column) records through the same primitive-coordinate visitor used by value traversal. This shares boundary logic without constructing an extra full matrix; duplicate values do not need to be mapped back to positions. Tests check unique/in-bounds coordinates and their exact value order against the visited-grid oracle.
+
+## Matrices 2 — Rotation coordinates
+
+`rotateClockwiseCopy` allocates cols×rows and sets result[c][rows−1−r]=input[r][c], preserving input. For `[[1,2,3],[4,5,6]]` it returns `[[4,1],[5,2],[6,3]]`. `rotateClockwise` validates square shape, transposes and reverses rows in place. Generated tests check the coordinate formula directly, including empty/singleton shapes. A rectangular source cannot use the square in-place method under the same Java row-array layout contract.
+
+## Matrices 3 — Search preconditions
+
+`searchRowsAndColumns` discards rows/columns from top-right. The oracle scans every cell in independently generated monotone grids (new value=max(up,left)+nonnegative increment), including duplicates. `searchRowMajor` is tested on a separate globally ordered construction. The matrix `[[1,4],[2,5]]` is a counterexample to treating the weaker sortedness as a global flattened order; the algorithms are not interchangeable.
+
+## Matrices 4 — Prefix queries
+
+`prefix2D` adds the current row prefix to the already-computed area above; `rectangleSum` applies inclusion-exclusion over padded half-open corners. The tests enumerate every valid rectangle on100 small signed matrices and compare with nested-loop direct summation. Empty rectangles give0 and negative cells are retained. The table is a snapshot: changing the original matrix does not update it. Rebuild for rare updates or select a dynamic range-query structure when updates are frequent.

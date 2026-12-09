@@ -7,7 +7,7 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | Chapter | Required topic entries | Linked lesson entries | Fully complete |
 |---|---:|---:|---:|
 | [00-foundations](00-foundations/README.md) | 18 | 18 | 0 |
-| [01-arrays](01-arrays/README.md) | 30 | 9 | 0 |
+| [01-arrays](01-arrays/README.md) | 30 | 18 | 0 |
 | [02-strings](02-strings/README.md) | 26 | 0 | 0 |
 | [03-hashing](03-hashing/README.md) | 22 | 0 | 0 |
 | [04-two-pointers](04-two-pointers/README.md) | 15 | 0 | 0 |
@@ -64,28 +64,28 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | 01-06 | In-place modification. | [Chapter catalog](01-arrays/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 01-07 | Frequency counting. | [Chapter catalog](01-arrays/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 01-08 | Duplicate detection. | [Chapter catalog](01-arrays/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 01-09 | Missing number problems. | [Chapter catalog](01-arrays/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 01-09 | Missing number problems. | [Lesson](01-arrays/06-cyclic-and-permutation/README.md) | base-lesson-and-tests-present; additional missing-number variants beyond positive-home tasks; final instructional/practice review; official metadata/access confirmation |
 | 01-10 | Array partitioning. | [Chapter catalog](01-arrays/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 01-11 | Dutch National Flag algorithm. | [Chapter catalog](01-arrays/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 01-12 | Kadane's algorithm. | [Lesson](01-arrays/03-subarray-extrema/README.md) | base-lesson-and-tests-present; final instructional and practice-selection review; official metadata/access checks pending |
 | 01-13 | Maximum product subarray. | [Lesson](01-arrays/03-subarray-extrema/README.md) | base-lesson-and-tests-present; final instructional and practice-selection review; official metadata/access checks pending |
 | 01-14 | Boyer–Moore majority voting algorithm. | [Lesson](01-arrays/02-voting/README.md) | base-lesson-and-tests-present; final instructional and practice-selection review; official metadata/access checks pending |
 | 01-15 | Moore's voting algorithm generalization. | [Lesson](01-arrays/02-voting/README.md) | base-lesson-and-tests-present; final instructional and practice-selection review; official metadata/access checks pending |
-| 01-16 | Cyclic sort. | [Chapter catalog](01-arrays/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 01-16 | Cyclic sort. | [Lesson](01-arrays/06-cyclic-and-permutation/README.md) | base-lesson-and-tests-present; additional missing-number variants beyond positive-home tasks; final instructional/practice review; official metadata/access confirmation |
 | 01-17 | Merge intervals. | [Lesson](01-arrays/04-intervals/README.md) | base-lesson-and-tests-present; final instructional and practice-selection review; official metadata/access checks pending |
 | 01-18 | Insert intervals. | [Lesson](01-arrays/04-intervals/README.md) | base-lesson-and-tests-present; final instructional and practice-selection review; official metadata/access checks pending |
 | 01-19 | Interval intersection. | [Lesson](01-arrays/04-intervals/README.md) | base-lesson-and-tests-present; final instructional and practice-selection review; official metadata/access checks pending |
-| 01-20 | Next permutation. | [Chapter catalog](01-arrays/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 01-20 | Next permutation. | [Lesson](01-arrays/06-cyclic-and-permutation/README.md) | base-lesson-and-tests-present; additional missing-number variants beyond positive-home tasks; final instructional/practice review; official metadata/access confirmation |
 | 01-21 | Product of array except self. | [Lesson](01-arrays/05-products-and-water/README.md) | base-lesson-and-tests-present; final instructional and practice-selection review; official metadata/access checks pending |
 | 01-22 | Trapping rainwater. | [Lesson](01-arrays/05-products-and-water/README.md) | base-lesson-and-tests-present; final instructional and practice-selection review; official metadata/access checks pending |
 | 01-23 | Array rearrangement. | [Chapter catalog](01-arrays/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 01-24 | Quickselect. | [Chapter catalog](01-arrays/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 01-25 | Two-dimensional arrays. | [Chapter catalog](01-arrays/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 01-26 | Matrix traversal. | [Chapter catalog](01-arrays/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 01-27 | Spiral matrix. | [Chapter catalog](01-arrays/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 01-28 | Matrix rotation. | [Chapter catalog](01-arrays/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 01-29 | Matrix searching. | [Chapter catalog](01-arrays/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 01-30 | Multi-dimensional prefix sums. | [Chapter catalog](01-arrays/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 01-25 | Two-dimensional arrays. | [Lesson](01-arrays/07-matrices/README.md) | base-lesson-and-tests-present; dimensions above two need separate implementation/trace; final instructional/practice and official metadata review |
+| 01-26 | Matrix traversal. | [Lesson](01-arrays/07-matrices/README.md) | base-lesson-and-tests-present; dimensions above two need separate implementation/trace; final instructional/practice and official metadata review |
+| 01-27 | Spiral matrix. | [Lesson](01-arrays/07-matrices/README.md) | base-lesson-and-tests-present; dimensions above two need separate implementation/trace; final instructional/practice and official metadata review |
+| 01-28 | Matrix rotation. | [Lesson](01-arrays/07-matrices/README.md) | base-lesson-and-tests-present; dimensions above two need separate implementation/trace; final instructional/practice and official metadata review |
+| 01-29 | Matrix searching. | [Lesson](01-arrays/07-matrices/README.md) | base-lesson-and-tests-present; dimensions above two need separate implementation/trace; final instructional/practice and official metadata review |
+| 01-30 | Multi-dimensional prefix sums. | [Lesson](01-arrays/07-matrices/README.md) | base-lesson-and-tests-present; dimensions above two need separate implementation/trace; final instructional/practice and official metadata review |
 | 02-01 | Java String immutability. | [Chapter catalog](02-strings/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 02-02 | StringBuilder and StringBuffer. | [Chapter catalog](02-strings/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 02-03 | Character frequency. | [Chapter catalog](02-strings/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |

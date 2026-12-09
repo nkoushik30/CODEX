@@ -35,6 +35,5 @@
 | [250. Count Univalue Subtrees 🔒](https://leetcode.com/problems/count-univalue-subtrees/) | Medium | Tree, Depth-First Search, Binary Tree, Tree DP | Recommended | 41 | [Lesson](../13-trees/README.md) | Not yet authored | Not Started |
 | [257. Binary Tree Paths](https://leetcode.com/problems/binary-tree-paths/) | Easy | Tree, Depth-First Search, String, Backtracking, Binary Tree | Recommended | 55 | [Lesson](../13-trees/README.md) | Not yet authored | Not Started |
 | [337. House Robber III](https://leetcode.com/problems/house-robber-iii/) | Medium | Tree, Depth-First Search, Dynamic Programming, Binary Tree, Tree DP | Recommended | 48 | [Lesson](../13-trees/README.md) | Not yet authored | Not Started |
-| [404. Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Recommended | 47 | [Lesson](../13-trees/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

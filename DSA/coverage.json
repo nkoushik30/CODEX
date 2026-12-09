@@ -350,15 +350,12 @@
       "topic_id": "01-09",
       "topic": "Missing number problems.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/06-cyclic-and-permutation/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "additional missing-number variants beyond positive-home tasks",
+        "final instructional/practice review",
+        "official metadata/access confirmation"
       ]
     },
     {
@@ -446,15 +443,12 @@
       "topic_id": "01-16",
       "topic": "Cyclic sort.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/06-cyclic-and-permutation/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "additional missing-number variants beyond positive-home tasks",
+        "final instructional/practice review",
+        "official metadata/access confirmation"
       ]
     },
     {
@@ -498,15 +492,12 @@
       "topic_id": "01-20",
       "topic": "Next permutation.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/06-cyclic-and-permutation/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "additional missing-number variants beyond positive-home tasks",
+        "final instructional/practice review",
+        "official metadata/access confirmation"
       ]
     },
     {
@@ -570,15 +561,11 @@
       "topic_id": "01-25",
       "topic": "Two-dimensional arrays.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/07-matrices/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "dimensions above two need separate implementation/trace",
+        "final instructional/practice and official metadata review"
       ]
     },
     {
@@ -586,15 +573,11 @@
       "topic_id": "01-26",
       "topic": "Matrix traversal.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/07-matrices/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "dimensions above two need separate implementation/trace",
+        "final instructional/practice and official metadata review"
       ]
     },
     {
@@ -602,15 +585,11 @@
       "topic_id": "01-27",
       "topic": "Spiral matrix.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/07-matrices/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "dimensions above two need separate implementation/trace",
+        "final instructional/practice and official metadata review"
       ]
     },
     {
@@ -618,15 +597,11 @@
       "topic_id": "01-28",
       "topic": "Matrix rotation.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/07-matrices/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "dimensions above two need separate implementation/trace",
+        "final instructional/practice and official metadata review"
       ]
     },
     {
@@ -634,15 +609,11 @@
       "topic_id": "01-29",
       "topic": "Matrix searching.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/07-matrices/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "dimensions above two need separate implementation/trace",
+        "final instructional/practice and official metadata review"
       ]
     },
     {
@@ -650,15 +621,11 @@
       "topic_id": "01-30",
       "topic": "Multi-dimensional prefix sums.",
       "chapter_path": "01-arrays/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "01-arrays/07-matrices/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "dimensions above two need separate implementation/trace",
+        "final instructional/practice and official metadata review"
       ]
     },
     {

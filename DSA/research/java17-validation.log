@@ -60,22 +60,30 @@ Counting trie assertions: 16551; generated operations: 3000
 Trie extension assertions: 1007; generated query pairs: 500
 Graph extension assertions: 35216; path graphs 250, grids 200, dense forests 200
 Foundations assertions: 44037; 10000 appends, 1000 numeric round trips
-Array family assertions: 45029; random arrays 500, matrices 100, permutations through 6
+Array family assertions: 51836; random arrays 500, matrices 100, permutations through 6
 Product exact-or-overflow assertions: 3557; BigInteger oracle cases: 2004
 Judge wrapper 152: passed local interface check
 Judge wrapper 169: passed local interface check
 Judge wrapper 229: passed local interface check
 Judge wrapper 238: passed local interface check
+Judge wrapper 240: passed local interface check
+Judge wrapper 304: passed local interface check
+Judge wrapper 31: passed local interface check
+Judge wrapper 41: passed local interface check
 Judge wrapper 42: passed local interface check
+Judge wrapper 448: passed local interface check
+Judge wrapper 48: passed local interface check
 Judge wrapper 53: passed local interface check
+Judge wrapper 54: passed local interface check
 Judge wrapper 56: passed local interface check
 Judge wrapper 57: passed local interface check
+Judge wrapper 74: passed local interface check
 Judge wrapper 986: passed local interface check
-Standalone examples compiled and executed: 20; isolated judge wrappers compiled: 13
+Standalone examples compiled and executed: 20; isolated judge wrappers compiled: 21
 {
   "chapters": 27,
-  "readmes": 51,
-  "java_sources_including_tests_wrappers": 55,
+  "readmes": 53,
+  "java_sources_including_tests_wrappers": 71,
   "mermaid_blocks": 15,
   "unique_problems": 400,
   "reported_difficulty_counts": {
@@ -84,13 +92,13 @@ Standalone examples compiled and executed: 20; isolated judge wrappers compiled:
     "Hard": 80
   },
   "officially_verified_problems": 0,
-  "relative_targets_checked": 4098,
+  "relative_targets_checked": 4153,
   "heading_fragments_checked": 7,
-  "external_markdown_urls_not_live_verified_by_this_script": 428,
+  "external_markdown_urls_not_live_verified_by_this_script": 429,
   "required_topics": 677,
   "coverage_status_counts": {
-    "base-lesson-and-tests-present": 46,
-    "catalogued": 627,
+    "base-lesson-and-tests-present": 55,
+    "catalogued": 618,
     "lesson-and-tests-present": 4
   },
   "errors": 0

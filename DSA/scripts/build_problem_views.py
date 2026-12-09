@@ -20,7 +20,7 @@ for i in selected+sorted(byid):
  x=byid[i]
  if i not in chosen and counts[x['difficulty']]<quota[x['difficulty']]:chosen.append(i);counts[x['difficulty']]+=1
 # Keep specific algorithm variants required by authored lessons without changing the quota.
-must_keep={229,986,144,105,114,297,94,98,230,173,99,145,104,543,124,102,107,199,103,787,743,1334,1462,1368,2290,1824,1584,1489,684,198,213,337,740,416,494,322,208,211,212,1268}
+must_keep={48,54,74,240,304,31,41,448,229,986,144,105,114,297,94,98,230,173,99,145,104,543,124,102,107,199,103,787,743,1334,1462,1368,2290,1824,1584,1489,684,198,213,337,740,416,494,322,208,211,212,1268}
 for item in sorted(must_keep):
     if item in chosen: continue
     assert item in byid, item
@@ -35,7 +35,7 @@ for rank,i in enumerate(chosen,1):
  row.update({'curation_rank':rank,'chapter':chapter,'lesson':str(chapters[chapter].relative_to(root))+'/README.md','pattern':', '.join(row['topics']),
  'priority':'Must Do' if rank<=150 else ('Advanced' if row['difficulty']=='Hard' else 'Recommended'),
  'prerequisites':'Chapter 00; '+str(chapters[chapter].relative_to(root)),'solution':None,'study_day':None,'learner_status':'Not Started'})
- solution_candidates=list(root.glob(f'*/leetcode-solutions/{i}/Solution.java'))
+ solution_candidates=list(root.glob(f'*/leetcode-solutions/{i}/Solution.java'))+list(root.glob(f'*/leetcode-solutions/{i}/NumMatrix.java'))
  if solution_candidates:row['solution']=str(solution_candidates[0].relative_to(root))
  records.append(row)
 # Build the requested phase allocation; assign each first attempt near its chapter block.

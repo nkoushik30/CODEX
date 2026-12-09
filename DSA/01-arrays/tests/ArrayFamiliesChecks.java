@@ -38,6 +38,11 @@ public final class ArrayFamiliesChecks {
                 check(ArrayFamilies.frequentOverNByK(values,k).equals(expected));
             }
             int missing=1;while(counts.containsKey(missing))missing++;check(ArrayFamilies.firstMissingPositive(values.clone())==missing);
+            List<Integer> expectedMissing=new ArrayList<>();for(int i=1;i<=n;i++)if(!counts.containsKey(i))expectedMissing.add(i);
+            check(ArrayFamilies.missingInRange(values.clone()).equals(expectedMissing));
+            int[] permutation=new int[n];for(int i=0;i<n;i++)permutation[i]=i+1;
+            for(int i=n-1;i>0;i--){int j=random.nextInt(i+1);int temp=permutation[i];permutation[i]=permutation[j];permutation[j]=temp;}
+            ArrayFamilies.cyclicSortPermutation(permutation);for(int i=0;i<n;i++)check(permutation[i]==i+1);
             if(n>0){
                 long best=Long.MIN_VALUE;int bestStart=0,bestEnd=0;
                 for(int l=0;l<n;l++){long sum=0;for(int r=l;r<n;r++){sum+=values[r];
@@ -66,17 +71,33 @@ public final class ArrayFamiliesChecks {
                 check(Arrays.stream(current).boxed().toList().equals(ordered.get((i+1)%ordered.size())));check(advanced==(i+1<ordered.size()));
             }
         }
+        List<int[]> sequence=ArrayFamilies.allDistinctPermutations(new int[]{1,1,2});
+        check(sequence.size()==3);check(Arrays.equals(sequence.get(0),new int[]{1,1,2}));check(Arrays.equals(sequence.get(1),new int[]{1,2,1}));check(Arrays.equals(sequence.get(2),new int[]{2,1,1}));
+        check(ArrayFamilies.allDistinctPermutations(new int[]{}).size()==1);
+        boolean rejected=false;try{ArrayFamilies.cyclicSortPermutation(new int[]{1,1});}catch(IllegalArgumentException expected){rejected=true;}check(rejected);
         int[] duplicates={1,1,2};check(ArrayFamilies.nextPermutation(duplicates)&&Arrays.equals(duplicates,new int[]{1,2,1}));
         check(ArrayFamilies.nextPermutation(duplicates)&&Arrays.equals(duplicates,new int[]{2,1,1}));check(!ArrayFamilies.nextPermutation(duplicates)&&Arrays.equals(duplicates,new int[]{1,1,2}));
         for(int trial=0;trial<100;trial++){
             int rows=random.nextInt(6),cols=rows==0?0:random.nextInt(6);int[][] matrix=new int[rows][cols];
             for(int r=0;r<rows;r++)for(int c=0;c<cols;c++)matrix[r][c]=random.nextInt(21)-10;
+            List<ArrayFamilies.Cell> positions=ArrayFamilies.spiralCoordinates(rows,cols);
+            check(positions.size()==rows*cols);Set<ArrayFamilies.Cell> visitedPositions=new HashSet<>(positions);check(visitedPositions.size()==positions.size());
+            List<Integer> valuesFromPositions=new ArrayList<>();for(var cell:positions){check(cell.row()>=0&&cell.row()<rows&&cell.column()>=0&&cell.column()<cols);valuesFromPositions.add(matrix[cell.row()][cell.column()]);}
+            check(valuesFromPositions.equals(spiralOracle(matrix)));
             check(ArrayFamilies.spiral(matrix).equals(spiralOracle(matrix)));long[][] prefix=ArrayFamilies.prefix2D(matrix);
             for(int r1=0;r1<=rows;r1++)for(int r2=r1;r2<=rows;r2++)for(int c1=0;c1<=cols;c1++)for(int c2=c1;c2<=cols;c2++){
                 long sum=0;for(int r=r1;r<r2;r++)for(int c=c1;c<c2;c++)sum+=matrix[r][c];check(ArrayFamilies.rectangleSum(prefix,r1,c1,r2,c2)==sum);
             }
             int[][] sorted=new int[rows][cols];for(int r=0;r<rows;r++)for(int c=0;c<cols;c++)sorted[r][c]=r*cols+c;
             for(int target=-1;target<=rows*cols;target++)check(ArrayFamilies.searchRowMajor(sorted,target)==(target>=0&&target<rows*cols));
+            int[][] monotone=new int[rows][cols];
+            for(int r=0;r<rows;r++)for(int c=0;c<cols;c++)monotone[r][c]=Math.max(r==0?0:monotone[r-1][c],c==0?0:monotone[r][c-1])+random.nextInt(3);
+            for(int target=-1;target<=25;target++){
+                boolean present=false;for(int[] row:monotone)for(int value:row)if(value==target)present=true;
+                check(ArrayFamilies.searchRowsAndColumns(monotone,target)==present);
+            }
+            int[][] copyRotation=ArrayFamilies.rotateClockwiseCopy(matrix);check(copyRotation.length==cols);
+            for(int r=0;r<rows;r++)for(int c=0;c<cols;c++)check(copyRotation[c][rows-1-r]==matrix[r][c]);
             int n=random.nextInt(6);int[][] square=new int[n][n],rotated=new int[n][n];
             for(int r=0;r<n;r++)for(int c=0;c<n;c++){square[r][c]=r*n+c;rotated[c][n-1-r]=r*n+c;}
             ArrayFamilies.rotateClockwise(square);check(Arrays.deepEquals(square,rotated));

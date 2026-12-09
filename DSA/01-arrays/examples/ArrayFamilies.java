@@ -38,6 +38,27 @@ public final class ArrayFamilies {
         for(int i=0;i<values.length;i++)if(values[i]!=i+1)return i+1;
         return values.length+1;
     }
+    /** Sorts a permutation of 1..n. Invalid duplicates may leave a partly reordered array. */
+    public static void cyclicSortPermutation(int[] values){
+        for(int value:values)if(value<1||value>values.length)throw new IllegalArgumentException("requires values 1..n");
+        for(int i=0;i<values.length;i++)while(values[i]!=i+1){
+            int home=values[i]-1;
+            if(values[home]==values[i])throw new IllegalArgumentException("duplicate value");
+            swap(values,i,home);
+        }
+    }
+    /** All missing members of 1..n; arbitrary integers/duplicates are allowed, input is mutated. */
+    public static List<Integer> missingInRange(int[] values){
+        for(int i=0;i<values.length;i++)while(values[i]>0&&values[i]<=values.length&&values[values[i]-1]!=values[i])swap(values,i,values[i]-1);
+        List<Integer> missing=new ArrayList<>();for(int i=0;i<values.length;i++)if(values[i]!=i+1)missing.add(i+1);
+        return List.copyOf(missing);
+    }
+    /** Enumerates distinct permutations; factorial output means caller must bound input size. */
+    public static List<int[]> allDistinctPermutations(int[] values){
+        int[] current=values.clone();Arrays.sort(current);List<int[]> result=new ArrayList<>();
+        do{result.add(current.clone());}while(nextPermutation(current));
+        return List.copyOf(result);
+    }
     /** Mutates into the next lexicographic permutation; false means wrapped to ascending. */
     public static boolean nextPermutation(int[] values){
         int pivot=values.length-2;while(pivot>=0&&values[pivot]>=values[pivot+1])pivot--;
@@ -119,14 +140,25 @@ public final class ArrayFamilies {
         if(matrix.length==0)return 0;if(matrix[0]==null)throw new IllegalArgumentException();int columns=matrix[0].length;
         for(int[] row:matrix)if(row==null||row.length!=columns)throw new IllegalArgumentException("ragged matrix");return columns;
     }
-    public static List<Integer> spiral(int[][] matrix){
-        int cols=columns(matrix),top=0,bottom=matrix.length-1,left=0,right=cols-1;List<Integer> result=new ArrayList<>();
+    public record Cell(int row,int column) { }
+    @FunctionalInterface
+    private interface CellVisitor { void accept(int row,int column); }
+    private static void visitSpiral(int rows,int cols,CellVisitor visitor){
+        int top=0,bottom=rows-1,left=0,right=cols-1;
         while(top<=bottom&&left<=right){
-            for(int c=left;c<=right;c++)result.add(matrix[top][c]);top++;
-            for(int r=top;r<=bottom;r++)result.add(matrix[r][right]);right--;
-            if(top<=bottom){for(int c=right;c>=left;c--)result.add(matrix[bottom][c]);bottom--;}
-            if(left<=right){for(int r=bottom;r>=top;r--)result.add(matrix[r][left]);left++;}
-        }return result;
+            for(int c=left;c<=right;c++)visitor.accept(top,c);top++;
+            for(int r=top;r<=bottom;r++)visitor.accept(r,right);right--;
+            if(top<=bottom){for(int c=right;c>=left;c--)visitor.accept(bottom,c);bottom--;}
+            if(left<=right){for(int r=bottom;r>=top;r--)visitor.accept(r,left);left++;}
+        }
+    }
+    public static List<Integer> spiral(int[][] matrix){
+        int cols=columns(matrix);List<Integer> result=new ArrayList<>();
+        visitSpiral(matrix.length,cols,(row,column)->result.add(matrix[row][column]));return result;
+    }
+    public static List<Cell> spiralCoordinates(int rows,int cols){
+        if(rows<0||cols<0)throw new IllegalArgumentException();List<Cell> result=new ArrayList<>();
+        visitSpiral(rows,cols,(row,column)->result.add(new Cell(row,column)));return List.copyOf(result);
     }
     public static void rotateClockwise(int[][] matrix){
         int n=matrix.length;if(columns(matrix)!=n)throw new IllegalArgumentException("square matrix required");
@@ -138,6 +170,18 @@ public final class ArrayFamilies {
         int cols=columns(matrix);if(cols==0)return false;long lo=0,hi=(long)matrix.length*cols;
         while(lo<hi){long mid=lo+(hi-lo)/2;int value=matrix[(int)(mid/cols)][(int)(mid%cols)];if(value<target)lo=mid+1;else hi=mid;}
         return lo<(long)matrix.length*cols&&matrix[(int)(lo/cols)][(int)(lo%cols)]==target;
+    }
+    /** Requires every row and column ascending; this does not require row-major global order. */
+    public static boolean searchRowsAndColumns(int[][] matrix,int target){
+        int cols=columns(matrix),row=0,col=cols-1;
+        while(row<matrix.length&&col>=0){
+            int value=matrix[row][col];if(value==target)return true;if(value>target)col--;else row++;
+        }
+        return false;
+    }
+    public static int[][] rotateClockwiseCopy(int[][] matrix){
+        int cols=columns(matrix),rows=matrix.length;int[][] result=new int[cols][rows];
+        for(int r=0;r<rows;r++)for(int c=0;c<cols;c++)result[c][rows-1-r]=matrix[r][c];return result;
     }
     public static long[][] prefix2D(int[][] matrix){
         int cols=columns(matrix);long[][] prefix=new long[matrix.length+1][cols+1];

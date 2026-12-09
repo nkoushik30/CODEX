@@ -62,3 +62,7 @@ For every array problem, explicitly decide whether mutation is allowed, whether 
 [ArrayFamilies.java](examples/ArrayFamilies.java) adds voting, cyclic placement, next permutation, product extrema, interval operations, trapping water, matrix traversal/rotation/search and two-dimensional prefixes. Not all of these methods have their full dedicated lesson yet; the coverage ledger keeps code-only families open. [Generated family checks](tests/ArrayFamiliesChecks.java) cover their local behavior.
 
 - [Product exclusion, zero/overflow handling and water-boundary methods](05-products-and-water/README.md)
+
+- [Cyclic placement, missing positives and next permutation](06-cyclic-and-permutation/README.md)
+
+- [Matrix traversal, rotation, search contracts and 2D prefix sums](07-matrices/README.md)
