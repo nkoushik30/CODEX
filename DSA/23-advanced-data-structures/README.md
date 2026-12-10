@@ -1,6 +1,6 @@
 # Chapter 23 — Advanced Data Structures
 
-> **Coverage state: catalogued, instructional expansion in progress.** The checklist below records every minimum topic named in the supplied brief. It is not a claim that each item is already fully taught. Completed lessons, runnable code and verification are linked as they are authored.
+> All 23 minimum topics now have dedicated instruction, Java source links and manual ordinary/boundary traces. New execution checks are waived. Learner checklist boxes remain unchecked.
 
 ## Learning outcomes
 
@@ -49,3 +49,28 @@ For each algorithm, state assumptions and a loop/recursion invariant; explain wh
 
 - [Problems](PROBLEMS.md) · [Solutions](SOLUTIONS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md)
 - [Chapter home](README.md) · [Main handbook](../README.md)
+
+## Authored range structures
+
+- [Fenwick tree / binary indexed tree](01-fenwick-bit/README.md)
+- [Segment trees, sum/min/max and lazy addition](02-segment-lazy/README.md)
+- [Persistent segment trees and immutable versions](03-persistent-sums/README.md)
+- [Static sparse tables and idempotent range queries](04-sparse-table/README.md)
+- [Square root decomposition](05-sqrt-decomposition/README.md)
+- [Coordinate compression and Mo’s offline distinct queries](06-mo-compression/README.md)
+
+[Complete Java source](examples/RangeStructures.java). New code is unexecuted. All minimum topics are now linked; learner boxes remain unchecked.
+
+## Additional advanced structures
+
+- [Disjoint sets: representatives and amortized cost](07-disjoint-sets/README.md)
+- [Ordered sets, Java multisets and treaps](08-ordered-multiset-treap/README.md)
+- [Augmented AVL interval trees](09-interval-tree/README.md)
+- [Suffix arrays, doubling ranks and LCP](10-suffix-array/README.md)
+- [Suffix trees through explicit compressed insertion](11-suffix-tree/README.md)
+- [Suffix automata, clones and end-position classes](12-suffix-automaton/README.md)
+- [Bloom filters and one-sided membership errors](13-bloom-filter/README.md)
+- [Heavy-light decomposition for tree paths and subtrees](14-heavy-light/README.md)
+- [Centroid decomposition and nearest activated vertices](15-centroid/README.md)
+
+Suffix construction bounds are explicit: comparison-sort doubling is O(n log² n), and the educational compressed suffix tree uses quadratic suffix insertion, not Ukkonen. [Suffix source](examples/SuffixStructures.java) · [Ordered/Bloom source](examples/OrderedProbabilistic.java) · [Tree decompositions](examples/TreeDecompositions.java). TreeDecompositions.java depends on RangeStructures.java.

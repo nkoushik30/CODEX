@@ -7382,15 +7382,11 @@
       "topic_id": "23-01",
       "topic": "Disjoint Set Union.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/07-disjoint-sets/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7398,15 +7394,11 @@
       "topic_id": "23-02",
       "topic": "Fenwick tree.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/01-fenwick-bit/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7414,15 +7406,11 @@
       "topic_id": "23-03",
       "topic": "Binary Indexed Tree.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/01-fenwick-bit/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7430,15 +7418,11 @@
       "topic_id": "23-04",
       "topic": "Segment tree.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/02-segment-lazy/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7446,15 +7430,11 @@
       "topic_id": "23-05",
       "topic": "Range sum segment tree.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/02-segment-lazy/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7462,15 +7442,11 @@
       "topic_id": "23-06",
       "topic": "Range minimum and maximum queries.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/02-segment-lazy/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7478,15 +7454,11 @@
       "topic_id": "23-07",
       "topic": "Lazy propagation.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/02-segment-lazy/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7494,15 +7466,11 @@
       "topic_id": "23-08",
       "topic": "Persistent segment tree.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/03-persistent-sums/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7510,15 +7478,11 @@
       "topic_id": "23-09",
       "topic": "Sparse table.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/04-sparse-table/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7526,15 +7490,11 @@
       "topic_id": "23-10",
       "topic": "Square root decomposition.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/05-sqrt-decomposition/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7542,15 +7502,11 @@
       "topic_id": "23-11",
       "topic": "Mo's algorithm.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/06-mo-compression/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7558,15 +7514,11 @@
       "topic_id": "23-12",
       "topic": "Ordered sets.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/08-ordered-multiset-treap/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7574,15 +7526,11 @@
       "topic_id": "23-13",
       "topic": "Multiset implementation in Java.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/08-ordered-multiset-treap/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7590,15 +7538,11 @@
       "topic_id": "23-14",
       "topic": "Treaps.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/08-ordered-multiset-treap/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7606,15 +7550,11 @@
       "topic_id": "23-15",
       "topic": "Interval trees.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/09-interval-tree/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7622,15 +7562,11 @@
       "topic_id": "23-16",
       "topic": "Suffix arrays.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/10-suffix-array/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7638,15 +7574,11 @@
       "topic_id": "23-17",
       "topic": "Suffix trees.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/11-suffix-tree/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7654,15 +7586,11 @@
       "topic_id": "23-18",
       "topic": "Suffix automata.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/12-suffix-automaton/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7670,15 +7598,11 @@
       "topic_id": "23-19",
       "topic": "Bloom filters.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/13-bloom-filter/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7686,15 +7610,11 @@
       "topic_id": "23-20",
       "topic": "Coordinate compression.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/06-mo-compression/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7702,15 +7622,11 @@
       "topic_id": "23-21",
       "topic": "Heavy-light decomposition.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/14-heavy-light/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7718,15 +7634,11 @@
       "topic_id": "23-22",
       "topic": "Centroid decomposition.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/15-centroid/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7734,15 +7646,11 @@
       "topic_id": "23-23",
       "topic": "Persistent data structures.",
       "chapter_path": "23-advanced-data-structures/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "23-advanced-data-structures/03-persistent-sums/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {

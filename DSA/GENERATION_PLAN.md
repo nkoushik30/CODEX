@@ -495,3 +495,11 @@ All21bittopics covered by8A–Olessons/BitAlgorithms.java (32bitoperators,counti
 ## Mathematics content integrated
 
 All 26 mathematics topics now link to nine A–O lessons and four complete Java sources, with separate exercises/answers and explicit manual normal/boundary traces. New execution remains waived. Ledger: 601/677 topics (88.8%); 76 catalogued topics remain in chapters 23–26. Finish those chapters and content/navigation review before the authorized push.
+
+## Advanced range structures generated
+
+Six A–O lessons and RangeStructures.java cover Fenwick/BIT, segment sum/min/max and lazy addition, persistent sums/general path copying, sparse RMQ, square-root decomposition, Mo and coordinate compression (12 additional minimum entries). Separate exercises and manual answers included. Execution remains waived. Ledger 613/677; 64 entries remain.
+
+## Advanced structures content integrated
+
+All 23 advanced-structure topics now have 15 A–O lessons, four new Java sources plus canonical DSU/treap reuse, separate exercises/answers and complexity/contract caveats. Suffix-tree construction is explicitly quadratic, with Ukkonen concepts distinguished; no false linear-time claim. HLD and centroid methods are iterative, with precomputed centroid memberships. Ledger 624/677 (92.2%), 53 entries remain in advanced algorithms/interview/revision. Execution remains waived; push pending final content.
