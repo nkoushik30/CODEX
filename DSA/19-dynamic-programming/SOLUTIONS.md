@@ -109,3 +109,39 @@ Single7/1/5/3/6/4 keeps minimum1 and best gain5. Unlimited collects positive adj
 ## 24. Stock constraints
 
 Fee2 on1/3/2/8/4/9 gives cash0/0/0/5/5/8, with profitable trades1→8 and4→9 (5+3). A fee is charged once at sale. Cooldown1 on1/2/3/0/2 gives free/sold pairs(0,impossible),(0,1),(1,2),(2,−1),(2,3), final3. Buying from oldSold would illegally reuse sale proceeds during the required rest day. Positive holding1 near the end represents earlier realized profit minus a new zero-price purchase, not shorting. A final-day sale is valid even if no days remain to rest afterward.
+
+## 25. Matrix chain
+
+For10×30,30×5,5×60: left grouping costs1500+3000=4500; right grouping9000+18000=27000. State(i,j) minimizes final split cost plus optimal subproducts, whose dimensions remain fixed. The40/20/30/10/30 example groupsA2A3 first(6000), thenA1(8000), thenA4(12000), total26000. Singleton cost0; no matrix means empty parenthesization. Exact factors must be widened before multiplication.
+
+## 26. Balloons
+
+Burst original indices1,2,0,3 for3/1/5/8: first3·1·5=15, then3·5·8=120, then1·3·8=24, finally8, total167. The final balloon in an open interval has fixed surviving outside neighbors, making its left/right intervals independent. Emit it after both child orders. A0-score candidate still initializes a legal last index; all-zero inputs need a complete order, not an empty one.
+
+## 27. Partition
+
+Blocks[1,15,7],[9],[2,5,10] produce45+9+30=84. Each chosen final block contributes its maximum times length to an already covered prefix. Negative[-3,-2,-4],k2 has optimum[-3]|[-2,-4]=−7; mandatory coverage forbids replacing a nonempty negative prefix by0. Stored starts strictly decrease the reconstruction endpoint, then reversal yields adjacent half-open ranges.
+
+## 28. Digits
+
+0..20 with sum2 are2,11,20; range10..20 contains11,20. All21 numbers except11 have no equal canonical adjacent digits, so20. Leading padding0 is ignored until started; zero has exactly one all-padding path. A loose prefix can never become tight again. Count[lower,upper]=F(upper)−F(lower−1); helperF(−1)=0 handles lower0 without overflowing an upperMAX+1 expression.
+
+## 29. Probability
+
+2d6sum7 has ordered pairs(1,6),(2,5),(3,4),(4,3),(5,2),(6,1):6/36=1/6. On three positions from1 with two independent left/right steps, LR/RL survive and LL/RR exit, so2/4=1/2. Dropping failed moves from the denominator would compute a different conditional process. Zero choices in a zero-step event yield one empty outcome; probabilities reduce exactly by gcd.
+
+## 30. Games
+
+For1/5/2, either endpoint gives current-player advantage−2 against an optimal opponent; tie-left order0/1/2 yields first3 versus second5. Child advantage must be subtracted because ownership alternates. With removals1/3, winning states0..5 areF/T/F/T/F/T. Pile4 can only move to winning3/1, so loses; pile5 can move1 to losing4. Misère play changes the terminal condition and requires a new recurrence interpretation.
+
+## 31. Optimization
+
+Dice predecessor window at total t is[t−sides,t−1]. Incrementing t shifts it right: add the new upper term/remove the old lower term. Exact BigInteger addition/subtraction preserves the direct face sum. Rolling storage requires all discarded states be dead; binary bundles preserve allowed counts; tails need a domination proof. None of these principles licenses a Monge/Knuth optimization without its conditions.
+
+## 32. Shared graph DP
+
+Root3/children2/4 independent set chooses children6; unit vertex cover chooses root1. Rerooting a3-node path gives root0 sum3, child1 sum3+3−2·2=2, child2 sum2+3−2·1=3. DAG0→1=4,1→2=−2 gives0/4/2. Arbitrary original cycles can be handled by an expanded edge-budget layer only with a precisely bounded-walk recurrence; negative-cycle flags invalidate unqualified finite shortest-walk claims.
+
+## 33. Bitmask TSP
+
+Start(mask001,last0,cost0), add1→(011,1,4), add2→(111,2,7), close2→0cost2 for total9. Mask alone cannot distinguish endpoints with different future/closing edges. Missing2→0 makes this route a Hamiltonian path rather than an accepted tour. Empty/singleton shared API conventions are zero-edge cases; exponential state growth and Java shift width impose separate domain limits.

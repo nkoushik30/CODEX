@@ -6300,15 +6300,11 @@
       "topic_id": "19-42",
       "topic": "Matrix chain multiplication.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/25-matrix-chain/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6316,15 +6312,11 @@
       "topic_id": "19-43",
       "topic": "Interval DP.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/25-matrix-chain/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6332,15 +6324,11 @@
       "topic_id": "19-44",
       "topic": "Burst balloons.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/26-burst-balloons/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6348,15 +6336,11 @@
       "topic_id": "19-45",
       "topic": "Partition DP.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/27-prefix-partition/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6364,15 +6348,11 @@
       "topic_id": "19-46",
       "topic": "DP on trees.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/32-tree-dag-reroot/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6380,15 +6360,11 @@
       "topic_id": "19-47",
       "topic": "DP on DAGs.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/32-tree-dag-reroot/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6396,15 +6372,11 @@
       "topic_id": "19-48",
       "topic": "DP on graphs where applicable.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/32-tree-dag-reroot/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6412,15 +6384,11 @@
       "topic_id": "19-49",
       "topic": "Digit DP.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/28-digit-dp/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6428,15 +6396,11 @@
       "topic_id": "19-50",
       "topic": "Bitmask DP.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/33-bitmask-tsp/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6444,15 +6408,11 @@
       "topic_id": "19-51",
       "topic": "Traveling Salesman using bitmask DP.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/33-bitmask-tsp/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6475,15 +6435,11 @@
       "topic_id": "19-53",
       "topic": "Probability DP.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/29-probability-dp/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6491,15 +6447,11 @@
       "topic_id": "19-54",
       "topic": "Game theory DP.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/30-game-dp/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6507,15 +6459,11 @@
       "topic_id": "19-55",
       "topic": "Rerooting DP.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/32-tree-dag-reroot/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6523,15 +6471,11 @@
       "topic_id": "19-56",
       "topic": "DP optimization techniques.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/31-dp-optimization/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {

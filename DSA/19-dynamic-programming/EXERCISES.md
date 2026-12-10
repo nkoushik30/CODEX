@@ -35,3 +35,15 @@ All items Not Started. [Separate answers](SOLUTIONS.md).
 24. **Stock constraints(55min):** Trace fee/cooldown state tables and contrast8-profit fee case with3-profit cooldown case.
 
 All Not Started. [Separate answers](SOLUTIONS.md).
+
+25. **Matrix chain(50min):** Compare4500/27000 three-matrix alternatives, derive interval splits and parenthesization.
+26. **Balloons(60min):** Manually replay gains15/120/24/8 and prove last-action boundary independence.
+27. **Partition(40min):** Derive84 and signed−7 examples; validate half-open full coverage.
+28. **Digits(50min):** Enumerate0..20 sum2/no-equal-adjacent, then trace tight/started and range subtraction.
+29. **Probability(45min):** Enumerate2d6sum7 and two-step line survival; keep the original sample-space denominator.
+30. **Games(50min):** Replay1/5/2 score−2 and piles0..5 with removals1/3; change the terminal rule conceptually.
+31. **Optimization(45min):** Derive the dice window identity and compare rolling/dominance/binary grouping assumptions.
+32. **Shared tree/graph(60min):** Derive root3/children2/4 states, reroot3-path3/2/3 and signed DAG results.
+33. **Bitmask(50min):** Trace001→011→111 and the9-cost closing edge tour; distinguish path acceptance.
+
+All Not Started. These are learning exercises; no further test execution is required by the current user scope. [Answers](SOLUTIONS.md).

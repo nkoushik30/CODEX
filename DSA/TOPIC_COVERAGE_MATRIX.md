@@ -1,6 +1,6 @@
 # Topic Coverage Matrix
 
-Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Catalogued` is only a recorded requirement. A linked base lesson and passing local code checks still leave any stated exercise, practice or verification gaps outstanding. No row is marked fully complete merely because a chapter folder or code file exists.
+Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Catalogued` is only a recorded requirement. Linked content may have historical passing checks or explicitly skipped validation. The user waived all further execution on2026-12-10; new lesson-and-code-present-validation-skipped rows record generation without claiming a pass. No row is marked fully complete merely because a chapter folder or code file exists.
 
 ## Chapters
 
@@ -25,7 +25,7 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | [16-backtracking](16-backtracking/README.md) | 21 | 21 | 0 |
 | [17-greedy](17-greedy/README.md) | 20 | 20 | 0 |
 | [18-graphs](18-graphs/README.md) | 55 | 55 | 0 |
-| [19-dynamic-programming](19-dynamic-programming/README.md) | 56 | 42 | 0 |
+| [19-dynamic-programming](19-dynamic-programming/README.md) | 56 | 56 | 0 |
 | [20-tries](20-tries/README.md) | 27 | 11 | 0 |
 | [21-bit-manipulation](21-bit-manipulation/README.md) | 21 | 0 | 0 |
 | [22-mathematics](22-mathematics/README.md) | 26 | 0 | 0 |
@@ -550,21 +550,21 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | 19-39 | Regular expression matching. | [Lesson](19-dynamic-programming/17-pattern-grammars/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
 | 19-40 | Palindrome DP. | [Lesson](19-dynamic-programming/18-palindrome-dp/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
 | 19-41 | Stock buying and selling variations. | [Lesson](19-dynamic-programming/23-stock-transaction-limits/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
-| 19-42 | Matrix chain multiplication. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 19-43 | Interval DP. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 19-44 | Burst balloons. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 19-45 | Partition DP. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 19-46 | DP on trees. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 19-47 | DP on DAGs. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 19-48 | DP on graphs where applicable. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 19-49 | Digit DP. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 19-50 | Bitmask DP. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 19-51 | Traveling Salesman using bitmask DP. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 19-42 | Matrix chain multiplication. | [Lesson](19-dynamic-programming/25-matrix-chain/README.md) | lesson-and-code-present-validation-skipped; execution checks waived by user on2026-12-10; final content/navigation review |
+| 19-43 | Interval DP. | [Lesson](19-dynamic-programming/25-matrix-chain/README.md) | lesson-and-code-present-validation-skipped; execution checks waived by user on2026-12-10; final content/navigation review |
+| 19-44 | Burst balloons. | [Lesson](19-dynamic-programming/26-burst-balloons/README.md) | lesson-and-code-present-validation-skipped; execution checks waived by user on2026-12-10; final content/navigation review |
+| 19-45 | Partition DP. | [Lesson](19-dynamic-programming/27-prefix-partition/README.md) | lesson-and-code-present-validation-skipped; execution checks waived by user on2026-12-10; final content/navigation review |
+| 19-46 | DP on trees. | [Lesson](19-dynamic-programming/32-tree-dag-reroot/README.md) | lesson-and-code-present-validation-skipped; execution checks waived by user on2026-12-10; final content/navigation review |
+| 19-47 | DP on DAGs. | [Lesson](19-dynamic-programming/32-tree-dag-reroot/README.md) | lesson-and-code-present-validation-skipped; execution checks waived by user on2026-12-10; final content/navigation review |
+| 19-48 | DP on graphs where applicable. | [Lesson](19-dynamic-programming/32-tree-dag-reroot/README.md) | lesson-and-code-present-validation-skipped; execution checks waived by user on2026-12-10; final content/navigation review |
+| 19-49 | Digit DP. | [Lesson](19-dynamic-programming/28-digit-dp/README.md) | lesson-and-code-present-validation-skipped; execution checks waived by user on2026-12-10; final content/navigation review |
+| 19-50 | Bitmask DP. | [Lesson](19-dynamic-programming/33-bitmask-tsp/README.md) | lesson-and-code-present-validation-skipped; execution checks waived by user on2026-12-10; final content/navigation review |
+| 19-51 | Traveling Salesman using bitmask DP. | [Lesson](19-dynamic-programming/33-bitmask-tsp/README.md) | lesson-and-code-present-validation-skipped; execution checks waived by user on2026-12-10; final content/navigation review |
 | 19-52 | State-machine DP. | [Lesson](19-dynamic-programming/22-stock-state-model/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
-| 19-53 | Probability DP. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 19-54 | Game theory DP. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 19-55 | Rerooting DP. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 19-56 | DP optimization techniques. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 19-53 | Probability DP. | [Lesson](19-dynamic-programming/29-probability-dp/README.md) | lesson-and-code-present-validation-skipped; execution checks waived by user on2026-12-10; final content/navigation review |
+| 19-54 | Game theory DP. | [Lesson](19-dynamic-programming/30-game-dp/README.md) | lesson-and-code-present-validation-skipped; execution checks waived by user on2026-12-10; final content/navigation review |
+| 19-55 | Rerooting DP. | [Lesson](19-dynamic-programming/32-tree-dag-reroot/README.md) | lesson-and-code-present-validation-skipped; execution checks waived by user on2026-12-10; final content/navigation review |
+| 19-56 | DP optimization techniques. | [Lesson](19-dynamic-programming/31-dp-optimization/README.md) | lesson-and-code-present-validation-skipped; execution checks waived by user on2026-12-10; final content/navigation review |
 | 20-01 | Prefix trees. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; official metadata/access verification; practice table editorial refinement; separate advanced trie variants remain outside this base lesson |
 | 20-02 | Trie node structure. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; official metadata/access verification; practice table editorial refinement; separate advanced trie variants remain outside this base lesson |
 | 20-03 | Array-based trie. | [Lesson](20-tries/01-counting-trie/README.md) | base-lesson-and-tests-present; official metadata/access verification; practice table editorial refinement; separate advanced trie variants remain outside this base lesson |

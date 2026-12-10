@@ -131,3 +131,17 @@ For each algorithm, state assumptions and a loop/recursion invariant; explain wh
 - [Fee versus cooldown state machines](24-stock-fee-cooldown/README.md)
 
 [DpSequences.java](examples/DpSequences.java) and [DpStocks.java](examples/DpStocks.java) have standalone Java17 mains. Parent witnesses/count identity and full-int comparisons are explicit. Generic stock reconstruction uses(day,remainingSells,holding) with a2million scalar-state guard; optimized value methods use compressed state and no generic-table guarantee. [Exercises](EXERCISES.md) · [Answers](SOLUTIONS.md).
+
+## Remaining DP families — generated without further tests
+
+- [Interval states and matrix chains](25-matrix-chain/README.md)
+- [Burst Balloons and last actions](26-burst-balloons/README.md)
+- [Prefix partition optimization](27-prefix-partition/README.md)
+- [Digit tight/started states](28-digit-dp/README.md)
+- [Exact probability/count layers](29-probability-dp/README.md)
+- [Game advantage and winning states](30-game-dp/README.md)
+- [Implemented optimization invariants](31-dp-optimization/README.md)
+- [Shared tree/DAG/graph/reroot DP](32-tree-dag-reroot/README.md)
+- [Shared bitmask/Held–Karp DP](33-bitmask-tsp/README.md)
+
+[DpIntervals.java](examples/DpIntervals.java) and [DpAdvanced.java](examples/DpAdvanced.java) provide complete methods and manually derived examples. New code/lessons were not tested after the user explicitly waived further execution. All56 minimum DP topics now have instructional coverage; this is content coverage, not a new validation claim. Complete proof/normal/boundary/complexity/practice sections and separate answers accompany each family.

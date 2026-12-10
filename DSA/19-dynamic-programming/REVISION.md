@@ -11,3 +11,5 @@ Subset-family review, all Not Started: derive each operator/base case and loop o
 Text review, all Not Started: derive every state/operator/base before code, trace normal/empty/disjoint/zero-repeat cases, validate LCS witness and raw-unit boundaries, explain exact indexed counts, separate glob/regex grammars, distinguish palindrome subsequence/substring/full partition. Compare mask/operation-tree/repeat-expansion/cut-mask oracles.
 
 Sequence/stock review, all Not Started: reconstruct witnesses, contrast strict/nondecreasing, prove tails dominance/count limitations, derive stockstate/terminal/reconstruction and optimized transitions, validate every trade/rest day and longprofit. Compare all-mask and exhaustiveaction-tree oracles rather than only another DP.
+
+Review interval/digit/probability/game/optimization/shared tree-graph-mask sections with manually worked normal/boundary traces. Keep every learner item Not Started. No new execution is claimed or required after the user waiver; do not confuse generated code with a tested result.

@@ -5,7 +5,7 @@ from collections import Counter
 import json
 root=Path(__file__).resolve().parents[1]
 rows=json.loads((root/'coverage.json').read_text())['coverage']
-text=['# Topic Coverage Matrix','', 'Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Catalogued` is only a recorded requirement. A linked base lesson and passing local code checks still leave any stated exercise, practice or verification gaps outstanding. No row is marked fully complete merely because a chapter folder or code file exists.','', '## Chapters','', '| Chapter | Required topic entries | Linked lesson entries | Fully complete |','|---|---:|---:|---:|']
+text=['# Topic Coverage Matrix','', 'Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Catalogued` is only a recorded requirement. Linked content may have historical passing checks or explicitly skipped validation. The user waived all further execution on2026-12-10; new lesson-and-code-present-validation-skipped rows record generation without claiming a pass. No row is marked fully complete merely because a chapter folder or code file exists.','', '## Chapters','', '| Chapter | Required topic entries | Linked lesson entries | Fully complete |','|---|---:|---:|---:|']
 for chapter in range(27):
  subset=[r for r in rows if r['chapter']==chapter];path=subset[0]['chapter_path'];name=path.split('/')[0]
  text.append(f"| [{name}]({path}) | {len(subset)} | {sum(bool(r['lesson']) for r in subset)} | {sum(r['status']=='complete' for r in subset)} |")
