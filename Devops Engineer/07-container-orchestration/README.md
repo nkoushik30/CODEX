@@ -1,5 +1,7 @@
 # Phase 7 — Container orchestration
 
+See the [detailed phase guide](../DETAILED-GUIDES.md#phase-7--container-orchestration) for Kubernetes ports, Services, EndpointSlices, policies and EKS/ECS troubleshooting.
+
 Kubernetes reconciles declared workload objects toward observed state. The API server validates and stores desired objects in etcd; scheduler places Pods; controllers reconcile; kubelets coordinate containers on nodes. An orchestrator adds availability and scheduling mechanisms, but applications still need sensible probes, resource requests, security controls and recovery behavior.
 
 ## Core objects and operations

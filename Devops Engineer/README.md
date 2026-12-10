@@ -44,6 +44,8 @@ This is an evolving handbook. Phase 1 has dedicated learning guides for Linux, n
 
 ## Contents
 
+- [Detailed topic guides and examples](DETAILED-GUIDES.md)
+
 - [Roadmap](ROADMAP.md) · [Study plans](STUDY-PLAN.md) · [Prerequisites](PREREQUISITES.md)
 - [Skill matrix](SKILL-MATRIX.md) · [Progress tracker](PROGRESS-TRACKER.md)
 - [Glossary](GLOSSARY.md) · [References](RESOURCES.md) · [Contributing](CONTRIBUTING.md)

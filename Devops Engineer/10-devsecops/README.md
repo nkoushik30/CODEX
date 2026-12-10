@@ -1,5 +1,7 @@
 # Phase 10 — DevSecOps and cloud security
 
+See the [detailed phase guide](../DETAILED-GUIDES.md#phase-10--devsecops) for threat modeling, scanning, SBOMs, signing, secrets and response.
+
 Security belongs throughout design, build, deployment and operation. Threat modeling identifies assets, trust boundaries, abuse cases and mitigations before implementation. Least privilege, encryption, patching and auditability reduce exposure; no single scanner proves a system secure.
 
 ## Supply chain and policy

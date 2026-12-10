@@ -1,5 +1,7 @@
 # Phase 12 — Advanced AWS and platform engineering
 
+See the [detailed phase guide](../DETAILED-GUIDES.md#phase-12--advanced-cloud-and-platform-engineering) for multi-account, platform, event-driven, governance, cost and recovery examples.
+
 Platform engineering provides paved paths and reusable capabilities to product teams while preserving security and governance. A platform is a product: identify users, common workflows, support boundaries, service objectives and adoption measures. Avoid centralizing every decision in a ticket queue.
 
 Advanced AWS design includes Organizations and account vending, SCP guardrails, centralized identity/logging, multi-account network topology, private connectivity, DNS strategy, regional resilience, event-driven integration and cost allocation. Separate duties and environments where blast radius or compliance requires it. Establish ownership/tagging and budgets before scaling usage.

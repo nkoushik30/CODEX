@@ -1,5 +1,7 @@
 # Phase 6 — Infrastructure as Code and configuration management
 
+See the [detailed phase guide](../DETAILED-GUIDES.md#phase-6--infrastructure-as-code-and-configuration) for Terraform, CloudFormation, Ansible, state, drift and teardown examples.
+
 Infrastructure as Code (IaC) makes desired infrastructure reviewable, repeatable and testable. Declarative tools calculate a change plan from configuration and state; imperative scripts directly issue operations. Both need safe credentials, scope, review and failure recovery.
 
 ## Terraform workflow

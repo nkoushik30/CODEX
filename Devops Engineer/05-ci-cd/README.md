@@ -1,5 +1,7 @@
 # Phase 5 — Continuous Integration and Continuous Delivery
 
+See the [detailed phase guide](../DETAILED-GUIDES.md#phase-5--cicd) for pipeline stages, OIDC, artifacts, rollout and rollback examples.
+
 A delivery pipeline is a controlled path from reviewed source to a known artifact and deployment. Continuous integration keeps changes small and validates them frequently. Continuous delivery keeps a releasable artifact ready; continuous deployment automatically releases changes that pass policy.
 
 ## Pipeline stages

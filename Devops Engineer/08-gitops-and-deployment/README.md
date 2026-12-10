@@ -1,5 +1,7 @@
 # Phase 8 — GitOps and advanced deployment
 
+See the [detailed phase guide](../DETAILED-GUIDES.md#phase-8--gitops-and-deployment) for reconciliation, promotion, drift, progressive delivery and secrets.
+
 GitOps uses version-controlled desired state and an in-cluster or external controller to reconcile deployed state. Pull-based reconciliation can reduce inbound deployment credentials, but the controller's permissions and repository trust are critical. Drift detection identifies divergence; automatic correction can be disruptive if desired state is wrong.
 
 Argo CD models Applications and ApplicationSets, observes health and sync status, and supports manual/automated sync policies. Flux provides a composable controller toolkit. Keep application source and environment configuration separated where access/promotion needs differ. Restrict which repositories and namespaces controllers may manage. Handle secrets with an approved encrypted or external secret workflow; never commit plaintext credentials.

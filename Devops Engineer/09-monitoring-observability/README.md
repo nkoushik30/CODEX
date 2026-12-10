@@ -1,5 +1,7 @@
 # Phase 9 — Monitoring, logging and observability
 
+See the [detailed phase guide](../DETAILED-GUIDES.md#phase-9--monitoring-and-observability) for metrics, logs, traces, SLOs, burn rates and incident examples.
+
 Monitoring checks known signals; observability helps infer internal behavior from outputs. Metrics are numeric time series, logs are event records, and traces connect spans across a request path. Use all three with context, correlation IDs and privacy controls.
 
 The four golden signals are latency, traffic, errors and saturation. RED focuses on rate, errors and duration for services; USE focuses on utilization, saturation and errors for resources. Prometheus scrapes metrics and evaluates PromQL rules; Alertmanager routes/deduplicates notifications; Grafana presents dashboards. CloudWatch provides AWS metrics/logs/alarms and Logs Insights query capability. OpenTelemetry standardizes telemetry generation/export; X-Ray is an AWS tracing service. Fluent Bit and Loki can support log collection/storage.

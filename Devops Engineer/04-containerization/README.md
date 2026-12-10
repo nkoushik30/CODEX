@@ -1,5 +1,7 @@
 # Phase 4 — Containerization
 
+See the [detailed phase guide](../DETAILED-GUIDES.md#phase-4--containerization) for Dockerfiles, image security, networking, resources and failure scenarios.
+
 Containers package a process and its user-space dependencies into an image, while sharing the host kernel. They improve packaging consistency but do not provide a complete security boundary by themselves. The host, runtime, image provenance, privileges, network and mounted data still matter.
 
 ## Docker workflow

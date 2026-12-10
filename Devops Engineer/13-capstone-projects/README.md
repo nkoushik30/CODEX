@@ -1,5 +1,7 @@
 # Phase 13 — Capstone projects
 
+See the [detailed phase guide](../DETAILED-GUIDES.md#phase-13--capstone-projects) for project scopes, review gates, architecture, security, operations, cost and teardown requirements.
+
 Each capstone should include source, reproducible build, tests, architecture diagram, IaC or local setup, security model, observability, cost assumptions, failure exercise, rollback and cleanup. Never publish credentials, live account identifiers, customer data or unreviewed public endpoints.
 
 ## Capstone A — Secure web service delivery

@@ -1,5 +1,7 @@
 # Phase 3 — AWS cloud engineering
 
+See the [detailed phase guide](../DETAILED-GUIDES.md#phase-3--aws-cloud-engineering) for IAM, VPC, compute, storage, observability, cost and troubleshooting examples.
+
 AWS engineering combines identity, network boundaries, compute, data, managed services and operational controls. Design the account and network before creating resources; understand who can call each API and how the workload is monitored and removed.
 
 ## Modules

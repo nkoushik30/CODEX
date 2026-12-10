@@ -1,5 +1,7 @@
 # Phase 14 — Interview and career preparation
 
+See the [detailed phase guide](../DETAILED-GUIDES.md#phase-14--interview-and-career-preparation) for troubleshooting drills, answer structure, timed practice and portfolio evidence.
+
 Strong interviews show a clear approach, useful evidence and trade-off judgment. When troubleshooting, clarify impact and scope; ask what changed; form a testable hypothesis; collect low-risk evidence; change one variable; verify and communicate. Do not guess confidently when facts are missing.
 
 ## Core practice areas

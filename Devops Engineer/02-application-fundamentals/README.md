@@ -1,5 +1,7 @@
 # Phase 2 — Application and system fundamentals
 
+See the [detailed phase guide](../DETAILED-GUIDES.md#phase-2--application-and-system-fundamentals) for clear theory, request-flow examples, commands, failure cases, practical tasks and interview questions.
+
 This phase makes infrastructure work understandable at the application boundary: what gets built, how it serves requests, where it stores state, and how teams release it safely.
 
 ## Modules
