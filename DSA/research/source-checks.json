@@ -495,5 +495,29 @@
     "bytes_read": 5000,
     "sha256_of_read_bytes": "2ad1cdaec6052ce821acc34527fa78b13abf218f9035f44849ba7233a015d7de",
     "scope": "secondary metadata header, first5000bytes; not official verification"
+  },
+  {
+    "label": "CP primality_tests.md",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/algebra/primality_tests.md",
+    "checked": "2026-12-10",
+    "http_status": 200,
+    "bytes": 8728,
+    "sha256": "dff0ae5058030dc0c0af90bd89de309a55339d6452b8d0d05fbf058c4fbe6aaf"
+  },
+  {
+    "label": "CP chinese-remainder-theorem.md",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/algebra/chinese-remainder-theorem.md",
+    "checked": "2026-12-10",
+    "http_status": 200,
+    "bytes": 9244,
+    "sha256": "62d35733029086c4ef64841c163e5779750b419f8b1a1cffc221292fb3dcb3af"
+  },
+  {
+    "label": "CP binary-exp.md",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/algebra/binary-exp.md",
+    "checked": "2026-12-10",
+    "http_status": 200,
+    "bytes": 13627,
+    "sha256": "30f69fbd33ddd7e7b0723f3597d0cf792c80a2d6bab2199c1ff7a8ad06ec6757"
   }
 ]

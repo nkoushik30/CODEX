@@ -491,3 +491,7 @@ All27 trie topics linked,16newcataloguedrows covered by7A–Olessons/5newstandal
 ## Bit chapter generation complete — testing still waived
 
 All21bittopics covered by8A–Olessons/BitAlgorithms.java (32bitoperators,counting,pair/triple/k/twosingles,missing,wrap/checkedaddition,checked/clampeddivision,subset/submask/Gray,reverse,XORprefix/rangeAND,prefixsetunsignedmaxXOR,sharedmaskDP). Thirteen standalone practiceinterfaces generated withouttests; no compilation/execution/audit. Manualadditiontrace corrected byreasoning to101/011→110/010→100/100→000/1000→1000/000=8. Global575/677(84.9%)linked,102catalogued. Next22math26,23structures23,24advancedalgorithms21,25interview18,26revision14;thenfinalcontent/navigationreview+pushasauthorized. Do not revive old testing requirements.
+
+## Mathematics content integrated
+
+All 26 mathematics topics now link to nine A–O lessons and four complete Java sources, with separate exercises/answers and explicit manual normal/boundary traces. New execution remains waived. Ledger: 601/677 topics (88.8%); 76 catalogued topics remain in chapters 23–26. Finish those chapters and content/navigation review before the authorized push.

@@ -1,6 +1,6 @@
 # Chapter 22 — Mathematical Algorithms and Number Theory
 
-> **Coverage state: catalogued, instructional expansion in progress.** The checklist below records every minimum topic named in the supplied brief. It is not a claim that each item is already fully taught. Completed lessons, runnable code and verification are linked as they are authored.
+> **Instruction generated for all 26 minimum topics.** Manual derivations and Java 17 sources are included. New execution checks were skipped at the user’s request. Inventory boxes describe learner progress and remain unchecked.
 
 ## Learning outcomes
 
@@ -52,3 +52,24 @@ For each algorithm, state assumptions and a loop/recursion invariant; explain wh
 
 - [Problems](PROBLEMS.md) · [Solutions](SOLUTIONS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md)
 - [Chapter home](README.md) · [Main handbook](../README.md)
+
+## Dedicated lessons
+
+1. [GCD, Euclid, Bézout coefficients and LCM](01-euclid-bezout/README.md)
+2. [Primality, sieves, factorization and divisors](02-primes-sieves-factors/README.md)
+3. [Modular arithmetic, binary powers and Fermat inverses](03-modular-powers-inverses/README.md)
+4. [Euler totient and compatible noncoprime congruences](04-totient-general-crt/README.md)
+5. [Permutations, combinations, Pascal and Catalan counts](05-exact-combinatorics/README.md)
+6. [Inclusion–exclusion and constructive pigeonholes](06-inclusion-pigeonhole/README.md)
+7. [Associative matrix powers and fast-doubling Fibonacci](07-matrix-fast-fibonacci/README.md)
+8. [Exact probability and impartial games](08-probability-nim-grundy/README.md)
+9. [Exact computational geometry predicates](09-exact-geometry/README.md)
+
+## Java sources
+
+- [CombinatorialMath.java](examples/CombinatorialMath.java)
+- [ExactGeometry.java](examples/ExactGeometry.java)
+- [LinearGames.java](examples/LinearGames.java)
+- [NumberTheory.java](examples/NumberTheory.java)
+
+[Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md). These sources have not been compiled or executed after the testing waiver.

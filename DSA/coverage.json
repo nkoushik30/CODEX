@@ -7070,15 +7070,11 @@
       "topic_id": "22-01",
       "topic": "GCD.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/01-euclid-bezout/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7086,15 +7082,11 @@
       "topic_id": "22-02",
       "topic": "Euclidean algorithm.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/01-euclid-bezout/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7102,15 +7094,11 @@
       "topic_id": "22-03",
       "topic": "Extended Euclidean algorithm.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/01-euclid-bezout/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7118,15 +7106,11 @@
       "topic_id": "22-04",
       "topic": "LCM.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/01-euclid-bezout/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7134,15 +7118,11 @@
       "topic_id": "22-05",
       "topic": "Prime number testing.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/02-primes-sieves-factors/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7150,15 +7130,11 @@
       "topic_id": "22-06",
       "topic": "Sieve of Eratosthenes.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/02-primes-sieves-factors/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7166,15 +7142,11 @@
       "topic_id": "22-07",
       "topic": "Segmented sieve.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/02-primes-sieves-factors/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7182,15 +7154,11 @@
       "topic_id": "22-08",
       "topic": "Prime factorization.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/02-primes-sieves-factors/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7198,15 +7166,11 @@
       "topic_id": "22-09",
       "topic": "Divisors.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/02-primes-sieves-factors/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7214,15 +7178,11 @@
       "topic_id": "22-10",
       "topic": "Modular arithmetic.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/03-modular-powers-inverses/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7230,15 +7190,11 @@
       "topic_id": "22-11",
       "topic": "Binary exponentiation.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/03-modular-powers-inverses/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7246,15 +7202,11 @@
       "topic_id": "22-12",
       "topic": "Modular exponentiation.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/03-modular-powers-inverses/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7262,15 +7214,11 @@
       "topic_id": "22-13",
       "topic": "Modular inverse.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/03-modular-powers-inverses/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7278,15 +7226,11 @@
       "topic_id": "22-14",
       "topic": "Fermat's Little Theorem.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/03-modular-powers-inverses/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7294,15 +7238,11 @@
       "topic_id": "22-15",
       "topic": "Euler's totient function.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/04-totient-general-crt/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7310,15 +7250,11 @@
       "topic_id": "22-16",
       "topic": "Chinese Remainder Theorem.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/04-totient-general-crt/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7326,15 +7262,11 @@
       "topic_id": "22-17",
       "topic": "Permutations and combinations.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/05-exact-combinatorics/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7342,15 +7274,11 @@
       "topic_id": "22-18",
       "topic": "Pascal's triangle.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/05-exact-combinatorics/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7358,15 +7286,11 @@
       "topic_id": "22-19",
       "topic": "Catalan numbers.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/05-exact-combinatorics/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7374,15 +7298,11 @@
       "topic_id": "22-20",
       "topic": "Inclusion-exclusion principle.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/06-inclusion-pigeonhole/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7390,15 +7310,11 @@
       "topic_id": "22-21",
       "topic": "Pigeonhole principle.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/06-inclusion-pigeonhole/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7406,15 +7322,11 @@
       "topic_id": "22-22",
       "topic": "Matrix exponentiation.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/07-matrix-fast-fibonacci/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7422,15 +7334,11 @@
       "topic_id": "22-23",
       "topic": "Fast Fibonacci.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/07-matrix-fast-fibonacci/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7438,15 +7346,11 @@
       "topic_id": "22-24",
       "topic": "Basic probability.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/08-probability-nim-grundy/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7454,15 +7358,11 @@
       "topic_id": "22-25",
       "topic": "Nim game and Grundy numbers.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/08-probability-nim-grundy/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7470,15 +7370,11 @@
       "topic_id": "22-26",
       "topic": "Computational geometry fundamentals.",
       "chapter_path": "22-mathematics/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "22-mathematics/09-exact-geometry/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on 2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
