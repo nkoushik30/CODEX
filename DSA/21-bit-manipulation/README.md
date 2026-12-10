@@ -47,3 +47,16 @@ For each algorithm, state assumptions and a loop/recursion invariant; explain wh
 
 - [Problems](PROBLEMS.md) · [Solutions](SOLUTIONS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md)
 - [Chapter home](README.md) · [Main handbook](../README.md)
+
+## Complete bit instruction
+
+1. [Java word/shift model](01-java-word-model/README.md)
+2. [Power tests and set-bit counts](02-set-bit-counts/README.md)
+3. [XOR occurrence models](03-xor-occurrences/README.md)
+4. [Masks, enumeration and shared subset DP](04-masks-subsets-dp/README.md)
+5. [Bitwise arithmetic](05-bitwise-arithmetic/README.md)
+6. [Prefix maximum XOR](06-prefix-maximum-xor/README.md)
+7. [Gray transforms](07-gray-code/README.md)
+8. [Word tricks and range prefixes](08-word-tricks/README.md)
+
+All21 minimum topics now have content and complete [BitAlgorithms.java](examples/BitAlgorithms.java). Worked traces are manual and new code is untested at the user's explicit request. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice interfaces](leetcode-solutions/README.md). Fixed-width signed/unsigned/checked/clamped policies and occurrence-model assumptions are explicit.

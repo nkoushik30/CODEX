@@ -6818,15 +6818,11 @@
       "topic_id": "21-01",
       "topic": "Binary number representation.",
       "chapter_path": "21-bit-manipulation/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "21-bit-manipulation/01-java-word-model/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6834,15 +6830,11 @@
       "topic_id": "21-02",
       "topic": "Two's complement.",
       "chapter_path": "21-bit-manipulation/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "21-bit-manipulation/01-java-word-model/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6850,15 +6842,11 @@
       "topic_id": "21-03",
       "topic": "AND, OR, XOR and NOT.",
       "chapter_path": "21-bit-manipulation/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "21-bit-manipulation/01-java-word-model/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6866,15 +6854,11 @@
       "topic_id": "21-04",
       "topic": "Left and right shift.",
       "chapter_path": "21-bit-manipulation/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "21-bit-manipulation/01-java-word-model/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6882,15 +6866,11 @@
       "topic_id": "21-05",
       "topic": "Signed and unsigned right shift in Java.",
       "chapter_path": "21-bit-manipulation/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "21-bit-manipulation/01-java-word-model/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6898,15 +6878,11 @@
       "topic_id": "21-06",
       "topic": "Set, clear, toggle and check bits.",
       "chapter_path": "21-bit-manipulation/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "21-bit-manipulation/01-java-word-model/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6914,15 +6890,11 @@
       "topic_id": "21-07",
       "topic": "Power of two.",
       "chapter_path": "21-bit-manipulation/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "21-bit-manipulation/02-set-bit-counts/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6930,15 +6902,11 @@
       "topic_id": "21-08",
       "topic": "Counting set bits.",
       "chapter_path": "21-bit-manipulation/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "21-bit-manipulation/02-set-bit-counts/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6946,15 +6914,11 @@
       "topic_id": "21-09",
       "topic": "Brian Kernighan's algorithm.",
       "chapter_path": "21-bit-manipulation/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "21-bit-manipulation/02-set-bit-counts/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6962,15 +6926,11 @@
       "topic_id": "21-10",
       "topic": "XOR properties.",
       "chapter_path": "21-bit-manipulation/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "21-bit-manipulation/03-xor-occurrences/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6978,15 +6938,11 @@
       "topic_id": "21-11",
       "topic": "Single Number variations.",
       "chapter_path": "21-bit-manipulation/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "21-bit-manipulation/03-xor-occurrences/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6994,15 +6950,11 @@
       "topic_id": "21-12",
       "topic": "Missing number.",
       "chapter_path": "21-bit-manipulation/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "21-bit-manipulation/03-xor-occurrences/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7010,15 +6962,11 @@
       "topic_id": "21-13",
       "topic": "Bitmask representation.",
       "chapter_path": "21-bit-manipulation/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "21-bit-manipulation/04-masks-subsets-dp/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7026,15 +6974,11 @@
       "topic_id": "21-14",
       "topic": "Subset enumeration.",
       "chapter_path": "21-bit-manipulation/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "21-bit-manipulation/04-masks-subsets-dp/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7042,15 +6986,11 @@
       "topic_id": "21-15",
       "topic": "Submask enumeration.",
       "chapter_path": "21-bit-manipulation/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "21-bit-manipulation/04-masks-subsets-dp/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7058,15 +6998,11 @@
       "topic_id": "21-16",
       "topic": "Bitwise addition.",
       "chapter_path": "21-bit-manipulation/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "21-bit-manipulation/05-bitwise-arithmetic/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7074,15 +7010,11 @@
       "topic_id": "21-17",
       "topic": "Bitwise division.",
       "chapter_path": "21-bit-manipulation/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "21-bit-manipulation/05-bitwise-arithmetic/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7090,15 +7022,11 @@
       "topic_id": "21-18",
       "topic": "Maximum XOR.",
       "chapter_path": "21-bit-manipulation/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "21-bit-manipulation/06-prefix-maximum-xor/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7106,15 +7034,11 @@
       "topic_id": "21-19",
       "topic": "Bitmask DP.",
       "chapter_path": "21-bit-manipulation/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "21-bit-manipulation/04-masks-subsets-dp/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7122,15 +7046,11 @@
       "topic_id": "21-20",
       "topic": "Gray code.",
       "chapter_path": "21-bit-manipulation/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "21-bit-manipulation/07-gray-code/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -7138,15 +7058,11 @@
       "topic_id": "21-21",
       "topic": "Common bit-manipulation tricks.",
       "chapter_path": "21-bit-manipulation/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "21-bit-manipulation/08-word-tricks/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {

@@ -1,5 +1,3 @@
-# Chapter 21: Bit Manipulation — Revision
+# Bit revision — all Not Started
 
-Use spaced reviews after 1, 3, 7, 14 and 30 days. Record mistakes in [the progress tracker](../PROGRESS_TRACKER.md).
-
-Self-check: Can you state the invariant? derive complexity? reproduce code from memory? explain one edge case? compare with a brute-force oracle?
+Review1/3/7/14/30days after first attempt. Reproduce bit/shift truth tables, Kernighan proof, occurrence-model algebra, masks/submasks3^n, carry/quotient invariants, prefixXOR/ANDand maximumXOR, Graytelescoping and width limits. Include0,MIN,MAX,duplicates,emptyinputand index32in explanations. State every overflow/domainpolicy. New execution checks were waived; do not turn manual traces into pass claims.

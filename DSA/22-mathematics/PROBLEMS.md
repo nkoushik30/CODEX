@@ -4,27 +4,27 @@
 
 | ID and title | Reported difficulty* | Pattern | Priority | First day | Lesson | Solution | Status |
 |---|---|---|---|---:|---|---|---|
-| [48. Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | Array, Math, Matrix | Must Do | 110 | [Lesson](../22-mathematics/README.md) | [Java](../01-arrays/leetcode-solutions/48/Solution.java) | Not Started |
-| [189. Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Array, Math, Two Pointers | Must Do | 105 | [Lesson](../22-mathematics/README.md) | [Java](../01-arrays/leetcode-solutions/189/Solution.java) | Not Started |
-| [202. Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Hash Table, Math, Two Pointers, Floyd Cycle Detection | Recommended | 104 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [50. Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Recursion, Math | Recommended | 106 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [204. Count Primes](https://leetcode.com/problems/count-primes/) | Medium | Array, Math, Enumeration, Number Theory, Primality Test, Sieve, Sieve of Eratosthenes | Recommended | 103 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [172. Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) | Medium | Math | Recommended | 107 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [168. Excel Sheet Column Title](https://leetcode.com/problems/excel-sheet-column-title/) | Easy | Math, String | Recommended | 102 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [171. Excel Sheet Column Number](https://leetcode.com/problems/excel-sheet-column-number/) | Easy | Math, String | Recommended | 108 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | Math | Recommended | 101 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math | Recommended | 109 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [12. Integer to Roman](https://leetcode.com/problems/integer-to-roman/) | Medium | Hash Table, Math, String | Recommended | 110 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [13. Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hash Table, Math, String | Recommended | 105 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [43. Multiply Strings](https://leetcode.com/problems/multiply-strings/) | Medium | Math, String, Simulation | Recommended | 104 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [60. Permutation Sequence](https://leetcode.com/problems/permutation-sequence/) | Hard | Recursion, Math | Advanced | 106 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [66. Plus One](https://leetcode.com/problems/plus-one/) | Easy | Array, Math | Recommended | 103 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [149. Max Points on a Line](https://leetcode.com/problems/max-points-on-a-line/) | Hard | Geometry, Array, Hash Table, Math, Greatest Common Divisor, Euclidean Algorithm | Advanced | 107 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [166. Fraction to Recurring Decimal](https://leetcode.com/problems/fraction-to-recurring-decimal/) | Medium | Hash Table, Math, String | Recommended | 102 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [258. Add Digits](https://leetcode.com/problems/add-digits/) | Easy | Math, Number Theory, Simulation | Recommended | 108 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [263. Ugly Number](https://leetcode.com/problems/ugly-number/) | Easy | Math | Recommended | 101 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [273. Integer to English Words](https://leetcode.com/problems/integer-to-english-words/) | Hard | Recursion, Math, String | Advanced | 109 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [296. Best Meeting Point 🔒](https://leetcode.com/problems/best-meeting-point/) | Hard | Array, Math, Matrix, Sorting | Advanced | 110 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
-| [335. Self Crossing](https://leetcode.com/problems/self-crossing/) | Hard | Geometry, Array, Math | Advanced | 111 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [48. Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | Array, Math, Matrix | Must Do | 104 | [Lesson](../22-mathematics/README.md) | [Java](../01-arrays/leetcode-solutions/48/Solution.java) | Not Started |
+| [189. Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Array, Math, Two Pointers | Must Do | 106 | [Lesson](../22-mathematics/README.md) | [Java](../01-arrays/leetcode-solutions/189/Solution.java) | Not Started |
+| [202. Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Hash Table, Math, Two Pointers, Floyd Cycle Detection | Recommended | 103 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [50. Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Recursion, Math | Recommended | 107 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [204. Count Primes](https://leetcode.com/problems/count-primes/) | Medium | Array, Math, Enumeration, Number Theory, Primality Test, Sieve, Sieve of Eratosthenes | Recommended | 102 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [172. Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) | Medium | Math | Recommended | 108 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [168. Excel Sheet Column Title](https://leetcode.com/problems/excel-sheet-column-title/) | Easy | Math, String | Recommended | 101 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [171. Excel Sheet Column Number](https://leetcode.com/problems/excel-sheet-column-number/) | Easy | Math, String | Recommended | 109 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | Math | Recommended | 110 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math | Recommended | 105 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [12. Integer to Roman](https://leetcode.com/problems/integer-to-roman/) | Medium | Hash Table, Math, String | Recommended | 104 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [13. Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hash Table, Math, String | Recommended | 106 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [43. Multiply Strings](https://leetcode.com/problems/multiply-strings/) | Medium | Math, String, Simulation | Recommended | 103 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [60. Permutation Sequence](https://leetcode.com/problems/permutation-sequence/) | Hard | Recursion, Math | Advanced | 107 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [66. Plus One](https://leetcode.com/problems/plus-one/) | Easy | Array, Math | Recommended | 102 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [149. Max Points on a Line](https://leetcode.com/problems/max-points-on-a-line/) | Hard | Geometry, Array, Hash Table, Math, Greatest Common Divisor, Euclidean Algorithm | Advanced | 108 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [166. Fraction to Recurring Decimal](https://leetcode.com/problems/fraction-to-recurring-decimal/) | Medium | Hash Table, Math, String | Recommended | 101 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [258. Add Digits](https://leetcode.com/problems/add-digits/) | Easy | Math, Number Theory, Simulation | Recommended | 109 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [263. Ugly Number](https://leetcode.com/problems/ugly-number/) | Easy | Math | Recommended | 110 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [273. Integer to English Words](https://leetcode.com/problems/integer-to-english-words/) | Hard | Recursion, Math, String | Advanced | 111 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [296. Best Meeting Point 🔒](https://leetcode.com/problems/best-meeting-point/) | Hard | Array, Math, Matrix, Sorting | Advanced | 112 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
+| [335. Self Crossing](https://leetcode.com/problems/self-crossing/) | Hard | Geometry, Array, Math | Advanced | 113 | [Lesson](../22-mathematics/README.md) | Not yet authored | Not Started |
 
 [Master index](../PROBLEM_INDEX.md) · [Separate solutions](SOLUTIONS.md)

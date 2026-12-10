@@ -308,9 +308,9 @@ Understand **Triangle DP.**; read the linked chapter, draw its changing state, a
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [973. K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium | Geometry, Array, Math, Divide and Conquer, Quickselect, Sorting, Heap (Priority Queue), K-D Tree | Not Started |
-| [416. Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium | Array, Dynamic Programming, Knapsack, 0-1 Knapsack | Not Started |
-| [213. House Robber II](https://leetcode.com/problems/house-robber-ii/) | Medium | Array, Dynamic Programming | Not Started |
-| [115. Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/) | Hard | String, Dynamic Programming | Not Started |
+| [322. Coin Change](https://leetcode.com/problems/coin-change/) | Medium | Breadth-First Search, Array, Dynamic Programming, Knapsack, Unbounded Knapsack | Not Started |
+| [91. Decode Ways](https://leetcode.com/problems/decode-ways/) | Medium | String, Dynamic Programming | Not Started |
+| [97. Interleaving String](https://leetcode.com/problems/interleaving-string/) | Medium | String, Dynamic Programming | Not Started |
 
 Revision: day 20 notes/problems, day 18 notes/problems, day 14 notes/problems, day 7 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -325,9 +325,9 @@ Understand **Falling path sum.**; read the linked chapter, draw its changing sta
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [1584. Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) | Medium | Union Find, Graph, Array, Kruskal, Minimum Spanning Tree, Prim, Borůvka | Not Started |
-| [338. Counting Bits](https://leetcode.com/problems/counting-bits/) | Easy | Bit Manipulation, Dynamic Programming | Not Started |
-| [1143. Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium | String, Dynamic Programming, Longest Common Subsequence | Not Started |
-| [64. Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | Medium | Array, Dynamic Programming, Matrix | Not Started |
+| [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Array, Divide and Conquer, Dynamic Programming | Not Started |
+| [198. House Robber](https://leetcode.com/problems/house-robber/) | Medium | Array, Dynamic Programming | Not Started |
+| [72. Edit Distance](https://leetcode.com/problems/edit-distance/) | Medium | String, Dynamic Programming | Not Started |
 
 Revision: day 21 notes/problems, day 19 notes/problems, day 15 notes/problems, day 8 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -341,8 +341,8 @@ Understand **Subset sum.**; read the linked chapter, draw its changing state, an
 |---|---|---|---|
 | [1192. Critical Connections in a Network](https://leetcode.com/problems/critical-connections-in-a-network/) | Hard | Depth-First Search, Graph, Bridge, Biconnected Component | Not Started |
 | [70. Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Memoization, Math, Dynamic Programming | Not Started |
-| [300. Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium | Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence | Not Started |
-| [62. Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | Math, Dynamic Programming, Combinatorics | Not Started |
+| [1143. Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium | String, Dynamic Programming, Longest Common Subsequence | Not Started |
+| [64. Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | Medium | Array, Dynamic Programming, Matrix | Not Started |
 
 Revision: day 22 notes/problems, day 20 notes/problems, day 16 notes/problems, day 9 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -355,9 +355,9 @@ Understand **Equal partition.**; read the linked chapter, draw its changing stat
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [547. Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Graph | Not Started |
-| [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Array, Divide and Conquer, Dynamic Programming | Not Started |
-| [198. House Robber](https://leetcode.com/problems/house-robber/) | Medium | Array, Dynamic Programming | Not Started |
-| [72. Edit Distance](https://leetcode.com/problems/edit-distance/) | Medium | String, Dynamic Programming | Not Started |
+| [416. Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium | Array, Dynamic Programming, Knapsack, 0-1 Knapsack | Not Started |
+| [213. House Robber II](https://leetcode.com/problems/house-robber-ii/) | Medium | Array, Dynamic Programming | Not Started |
+| [115. Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/) | Hard | String, Dynamic Programming | Not Started |
 
 Revision: day 23 notes/problems, day 21 notes/problems, day 17 notes/problems, day 10 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -370,9 +370,9 @@ Understand **Target sum.**; read the linked chapter, draw its changing state, an
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
 | [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array, Dynamic Programming | Not Started |
-| [322. Coin Change](https://leetcode.com/problems/coin-change/) | Medium | Breadth-First Search, Array, Dynamic Programming, Knapsack, Unbounded Knapsack | Not Started |
-| [91. Decode Ways](https://leetcode.com/problems/decode-ways/) | Medium | String, Dynamic Programming | Not Started |
-| [97. Interleaving String](https://leetcode.com/problems/interleaving-string/) | Medium | String, Dynamic Programming | Not Started |
+| [300. Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium | Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence | Not Started |
+| [62. Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | Math, Dynamic Programming, Combinatorics | Not Started |
+| [10. Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | Recursion, String, Dynamic Programming | Not Started |
 
 Revision: day 24 notes/problems, day 22 notes/problems, day 18 notes/problems, day 11 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -384,8 +384,8 @@ Understand **Trie versus HashMap.**; read the linked chapter, draw its changing 
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [10. Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | Recursion, String, Dynamic Programming | Not Started |
-| [211. Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | Medium | Depth-First Search, Design, Trie, String | Not Started |
+| [44. Wildcard Matching](https://leetcode.com/problems/wildcard-matching/) | Hard | Greedy, Recursion, String, Dynamic Programming | Not Started |
+| [212. Word Search II](https://leetcode.com/problems/word-search-ii/) | Hard | Trie, Array, String, Backtracking, Matrix | Not Started |
 
 Revision: day 25 notes/problems, day 23 notes/problems, day 19 notes/problems, day 12 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
@@ -397,22 +397,22 @@ Understand **Trie memory optimization.**; read the linked chapter, draw its chan
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [44. Wildcard Matching](https://leetcode.com/problems/wildcard-matching/) | Hard | Greedy, Recursion, String, Dynamic Programming | Not Started |
-| [208. Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | Medium | Design, Trie, Hash Table, String | Not Started |
-| [139. Word Break](https://leetcode.com/problems/word-break/) | Medium | Trie, Memoization, Array, Hash Table, String, Dynamic Programming, Brute-Force Search | Not Started |
+| [312. Burst Balloons](https://leetcode.com/problems/burst-balloons/) | Hard | Array, Dynamic Programming | Not Started |
+| [211. Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | Medium | Depth-First Search, Design, Trie, String | Not Started |
+| [338. Counting Bits](https://leetcode.com/problems/counting-bits/) | Easy | Bit Manipulation, Dynamic Programming | Not Started |
 
 Revision: day 26 notes/problems, day 24 notes/problems, day 20 notes/problems, day 13 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
 Expected outcome and completion: reproduce one correct method and trace without notes, explain an edge case, attempt the queue within available time, and set your own progress state honestly. Estimated time: 3–4 hours.
 
-## Day 28 — [dynamic programming](../19-dynamic-programming/README.md), [tries](../20-tries/README.md), [advanced data structures](../23-advanced-data-structures/README.md), [advanced algorithms](../24-advanced-algorithms/README.md)
+## Day 28 — [tries](../20-tries/README.md), [advanced data structures](../23-advanced-data-structures/README.md), [advanced algorithms](../24-advanced-algorithms/README.md)
 
 Understand **Offline query processing.**; read the linked chapter, draw its changing state, and implement the relevant operation with a normal and boundary test. Explain the invariant and derive time/auxiliary-space cost. Use [the coverage ledger](../TOPIC_COVERAGE_MATRIX.md) to find the exact lesson or its outstanding authoring status.
 
 | Candidate problem | Reported difficulty* | Topic signals | Attempt state |
 |---|---|---|---|
-| [312. Burst Balloons](https://leetcode.com/problems/burst-balloons/) | Hard | Array, Dynamic Programming | Not Started |
-| [212. Word Search II](https://leetcode.com/problems/word-search-ii/) | Hard | Trie, Array, String, Backtracking, Matrix | Not Started |
+| [208. Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | Medium | Design, Trie, Hash Table, String | Not Started |
+| [139. Word Break](https://leetcode.com/problems/word-break/) | Medium | Trie, Memoization, Array, Hash Table, String, Dynamic Programming, Brute-Force Search | Not Started |
 
 Revision: day 27 notes/problems, day 25 notes/problems, day 21 notes/problems, day 14 notes/problems. First-attempt assignment is distinct from a review link: repeated review does not increase unique counts.
 
