@@ -89,3 +89,15 @@ For each algorithm, state assumptions and a loop/recursion invariant; explain wh
 - [0/1 knapsack: two-dimensional state and descending one-row updates](02-zero-one-knapsack/README.md)
 
 [DpPatterns.java](examples/DpPatterns.java) and [independent subset-oracle tests](tests/DpPatternsChecks.java) cover the base recurrences. The remaining chapter inventory and extension exercises still require dedicated instruction and validation.
+
+## DP state and grid foundations
+
+- [From repeated recursion to a complete DP state](03-state-models/README.md)
+- [Fibonacci: literal recursion, top-down memoization and bottom-up tables](04-memo-tabulation/README.md)
+- [Space optimization and exact climbing-stairs counts](05-rolling-stairs/README.md)
+- [Frog energy and variable-jump stone crossing](06-frog-states/README.md)
+- [Two-dimensional grid states and obstacle path counts](07-grid-path-counts/README.md)
+- [Signed grid minimum path sums with exact arithmetic](08-grid-minimum-cost/README.md)
+- [Triangle and falling-path DP with distinct dependency frontiers](09-triangle-falling/README.md)
+
+[DpBasics.java](examples/DpBasics.java), [FrogCrossing.java](examples/FrogCrossing.java) and [DpGrids.java](examples/DpGrids.java) have standalone mains. Compile with Java17. Counts/signed grid costs use exact BigInteger; frog energy widens absolute differences and returns an immutable path. Both common frog variants are distinguished. [Exercises](EXERCISES.md) and separate [answers](SOLUTIONS.md) cover the derivations; remaining DP inventory still needs expansion.

@@ -21,3 +21,31 @@ For nonnegative integer weights and target≥0, initialize `reachable[0]=true`. 
 ## Validation evidence
 
 Executed the Java 17 source/target compiler fallback against `DpPatterns`, `DpExercises` and `DpExercisesChecks`, then ran the checks: **4,667 assertions passed across 500 generated extension cases**. This is local validation, not online judge acceptance. Supported table sizes remain bounded by Java allocation and numeric limits.
+
+## 3. State models
+
+F(n) returns one mathematical sequence value. Stairs S(n) counts ordered1/2-step sequences, so S0=1 while F0=0. Energy E(i) is minimum cost to i; crossing needs(index,lastJump). Knapsack F(i,c) needs suffix and capacity: one weight3/profit5 item returns0 at capacity2 but5 at3, disproving index-only caching. Pick/not-pick alternatives are complete because every subset either includes the item or excludes it.
+
+## 4. Fibonacci methods
+
+F6=8. Memo stores F0=0,F1=1,F2=1,F3=2,F4=3,F5=5,F6=8 and reuses repeated dependencies; a literal call tree repeats F4/F3/F2. Table visits seven states once. Null distinguishes uncomputed from valid cached0. F100=354224848179261915075 requires more than long. Literal35/memo512 are educational caps; exact arithmetic does not remove stack/runtime/memory constraints.
+
+## 5. Rolling stairs
+
+Before i, Fibonacci pair(a,b)=(F(i),F(i+1)); compute next before replacing a or the recurrence reads the wrong pair. Ordered climbs with d double steps and n−2d single steps have n−d total pieces, withC(n−d,d) double-step positions. Summing d gives n5:1+4+3=8. Rolling keeps the value frontier, not a full parent history, so it cannot directly emit one route without extra information/recomputation. Constant BigInteger references still contain growing bit payload.
+
+## 6. Frog variants
+
+Energy costs[0,20,30,30]: index3 chooses predecessor1 because20+|20−30|=30 versus30+|20−40|=50. Witness[0,1,3] is valid. MIN→MAX costs4294967295 after widening. Crossing witness indices[0,1,2,3,5,6,7] means coordinates0,1,3,5,8,12,17 and jumps1,2,2,3,4,5. Last-jump state controls next legal lengths, so reaching the same stone via another jump is not equivalent. Witness tie order is unspecified; validate legality rather than requiring one arbitrary path.
+
+## 7. Grid counts
+
+Open-center-blocked3×3 rows are[1,1,1],[1,0,1],[1,1,2]. Blocked cells reset prior-row values to0 before any left addition. Blocked start yields all0; open1×1 has one empty-move route; a zero dimension has no cells/source/goal and count0. Conceptual state still has two coordinates even when the live frontier is a one-dimensional array. Open3×7 chooses2 down positions among8 moves,28 routes.
+
+## 8. Grid costs
+
+Rows of prefix costs are[1,4,5],[2,7,6],[6,8,7]. Endpoint cost1 adds to min6/8, giving7. Singleton−5 is a required path of cost−5, not an optional empty selection0. AllMAX2×2 paths contain three cells, exact27670116110564327421. Empty Optional means no cells/path, while Optional0 could be a valid signed zero-sum path. Right/down topology prevents negative cycles.
+
+## 9. Triangle and falling
+
+Triangle bottom[4,1,8,3] becomes[7,6,10], then[9,10], then11. Left-to-right keeps lower-row indices c/c+1 untouched until used. Falling top[2,1,3] becomes[7,6,5], then[13,13,14], minimum13. Updating that row in place would overwrite a prior-row left neighbor needed by the next cell; use a new row. One-column twoMIN values sum exactly−18446744073709551616. Both require full paths despite negative values.

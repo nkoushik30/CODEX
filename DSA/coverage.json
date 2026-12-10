@@ -5801,15 +5801,11 @@
       "topic_id": "19-01",
       "topic": "Overlapping subproblems.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/03-state-models/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5817,15 +5813,11 @@
       "topic_id": "19-02",
       "topic": "Optimal substructure.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/03-state-models/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5833,15 +5825,11 @@
       "topic_id": "19-03",
       "topic": "State definition.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/03-state-models/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5849,15 +5837,11 @@
       "topic_id": "19-04",
       "topic": "State transitions.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/03-state-models/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5865,15 +5849,11 @@
       "topic_id": "19-05",
       "topic": "Base cases.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/03-state-models/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5881,15 +5861,11 @@
       "topic_id": "19-06",
       "topic": "Memoization.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/04-memo-tabulation/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5897,15 +5873,11 @@
       "topic_id": "19-07",
       "topic": "Tabulation.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/04-memo-tabulation/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5913,15 +5885,11 @@
       "topic_id": "19-08",
       "topic": "Space optimization.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/05-rolling-stairs/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5929,15 +5897,11 @@
       "topic_id": "19-09",
       "topic": "Recursion to DP conversion.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/04-memo-tabulation/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5945,15 +5909,14 @@
       "topic_id": "19-10",
       "topic": "Pick and not-pick technique.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/03-state-models/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
+      ],
+      "related_lessons": [
+        "19-dynamic-programming/02-zero-one-knapsack/README.md"
       ]
     },
     {
@@ -5961,15 +5924,11 @@
       "topic_id": "19-11",
       "topic": "One-dimensional DP.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/04-memo-tabulation/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -5977,15 +5936,11 @@
       "topic_id": "19-12",
       "topic": "Two-dimensional DP.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/07-grid-path-counts/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -6009,15 +5964,11 @@
       "topic_id": "19-14",
       "topic": "Fibonacci.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/04-memo-tabulation/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -6025,15 +5976,11 @@
       "topic_id": "19-15",
       "topic": "Climbing stairs.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/05-rolling-stairs/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -6041,15 +5988,11 @@
       "topic_id": "19-16",
       "topic": "Frog jump.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/06-frog-states/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -6070,15 +6013,11 @@
       "topic_id": "19-18",
       "topic": "Grid path problems.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/07-grid-path-counts/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -6086,15 +6025,11 @@
       "topic_id": "19-19",
       "topic": "Minimum path sum.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/08-grid-minimum-cost/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -6102,15 +6037,11 @@
       "topic_id": "19-20",
       "topic": "Unique paths.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/07-grid-path-counts/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -6118,15 +6049,11 @@
       "topic_id": "19-21",
       "topic": "Triangle DP.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/09-triangle-falling/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -6134,15 +6061,11 @@
       "topic_id": "19-22",
       "topic": "Falling path sum.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/09-triangle-falling/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {

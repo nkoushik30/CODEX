@@ -11516,6 +11516,24 @@
       "header_sha256": "0dc30dc97a492df4fe84e0a6e0b239e291b4cd803b5838b648529bf2b9df5c42"
     },
     {
+      "id": 931,
+      "title": "Minimum Falling Path Sum",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/minimum-falling-path-sum/",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Matrix"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0900-0999/0931.Minimum%20Falling%20Path%20Sum/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-10",
+      "header_sha256": "fe437ba55e59ef554241073bb46abd8ffcf780ce235516a0f365f8137a154061"
+    },
+    {
       "id": 934,
       "title": "Shortest Bridge",
       "difficulty": "Medium",

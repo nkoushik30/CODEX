@@ -453,5 +453,29 @@
     "http_status": 200,
     "bytes": 15323,
     "sha256": "10446c13f311d5accf9b2cf986f7c121b002c3e0f32bdf5dc411f6d9f963fb8d"
+  },
+  {
+    "label": "CP intro-to-dp.md",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/dynamic_programming/intro-to-dp.md",
+    "checked": "2026-12-10",
+    "http_status": 200,
+    "bytes": 10249,
+    "sha256": "0890c70734005cd203a0a4cec1955a16160a6230242232f24bfb19a8cb9c36d4"
+  },
+  {
+    "label": "CP knapsack.md",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/dynamic_programming/knapsack.md",
+    "checked": "2026-12-10",
+    "http_status": 200,
+    "bytes": 9590,
+    "sha256": "c0758464d76f20f2325f9bb314d001f03fad8e4bf3206d597f13c16f0a2f2971"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0900-0999/0931.Minimum%20Falling%20Path%20Sum/README_EN.md",
+    "checked": "2026-12-10",
+    "http_status": 200,
+    "bytes_read": 5000,
+    "sha256_of_read_bytes": "b8ce75e3d7a5db549ba0d3f8fcedade5acaff653689a7b90cbbf4aab35ab3c04",
+    "scope": "first5000bytes; metadata header only; not official verification"
   }
 ]

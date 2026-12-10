@@ -76,3 +76,7 @@ Retrieved/read pinned CP-Algorithms SCC/Kosaraju, bridge-searching, cutpoints an
 ## Residual flow and matching cross-checks
 
 Retrieved/read pinned CP-Algorithms Ford–Fulkerson/Edmonds–Karp, Dinic and Kuhn matching articles on2026-12-09;58actual [receipts](research/source-checks.json) now record research. Original GraphFlows uses separate paired residual arcs for parallel/antiparallel input, iterative searches/blocking paths, checked long residuals, BigInteger total/cut and an explicit augmentation cap. Its matching implementation is a Dinic unit-capacity reduction, not a copied Kuhn routine. A* uses a proved consistent-potential transformation to nonnegative Dijkstra; Held–Karp uses original exact subset DP and permutation-oracle validation. No additional unrecorded A*/TSP source retrieval is claimed.
+
+## DP states and update direction
+
+Retrieved/read pinned CP-Algorithms DP introduction and knapsack on2026-12-10; [receipts](research/source-checks.json) record exact sources. They motivate repeated-state sharing and distinguish descending0/1 from ascending unlimited-capacity updates. Original Java examples use exact BigInteger counts/costs, explicit recursive teaching caps, both frog variants and separate signed grid/triangle/falling contracts. Independent tiling-combination, route-tree and exhaustive obstacle models validate behavior instead of copying the recurrence as an oracle.931 metadata was extracted from the first5000 bytes of a pinned doocs secondary page; title/difficulty/tags are secondary, official/access/premium remain unverified.

@@ -1,0 +1,2 @@
+import java.util.*;
+public final class JudgeChecks {public static void main(String[] args){Solution s=new Solution();if(s.climbStairs(5)!=8||s.climbStairs(0)!=1||s.climbStairs(45)!=1836311903)throw new AssertionError();boolean caught=false;try{s.climbStairs(46);}catch(ArithmeticException expected){caught=true;}if(!caught)throw new AssertionError();System.out.println("DP foundation adapter 70 interface checks passed");}}
