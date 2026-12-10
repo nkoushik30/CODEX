@@ -1,0 +1,26 @@
+# Glossary
+
+- **Asset:** something valuable that requires protection.
+- **Attack surface:** reachable interfaces, identities, services and dependencies that could be exposed to threats.
+- **Authentication:** establishing an identity claim.
+- **Authorization:** deciding what an authenticated identity may do.
+- **Availability:** timely, reliable access to a system or information.
+- **CIA triad:** confidentiality, integrity and availability.
+- **Control:** administrative, technical or physical measure that modifies risk.
+- **CVE:** identifier for a publicly disclosed vulnerability record.
+- **CWE:** taxonomy of software and hardware weakness types.
+- **CVSS:** framework for communicating vulnerability severity; not a complete business risk score.
+- **DLP:** controls for detecting or limiting unauthorized movement of sensitive data.
+- **EDR:** endpoint detection and response capability that collects host telemetry and supports investigation/response.
+- **Exploit:** a method or condition that takes advantage of a vulnerability; the term does not imply authorization.
+- **IOC:** observable indicator associated with possible malicious activity; context and freshness matter.
+- **Least privilege:** granting only necessary authority for the required task and time.
+- **MFA:** authentication using more than one factor category; phishing resistance varies by method.
+- **NDR:** network detection and response based on network telemetry and analysis.
+- **Risk:** potential for adverse impact, assessed in context of likelihood, consequence and uncertainty.
+- **SIEM:** platform for collecting and analyzing security events across sources.
+- **SOAR:** automation and orchestration supporting security workflows under controlled permissions.
+- **Threat:** potential cause of harm to an asset.
+- **Threat model:** structured view of assets, actors, trust boundaries, threats and controls.
+- **Vulnerability:** weakness that can be exploited or otherwise contribute to harm.
+- **Zero Trust:** architecture approach that continuously evaluates access based on identity, context and policy rather than assuming trust from network location.
