@@ -12,3 +12,7 @@ Snapshot: 2026-12-08.
 - Validation: Markdown links checked; Bash sample syntax/runtime passed. No builds/AWS resources were run.
 
 All phases remain incomplete.
+
+## Networking addendum — 2026-12-10
+
+Seven dedicated foundation networking chapters now include ports, computer network foundations and cloud/container path explanations. The [networking coverage review](01-engineering-foundations/networking/NETWORKING-COVERAGE.md) records exact scope and remaining advanced depth. A second networking lab has separate expected reasoning and has not been executed. No other phase completion status is promoted by this addition.

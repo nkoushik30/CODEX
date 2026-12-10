@@ -78,3 +78,15 @@ Practice address allocation with the [CIDR challenge](practical-tasks/task-04-ci
 
 
 Distinguish packet filtering, address translation and proxying in [chapter 04](chapters/04-firewalls-nat-and-proxies.md).
+
+## Complete networking reading index
+
+1. [IP addressing, subnetting and routing](chapters/01-ip-addressing-and-routing.md)
+2. [DNS, TCP, HTTP and TLS](chapters/02-dns-tcp-http-and-tls.md)
+3. [Network diagnostic tools](chapters/03-network-diagnostic-tools.md)
+4. [Firewalls, NAT and proxies](chapters/04-firewalls-nat-and-proxies.md)
+5. [Computer network ports: ranges, common services and troubleshooting](chapters/05-computer-network-ports.md)
+6. [Computer networking foundations: LAN, IPv6, ICMP, MTU and transport](chapters/06-computer-network-fundamentals.md)
+7. [Docker, Kubernetes and AWS traffic paths](chapters/07-cloud-container-network-paths.md)
+
+[Coverage review and remaining depth boundaries](NETWORKING-COVERAGE.md) · [Local ports/five-tuples lab](labs/lab-02/README.md) · [Separate lab answers](labs/lab-02/SOLUTION.md). Added2026-12-10; new lab unexecuted and live references blocked by proxy403.

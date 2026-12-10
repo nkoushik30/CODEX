@@ -25,3 +25,7 @@ At each checkpoint, keep a short command log with expected and observed output. 
 ## Phase assessment
 
 Given a local web service that fails to start, show how you would inspect its exit status, service logs, listening sockets, DNS/route path and recent source/config changes. Explain what each observation proves and what it does not prove. Then make a reviewed fix and demonstrate a rollback.
+
+### Networking additions
+
+Read the [ports reference](networking/chapters/05-computer-network-ports.md), [computer network fundamentals](networking/chapters/06-computer-network-fundamentals.md) and [cloud/container traffic paths](networking/chapters/07-cloud-container-network-paths.md). Practice using the [local port lab](networking/labs/lab-02/README.md). See the [coverage matrix](networking/NETWORKING-COVERAGE.md) for depth and source-verification limits.

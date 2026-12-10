@@ -63,3 +63,7 @@ This is an evolving handbook. Phase 1 has dedicated learning guides for Linux, n
 - [Phase 14: Interview preparation](14-interview-preparation/README.md)
 
 Detailed generation progress: [CONTENT-GENERATION-STATUS.md](CONTENT-GENERATION-STATUS.md).
+
+## Computer networking and ports
+
+The [networking module](01-engineering-foundations/networking/README.md) now includes a dedicated [computer network port reference](01-engineering-foundations/networking/chapters/05-computer-network-ports.md), expanded link/IPv6/transport fundamentals, Docker/Kubernetes/AWS path examples and a local lab with separate answers. The [coverage review](01-engineering-foundations/networking/NETWORKING-COVERAGE.md) distinguishes existing coverage, new additions and advanced topics still taught only at an introductory level. This networking update does not mark other incomplete handbook phases complete.

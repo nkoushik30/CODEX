@@ -21,3 +21,7 @@ Batch validated on 2026-12-08; this batch added two web/data chapters and one re
 | Completed phases | 0 |
 
 The process and permission labs were documented but not executed against system services or production files. See [content status](CONTENT-GENERATION-STATUS.md) for limitations and next file.
+
+## Documentation review — networking, 2026-12-10
+
+Reviewed existing networking/IP/DNS/transport/firewall chapters and AWS/container/orchestration overviews. Added port reference, expanded computer networking concepts, cloud/container traffic examples, coverage map and local lab with separate solutions. Reviewed the new examples as documentation; no tests, lab commands, network scans, resource provisioning, firewall/cluster changes or runtime checks were executed. Source fetch attempts for IANA/RFC/Docker/Kubernetes/AWS all returned HTTP tunnel403; receipts are stored under networking/research. Default ports and provider/version behavior remain explicitly subject to actual deployment configuration. Existing checks elsewhere in this report are historical and do not validate this update.

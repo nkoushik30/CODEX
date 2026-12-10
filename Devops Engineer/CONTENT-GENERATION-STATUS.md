@@ -37,3 +37,7 @@ Status is file-based for 2026-12-08. `Partial` means material exists but does no
 Network requests to systemd and Linux manual pages returned HTTP tunnel 403 in this batch. Source URLs are present in the chapter but have not been fetched or cross-checked for current version-specific behavior. No AWS resources were provisioned.
 
 ## Next file: `03-aws-cloud-engineering/chapters/01-aws-accounts-regions-and-shared-responsibility.md`. Continue with web/application fundamentals; do not mark a phase complete based on its overview.
+
+## Networking coverage addition — 2026-12-10
+
+Reviewed actual foundation networking, VPC, Docker and orchestration material. Added three detailed chapters: computer network ports; LAN/IPv6/ICMP/MTU/transport foundations; container/Kubernetes/AWS paths. Added a loopback-only local lab and separate manual answers, a [coverage review](01-engineering-foundations/networking/NETWORKING-COVERAGE.md), and source-request receipts. New lab unexecuted; five primary-source fetches blocked by proxy403. Advanced vendor routing/CNI/mesh deployment remains outside the new chapters’ implementation depth. Other phases retain their existing incomplete status.

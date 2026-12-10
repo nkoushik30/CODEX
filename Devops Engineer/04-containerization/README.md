@@ -24,3 +24,7 @@ Build a simple web app image, inspect its layers and user, run it with a localho
 ## References
 
 Docker docs: <https://docs.docker.com/> · OCI image spec: <https://github.com/opencontainers/image-spec> · ECR docs: <https://docs.aws.amazon.com/AmazonECR/latest/userguide/>
+
+## Networking deep dive
+
+[Docker bridge, namespaces, EXPOSE and published ports](../01-engineering-foundations/networking/chapters/07-cloud-container-network-paths.md) · [Port reference](../01-engineering-foundations/networking/chapters/05-computer-network-ports.md).

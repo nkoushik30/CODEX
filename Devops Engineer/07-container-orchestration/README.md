@@ -17,3 +17,7 @@ Use kind or minikube to deploy a sample, inspect events/logs, break a readiness 
 ## References
 
 Kubernetes: <https://kubernetes.io/docs/> · EKS: <https://docs.aws.amazon.com/eks/latest/userguide/> · ECS: <https://docs.aws.amazon.com/AmazonECS/latest/developerguide/>
+
+## Networking deep dive
+
+[Pod/Service ports, CNI, EndpointSlices and NetworkPolicy](../01-engineering-foundations/networking/chapters/07-cloud-container-network-paths.md) · [Port reference](../01-engineering-foundations/networking/chapters/05-computer-network-ports.md).
