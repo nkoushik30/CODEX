@@ -73,3 +73,17 @@ For local49 summary the normal trace in F produces three equivalence classes. Ha
 Prove equal-key iff equal-multiset, then prove ordering separately. Java map/key contracts are supported by [OpenJDK receipts](../../research/source-checks.json), retrieved2026-12-09. Canonicalization and explanation are original.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Answers](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Array, Hash Table, String, Sorting | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#49) | Not Started |
+| [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Table | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#1) | Not Started |
+| [15. 3Sum](https://leetcode.com/problems/3sum/) | Medium | Array, Two Pointers, Sorting | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#15) | Not Started |
+
+[Previous lesson](../05-prefix-relations/README.md) · [Next lesson](../07-consecutive-runs/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

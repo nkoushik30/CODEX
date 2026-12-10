@@ -69,3 +69,17 @@ Why can a popped candidate never return? The newer/closer dominator handles ever
 Rebuild the candidate-dominance proof rather than memorize four inequalities. CP minimum-stack/queue and OpenJDK ArrayDeque snapshots were retrieved/read; [receipts](../../research/source-checks.json). Nearest implementations, brute-force tests and traces here are original.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Separate answers](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | Stack, Array, Monotonic Stack | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#739) | Not Started |
+| [496. Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | Stack, Array, Hash Table, Monotonic Stack | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#496) | Not Started |
+| [901. Online Stock Span](https://leetcode.com/problems/online-stock-span/) | Medium | Stack, Design, Data Stream, Monotonic Stack | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#901) | Not Started |
+
+[Previous lesson](../03-expressions/README.md) · [Next lesson](../05-rectangles/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

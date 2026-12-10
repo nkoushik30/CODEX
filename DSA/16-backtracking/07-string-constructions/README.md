@@ -71,3 +71,17 @@ Can the empty string be a partition piece? No; only the whole empty input has an
 Original explanations, proofs and local implementations. [Reference receipts](../../research/source-checks.json) record actual retrievals; the Java collection contracts used by the code are shared references. No online acceptance or official LeetCode metadata verification is claimed. Output snapshots survive rollback because strings are immutable and nested lists are copied.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Separate answers](../SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [22. Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | String, Dynamic Programming, Backtracking, Parentheses | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#22) | Not Started |
+| [131. Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | Medium | String, Dynamic Programming, Backtracking | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#131) | Not Started |
+| [46. Permutations](https://leetcode.com/problems/permutations/) | Medium | Array, Backtracking | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#46) | Not Started |
+
+[Previous lesson](../06-maze-word-search/README.md) · [Next lesson](../08-graph-constraints-bound/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

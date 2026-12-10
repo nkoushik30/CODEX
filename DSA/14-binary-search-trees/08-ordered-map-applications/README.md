@@ -68,3 +68,17 @@ Why TreeMap instead of HashMap? Ordered navigation is required. Does floorEntry(
 Actual Java17 OrderedApplicationChecks passed86,102assertions. Pinned OpenJDK TreeMap source/docs were previously retrieved/read;[receipts](../../research/source-checks.json). Examples/proofs/oracles are original. No online acceptance is claimed.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Separate answers](../SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [235. Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree, Lowest Common Ancestor, Binary Lifting | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#235) | Not Started |
+| [98. Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#98) | Not Started |
+| [230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#230) | Not Started |
+
+[Previous lesson](../07-treaps/README.md) · [Next lesson](../../15-heaps/01-array-heap-mechanics/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

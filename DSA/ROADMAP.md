@@ -13,4 +13,4 @@ Follow Chapters 00–26 in order; array/string techniques feed hashing, pointers
 | Extensions | 20–24 | Apply tries, bits, math and selected advanced algorithms; identify optional topics. |
 | Interview readiness | 25–26 | Solve mixed problems under time and explain tradeoffs cleanly. |
 
-See [generation plan](GENERATION_PLAN.md) and [topic matrix](TOPIC_COVERAGE_MATRIX.md) for per-topic status. Stages are not marked finished until examples and checks are present.
+See [generation plan](GENERATION_PLAN.md) and [topic matrix](TOPIC_COVERAGE_MATRIX.md) for per-topic status. All required instructional entries are generated. Learner mastery remains independently tracked; newly generated code has skipped execution status under the user’s instruction.

@@ -67,3 +67,33 @@ GraphCore is an immutable directed/undirected multigraph with explicit edge IDs,
 - [Algorithm selection by objective and constraints](21-algorithm-selection/README.md)
 
 [GraphFlows.java](examples/GraphFlows.java) is standalone. [GraphOptimization.java](examples/GraphOptimization.java) uses GraphCore. Flow exposes exact total/per-edge/cut witnesses and configured augmentation exceptions; self-loops reject and parallel/antiparallel capacities remain separate. Matching is a unit-capacity reduction with a cover witness. A* requires globally consistent h; exact TSP is capped at18 vertices. The chapter now has base lessons for its complete55-topic inventory, subject to final per-topic depth/reference/practice/editorial audit.
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Bellman–Ford](01-bellman-ford/README.md)
+- [Floyd–Warshall](02-floyd-warshall/README.md)
+- [0–1 BFS](03-zero-one-bfs/README.md)
+- [Minimum spanning forests: Kruskal and Prim](04-minimum-spanning-forests/README.md)
+- [Graph terminology and immutable multigraph construction](05-model-construction/README.md)
+- [FIFO distances and recursive-style iterative DFS](06-bfs-dfs/README.md)
+- [Components, multigraph cycles and bipartite coloring](07-components-cycles-coloring/README.md)
+- [Kahn indegrees and DFS reverse postorder](08-topological-order/README.md)
+- [Exact DAG paths, heap Dijkstra and negative-weight boundaries](09-exact-weighted-paths/README.md)
+- [Flood fill, islands and multisource grid distances](10-grid-graphs/README.md)
+- [Bidirectional BFS with complete layers and reverse edges](11-bidirectional-bfs/README.md)
+- [Disjoint sets with rank, size and full path compression](12-dsu/README.md)
+- [Strong components: Kosaraju and iterative Tarjan](13-strong-components/README.md)
+- [Undirected bridges and articulation points with edge IDs](14-bridges-articulation/README.md)
+- [Euler trails and Hierholzer with explicit edge witnesses](15-euler-trails/README.md)
+- [Functional graphs: tails, cycles and long successor jumps](16-functional-graphs/README.md)
+- [Flow fundamentals, Ford–Fulkerson and Edmonds–Karp](17-residual-flow/README.md)
+- [Dinic blocking flows and bipartite matching with a cover witness](18-dinic-matching/README.md)
+- [A* with checked consistent potentials and exact costs](19-a-star/README.md)
+- [Exact Traveling Salesman cycles with Held–Karp subset DP](20-traveling-salesman/README.md)
+- [Selecting graph algorithms from constraints and objectives](21-algorithm-selection/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

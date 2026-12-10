@@ -40,3 +40,20 @@ The [full validator](../scripts/README.md) also runs canonical cyclic tests, now
 Nine reference snapshots retrieved/read2026-12-09: pinned Princeton Quick/Quick3way/Merge/Heap and OpenJDK17 Arrays/DualPivotQuicksort/TimSort/List/Collections. [Unique receipts](../research/source-checks.json), [research limits](../REFERENCES.md). Specification stability is distinguished from version-specific algorithms. Code/proofs/traces/diagrams are original. Official LeetCode metadata/access/online acceptance remain unverified.
 
 [Previous: searching](../07-searching/README.md) · [Handbook](../README.md) · [Next: recursion](../09-recursion-divide-conquer/README.md)
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Bubble, selection, insertion and halving-gap Shell sort](01-elementary-shell/README.md)
+- [Merge sort, observable stability, workspace and adaptation](02-merge-stability/README.md)
+- [Quicksort, Lomuto/Hoare/three-way partitions and random pivots](03-quick-partitions/README.md)
+- [Heap sort and constant-workspace worst-case bounds](04-heap-sort/README.md)
+- [Counting, signed radix and bounded-domain bucket sorting](05-distribution-sorts/README.md)
+- [Merge-based inversion and reverse-pair counting](06-order-pair-counts/README.md)
+- [Java sorting APIs, comparators, stability and algorithm choice](07-java-selection/README.md)
+- [Cyclic placement as a bounded-domain sorting pattern](08-cyclic-patterns/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

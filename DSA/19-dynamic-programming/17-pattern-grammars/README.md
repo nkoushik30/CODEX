@@ -69,3 +69,17 @@ Why regex skip2? Both atom and its quantifier disappear for zero repeats. Why gl
 Original recurrence proofs, raw-unit contracts and Java17 implementations. Shared [DP/reference notes](../../REFERENCES.md) and actual [retrieval receipts](../../research/source-checks.json) distinguish retrieved material from original derivations. Independent mask, interval, edit-tree, repeat-expansion and cut-mask oracles validate local behavior. No official LeetCode verification/online acceptance is claimed.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Separate answers](../SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [10. Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | Recursion, String, Dynamic Programming | Must Do | 65 min | [Three prompts](../../PRACTICE_HINTS.md#10) | Not Started |
+| [44. Wildcard Matching](https://leetcode.com/problems/wildcard-matching/) | Hard | Greedy, Recursion, String, Dynamic Programming | Must Do | 65 min | [Three prompts](../../PRACTICE_HINTS.md#44) | Not Started |
+| [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array, Dynamic Programming | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#121) | Not Started |
+
+[Previous lesson](../16-edit-subsequence-counts/README.md) · [Next lesson](../18-palindrome-dp/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

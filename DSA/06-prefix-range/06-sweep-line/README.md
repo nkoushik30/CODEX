@@ -67,3 +67,17 @@ Why group ties? Half-open activity changes by the net boundary event. Why BigInt
 Trace coverage before applying the current delta and peak after the grouped delta. CP segment-union source retrieved2026-12-09, pinned revision9392ad98aabadd2bc2feab65b91881918dfe560e; [receipt](../../research/source-checks.json). Java/diagram/traces are original.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [1094. Car Pooling](https://leetcode.com/problems/car-pooling/) | Medium | Array, Prefix Sum, Sorting, Simulation, Heap (Priority Queue) | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#1094) | Not Started |
+| [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Array, Prefix Sum | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#238) | Not Started |
+| [724. Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array, Prefix Sum | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#724) | Not Started |
+
+[Previous lesson](../05-search-hashing/README.md) · [Next lesson](../../07-searching/01-bounds-invariants/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

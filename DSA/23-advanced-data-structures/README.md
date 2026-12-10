@@ -74,3 +74,27 @@ For each algorithm, state assumptions and a loop/recursion invariant; explain wh
 - [Centroid decomposition and nearest activated vertices](15-centroid/README.md)
 
 Suffix construction bounds are explicit: comparison-sort doubling is O(n log² n), and the educational compressed suffix tree uses quadratic suffix insertion, not Ukkonen. [Suffix source](examples/SuffixStructures.java) · [Ordered/Bloom source](examples/OrderedProbabilistic.java) · [Tree decompositions](examples/TreeDecompositions.java). TreeDecompositions.java depends on RangeStructures.java.
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Fenwick tree / binary indexed tree](01-fenwick-bit/README.md)
+- [Segment trees, sum/min/max and lazy addition](02-segment-lazy/README.md)
+- [Persistent segment trees and immutable versions](03-persistent-sums/README.md)
+- [Static sparse tables and idempotent range queries](04-sparse-table/README.md)
+- [Square root decomposition](05-sqrt-decomposition/README.md)
+- [Coordinate compression and Mo’s offline distinct queries](06-mo-compression/README.md)
+- [Disjoint sets: representatives and amortized cost](07-disjoint-sets/README.md)
+- [Ordered sets, Java multisets and treaps](08-ordered-multiset-treap/README.md)
+- [Augmented AVL interval trees](09-interval-tree/README.md)
+- [Suffix arrays, doubling ranks and LCP](10-suffix-array/README.md)
+- [Suffix trees through explicit compressed insertion](11-suffix-tree/README.md)
+- [Suffix automata, clones and end-position classes](12-suffix-automaton/README.md)
+- [Bloom filters and one-sided membership errors](13-bloom-filter/README.md)
+- [Heavy-light decomposition for tree paths and subtrees](14-heavy-light/README.md)
+- [Centroid decomposition and nearest activated vertices](15-centroid/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

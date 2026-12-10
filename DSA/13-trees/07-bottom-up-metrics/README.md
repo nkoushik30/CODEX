@@ -82,3 +82,19 @@ Why minimum depth special-cases a missing child? A root-to-leaf path must reach 
 Reconstruct the five recurrences and prove each by partitioning cases. [TreeMetricChecks.java](../tests/TreeMetricChecks.java) passed18,016checks:random trees compare graph all-pairs paths/diameters and BFS depth layers,independent recursive small-tree balance,extreme values,ownership rejection and an iterative20000-node all-negative chain. Existing postorder dependency lessons and pinned Java IdentityHashMap/ArrayDeque references are in[receipts](../../research/source-checks.json). Recurrences/code/oracles are original;no online acceptance is claimed.
 
 [Chapter](../README.md) · [Exercises](../METRIC_EXERCISES.md) · [Answers](../METRIC_SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [110. Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy | Tree, Depth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#110) | Not Started |
+| [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#104) | Not Started |
+| [124. Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard | Tree, Depth-First Search, Dynamic Programming, Binary Tree, Tree DP | Must Do | 65 min | [Three prompts](../../PRACTICE_HINTS.md#124) | Not Started |
+| [543. Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Easy | Tree, Depth-First Search, Binary Tree, Tree DP | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#543) | Not Started |
+| [111. Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#111) | Not Started |
+
+[Previous lesson](../06-level-order-traversal/README.md) · [Next lesson](../08-morris-traversal/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

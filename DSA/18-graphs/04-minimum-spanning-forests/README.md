@@ -116,3 +116,17 @@ Remember safe cut edges, component count decreasing on each successful union, an
 [CP-Algorithms Kruskal source, pinned revision](https://github.com/cp-algorithms/cp-algorithms/blob/9392ad98aabadd2bc2feab65b91881918dfe560e/src/graph/mst_kruskal.md) was retrieved and read on 2026-12-09. Its algorithm and cut-property discussion were used for cross-checking; the explanations, Java implementation and tests here were written for this handbook. [Research receipts](../../research/source-checks.json) contain source hashes.
 
 [Previous: graph overview](../README.md) · [Chapter home](../README.md) · [Main handbook](../../README.md) · [Next: graph practice](../PROBLEMS.md) · [Practice problems](../PROBLEMS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [733. Flood Fill](https://leetcode.com/problems/flood-fill/) | Easy | Depth-First Search, Breadth-First Search, Array, Matrix | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#733) | Not Started |
+| [200. Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Array, Matrix | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#200) | Not Started |
+| [133. Clone Graph](https://leetcode.com/problems/clone-graph/) | Medium | Depth-First Search, Breadth-First Search, Graph, Hash Table | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#133) | Not Started |
+
+[Previous lesson](../03-zero-one-bfs/README.md) · [Next lesson](../05-model-construction/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

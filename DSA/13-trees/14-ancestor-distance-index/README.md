@@ -70,3 +70,17 @@ Why align first? Equal depths permit synchronized jumps below the common ancesto
 Retrieved/read pinned CP-Algorithms binary lifting on2026-12-09. It supports both ancestor tests and depth-alignment variants. The Java snapshot/iterative construction is original. TreeIndexChecks passed771,293 independent assertions. [Receipt](../../research/source-checks.json), [references](../../REFERENCES.md). No online acceptance is claimed.
 
 [Chapter](../README.md) · [Exercises](../RELATION_EXERCISES.md) · [Separate answers](../RELATION_SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [236. Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | Medium | Tree, Depth-First Search, Binary Tree, Lowest Common Ancestor, Binary Lifting | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#236) | Not Started |
+| [2385. Amount of Time for Binary Tree to Be Infected](https://leetcode.com/problems/amount-of-time-for-binary-tree-to-be-infected) | Medium | Tree, Depth-First Search, Breadth-First Search, Hash Table, Binary Tree | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#2385) | Not Started |
+| [863. All Nodes Distance K in Binary Tree](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree) | Medium | Tree, Depth-First Search, Breadth-First Search, Hash Table, Binary Tree | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#863) | Not Started |
+
+[Previous lesson](../13-tree-transformations/README.md) · [Next lesson](../15-euler-binary-lifting/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

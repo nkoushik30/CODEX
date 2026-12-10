@@ -72,3 +72,18 @@ Why endpoint precheck? Establish feasibility existence under monotonicity. Why u
 Derive decision, monotonicity, bounds, direction and checker complexity. CP binary-search-on-answer reference retrieved2026-12-09; [receipt](../../research/source-checks.json). Concrete greedy proofs/code are original.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [875. Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Medium | Array, Binary Search | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#875) | Not Started |
+| [1011. Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) | Medium | Array, Binary Search | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#1011) | Not Started |
+| [410. Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/) | Hard | Greedy, Array, Binary Search, Dynamic Programming, Prefix Sum | Must Do | 65 min | [Three prompts](../../PRACTICE_HINTS.md#410) | Not Started |
+| [1552. Magnetic Force Between Two Balls](https://leetcode.com/problems/magnetic-force-between-two-balls/) | Medium | Array, Binary Search, Sorting | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#1552) | Not Started |
+
+[Previous lesson](../03-peaks-ternary/README.md) · [Next lesson](../05-sqrt-exponential/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

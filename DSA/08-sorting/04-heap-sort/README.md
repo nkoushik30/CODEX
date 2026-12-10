@@ -69,3 +69,17 @@ Why max heap for ascending? Extract largest into the rightmost open slot. Why bu
 Separate heap-prefix and sorted-suffix invariants. Princeton Heap and OpenJDK fallback source retrieved2026-12-09; [receipts](../../research/source-checks.json). Our0-based implementation/proof is original.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [912. Sort an Array](https://leetcode.com/problems/sort-an-array/) | Medium | Array, Divide and Conquer, Bucket Sort, Counting Sort, Radix Sort, Sorting, Heap (Priority Queue), Merge Sort | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#912) | Not Started |
+| [169. Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array, Hash Table, Divide and Conquer, Counting, Sorting, Boyer-Moore Voting | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#169) | Not Started |
+| [56. Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | Array, Sorting, Quick Sort | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#56) | Not Started |
+
+[Previous lesson](../03-quick-partitions/README.md) · [Next lesson](../05-distribution-sorts/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

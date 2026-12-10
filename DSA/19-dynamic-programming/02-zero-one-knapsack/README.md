@@ -100,3 +100,17 @@ Define F(i,c), start with empty-selection base zero, branch skip/take-if-fit, ad
 References: [CP-Algorithms knapsack overview](https://cp-algorithms.com/dynamic_programming/knapsack.html) is a further research target, not yet retrieved in this batch; [research status](../../REFERENCES.md).
 
 [Previous: House Robber](../01-house-robber/README.md) · [Chapter home](../README.md) · [Main handbook](../../README.md) · [Next: problem collection](../PROBLEMS.md) · [Practice](../PROBLEMS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array, Dynamic Programming | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#121) | Not Started |
+| [70. Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Memoization, Math, Dynamic Programming | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#70) | Not Started |
+| [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Array, Divide and Conquer, Dynamic Programming | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#53) | Not Started |
+
+[Previous lesson](../01-house-robber/README.md) · [Next lesson](../03-state-models/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

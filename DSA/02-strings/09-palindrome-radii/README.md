@@ -91,3 +91,17 @@ For647's local summary `aaa`, odd=[1,2,1], even=[0,1,1]. Sum6 corresponds to thr
 Write radius-to-range equations, trace odd and even examples, and derive query centers without guessing. [CP Manacher source](https://github.com/cp-algorithms/cp-algorithms/blob/9392ad98aabadd2bc2feab65b91881918dfe560e/src/string/manacher.md), retrieved2026-12-09; [receipt](../../research/source-checks.json). This code deliberately uses the inclusive-window variant described above.
 
 [Chapter home](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | Two Pointers, String, Dynamic Programming, Manacher | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#5) | Not Started |
+| [647. Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Medium | Two Pointers, String, Dynamic Programming | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#647) | Not Started |
+| [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers, String | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#125) | Not Started |
+
+[Previous lesson](../08-hashing-rabin-karp/README.md) · [Next lesson](../../03-hashing/01-tables-chaining/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

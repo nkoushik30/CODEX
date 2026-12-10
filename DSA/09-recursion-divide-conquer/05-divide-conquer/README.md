@@ -71,3 +71,15 @@ Why sum balanced depth logarithmic? Each range roughly halves. Why merge buffer?
 Prove smaller subproblem, correct subanswers and correct composition. Princeton Merge/Quick and CP binary references retrieved2026-12-09; [receipts](../../research/source-checks.json). Explanations original.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [344. Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers, String | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#344) | Not Started |
+
+[Previous lesson](../04-pick-not-pick/README.md) · [Next lesson](../06-iteration-stack/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

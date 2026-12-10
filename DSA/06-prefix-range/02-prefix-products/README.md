@@ -67,3 +67,17 @@ Why zero counts? They identify exactly when product must be0. Why nonzero prefix
 Remember empty1, zero-count branch, exact cancellation and bit complexity. Implementations/explanations are original. [Array product proof](../../01-arrays/07-products-and-water/README.md), [research limits](../../REFERENCES.md).
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Array, Prefix Sum | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#238) | Not Started |
+| [724. Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array, Prefix Sum | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#724) | Not Started |
+| [303. Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Easy | Design, Array, Prefix Sum | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#303) | Not Started |
+
+[Previous lesson](../01-prefix-relations/README.md) · [Next lesson](../03-difference-updates/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

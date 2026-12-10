@@ -68,3 +68,17 @@ Why can slopes find a local peak? Following a rise must stop at a peak/end. Why 
 State domain and output strength first. CP ternary source retrieved2026-12-09, pinned9392ad98aabadd2bc2feab65b91881918dfe560e; [receipt](../../research/source-checks.json). Implementations/traces are original.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [162. Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Medium | Array, Binary Search | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#162) | Not Started |
+| [852. Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/) | Medium | Array, Binary Search, Ternary Search | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#852) | Not Started |
+| [704. Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Array, Binary Search | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#704) | Not Started |
+
+[Previous lesson](../02-rotated-arrays/README.md) · [Next lesson](../04-answer-greedy/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

@@ -1,6 +1,6 @@
 # Chapter 24 — Advanced Algorithms
 
-> **Coverage state: catalogued, instructional expansion in progress.** The checklist below records every minimum topic named in the supplied brief. It is not a claim that each item is already fully taught. Completed lessons, runnable code and verification are linked as they are authored.
+> All 21 minimum topics now have dedicated instruction and complete canonical/new source links, with manual traces and explicit optimization hypotheses. New execution checks were waived. Learner boxes remain unchecked.
 
 ## Learning outcomes
 
@@ -47,3 +47,51 @@ For each algorithm, state assumptions and a loop/recursion invariant; explain wh
 
 - [Problems](PROBLEMS.md) · [Solutions](SOLUTIONS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md)
 - [Chapter home](README.md) · [Main handbook](../README.md)
+
+## Dedicated lessons
+
+1. [Sweep lines and event semantics](01-sweep-line/README.md)
+2. [Meet in the middle with multiplicity-aware subset counts](02-meet-in-middle/README.md)
+3. [Monotonic stacks and queues as dominance optimizations](03-monotonic-optimization/README.md)
+4. [Offline last-occurrence queries versus Mo ordering](04-offline-queries/README.md)
+5. [Binary lifting, LCA and Euler intervals](05-tree-indexing/README.md)
+6. [Randomized selection, reservoir sampling and Fisher–Yates](06-randomized-sampling/README.md)
+7. [Selecting exact string matching algorithms](07-string-matching/README.md)
+8. [Advanced graph selection and invariant boundaries](08-advanced-graphs/README.md)
+9. [Divide-and-conquer optimization for Monge partition DP](09-divide-conquer-dp/README.md)
+10. [Knuth optimization for adjacent merging](10-knuth/README.md)
+11. [Convex hull trick and discrete Li Chao envelopes](11-line-envelopes/README.md)
+12. [Exact geometry, convex hulls and inclusive intersections](12-geometry/README.md)
+13. [FFT fundamentals and approximate convolution](13-fft/README.md)
+14. [NTT fundamentals and exact modular convolution](14-ntt/README.md)
+
+## New Java sources
+
+- [Offline, sweep, subset and randomized algorithms](examples/OfflineRandomAlgorithms.java)
+- [DP optimizations and Li Chao](examples/OptimizedDynamicPrograms.java)
+- [FFT/NTT](examples/FourierTransforms.java)
+
+Each new source is independently compilable Java17; no execution checks were run.
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Sweep lines and event semantics](01-sweep-line/README.md)
+- [Meet in the middle with multiplicity-aware subset counts](02-meet-in-middle/README.md)
+- [Monotonic stacks and queues as dominance optimizations](03-monotonic-optimization/README.md)
+- [Offline last-occurrence queries versus Mo ordering](04-offline-queries/README.md)
+- [Binary lifting, LCA and Euler intervals](05-tree-indexing/README.md)
+- [Randomized selection, reservoir sampling and Fisher–Yates](06-randomized-sampling/README.md)
+- [Selecting exact string matching algorithms](07-string-matching/README.md)
+- [Advanced graph selection and invariant boundaries](08-advanced-graphs/README.md)
+- [Divide-and-conquer optimization for Monge partition DP](09-divide-conquer-dp/README.md)
+- [Knuth optimization for adjacent merging](10-knuth/README.md)
+- [Convex hull trick and discrete Li Chao envelopes](11-line-envelopes/README.md)
+- [Exact geometry, convex hulls and inclusive intersections](12-geometry/README.md)
+- [FFT fundamentals and approximate convolution](13-fft/README.md)
+- [NTT fundamentals and exact modular convolution](14-ntt/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

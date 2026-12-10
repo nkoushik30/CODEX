@@ -65,3 +65,17 @@ Why does every nimber below mex have a child? That is the definition of the leas
 Review on days 1, 3, 7, 14 and 30. Derivations are manual. See [research receipts](../../research/source-checks.json) and [validation policy](../../VALIDATION_REPORT.md); execution was waived.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Separate answers](../SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [292. Nim Game](https://leetcode.com/problems/nim-game/) | Easy | Brainteaser, Minimax, Math, Game Theory, Nim Game, Impartial Game | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#292) | Not Started |
+| [48. Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | Array, Math, Matrix | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#48) | Not Started |
+| [189. Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Array, Math, Two Pointers | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#189) | Not Started |
+
+[Previous lesson](../07-matrix-fast-fibonacci/README.md) · [Next lesson](../09-exact-geometry/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

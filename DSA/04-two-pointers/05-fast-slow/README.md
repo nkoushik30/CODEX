@@ -81,3 +81,18 @@ Local142 summary values[3,2,0,-4] with last.next pointing to the second node ret
 Derive the modular equations and trace both a nonentry meeting and a self-loop. CP Algorithms tortoise-and-hare reference at pinned revision9392ad98aabadd2bc2feab65b91881918dfe560e retrieved2026-12-09; [exact receipt](../../research/source-checks.json). Code/explanations and diagrams are original.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [141. Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | Hash Table, Linked List, Two Pointers, Floyd Cycle Detection | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#141) | Not Started |
+| [142. Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Medium | Hash Table, Linked List, Two Pointers, Floyd Cycle Detection | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#142) | Not Started |
+| [287. Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Medium | Bit Manipulation, Array, Two Pointers, Binary Search, Floyd Cycle Detection, Pigeonhole Principle | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#287) | Not Started |
+| [876. Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy | Linked List, Two Pointers | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#876) | Not Started |
+
+[Previous lesson](../04-sorted-merging/README.md) · [Next lesson](../../05-sliding-window/01-fixed-variable/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

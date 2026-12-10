@@ -118,3 +118,17 @@ Remember `passing=ending+sum(children.passing)`, duplicates as multiplicities, s
 References: [Princeton trie materials](https://algs4.cs.princeton.edu/52trie/) are an additional research target; direct page retrieval is not yet verified. [Research status](../../REFERENCES.md).
 
 [Previous: chapter overview](../README.md) · [Chapter home](../README.md) · [Main handbook](../../README.md) · [Next: chapter practice](../PROBLEMS.md) · [Practice](../PROBLEMS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [208. Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | Medium | Design, Trie, Hash Table, String | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#208) | Not Started |
+| [211. Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | Medium | Depth-First Search, Design, Trie, String | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#211) | Not Started |
+| [212. Word Search II](https://leetcode.com/problems/word-search-ii/) | Hard | Trie, Array, String, Backtracking, Matrix | Must Do | 65 min | [Three prompts](../../PRACTICE_HINTS.md#212) | Not Started |
+
+[Previous lesson](../../19-dynamic-programming/33-bitmask-tsp/README.md) · [Next lesson](../02-map-dictionary-memory/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

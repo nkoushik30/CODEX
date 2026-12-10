@@ -84,3 +84,7 @@ Retrieved/read pinned CP-Algorithms DP introduction and knapsack on2026-12-10; [
 ## Monotone subsequences and stock-state contracts
 
 Retrieved/read pinned CP LIS on2026-12-10, including ending-state recurrence, minimal-tail dominance, reconstruction and count limitations. [Receipt](research/source-checks.json) records full article digest. Original Java uses strict full-int comparisons, parent indices and exact indexed counts; ordinary one-tail summaries are not claimed sufficient for counting. Stock(day,sells,holding) derivations and fee/cooldown machines are original, cross-checked with exhaustive action trees.714 metadata was extracted from an actually read pinned secondary header; official/access/premium unverified.
+
+## Mathematics and final advanced material — 2026-12-10
+
+Pinned CP-Algorithms primality, generalized Chinese Remainder Theorem and binary exponentiation articles were retrieved and read; exact URLs/digests/dates are in [source-checks.json](research/source-checks.json). Original mathematics code uses the seven fixed Miller–Rabin bases, exact Bézout/CRT arithmetic and explicit zero/modulus conventions. Advanced range/suffix/tree structures, optimization/transform examples and interview/revision explanations are original derivations; no additional unperformed research or execution is claimed. Existing textbook/reference links provide further context, with live access/verification limits preserved.

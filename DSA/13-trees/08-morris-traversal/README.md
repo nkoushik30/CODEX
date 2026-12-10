@@ -70,3 +70,17 @@ Why predecessor rather than any left-subtree node? Its inorder successor is curr
 Original TreeMorrisChecks passed335,429checks across3000random duplicate-valued trees,null/sample and20000-node leftchain. It verifies exact left/right identity restoration after each run and repeated inorder,not merely output equality. Shared Java array-list/traversal references:[receipts](../../research/source-checks.json);implementation/proof/tests are original,no external-source verification for Morris itself is claimed. [Exercises](../MORRIS_EXERCISES.md),[answers](../MORRIS_SOLUTIONS.md).
 
 [Chapter](../README.md) · [Inorder](../04-inorder-traversal/README.md) · [Preorder](../03-preorder-traversal/README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [226. Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#226) | Not Started |
+| [110. Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy | Tree, Depth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#110) | Not Started |
+| [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#104) | Not Started |
+
+[Previous lesson](../07-bottom-up-metrics/README.md) · [Next lesson](../09-tree-views/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

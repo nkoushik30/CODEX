@@ -76,3 +76,17 @@ A robot visits coordinates(2,3),(1,4),(2,3). HashSet<Cell> should have size2, be
 Reproduce the three equality/order counterexamples and state the Java collection you would choose. Retrieved2026-12-09: OpenJDK17 HashMap, HashSet, LinkedHashMap, LinkedHashSet, TreeMap and Map source documentation; [exact receipts](../../research/source-checks.json). Explanations and examples here are original.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Answers](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [219. Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Easy | Array, Hash Table, Sliding Window | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#219) | Not Started |
+| [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Table | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#1) | Not Started |
+| [15. 3Sum](https://leetcode.com/problems/3sum/) | Medium | Array, Two Pointers, Sorting | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#15) | Not Started |
+
+[Previous lesson](../02-open-addressing/README.md) · [Next lesson](../04-frequency-complements/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

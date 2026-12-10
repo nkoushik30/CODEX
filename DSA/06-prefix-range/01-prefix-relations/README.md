@@ -73,3 +73,18 @@ Why initial0? It represents the empty prefix and simplifies ranges starting at0.
 Derive each cancellation law and draw boundaries0..n. Code/proofs are original. Related [Java references](../../research/source-checks.json), retrieved2026-12-09, and [range chapter status](../README.md) explain source/verification limits.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [724. Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array, Prefix Sum | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#724) | Not Started |
+| [303. Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Easy | Design, Array, Prefix Sum | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#303) | Not Started |
+| [1310. XOR Queries of a Subarray](https://leetcode.com/problems/xor-queries-of-a-subarray/) | Medium | Bit Manipulation, Array, Prefix Sum | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#1310) | Not Started |
+| [1480. Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Array, Prefix Sum | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#1480) | Not Started |
+
+[Previous lesson](../../05-sliding-window/06-failure-signed/README.md) · [Next lesson](../02-prefix-products/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

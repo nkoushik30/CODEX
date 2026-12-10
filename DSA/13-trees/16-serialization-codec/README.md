@@ -70,3 +70,17 @@ Why 2n+1 tokens? n real nodes have2n child slots; n−1 are occupied by nonroot 
 Original Java17 codec/reconstruction suite passed30,025 independent checks. It includes3000random trees,extremes,duplicates,immutable input arrays and20000-node cases. Shared Java container references:[receipts](../../research/source-checks.json). No online acceptance or unperformed external grammar verification is claimed.
 
 [Chapter](../README.md) · [Exercises](../CODEC_DP_EXERCISES.md) · [Separate answers](../CODEC_DP_SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [297. Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | Hard | Tree, Depth-First Search, Breadth-First Search, Design, String, Binary Tree | Must Do | 65 min | [Three prompts](../../PRACTICE_HINTS.md#297) | Not Started |
+| [226. Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#226) | Not Started |
+| [110. Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy | Tree, Depth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#110) | Not Started |
+
+[Previous lesson](../15-euler-binary-lifting/README.md) · [Next lesson](../17-traversal-reconstruction/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

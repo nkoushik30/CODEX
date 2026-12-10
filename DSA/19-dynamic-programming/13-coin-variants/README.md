@@ -72,3 +72,17 @@ Why one empty way? It is the identity prefix from which nonempty sequences grow.
 Original Java/proofs and independent mask/route/count-vector tests. Pinned CP-Algorithms knapsack was retrieved/read on2026-12-10; [receipts](../../research/source-checks.json) and [notes](../../REFERENCES.md). Official practice metadata/access remains unverified; learner items Not Started.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Separate answers](../SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [322. Coin Change](https://leetcode.com/problems/coin-change/) | Medium | Breadth-First Search, Array, Dynamic Programming, Knapsack, Unbounded Knapsack | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#322) | Not Started |
+| [518. Coin Change II](https://leetcode.com/problems/coin-change-ii/) | Medium | Array, Dynamic Programming, Knapsack, Unbounded Knapsack | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#518) | Not Started |
+| [377. Combination Sum IV](https://leetcode.com/problems/combination-sum-iv/) | Medium | Array, Dynamic Programming | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#377) | Not Started |
+
+[Previous lesson](../12-unbounded-bounded/README.md) · [Next lesson](../14-rod-exact-fill/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

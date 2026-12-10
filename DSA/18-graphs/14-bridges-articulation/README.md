@@ -67,3 +67,17 @@ Why use edge IDs? Parallel arcs to the same parent are distinct edges. Is a root
 Original explanations and iterative Java. Pinned CP SCC/bridge/cutpoint/Euler references were retrieved/read on2026-12-09; [receipts](../../research/source-checks.json) record exact URLs/digests. Functional-graph tests use an independent first-repeat model. Official LeetCode metadata/access remains unverified; no online acceptance claimed.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Answers](../SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [1192. Critical Connections in a Network](https://leetcode.com/problems/critical-connections-in-a-network/) | Hard | Depth-First Search, Graph, Bridge, Biconnected Component | Must Do | 65 min | [Three prompts](../../PRACTICE_HINTS.md#1192) | Not Started |
+| [733. Flood Fill](https://leetcode.com/problems/flood-fill/) | Easy | Depth-First Search, Breadth-First Search, Array, Matrix | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#733) | Not Started |
+| [200. Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Array, Matrix | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#200) | Not Started |
+
+[Previous lesson](../13-strong-components/README.md) · [Next lesson](../15-euler-trails/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

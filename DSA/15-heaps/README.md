@@ -41,3 +41,18 @@ Oracles use PriorityQueue/multiset snapshots,exhaustive heapify arrays,library s
 Pinned OpenJDK PriorityQueue/HashMap/TreeMap references:[receipts](../research/source-checks.json),[research limits](../REFERENCES.md). New1167metadata is from a pinned secondary header;official access/premium status remain unknown. Implementations/proofs/tests are original.
 
 [Previous: BSTs](../14-binary-search-trees/README.md) · [Handbook](../README.md) · [Next: backtracking](../16-backtracking/README.md)
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Binary heaps in arrays: insertion, deletion, sift and linear construction](01-array-heap-mechanics/README.md)
+- [Heap sort, Java PriorityQueue, comparators and balanced-tree tradeoffs](02-sort-java-comparators/README.md)
+- [Bounded heaps for kth elements and deterministic top-frequency selection](03-top-k/README.md)
+- [K-way merge frontiers for sorted arrays and disjoint linked lists](04-k-way-merge/README.md)
+- [Streaming medians with a lower max heap and upper min heap](05-two-heap-medians/README.md)
+- [Heap scheduling, greedy merge costs and bounded lazy invalidation](06-scheduling-greedy-lazy/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

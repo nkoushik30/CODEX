@@ -82,3 +82,17 @@ For the local8 summary, `4193 with words` yields4193 because parsing stops at th
 State the accepted language first. Track read/write or parse cursor, check before arithmetic, and distinguish malformed input from valid empty output. [OpenJDK String sources](../../research/source-checks.json) retrieved2026-12-09; grammar, proofs and code here are original. [References](../../REFERENCES.md).
 
 [Chapter home](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [8. String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | Medium | String | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#8) | Not Started |
+| [443. String Compression](https://leetcode.com/problems/string-compression/) | Medium | Two Pointers, String | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#443) | Not Started |
+| [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers, String | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#125) | Not Started |
+
+[Previous lesson](../03-sequences-transformations/README.md) · [Next lesson](../05-sliding-windows/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

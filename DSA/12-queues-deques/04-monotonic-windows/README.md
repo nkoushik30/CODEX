@@ -71,3 +71,17 @@ Why front maximum? Decreasing candidate values plus no lost better eligible inde
 Pinned CP-Algorithms minimum-stack/queue article and OpenJDK ArrayDeque sources were retrieved/read;[receipts](../../research/source-checks.json). The shared implementation/proof/oracle are original. Final ledger links both instructional contexts without copying or overcounting coverage.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Separate answers](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [225. Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | Stack, Design, Queue | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#225) | Not Started |
+| [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | Stack, Design, Queue | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#232) | Not Started |
+| [641. Design Circular Deque](https://leetcode.com/problems/design-circular-deque) | Medium | Design, Queue, Array, Linked List | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#641) | Not Started |
+
+[Previous lesson](../03-priority-stream-scheduling/README.md) · [Next lesson](../05-breadth-first-frontiers/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

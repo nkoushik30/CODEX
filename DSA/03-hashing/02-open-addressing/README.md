@@ -82,3 +82,17 @@ With linear m8 insert0→A and8→B at slots0,1. If delete0 sets slot0 never-use
 Trace all three routes and the deletion bug; prove their coverage separately from expected cost. Retrieved2026-12-09: Princeton LinearProbingHashST, which repairs clusters rather than using our tombstone policy. [Pinned source receipt](../../research/source-checks.json). Triangular and coprime proofs above explain the precise independently authored variants.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Answers](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Table | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#1) | Not Started |
+| [15. 3Sum](https://leetcode.com/problems/3sum/) | Medium | Array, Two Pointers, Sorting | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#15) | Not Started |
+| [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Array, Hash Table, String, Sorting | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#49) | Not Started |
+
+[Previous lesson](../01-tables-chaining/README.md) · [Next lesson](../03-java-keys-order/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

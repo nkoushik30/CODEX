@@ -1,6 +1,6 @@
 # Chapter 25 — Coding Interview Preparation
 
-> **Coverage state: catalogued, instructional expansion in progress.** The checklist below records every minimum topic named in the supplied brief. It is not a claim that each item is already fully taught. Completed lessons, runnable code and verification are linked as they are authored.
+> All18 interview topics now have dedicated A–O playbooks, concrete cases and separate exercises/answers. This is learner instruction; new generation-time testing remains waived.
 
 ## Learning outcomes
 
@@ -44,3 +44,53 @@ For each algorithm, state assumptions and a loop/recursion invariant; explain wh
 
 - [Problems](PROBLEMS.md) · [Solutions](SOLUTIONS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md)
 - [Chapter home](README.md) · [Main handbook](../README.md)
+
+## Interview playbooks
+
+1. [Pattern recognition from invariants](01-pattern-recognition/README.md)
+2. [Interpreting constraints and numeric ranges](02-constraints/README.md)
+3. [Clarifying requirements with concrete examples](03-clarifying/README.md)
+4. [Deriving a correct brute-force baseline](04-brute-force/README.md)
+5. [Identifying repeated work and bottlenecks](05-bottlenecks/README.md)
+6. [Optimizing while preserving a proof](06-optimization/README.md)
+7. [Explaining an approach with precise checkpoints](07-explaining/README.md)
+8. [Writing clean Java under time pressure](08-clean-java/README.md)
+9. [Manual validation without an IDE](09-without-ide/README.md)
+10. [Deriving edge cases from assumptions](10-edge-cases/README.md)
+11. [Communicating time, auxiliary, output and stack costs](11-complexity/README.md)
+12. [Online assessment planning and submission discipline](12-online-assessment/README.md)
+13. [Timed practice with measurable feedback](13-timed-practice/README.md)
+14. [Running a mock interview and scoring evidence](14-mock-interviews/README.md)
+15. [Combining patterns without losing state](15-mixed-patterns/README.md)
+16. [Designing a data structure from operation contracts](16-data-structure-design/README.md)
+17. [Debugging with minimal counterexamples](17-debugging/README.md)
+18. [Behavior and collaboration during coding interviews](18-collaboration/README.md)
+
+[Java case studies](examples/InterviewCases.java) · [Mock rubric](SOLUTIONS.md)
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Pattern recognition from invariants](01-pattern-recognition/README.md)
+- [Interpreting constraints and numeric ranges](02-constraints/README.md)
+- [Clarifying requirements with concrete examples](03-clarifying/README.md)
+- [Deriving a correct brute-force baseline](04-brute-force/README.md)
+- [Identifying repeated work and bottlenecks](05-bottlenecks/README.md)
+- [Optimizing while preserving a proof](06-optimization/README.md)
+- [Explaining an approach with precise checkpoints](07-explaining/README.md)
+- [Writing clean Java under time pressure](08-clean-java/README.md)
+- [Manual validation without an IDE](09-without-ide/README.md)
+- [Deriving edge cases from assumptions](10-edge-cases/README.md)
+- [Communicating time, auxiliary, output and stack costs](11-complexity/README.md)
+- [Online assessment planning and submission discipline](12-online-assessment/README.md)
+- [Timed practice with measurable feedback](13-timed-practice/README.md)
+- [Running a mock interview and scoring evidence](14-mock-interviews/README.md)
+- [Combining patterns without losing state](15-mixed-patterns/README.md)
+- [Designing a data structure from operation contracts](16-data-structure-design/README.md)
+- [Debugging with minimal counterexamples](17-debugging/README.md)
+- [Behavior and collaboration during coding interviews](18-collaboration/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

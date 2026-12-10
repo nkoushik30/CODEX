@@ -82,3 +82,31 @@ The topic matrix enumerates tree views, Morris traversal, height/depth, diameter
 ## Recursive DFS, iterative DFS and BFS routes
 
 The [preorder lesson](03-preorder-traversal/README.md) proves recursive/explicit-stack DFS and call order; [inorder](04-inorder-traversal/README.md) explains the pending-ancestor stack, while [postorder](05-postorder-traversal/README.md) handles child-before-parent dependencies. Together they cover recursive/iterative DFS independently of numeric BST ordering. [Level order](06-level-order-traversal/README.md) proves FIFO frontier boundaries, shows both a normal sparse tree and empty/singleton cases, and distinguishes true BFS from DFS grouped by depth. Canonical recursive/iterative implementations and exhaustive-shape tests remain shared rather than duplicated. Related [general unit/multi-source BFS](../12-queues-deques/05-breadth-first-frontiers/README.md) demonstrates the queue-order counterexample.
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Rooted tree structure, terminology and shape predicates](01-structure-terminology/README.md)
+- [Binary representations and recursive/iterative construction from positional slots](02-representations-construction/README.md)
+- [Preorder traversal](03-preorder-traversal/README.md)
+- [Inorder traversal](04-inorder-traversal/README.md)
+- [Postorder traversal](05-postorder-traversal/README.md)
+- [Level-order traversal](06-level-order-traversal/README.md)
+- [Bottom-up tree metrics: depths, balance, diameter and maximum path sum](07-bottom-up-metrics/README.md)
+- [Morris inorder/preorder: temporary predecessor threads and exact restoration](08-morris-traversal/README.md)
+- [Tree views: level sides, zigzag, boundaries and ordered vertical coordinates](09-tree-views/README.md)
+- [Maximum positional width: sparse gaps and exact normalized indices](10-positional-width/README.md)
+- [Tree paths: root-to-leaf output, target filtering and arbitrary downward sums](11-tree-paths/README.md)
+- [Identity-independent structural equality, mirror symmetry and subtree matching](12-tree-relations/README.md)
+- [Tree inversion and preorder flattening with original node identities](13-tree-transformations/README.md)
+- [Lowest common ancestors, distances, distance-K sets and burning time](14-ancestor-distance-index/README.md)
+- [Euler subtree intervals and binary lifting over a captured tree](15-euler-binary-lifting/README.md)
+- [A shape-preserving preorder codec with null markers and iterative parsing](16-serialization-codec/README.md)
+- [Reconstruction from preorder/inorder or postorder/inorder with unique values](17-traversal-reconstruction/README.md)
+- [Tree DP states: weighted independent sets and minimum vertex cover](18-tree-dynamic-programming/README.md)
+- [Rerooting DP: sum of distances from every vertex in linear time](19-rerooting-distance-sums/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

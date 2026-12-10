@@ -38,3 +38,18 @@ The [full validator](../scripts/README.md) also runs shared matrix suites and is
 References retrieved2026-12-09: pinned CP binary-search and ternary-search sources, with exact [receipts](../research/source-checks.json); related matrix/Java source references remain in canonical lessons. Code/explanations/traces/diagrams are original. Official metadata/current access/online acceptance remain unverified; [research limits](../REFERENCES.md). Legacy mergeSort remains in SearchAlgorithms for existing examples/tests and is not counted as searching-topic completion.
 
 [Previous: prefix/range](../06-prefix-range/README.md) · [Handbook](../README.md) · [Next: sorting](../08-sorting/README.md)
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Linear/iterative/recursive search and boundary invariants](01-bounds-invariants/README.md)
+- [Rotated arrays, duplicate ambiguity and minimum search](02-rotated-arrays/README.md)
+- [Local peaks, ternary global search and unimodality conditions](03-peaks-ternary/README.md)
+- [Binary search on answers, minimum/maximum feasibility and greedy checks](04-answer-greedy/README.md)
+- [Integer square roots and exponential search bracketing](05-sqrt-exponential/README.md)
+- [Matrix search contracts: global order versus row/column order](06-matrix-search/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

@@ -61,3 +61,20 @@ Intervals are half-open unless platform touching-conflicts is explicitly true. J
 Princeton's pinned Huffman implementation was retrieved/read on2026-12-09; the handbook's arithmetic/framing/tie contracts differ as documented. Original interval/exchange proofs are supported by independent exhaustive small-input tests. [References](../REFERENCES.md) · [retrieval receipts](../research/source-checks.json) · [validation](../VALIDATION_REPORT.md). Metadata stays secondary/unverified.
 
 [Previous: backtracking](../16-backtracking/README.md) · [Next: graphs](../18-graphs/README.md) · [Main handbook](../README.md)
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Greedy choices, optimal substructure and counterexamples](01-exchange-counterexamples/README.md)
+- [Activity selection, interval partitioning and train platforms](02-interval-resources/README.md)
+- [Divisible knapsack with exact density comparisons](03-fractional-knapsack/README.md)
+- [Unit-time profit scheduling with latest free slots](04-deadline-jobs/README.md)
+- [Reachability and minimum jumps as greedy frontier scans](05-jump-frontiers/README.md)
+- [Circular gas starts and two-direction candy constraints](06-gas-candy/README.md)
+- [Huffman prefix coding and optimal merge trees](07-huffman/README.md)
+- [Greedy feasibility inside monotone binary search](08-greedy-feasibility-search/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

@@ -76,3 +76,17 @@ Local992 summary[1,2,1,2,3],K2: atMost2 adds1+2+3+4+2=12; atMost1 adds1 five tim
 Derive suffix counting and nested-set subtraction before coding. Shared [HashMap semantics](../../03-hashing/03-java-keys-order/README.md) and [pinned sources](../../research/source-checks.json) support implementation assumptions; correctness reasoning is original.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [904. Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | Medium | Array, Hash Table, Sliding Window | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#904) | Not Started |
+| [992. Subarrays with K Different Integers](https://leetcode.com/problems/subarrays-with-k-different-integers/) | Hard | Array, Hash Table, Counting, Sliding Window | Advanced | 65 min | [Three prompts](../../PRACTICE_HINTS.md#992) | Not Started |
+| [239. Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard | Queue, Array, Sliding Window, Monotonic Queue, Heap (Priority Queue), Range Query | Must Do | 65 min | [Three prompts](../../PRACTICE_HINTS.md#239) | Not Started |
+
+[Previous lesson](../01-fixed-variable/README.md) · [Next lesson](../03-frequency-windows/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

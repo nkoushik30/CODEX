@@ -72,3 +72,17 @@ Why only top survivor? It physically blocks earlier survivors. Is the stack nece
 Recall survivor-prefix and enclosing-frame meanings, then derive transitions. Code, bounded generators and adjacent-reduction oracles are original. Shared Java ArrayDeque/checked-arithmetic sources: [receipts](../../research/source-checks.json), [references](../../REFERENCES.md). No live official LeetCode verification is claimed.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Separate answers](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [394. Decode String](https://leetcode.com/problems/decode-string/) | Medium | Stack, Recursion, String | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#394) | Not Started |
+| [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | Medium | Stack, Array, Simulation | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#735) | Not Started |
+| [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack, String, Parentheses | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#20) | Not Started |
+
+[Previous lesson](../05-rectangles/README.md) · [Next lesson](../../12-queues-deques/01-fifo-representations/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

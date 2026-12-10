@@ -1,6 +1,6 @@
 # Chapter 21 — Bit Manipulation
 
-> **Coverage state: catalogued, instructional expansion in progress.** The checklist below records every minimum topic named in the supplied brief. It is not a claim that each item is already fully taught. Completed lessons, runnable code and verification are linked as they are authored.
+> Instruction for every minimum topic is linked below. Learner checklist boxes remain unchecked. See the coverage matrix for historical versus skipped execution evidence.
 
 ## Learning outcomes
 
@@ -60,3 +60,20 @@ For each algorithm, state assumptions and a loop/recursion invariant; explain wh
 8. [Word tricks and range prefixes](08-word-tricks/README.md)
 
 All21 minimum topics now have content and complete [BitAlgorithms.java](examples/BitAlgorithms.java). Worked traces are manual and new code is untested at the user's explicit request. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice interfaces](leetcode-solutions/README.md). Fixed-width signed/unsigned/checked/clamped policies and occurrence-model assumptions are explicit.
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Binary words, two’s complement and Java shifts](01-java-word-model/README.md)
+- [Power tests, popcounts and Kernighan clearing](02-set-bit-counts/README.md)
+- [XOR cancellation, Single Number variants and missing values](03-xor-occurrences/README.md)
+- [Bitmask representation, subsets, submasks and state DP](04-masks-subsets-dp/README.md)
+- [Carry-only addition and shifted-subtraction division](05-bitwise-arithmetic/README.md)
+- [Maximum XOR through prefix sets and binary tries](06-prefix-maximum-xor/README.md)
+- [Gray codes and invertible bit transforms](07-gray-code/README.md)
+- [Common bit tricks: range prefixes, reversal and safe domains](08-word-tricks/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

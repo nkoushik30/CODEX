@@ -67,3 +67,17 @@ Why doubly? Remove a known node without predecessor search. Why sentinel? Unifor
 Prove map/list bijection and recency meaning after every public operation. JDK LinkedHashMap/LinkedList references retrieved2026-12-09; [receipts](../../research/source-checks.json). Manual code/proofs original.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [146. LRU Cache](https://leetcode.com/problems/lru-cache/) | Medium | Design, Hash Table, Linked List, Doubly-Linked List | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#146) | Not Started |
+| [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Recursion, Linked List | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#21) | Not Started |
+| [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | Recursion, Linked List | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#206) | Not Started |
+
+[Previous lesson](../05-topology-copies/README.md) · [Next lesson](../07-lfu/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

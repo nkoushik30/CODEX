@@ -89,3 +89,17 @@ For28's local summary text `sadbutsad`, pattern `sad`, KMP's all-match result is
 Trace `ababaca`, `aaaa/aa`, empty pattern and a false periodic border. [CP prefix-function source](https://github.com/cp-algorithms/cp-algorithms/blob/9392ad98aabadd2bc2feab65b91881918dfe560e/src/string/prefix-function.md) retrieved2026-12-09; receipt in [research](../../research/source-checks.json). Java and explanations here are original.
 
 [Chapter home](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [28. Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Two Pointers, String, String Matching, KMP, Boyer–Moore, Extended KMP | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#28) | Not Started |
+| [214. Shortest Palindrome](https://leetcode.com/problems/shortest-palindrome/) | Hard | String, String Matching, Manacher, Hash Function, Rolling Hash, KMP, Extended KMP | Advanced | 65 min | [Three prompts](../../PRACTICE_HINTS.md#214) | Not Started |
+| [459. Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) | Easy | String, String Matching, KMP, Extended KMP | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#459) | Not Started |
+
+[Previous lesson](../05-sliding-windows/README.md) · [Next lesson](../07-z-algorithm/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

@@ -100,3 +100,7 @@ Normal on the shown tree: before activation query2 is empty. Activate3; query2 r
 For active3 and query2, centroid1 lies on 3→1→0→2, yielding1+2=3 exactly. If both vertices remain in the same centroid component, recurse conceptually until their separating centroid; that membership supplies the exact candidate.
 
 Complexity: O(n log n) preprocessing time and stored memberships, because every decomposition level visits disjoint components and each vertex has O(log n) ancestors. Update/query O(log n), O(n) construction scratch. Distance precomputation avoids an additional LCA factor. Construction is iterative.
+
+## Worked practice adapter: LC307
+
+The external range is inclusive, so sumRange(l,r) becomes internal query[l,r+1). Assignment uses the tree’s point set operation. For[1,3,5], sumRange(0,2)=9; update(1,2)changes it to8. A singleton[4]has sumRange(0,0)=4. The checked int result matches the declared practice return type; generic tree sums are long. O(n)construction/O(log n)per operation/O(n)storage. [Standalone NumArray](leetcode-solutions/307/NumArray.java). This is a manual explanation; no execution or judge acceptance is claimed.

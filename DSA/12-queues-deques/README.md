@@ -36,3 +36,17 @@ Run from repository root. Independent models scan sequences, stream prefixes and
 Pinned OpenJDK deque/list/priority queue and CP minimum-queue/BFS sources: [receipts](../research/source-checks.json). The BFS lesson documents a same-end push/pop issue in the pinned article's Java illustration and tests the FIFO counterexample; original code uses addLast/removeFirst. Official metadata/access remain unverified.
 
 [Previous: stacks](../11-stacks/README.md) · [Handbook](../README.md) · [Next: trees](../13-trees/README.md)
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [FIFO queues: shifting arrays, linked ends and circular reuse](01-fifo-representations/README.md)
+- [Double-ended queues, a queue from two stacks and a stack from one queue](02-deques-adapters/README.md)
+- [FIFO candidates, priority queues and a nonpreemptive scheduling policy](03-priority-stream-scheduling/README.md)
+- [Monotonic queues: expiry at the front, dominance at the back](04-monotonic-windows/README.md)
+- [FIFO frontiers and simultaneous multi-source breadth-first search](05-breadth-first-frontiers/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

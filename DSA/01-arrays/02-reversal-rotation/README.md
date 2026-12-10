@@ -113,3 +113,17 @@ Remember mirrored indices, BA block target, floorMod normalization, empty handli
 References: [OpenJDK17 Math source](https://github.com/openjdk/jdk17u/blob/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/lang/Math.java) was retrieved and floorMod implementation/docs read on 2026-12-09, corroborating sign normalization and zero-divisor behavior. The public Oracle page remains unverified; used APIs compile/execute on Java17. [Research receipts](../../REFERENCES.md).
 
 [Previous: array foundations](../01-array-foundations/README.md) · [Chapter home](../README.md) · [Main handbook](../../README.md) · [Next: partition/selection](../03-partition-selection/README.md) · [Practice](../PROBLEMS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [57. Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | Array | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#57) | Not Started |
+| [994. Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | Medium | Breadth-First Search, Array, Matrix | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#994) | Not Started |
+| [417. Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Medium | Depth-First Search, Breadth-First Search, Array, Matrix | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#417) | Not Started |
+
+[Previous lesson](../01-array-foundations/README.md) · [Next lesson](../03-partition-selection/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

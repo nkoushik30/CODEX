@@ -69,3 +69,17 @@ Why exit frames? They simulate recursive backtracking without JVM depth. Why vir
 Original relation suite passed111,507focused checks across2000randomtrees,all-start/path/serialization/transform oracles and20000-node iterative cases. Java17executed checked-long behavior;shared map/deque references:[receipts](../../research/source-checks.json). No online acceptance is claimed.
 
 [Chapter](../README.md) · [Exercises](../RELATION_EXERCISES.md) · [Separate answers](../RELATION_SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [113. Path Sum II](https://leetcode.com/problems/path-sum-ii/) | Medium | Tree, Depth-First Search, Backtracking, Binary Tree | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#113) | Not Started |
+| [437. Path Sum III](https://leetcode.com/problems/path-sum-iii/) | Medium | Tree, Depth-First Search, Binary Tree | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#437) | Not Started |
+| [112. Path Sum](https://leetcode.com/problems/path-sum/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#112) | Not Started |
+
+[Previous lesson](../10-positional-width/README.md) · [Next lesson](../12-tree-relations/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

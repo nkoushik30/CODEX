@@ -76,3 +76,17 @@ For local11 summary[1,8,6,2,5,4,8,3,7], indices1/8 give width7 and limiting heig
 Reproduce the three different proofs and their edge cases. [Array water lesson](../../01-arrays/07-products-and-water/README.md) and [String contracts](../../02-strings/01-java-text/README.md) supply full related source/trace depth; research status is in [references](../../REFERENCES.md).
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Greedy, Array, Two Pointers | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#11) | Not Started |
+| [141. Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | Hash Table, Linked List, Two Pointers, Floyd Cycle Detection | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#141) | Not Started |
+| [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Array, Two Pointers | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#283) | Not Started |
+
+[Previous lesson](../02-compaction-partition/README.md) · [Next lesson](../04-sorted-merging/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

@@ -73,3 +73,21 @@ For each algorithm, state assumptions and a loop/recursion invariant; explain wh
 - [NumberTheory.java](examples/NumberTheory.java)
 
 [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md). These sources have not been compiled or executed after the testing waiver.
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [GCD, Euclid, Bézout coefficients and LCM](01-euclid-bezout/README.md)
+- [Primality, sieves, factorization and divisors](02-primes-sieves-factors/README.md)
+- [Modular arithmetic, binary powers and Fermat inverses](03-modular-powers-inverses/README.md)
+- [Euler totient and compatible noncoprime congruences](04-totient-general-crt/README.md)
+- [Permutations, combinations, Pascal and Catalan counts](05-exact-combinatorics/README.md)
+- [Inclusion–exclusion and constructive pigeonholes](06-inclusion-pigeonhole/README.md)
+- [Associative matrix powers and fast-doubling Fibonacci](07-matrix-fast-fibonacci/README.md)
+- [Exact probability and impartial games](08-probability-nim-grundy/README.md)
+- [Exact computational geometry predicates](09-exact-geometry/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

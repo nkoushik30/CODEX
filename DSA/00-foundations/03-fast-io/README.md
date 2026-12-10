@@ -100,3 +100,11 @@ Define grammar/sign/EOF rules, prove range checks, separate parsing from algorit
 References: [Java17 InputStream API](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html) is a reference target; direct Oracle web access is proxy-blocked. The actual APIs used here compile and execute on Temurin17; [validation record](../../VALIDATION_REPORT.md).
 
 [Previous: Java essentials](../02-java-collections/README.md) · [Chapter home](../README.md) · [Main handbook](../../README.md) · [Next: problem-solving method](../04-problem-solving/README.md) · [Practice](../PROBLEMS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+This topic uses the original chapter exercises rather than assigning unrelated judge problems. Use [mixed collections](../../collections/MIXED.md) for transfer practice and [separate hints](../../PRACTICE_HINTS.md) after identifying the relevant pattern.
+
+[Previous lesson](../02-java-collections/README.md) · [Next lesson](../04-problem-solving/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

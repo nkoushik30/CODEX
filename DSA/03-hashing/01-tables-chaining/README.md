@@ -75,3 +75,17 @@ For a local706-style task put1→1, put2→2, get1→1, get3→missing, update2�
 Prove the one-key/one-bucket invariant, trace a collision and a resize, and qualify every O(1) claim. Retrieved2026-12-09: Princeton SeparateChainingHashST and OpenJDK HashMap; exact pinned URLs/hashes in [receipts](../../research/source-checks.json). Our threshold, int domain and absence contract are independently chosen.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Answers](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [217. Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Array, Hash Table, Sorting | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#217) | Not Started |
+| [706. Design HashMap](https://leetcode.com/problems/design-hashmap/) | Easy | Design, Array, Hash Table, Linked List, Hash Function | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#706) | Not Started |
+| [705. Design HashSet](https://leetcode.com/problems/design-hashset/) | Easy | Design, Array, Hash Table, Linked List, Hash Function | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#705) | Not Started |
+
+[Previous lesson](../../02-strings/09-palindrome-radii/README.md) · [Next lesson](../02-open-addressing/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

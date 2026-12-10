@@ -74,3 +74,17 @@ Local88 summary first[1,2,3,0,0,0],m3; second[2,5,6],n3 yields[1,2,2,3,5,6]. Bac
 Draw unread first/second and written suffix, then trace one overwrite counterexample. Implementations/proofs are original; [Java reference receipts](../../research/source-checks.json) support array/integer assumptions. [Chapter](../README.md).
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Array, Two Pointers, Sorting | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#88) | Not Started |
+| [141. Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | Hash Table, Linked List, Two Pointers, Floyd Cycle Detection | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#141) | Not Started |
+| [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Greedy, Array, Two Pointers | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#11) | Not Started |
+
+[Previous lesson](../03-palindromes-water/README.md) · [Next lesson](../05-fast-slow/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

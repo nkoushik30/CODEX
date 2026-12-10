@@ -1,7 +1,5 @@
-# Chapter 25: Coding Interview Preparation — Cheat Sheet
+# Interview quick reference
 
-- Define input constraints and return contract before selecting an algorithm.
-- State the invariant and prove why each update preserves it.
-- Test empty, singleton, duplicate, extreme and overflow-sensitive cases.
-- Java target: 17; prefer explicit types, safe arithmetic and `ArrayDeque` for stacks/queues.
-- See [the Java reference](../JAVA_DSA_REFERENCE.md) and [complexity sheet](../COMPLEXITY_CHEAT_SHEET.md).
+Clarify output and indices → derive complete baseline → count dominant work → state retained information → prove invariant → write readable Java → manually trace normal/duplicate/empty/extreme inputs → explain expected/worst-case time, auxiliary/output/stack space → identify limitations.
+
+45minutes:5clarify,7approach,20code,8review,5debrief. LRU: lookup+recency, overwrite refreshes, evict only when size>capacity. Pair sum: query prior map BEFORE inserting current. Do not claim testing when only manually tracing. [Playbooks](README.md)

@@ -49,3 +49,21 @@ Three original suites support the core examples: [array basics](tests/ArrayBasic
 Worked examples are local executions and original explanations; none is a claim of an accepted LeetCode submission. Official metadata/access remains unverified where the source was unreachable. [Shared references and receipts](../REFERENCES.md).
 
 [Previous chapter: foundations](../00-foundations/README.md) · [Main handbook](../README.md) · [Next chapter: strings](../02-strings/README.md)
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Array contracts: representation, counting and rearrangement](01-array-foundations/README.md)
+- [Reversal and rotation: preserve a permutation of positions](02-reversal-rotation/README.md)
+- [Predicate partition, Dutch National Flag and quickselect](03-partition-selection/README.md)
+- [Majority voting and Misra–Gries candidate reduction](04-voting/README.md)
+- [Maximum-sum and maximum-product contiguous subarrays](05-subarray-extrema/README.md)
+- [Closed intervals: merge, insert and intersect](06-intervals/README.md)
+- [Exclusion products and trapped water: prefix information versus two boundaries](07-products-and-water/README.md)
+- [Cyclic placement and next permutation](08-cyclic-and-permutation/README.md)
+- [Matrix traversal, rotation, search and two-dimensional prefixes](09-matrices/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

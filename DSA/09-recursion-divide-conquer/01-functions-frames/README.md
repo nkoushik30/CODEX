@@ -71,3 +71,15 @@ What proves termination? A well-founded decreasing measure and reached base. Wha
 Write contract/base/measure/continuation, then trace descent and unwind. OpenJDK17 StackOverflowError source retrieved2026-12-09; [receipt](../../research/source-checks.json). Bytecode is from the actual local Java17 compile; code/proofs original.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [344. Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers, String | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#344) | Not Started |
+
+[Previous lesson](../../08-sorting/08-cyclic-patterns/README.md) · [Next lesson](../02-trees-recurrences/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

@@ -74,3 +74,17 @@ Local567 summary ab/eidbaooo succeeds on ba. ab/eidboaoo fails because a/b never
 Write need/remaining equations and entry/exit transitions. Full shared Strings source/tests and [references](../../REFERENCES.md) preserve the original contracts; no official online acceptance is claimed.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [567. Permutation in String](https://leetcode.com/problems/permutation-in-string/) | Medium | Hash Table, Two Pointers, String, Sliding Window | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#567) | Not Started |
+| [438. Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Medium | Hash Table, String, Sliding Window | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#438) | Not Started |
+| [239. Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard | Queue, Array, Sliding Window, Monotonic Queue, Heap (Priority Queue), Range Query | Must Do | 65 min | [Three prompts](../../PRACTICE_HINTS.md#239) | Not Started |
+
+[Previous lesson](../02-distinct-counts/README.md) · [Next lesson](../04-positive-products/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

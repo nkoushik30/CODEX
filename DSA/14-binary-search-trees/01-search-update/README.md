@@ -70,3 +70,17 @@ Why successor has no left child? It is the minimum of that subtree. Why its righ
 Original basic suite compares12000mixed operations with TreeSet,extreme keys and a20000-node chain. Source/proofs/oracles are original;shared Java ordered-map references appear in[receipts](../../research/source-checks.json). No online acceptance is claimed.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Separate answers](../SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [450. Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/) | Medium | Tree, Binary Search Tree, Binary Tree | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#450) | Not Started |
+| [701. Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree) | Medium | Tree, Binary Search Tree, Binary Tree | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#701) | Not Started |
+| [700. Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree) | Easy | Tree, Binary Search Tree, Binary Tree | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#700) | Not Started |
+
+[Previous lesson](../../13-trees/19-rerooting-distance-sums/README.md) · [Next lesson](../02-order-queries/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

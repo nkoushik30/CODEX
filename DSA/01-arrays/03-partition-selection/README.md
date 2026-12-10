@@ -161,3 +161,17 @@ State regions, decrease unknown length, freeze pivot value, convert ranks and di
 References: [Princeton Quick.select source](https://github.com/kevin-wayne/algs4/blob/7bb62c32f03fec900f0cc796a548ab992feffe4e/src/main/java/edu/princeton/cs/algs4/Quick.java) and [CP-Algorithms order-statistic source](https://github.com/cp-algorithms/cp-algorithms/blob/9392ad98aabadd2bc2feab65b91881918dfe560e/src/sequences/k-th.md) were retrieved/read on 2026-12-09. They corroborate rank-guided interval shrinkage and randomization qualifications. The sources use different partition/index conventions; this handbook uses original three-way primitive-int code and explicit zero-based ranks. With duplicates, selecting k smallest may need some pivot-equal values, not merely all strictly smaller values. [Research receipts](../../REFERENCES.md).
 
 [Previous: reversal/rotation](../02-reversal-rotation/README.md) · [Chapter home](../README.md) · [Main handbook](../../README.md) · [Next: voting](../04-voting/README.md) · [Practice](../PROBLEMS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [57. Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | Array | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#57) | Not Started |
+| [994. Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | Medium | Breadth-First Search, Array, Matrix | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#994) | Not Started |
+| [417. Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Medium | Depth-First Search, Breadth-First Search, Array, Matrix | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#417) | Not Started |
+
+[Previous lesson](../02-reversal-rotation/README.md) · [Next lesson](../04-voting/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

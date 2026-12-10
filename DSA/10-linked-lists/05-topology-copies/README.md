@@ -71,3 +71,17 @@ Why identity mapping? Equal payloads are different graph vertices. Why interleav
 Specify topology/ownership and output identity guarantees. OpenJDK IdentityHashMap documents topology-preserving copy use, retrieved2026-12-09; [receipt](../../research/source-checks.json). Code/proofs original.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [138. Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | Hash Table, Linked List | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#138) | Not Started |
+| [430. Flatten a Multilevel Doubly Linked List](https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list/) | Medium | Depth-First Search, Linked List, Doubly-Linked List | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#430) | Not Started |
+| [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Recursion, Linked List | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#21) | Not Started |
+
+[Previous lesson](../04-rearrangements/README.md) · [Next lesson](../06-lru/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

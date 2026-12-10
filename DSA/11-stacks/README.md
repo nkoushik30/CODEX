@@ -40,3 +40,18 @@ The [full validator](../scripts/README.md) additionally isolates [nine judge int
 References: pinned OpenJDK ArrayDeque and CP-Algorithms stack/queue material, plus expression-parsing article retrieved/read2026-12-09; [receipts](../research/source-checks.json), [research limitations](../REFERENCES.md). Code/proofs/tests are original; official current metadata/access remain unverified.
 
 [Previous: lists](../10-linked-lists/README.md) · [Handbook](../README.md) · [Next: queues](../12-queues-deques/README.md)
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Stacks: LIFO contracts, bounded arrays, linked nodes and ArrayDeque](01-stack-contracts/README.md)
+- [Unmatched openings and saved minima: two stack invariants](02-delimiters-minimum/README.md)
+- [Expression stacks: infix, prefix, postfix, precedence and exact integer evaluation](03-expressions/README.md)
+- [Monotonic candidates: nearest strict neighbors, stock spans and temperatures](04-monotonic-neighbors/README.md)
+- [Histogram boundaries and row-wise maximal binary rectangles](05-rectangles/README.md)
+- [Stack simulations: surviving asteroids and budgeted nested decoding](06-simulations-decoding/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

@@ -69,3 +69,17 @@ Why push right before left? LIFO must process left first. Why clear the tail? A 
 Original Java17 tests compare random-tree flattening identities, independent mirrored serialization, inversion involution and deep20000-node cases within111,507 combined checks. Shared identity/deque references are in the [receipts](../../research/source-checks.json). No online acceptance is claimed.
 
 [Chapter](../README.md) · [Exercises](../RELATION_EXERCISES.md) · [Separate answers](../RELATION_SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [226. Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#226) | Not Started |
+| [114. Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/) | Medium | Stack, Tree, Depth-First Search, Linked List, Binary Tree | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#114) | Not Started |
+| [110. Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy | Tree, Depth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#110) | Not Started |
+
+[Previous lesson](../12-tree-relations/README.md) · [Next lesson](../14-ancestor-distance-index/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

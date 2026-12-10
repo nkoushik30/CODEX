@@ -39,3 +39,20 @@ java -cp /tmp/dsa-hash-build HashDesignChecks
 References retrieved2026-12-09: pinned OpenJDK17u HashMap/HashSet/LinkedHashMap/LinkedHashSet/TreeMap/Map source docs; Princeton LinearProbingHashST/SeparateChainingHashST. [Exact URLs, revisions and hashes](../research/source-checks.json), [research limits](../REFERENCES.md). Implementations/explanations here are original; Princeton linear deletion repairs clusters while our implementation uses tombstones. Official LeetCode metadata/access remain unverified.
 
 [Previous: strings](../02-strings/README.md) · [Handbook](../README.md) · [Next: two pointers](../04-two-pointers/README.md)
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Hash functions, collisions, chaining and resizing](01-tables-chaining/README.md)
+- [Open addressing: linear, quadratic and double probing](02-open-addressing/README.md)
+- [Java map/set choices, ordering and key contracts](03-java-keys-order/README.md)
+- [Frequencies, complement lookup, pair counts and hash-based triplets](04-frequency-complements/README.md)
+- [Prefix sums with frequency and earliest-index maps](05-prefix-relations/README.md)
+- [Canonical keys for grouping anagrams](06-anagram-groups/README.md)
+- [Longest consecutive values with a start-only set scan](07-consecutive-runs/README.md)
+- [Hash-based designs: LRU cache and randomized set](08-hash-designs/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

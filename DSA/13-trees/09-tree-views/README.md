@@ -76,3 +76,17 @@ Can vertical and bottom use the same tie sort? No,the declared policies differ. 
 Original TreeViewChecks passed21,016focused assertions across3000random duplicate-valued trees,manual sample and exact-width boundary. Existing traversal exercises validate zigzag independently. Shared pinned Java container references:[receipts](../../research/source-checks.json). Implementations/proofs/tests are original;no live official metadata or online acceptance claim. [Exercises](../VIEW_EXERCISES.md),[answers](../VIEW_SOLUTIONS.md).
 
 [Chapter](../README.md) · [Width](../10-positional-width/README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [199. Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | Medium | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#199) | Not Started |
+| [103. Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) | Medium | Tree, Breadth-First Search, Binary Tree | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#103) | Not Started |
+| [987. Vertical Order Traversal of a Binary Tree](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree) | Hard | Tree, Depth-First Search, Breadth-First Search, Hash Table, Binary Tree, Sorting | Advanced | 65 min | [Three prompts](../../PRACTICE_HINTS.md#987) | Not Started |
+
+[Previous lesson](../08-morris-traversal/README.md) · [Next lesson](../10-positional-width/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

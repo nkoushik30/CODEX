@@ -66,3 +66,20 @@ flowchart TD
 The independent test models use masks, index permutations, frequency vectors, cut masks, full color assignments and vertex permutations. Tests establish local behavior, not online acceptance. [Actual reference receipts](../research/source-checks.json) and [research policy](../REFERENCES.md) distinguish retrieved sources from unavailable official metadata. Original proofs and traces appear in every lesson.
 
 [Main handbook](../README.md) · [Previous: heaps](../15-heaps/README.md) · [Next: greedy](../17-greedy/README.md)
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Search states, choose/explore/unchoose and safe pruning](01-state-undo-pruning/README.md)
+- [Positional and unique subsets and permutations](02-subsets-permutations/README.md)
+- [Combinations, positive sum variants and cardinality bounds](03-combinations-sums/README.md)
+- [N-Queens placement and count-only search](04-n-queens/README.md)
+- [Sudoku as a constraint satisfaction problem with MRV](05-sudoku-csp/README.md)
+- [Simple maze routes and word search with path-local visits](06-maze-word-search/README.md)
+- [Palindrome partitions and balanced parentheses](07-string-constructions/README.md)
+- [Graph coloring, Hamiltonian paths and exact branch and bound](08-graph-constraints-bound/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

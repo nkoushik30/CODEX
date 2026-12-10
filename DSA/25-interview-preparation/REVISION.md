@@ -1,5 +1,3 @@
-# Chapter 25: Coding Interview Preparation — Revision
+# Interview revision
 
-Use spaced reviews after 1, 3, 7, 14 and 30 days. Record mistakes in [the progress tracker](../PROGRESS_TRACKER.md).
-
-Self-check: Can you state the invariant? derive complexity? reproduce code from memory? explain one edge case? compare with a brute-force oracle?
+All Not Started. Reattempt on days1,3,7,14,30. Explain each approach without copying, then reproduce two-sum duplicate/singleton/extreme traces and capacity0/overwrite/access-order LRU traces. Track requirement, modeling, proof, Java, boundary, complexity and collaboration dimensions separately. Repair the weakest dimension with one focused exercise.

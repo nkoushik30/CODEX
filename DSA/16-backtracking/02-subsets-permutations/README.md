@@ -72,3 +72,18 @@ Why copy at emission? Undo changes the buffer later. Why can sorting change posi
 Original explanations, proofs and local implementations. [Reference receipts](../../research/source-checks.json) record actual retrievals; the Java collection contracts used by the code are shared references. No online acceptance or official LeetCode metadata verification is claimed. The executable checks include 100 equal values: 101 unique subsets and one unique permutation under standard limits.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Separate answers](../SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [46. Permutations](https://leetcode.com/problems/permutations/) | Medium | Array, Backtracking | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#46) | Not Started |
+| [78. Subsets](https://leetcode.com/problems/subsets/) | Medium | Bit Manipulation, Array, Backtracking | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#78) | Not Started |
+| [90. Subsets II](https://leetcode.com/problems/subsets-ii/) | Medium | Bit Manipulation, Array, Backtracking | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#90) | Not Started |
+| [47. Permutations II](https://leetcode.com/problems/permutations-ii/) | Medium | Array, Backtracking, Sorting | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#47) | Not Started |
+
+[Previous lesson](../01-state-undo-pruning/README.md) · [Next lesson](../03-combinations-sums/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

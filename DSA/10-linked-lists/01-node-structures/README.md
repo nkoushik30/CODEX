@@ -71,3 +71,17 @@ When is deletion O(1)? When the required node and predecessor links are known. W
 Draw links before mutation and state ownership/size/tail invariants. OpenJDK17 LinkedList reference retrieved2026-12-09; [receipt](../../research/source-checks.json). These int/sentinel implementations and proofs are original.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [203. Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | Easy | Recursion, Linked List | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#203) | Not Started |
+| [707. Design Linked List](https://leetcode.com/problems/design-linked-list/) | Medium | Design, Linked List | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#707) | Not Started |
+| [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Recursion, Linked List | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#21) | Not Started |
+
+[Previous lesson](../../09-recursion-divide-conquer/06-iteration-stack/README.md) · [Next lesson](../02-reversal-cycles/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

@@ -72,3 +72,17 @@ Why maximum over every bottom row suffices? Every nonempty rectangle has one bot
 Re-derive width from exclusive blockers and draw its inclusive cells. Shared ArrayDeque source reference is pinned in [receipts](../../research/source-checks.json); implementations and independent enumeration oracles are original. No external acceptance claim.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Separate answers](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [84. Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Hard | Stack, Array, Monotonic Stack, Range Query | Must Do | 65 min | [Three prompts](../../PRACTICE_HINTS.md#84) | Not Started |
+| [85. Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) | Hard | Stack, Array, Dynamic Programming, Matrix, Monotonic Stack | Advanced | 65 min | [Three prompts](../../PRACTICE_HINTS.md#85) | Not Started |
+| [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack, String, Parentheses | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#20) | Not Started |
+
+[Previous lesson](../04-monotonic-neighbors/README.md) · [Next lesson](../06-simulations-decoding/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

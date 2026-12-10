@@ -72,3 +72,17 @@ Why BigInteger if normalized? Relative gaps can still be2^depth. Why include nul
 Re-derive translation invariance and count arbitrary-precision costs. Original TreeViewChecks includes21,016focused assertions with exact2^130boundary. JavaBigInteger semantics are executed on actualJava17;no external receipt for an unperformed live documentation lookup is claimed. Shared tree/queue references:[receipts](../../research/source-checks.json). [Exercises](../VIEW_EXERCISES.md),[answers](../VIEW_SOLUTIONS.md).
 
 [Chapter](../README.md) · [Tree views](../09-tree-views/README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [662. Maximum Width of Binary Tree](https://leetcode.com/problems/maximum-width-of-binary-tree) | Medium | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#662) | Not Started |
+| [226. Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#226) | Not Started |
+| [110. Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy | Tree, Depth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#110) | Not Started |
+
+[Previous lesson](../09-tree-views/README.md) · [Next lesson](../11-tree-paths/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

@@ -78,3 +78,17 @@ For local28 summary text `fa`, pattern `a` under the tiny demonstration hash, ac
 Derive the range and rolling equations, then construct a collision before claiming correctness. CP [string hashing](https://github.com/cp-algorithms/cp-algorithms/blob/9392ad98aabadd2bc2feab65b91881918dfe560e/src/string/string-hashing.md) and [Rabin–Karp](https://github.com/cp-algorithms/cp-algorithms/blob/9392ad98aabadd2bc2feab65b91881918dfe560e/src/string/rabin-karp.md) retrieved2026-12-09; [receipts](../../research/source-checks.json). Our verified variant has the explicit larger worst-case bound above.
 
 [Chapter home](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [187. Repeated DNA Sequences](https://leetcode.com/problems/repeated-dna-sequences/) | Medium | Bit Manipulation, Hash Table, String, Sliding Window, Hash Function, Rolling Hash, Boyer–Moore, Extended KMP | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#187) | Not Started |
+| [1044. Longest Duplicate Substring](https://leetcode.com/problems/longest-duplicate-substring/) | Hard | String, Binary Search, Suffix Array, Suffix Tree, Sliding Window, Hash Function, Rolling Hash, Boyer–Moore, Extended KMP, Suffix Automato | Advanced | 65 min | [Three prompts](../../PRACTICE_HINTS.md#1044) | Not Started |
+| [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers, String | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#125) | Not Started |
+
+[Previous lesson](../07-z-algorithm/README.md) · [Next lesson](../09-palindrome-radii/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

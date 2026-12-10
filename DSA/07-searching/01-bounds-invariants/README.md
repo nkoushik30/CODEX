@@ -69,3 +69,17 @@ Why logarithmic? Each unknown interval approximately halves. Why check equality?
 Write the invariant and interval before code, then test empty/single/MAX. CP binary-search source retrieved2026-12-09 at pinned9392ad98aabadd2bc2feab65b91881918dfe560e; [receipt](../../research/source-checks.json). Java/proofs are original.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [704. Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Array, Binary Search | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#704) | Not Started |
+| [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Array, Binary Search | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#35) | Not Started |
+| [34. Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | Array, Binary Search | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#34) | Not Started |
+
+[Previous lesson](../../06-prefix-range/06-sweep-line/README.md) · [Next lesson](../02-rotated-arrays/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

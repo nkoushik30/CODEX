@@ -46,3 +46,20 @@ Models use TreeSet/sorted lists,exact removed identities,random swaps/rollback,a
 Pinned OpenJDK TreeMap and CP-Algorithms treap references were retrieved/read;[receipts](../research/source-checks.json),[research limitations](../REFERENCES.md). Conventions differ explicitly:our treap uses unsigned min-priority and split<p,while the cited article illustrates max-priority and another boundary. Implementations/proofs/tests are original;official metadata/access remain unverified.
 
 [Previous: trees](../13-trees/README.md) · [Handbook](../README.md) · [Next: heaps](../15-heaps/README.md)
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Strict BST search, insertion and identity-preserving deletion](01-search-update/README.md)
+- [Bounds, global validation, ranks, ranges, BST LCA and lazy iteration](02-order-queries/README.md)
+- [Recovering two swapped BST keys and building a balanced tree from sorted input](03-recovery-balanced-build/README.md)
+- [AVL balance, rotations, deletion repair and cached order statistics](04-avl-rotations/README.md)
+- [Left-leaning red-black sets: colors, black height and top-down deletion](05-red-black/README.md)
+- [B-trees and B+ trees: occupancy, splits, deletion repair and leaf ranges](06-multiway-btrees/README.md)
+- [Treaps: randomized priorities, rotations, split/merge and ownership](07-treaps/README.md)
+- [Ordered sets/maps: comparator order, interval booking and counted windows](08-ordered-map-applications/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

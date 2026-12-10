@@ -68,3 +68,17 @@ Why validate after swapping? It enforces the domain when callers supply more tha
 Original random-swap/rollback/extreme tests execute on genuine Java17;[BstChecks](../tests/BstChecks.java). Shared references:[receipts](../../research/source-checks.json). Implementations/proofs are original,no online acceptance claim.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Separate answers](../SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [108. Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | Easy | Tree, Binary Search Tree, Array, Divide and Conquer, Binary Tree | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#108) | Not Started |
+| [99. Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#99) | Not Started |
+| [235. Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree, Lowest Common Ancestor, Binary Lifting | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#235) | Not Started |
+
+[Previous lesson](../02-order-queries/README.md) · [Next lesson](../04-avl-rotations/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

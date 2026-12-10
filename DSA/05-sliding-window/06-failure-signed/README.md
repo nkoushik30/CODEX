@@ -74,3 +74,17 @@ Local862 summary[2,-1,2],target3 has prefixes0,2,1,3. End2 prefix1 dominates old
 Keep a counterexample alongside each chosen window predicate. The deque dominance idea relates to the retrieved CP [minimum-queue reference](../../research/source-checks.json),2026-12-09; the signed-prefix derivation and Java implementation here are original. [Research limitations](../../REFERENCES.md).
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [862. Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) | Hard | Queue, Array, Binary Search, Prefix Sum, Sliding Window, Monotonic Queue, Heap (Priority Queue) | Advanced | 65 min | [Three prompts](../../PRACTICE_HINTS.md#862) | Not Started |
+| [239. Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard | Queue, Array, Sliding Window, Monotonic Queue, Heap (Priority Queue), Range Query | Must Do | 65 min | [Three prompts](../../PRACTICE_HINTS.md#239) | Not Started |
+| [30. Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | Hard | Hash Table, String, Sliding Window | Advanced | 65 min | [Three prompts](../../PRACTICE_HINTS.md#30) | Not Started |
+
+[Previous lesson](../05-monotonic-deque/README.md) · [Next lesson](../../06-prefix-range/01-prefix-relations/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

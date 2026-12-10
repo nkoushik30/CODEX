@@ -74,3 +74,17 @@ Local128 example[0,3,7,2,5,8,4,6,0,1] deduplicates repeated0, starts at0, follow
 Explain total work by charging every distinct value once, then test a duplicate and an integer boundary. [HashSet source receipt](../../research/source-checks.json), retrieved2026-12-09, supports API assumptions; component proof and code here are original.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Answers](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [128. Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Union Find, Array, Hash Table | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#128) | Not Started |
+| [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Table | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#1) | Not Started |
+| [15. 3Sum](https://leetcode.com/problems/3sum/) | Medium | Array, Two Pointers, Sorting | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#15) | Not Started |
+
+[Previous lesson](../06-anagram-groups/README.md) · [Next lesson](../08-hash-designs/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

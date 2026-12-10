@@ -138,3 +138,17 @@ Remember physical versus logical size, positional versus value uniqueness, bound
 References: [OpenJDK17 ArrayList source](https://github.com/openjdk/jdk17u/blob/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/util/ArrayList.java) was retrieved and its grow/size implementation read on 2026-12-09. Its concrete growth policy is an implementation detail, distinct from the doubling teaching lab. [Research receipts](../../REFERENCES.md). Examples compile/execute on Java17.
 
 [Previous: chapter home](../README.md) · [Chapter home](../README.md) · [Main handbook](../../README.md) · [Next: reversal/rotation](../02-reversal-rotation/README.md) · [Practice](../PROBLEMS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [57. Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | Array | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#57) | Not Started |
+| [994. Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | Medium | Breadth-First Search, Array, Matrix | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#994) | Not Started |
+| [417. Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Medium | Depth-First Search, Breadth-First Search, Array, Matrix | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#417) | Not Started |
+
+[Previous lesson](../../00-foundations/04-problem-solving/README.md) · [Next lesson](../02-reversal-rotation/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

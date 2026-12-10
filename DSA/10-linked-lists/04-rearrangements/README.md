@@ -74,3 +74,20 @@ Why kth before reversal? Avoid half-edited incomplete groups. Why dummy gap? Hea
 Draw before/after links and retain overwritten successors. Code/proofs original; [Floyd/link references](../../research/source-checks.json) retrieved2026-12-09 support related Java/identity assumptions. [Research limits](../../REFERENCES.md).
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [19. Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Linked List, Two Pointers | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#19) | Not Started |
+| [143. Reorder List](https://leetcode.com/problems/reorder-list/) | Medium | Stack, Recursion, Linked List, Two Pointers | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#143) | Not Started |
+| [25. Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | Recursion, Linked List | Advanced | 65 min | [Three prompts](../../PRACTICE_HINTS.md#25) | Not Started |
+| [61. Rotate List](https://leetcode.com/problems/rotate-list/) | Medium | Linked List, Two Pointers | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#61) | Not Started |
+| [234. Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | Easy | Stack, Recursion, Linked List, Two Pointers | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#234) | Not Started |
+| [92. Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Medium | Linked List | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#92) | Not Started |
+
+[Previous lesson](../03-sorted-merges/README.md) · [Next lesson](../05-topology-copies/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

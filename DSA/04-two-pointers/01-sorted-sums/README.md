@@ -79,3 +79,17 @@ Local18 summary uses the four-sum normal input in F and returns exactly its thre
 Derive elimination, recurse to a pair base, and test overflow before optimizing pruning. Code/proofs are original; Java numeric contracts and [research receipts](../../research/source-checks.json) support implementation assumptions. [Reference limitations](../../REFERENCES.md).
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [18. 4Sum](https://leetcode.com/problems/4sum/) | Medium | Array, Two Pointers, Sorting | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#18) | Not Started |
+| [167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | Array, Two Pointers, Binary Search | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#167) | Not Started |
+| [141. Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | Hash Table, Linked List, Two Pointers, Floyd Cycle Detection | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#141) | Not Started |
+
+[Previous lesson](../../03-hashing/08-hash-designs/README.md) · [Next lesson](../02-compaction-partition/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

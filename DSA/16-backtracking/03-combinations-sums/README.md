@@ -72,3 +72,18 @@ Why k>n yields no answer but k0 yields one? There is exactly one empty selection
 Original explanations, proofs and local implementations. [Reference receipts](../../research/source-checks.json) record actual retrievals; the Java collection contracts used by the code are shared references. No online acceptance or official LeetCode metadata verification is claimed. Cardinality and positive-target pruning are proved above; metadata is a practice pointer, not copied problem text.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Separate answers](../SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [39. Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium | Array, Backtracking | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#39) | Not Started |
+| [40. Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | Medium | Array, Backtracking | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#40) | Not Started |
+| [77. Combinations](https://leetcode.com/problems/combinations/) | Medium | Backtracking | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#77) | Not Started |
+| [216. Combination Sum III](https://leetcode.com/problems/combination-sum-iii/) | Medium | Array, Backtracking | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#216) | Not Started |
+
+[Previous lesson](../02-subsets-permutations/README.md) · [Next lesson](../04-n-queens/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

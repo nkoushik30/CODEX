@@ -67,3 +67,17 @@ Why zero border? Avoids special top/left cases. Why four terms? Two dimensions o
 Reproduce the recurrence and query from regions, not memorized signs. Full source/normal-edge tables and references are in [matrix instruction](../../01-arrays/09-matrices/README.md); [research limits](../../REFERENCES.md).
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [1314. Matrix Block Sum](https://leetcode.com/problems/matrix-block-sum/) | Medium | Array, Matrix, Prefix Sum | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#1314) | Not Started |
+| [1292. Maximum Side Length of a Square with Sum Less than or Equal to Threshold](https://leetcode.com/problems/maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold/) | Medium | Array, Binary Search, Matrix, Prefix Sum | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#1292) | Not Started |
+| [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Array, Prefix Sum | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#238) | Not Started |
+
+[Previous lesson](../03-difference-updates/README.md) · [Next lesson](../05-search-hashing/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

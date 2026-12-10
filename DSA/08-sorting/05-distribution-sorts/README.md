@@ -70,3 +70,17 @@ Why radix stable? Higher-byte grouping must retain lower-byte order. Why XOR MIN
 State domain, distribution, passes and memory before claiming linear time. Algorithms/proofs original; [Java/Princeton sources](../../research/source-checks.json) retrieved2026-12-09 support related comparison/library behavior. [Research limitations](../../REFERENCES.md).
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [164. Maximum Gap](https://leetcode.com/problems/maximum-gap/) | Medium | Array, Bucket Sort, Radix Sort, Sorting, Pigeonhole Principle | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#164) | Not Started |
+| [1122. Relative Sort Array](https://leetcode.com/problems/relative-sort-array/) | Easy | Array, Hash Table, Bubble Sort, Counting Sort, Sorting, Quick Sort | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#1122) | Not Started |
+| [169. Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array, Hash Table, Divide and Conquer, Counting, Sorting, Boyer-Moore Voting | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#169) | Not Started |
+
+[Previous lesson](../04-heap-sort/README.md) · [Next lesson](../06-order-pair-counts/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

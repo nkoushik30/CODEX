@@ -71,3 +71,17 @@ Why mark enqueue? Prevent repeated scheduling and preserve first-distance assign
 Retrieved/read pinned CP-Algorithms BFS article2026-12-09. Its conceptual algorithm/C++queue describe FIFO;the pinned Java illustration uses LinkedList.push/pop at the same end,which is LIFO. The original handbook intentionally uses addLast/removeFirst and tests the counterexample above instead of copying that illustration. [Retrieval receipt](../../research/source-checks.json),[references](../../REFERENCES.md).
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Separate answers](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [542. 01 Matrix](https://leetcode.com/problems/01-matrix/) | Medium | Breadth-First Search, Array, Dynamic Programming, Matrix | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#542) | Not Started |
+| [225. Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | Stack, Design, Queue | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#225) | Not Started |
+| [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | Stack, Design, Queue | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#232) | Not Started |
+
+[Previous lesson](../04-monotonic-windows/README.md) · [Next lesson](../../13-trees/01-structure-terminology/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

@@ -67,3 +67,17 @@ Why division? Equivalent positive comparison without multiplication overflow. Wh
 Trace both boundary methods and account for access cost. CP binary-search reference retrieved2026-12-09; [receipt](../../research/source-checks.json). Integer safety/proofs/code are original.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [69. Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Math, Binary Search, Newton's Method | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#69) | Not Started |
+| [367. Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | Easy | Math, Binary Search | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#367) | Not Started |
+| [704. Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Array, Binary Search | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#704) | Not Started |
+
+[Previous lesson](../04-answer-greedy/README.md) · [Next lesson](../06-matrix-search/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

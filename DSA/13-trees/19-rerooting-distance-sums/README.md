@@ -71,3 +71,17 @@ Why sum depth for root? Depth is exactly its distance to every vertex. Why child
 Original expanded TreeDynamicChecks passed32,218focused assertions on actual Java17. The test oracle initializes the whole distance matrix before adding undirected edges,avoiding erasing reverse edges. Algorithms/proofs/oracles are original;shared references:[receipts](../../research/source-checks.json). No online acceptance claim.
 
 [Chapter](../README.md) · [Exercises](../CODEC_DP_EXERCISES.md) · [Separate answers](../CODEC_DP_SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [834. Sum of Distances in Tree](https://leetcode.com/problems/sum-of-distances-in-tree/) | Hard | Tree, Depth-First Search, Graph, Dynamic Programming, Tree DP | Advanced | 65 min | [Three prompts](../../PRACTICE_HINTS.md#834) | Not Started |
+| [226. Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#226) | Not Started |
+| [110. Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy | Tree, Depth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#110) | Not Started |
+
+[Previous lesson](../18-tree-dynamic-programming/README.md) · [Next lesson](../../14-binary-search-trees/01-search-update/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

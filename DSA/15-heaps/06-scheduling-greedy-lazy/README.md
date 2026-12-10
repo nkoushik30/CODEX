@@ -71,3 +71,17 @@ Why current-record identity? Rescheduling the same ID leaves old immutable recor
 Actual HeapApplicationChecks111,508andMedianSchedulerChecks182,045focused assertions passed. New1167metadata came only from a pinned secondary header;official access remains unknown. Pinned PQ/HashMap sources support allocation behavior;[receipts](../../research/source-checks.json). Algorithms/proofs/models are original,no online acceptance claim.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Separate answers](../SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [1167. Minimum Cost to Connect Sticks](https://leetcode.com/problems/minimum-cost-to-connect-sticks) | Medium | Greedy, Array, Heap (Priority Queue) | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#1167) | Not Started |
+| [253. Meeting Rooms II 🔒](https://leetcode.com/problems/meeting-rooms-ii/) | Medium | Greedy, Array, Two Pointers, Prefix Sum, Sorting, Heap (Priority Queue) | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#253) | Not Started |
+| [215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | Array, Divide and Conquer, Quickselect, Sorting, Heap (Priority Queue) | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#215) | Not Started |
+
+[Previous lesson](../05-two-heap-medians/README.md) · [Next lesson](../../16-backtracking/01-state-undo-pruning/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

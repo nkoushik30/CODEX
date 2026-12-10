@@ -71,3 +71,18 @@ Why equal endpoints safe to shrink after mid mismatch? They equal a known non-ta
 Draw the sorted half and explicit target interval; then trace all-equal ambiguity. Code/proofs original; [binary-search references](../../research/source-checks.json), retrieved2026-12-09.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | Array, Binary Search | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#33) | Not Started |
+| [153. Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | Array, Binary Search | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#153) | Not Started |
+| [81. Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) | Medium | Array, Binary Search | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#81) | Not Started |
+| [154. Find Minimum in Rotated Sorted Array II](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/) | Hard | Array, Binary Search | Advanced | 65 min | [Three prompts](../../PRACTICE_HINTS.md#154) | Not Started |
+
+[Previous lesson](../01-bounds-invariants/README.md) · [Next lesson](../03-peaks-ternary/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

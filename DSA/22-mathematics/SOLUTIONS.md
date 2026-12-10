@@ -39,3 +39,13 @@ Six of ten unordered two-element subsets have one success, giving 3/5. Nim XOR=3
 For (0,0),(2,0),(1,1), cross=2, a left turn. Diagonals of a square intersect because each pair of opposite endpoints has opposite orientation. Collinear overlap requires coordinate bounds; disjoint collinear segments fail them. The hull of (0,0),(2,0),(2,2),(0,2),(1,1) contains the four corners in counterclockwise order. The center is popped from the relevant chains. All-collinear input returns only extreme endpoints; a point segment must lie on the other segment to intersect.
 
 [Exercises](EXERCISES.md) · [Chapter](README.md)
+
+## Worked practice adaptations
+
+- **204 Count Primes:** the inclusive sieve receives n−1 because the problem counts primes strictly below n. For n10, primes2,3,5,7give4; n2gives0. Marking starts at p² since earlier multiples already have a smaller prime factor. O(n log log n)time/O(n)storage. [Solution](leetcode-solutions/204/Solution.java).
+- **172 Factorial Trailing Zeroes:** count factors of5 by n/5+n/25+…; factors of2are more numerous. n25gives5+1=6; n0gives0. Repeated division avoids power overflow. O(log n)time/O(1)space. [Solution](leetcode-solutions/172/Solution.java).
+- **96 Unique Binary Search Trees:** root i splits independent left/right subtrees, C[n]=sum(C[i−1]C[n−i]); Catalan closed form is C(2n,n)/(n+1). n3gives5; n0gives1empty tree. The adapter uses exact binomials then checked int conversion; generic arithmetic bit costs apply. [Solution](leetcode-solutions/96/Solution.java).
+- **118 Pascal’s Triangle:** next interior entry is the sum of its two parents, with boundary1. rows3gives[1],[1,1],[1,2,1]; rows0gives[]. Output needs Θ(rows²)entries, BigInteger internally and checked int adaptation. [Solution](leetcode-solutions/118/Solution.java).
+- **292 Nim Game:** for one pile allowing1..3removals, multiples of4lose by induction. n4loses and n5wins by removing1; n1wins. This is not a multiheap restricted-move formula. O(1)time/space. [Solution](leetcode-solutions/292/Solution.java).
+
+All traces above are manual; adapters are unexecuted and official metadata/access unverified.

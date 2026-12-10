@@ -79,3 +79,18 @@ The local392 example is `axc` against `ahbgdc`. Greedy selects a at0, then finds
 Draw increasing selected indices versus a contiguous interval; prove the XY/YX identity; state whitespace and UTF-16 contracts. KMP references and retrieved2026-12-09 receipts: [research](../../research/source-checks.json), [prefix lesson](../06-prefix-kmp/README.md).
 
 [Chapter home](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [14. Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Trie, Array, String | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#14) | Not Started |
+| [151. Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Medium | Two Pointers, String | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#151) | Not Started |
+| [796. Rotate String](https://leetcode.com/problems/rotate-string/) | Easy | String, String Matching | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#796) | Not Started |
+| [392. Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | Two Pointers, String, Dynamic Programming | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#392) | Not Started |
+
+[Previous lesson](../02-frequency-order/README.md) · [Next lesson](../04-parsing-framing/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

@@ -37,3 +37,18 @@ The [full validator](../scripts/README.md) also checks shared search/sorts and [
 References retrieved2026-12-09: OpenJDK17 StackOverflowError plus shared CP binary and Princeton Merge/Quick sources. [Receipts](../research/source-checks.json); [actual local Java17 bytecode](../research/recursion-bytecode.txt) shows recursive invokes/returns without making a universal JIT claim. Code/proofs/traces/diagrams are original. Official LeetCode metadata/access/online acceptance remain unverified; [research limits](../REFERENCES.md).
 
 [Previous: sorting](../08-sorting/README.md) · [Handbook](../README.md) · [Next: linked lists](../10-linked-lists/README.md)
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Recursive contracts, base/progress cases, frames, direct/indirect and tail calls](01-functions-frames/README.md)
+- [Recursion trees, multiple calls, recurrences and live stack depth](02-trees-recurrences/README.md)
+- [Recursive array/string problems and parameterized versus functional state](03-arrays-strings/README.md)
+- [Subsequences/subsets, pick/not-pick and exponential output budgets](04-pick-not-pick/README.md)
+- [Divide/conquer contracts, recursive binary search, merge and quicksort](05-divide-conquer/README.md)
+- [Stack overflow, loop conversion and explicit return-frame simulation](06-iteration-stack/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

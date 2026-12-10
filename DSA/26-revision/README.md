@@ -1,6 +1,6 @@
 # Chapter 26 — Revision and Cheat Sheets
 
-> **Coverage state: catalogued, instructional expansion in progress.** The checklist below records every minimum topic named in the supplied brief. It is not a claim that each item is already fully taught. Completed lessons, runnable code and verification are linked as they are authored.
+> All14 revision topics have dedicated references, concrete examples, source links and separate retrieval exercises/answers. New generation-time testing was waived; learner checklist boxes remain unchecked.
 
 ## Learning outcomes
 
@@ -40,3 +40,45 @@ For each algorithm, state assumptions and a loop/recursion invariant; explain wh
 
 - [Problems](PROBLEMS.md) · [Solutions](SOLUTIONS.md) · [Cheat sheet](CHEAT_SHEET.md) · [Revision](REVISION.md)
 - [Chapter home](README.md) · [Main handbook](../README.md)
+
+## Revision references
+
+1. [Algorithm cheat sheets](01-algorithm-cheats/README.md)
+2. [Java Collections reference](02-java-collections/README.md)
+3. [Complexity comparisons and quantifiers](03-complexity-tables/README.md)
+4. [Pattern identification guide](04-pattern-table/README.md)
+5. [Graph algorithm selection](05-graph-selection/README.md)
+6. [DP state identification](06-dp-states/README.md)
+7. [Binary search template and proof](07-binary-search/README.md)
+8. [Sliding window templates and applicability](08-sliding-window/README.md)
+9. [Tree traversal templates](09-tree-traversals/README.md)
+10. [Backtracking template and ownership](10-backtracking/README.md)
+11. [Trie template and word/prefix distinction](11-trie-template/README.md)
+12. [Last-minute interview revision](12-last-minute/README.md)
+13. [Common mistakes catalogue](13-mistakes/README.md)
+14. [Important problem collections and revision queues](14-problem-collections/README.md)
+
+[Java templates](examples/RevisionTemplates.java) · [Exercises](EXERCISES.md) · [Answers](SOLUTIONS.md)
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Algorithm cheat sheets](01-algorithm-cheats/README.md)
+- [Java Collections reference](02-java-collections/README.md)
+- [Complexity comparisons and quantifiers](03-complexity-tables/README.md)
+- [Pattern identification guide](04-pattern-table/README.md)
+- [Graph algorithm selection](05-graph-selection/README.md)
+- [DP state identification](06-dp-states/README.md)
+- [Binary search template and proof](07-binary-search/README.md)
+- [Sliding window templates and applicability](08-sliding-window/README.md)
+- [Tree traversal templates](09-tree-traversals/README.md)
+- [Backtracking template and ownership](10-backtracking/README.md)
+- [Trie template and word/prefix distinction](11-trie-template/README.md)
+- [Last-minute interview revision](12-last-minute/README.md)
+- [Common mistakes catalogue](13-mistakes/README.md)
+- [Important problem collections and revision queues](14-problem-collections/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

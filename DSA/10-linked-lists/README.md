@@ -41,3 +41,19 @@ The [full validator](../scripts/README.md) also isolates [fifteen conventional a
 References retrieved2026-12-09: pinned OpenJDK LinkedList/IdentityHashMap/PriorityQueue plus shared Floyd/linked-map sources; [exact receipts](../research/source-checks.json), [research limits](../REFERENCES.md). JDK node designs differ from our teaching sentinels; code/proofs/traces are original. Official current LeetCode metadata/access remain unverified.
 
 [Previous: recursion](../09-recursion-divide-conquer/README.md) · [Handbook](../README.md) · [Next: stacks](../11-stacks/README.md)
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Singly, doubly and circular lists: nodes, sentinels, insertion and deletion](01-node-structures/README.md)
+- [Reversal, midpoint, Floyd cycle entry and identity intersection](02-reversal-cycles/README.md)
+- [Stable two-list/K-list merging and linked merge sort](03-sorted-merges/README.md)
+- [Nth removal, K-group reversal, restored palindrome, rotation and reorder](04-rearrangements/README.md)
+- [Flattening multilevel links and deep-copying random pointers](05-topology-copies/README.md)
+- [Manual LRU cache: keyed lookup plus doubly linked recency](06-lru/README.md)
+- [Exact LFU cache: frequency buckets with LRU ties and constant-time promotion](07-lfu/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

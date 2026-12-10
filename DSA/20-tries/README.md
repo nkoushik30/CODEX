@@ -1,6 +1,6 @@
 # Chapter 20 — Tries
 
-> **Coverage state: catalogued, instructional expansion in progress.** The checklist below records every minimum topic named in the supplied brief. It is not a claim that each item is already fully taught. Completed lessons, runnable code and verification are linked as they are authored.
+> Instruction for every minimum topic is linked below. Learner checklist boxes remain unchecked. See the coverage matrix for historical versus skipped execution evidence.
 
 ## Learning outcomes
 
@@ -72,3 +72,20 @@ The [original Java implementation](examples/CountingTrie.java) is compared with 
 8. [Aho–Corasick](08-aho-corasick/README.md)
 
 All27 minimum topics now have content. [MapTrie](examples/MapTrie.java), [TrieBoardSearch](examples/TrieBoardSearch.java), [BinaryTries](examples/BinaryTries.java), [RadixDictionary](examples/RadixDictionary.java), [AhoCorasick](examples/AhoCorasick.java) provide standalone mains. New implementations and manual traces were not executed at the user's request. Historical counting-trie evidence is retained without extending that claim. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice interfaces](leetcode-solutions/README.md).
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Counting trie: exact words, prefixes and deletion](01-counting-trie/README.md)
+- [HashMap trie dictionaries, Unicode and memory tradeoffs](02-map-dictionary-memory/README.md)
+- [Valid-prefix words, common prefixes and trie-assisted word DP](03-prefix-word-dp/README.md)
+- [Word Search II: shared prefix pruning with path-local visits](04-board-backtracking/README.md)
+- [Binary tries, unsigned maximum XOR and persistent ranges](05-binary-xor-ranges/README.md)
+- [Compressed tries and radix-tree insertion/deletion](06-radix-compression/README.md)
+- [Patricia crit-bit integer sets](07-patricia-critbits/README.md)
+- [Aho–Corasick failure transitions and suffix outputs](08-aho-corasick/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

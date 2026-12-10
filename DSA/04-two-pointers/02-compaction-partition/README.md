@@ -76,3 +76,17 @@ Local80 summary[0,0,1,1,1,1,2,3,3] with limit2 retains[0,0,1,1,2,3,3], length7. 
 Draw processed/output/unread regions before coding. Review linked array proofs/tests for partition variants. [Java references](../../research/source-checks.json), retrieved2026-12-09, plus independently authored invariants/code.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Array, Two Pointers | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#26) | Not Started |
+| [80. Remove Duplicates from Sorted Array II](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) | Medium | Array, Two Pointers | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#80) | Not Started |
+| [141. Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | Hash Table, Linked List, Two Pointers, Floyd Cycle Detection | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#141) | Not Started |
+
+[Previous lesson](../01-sorted-sums/README.md) · [Next lesson](../03-palindromes-water/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

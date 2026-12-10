@@ -70,3 +70,17 @@ Why minimum increments safely after last f leaves? Its promoted f+1 entry is pre
 Prove key/bucket bijection, local recency and minimum after each operation. Java map/linked sources retrieved2026-12-09; [receipts](../../research/source-checks.json). LFU implementation/model/proofs original; official access remains unverified.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [460. LFU Cache](https://leetcode.com/problems/lfu-cache/) | Hard | Design, Hash Table, Linked List, Doubly-Linked List | Advanced | 65 min | [Three prompts](../../PRACTICE_HINTS.md#460) | Not Started |
+| [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Recursion, Linked List | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#21) | Not Started |
+| [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | Recursion, Linked List | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#206) | Not Started |
+
+[Previous lesson](../06-lru/README.md) · [Next lesson](../../11-stacks/01-stack-contracts/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

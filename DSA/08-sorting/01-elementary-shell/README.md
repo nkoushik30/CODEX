@@ -73,3 +73,17 @@ Why early exit valid? No adjacent inversion remains. Why insertion stable? Only 
 Remember invariant, strictness, domain, mutation and real gap sequence. Code/proofs are original; related [Princeton/Java references](../../research/source-checks.json) retrieved2026-12-09. [Research limits](../../REFERENCES.md).
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [147. Insertion Sort List](https://leetcode.com/problems/insertion-sort-list/) | Medium | Linked List, Sorting | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#147) | Not Started |
+| [169. Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array, Hash Table, Divide and Conquer, Counting, Sorting, Boyer-Moore Voting | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#169) | Not Started |
+| [56. Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | Array, Sorting, Quick Sort | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#56) | Not Started |
+
+[Previous lesson](../../07-searching/06-matrix-search/README.md) · [Next lesson](../02-merge-stability/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

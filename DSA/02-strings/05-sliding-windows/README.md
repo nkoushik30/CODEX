@@ -90,3 +90,17 @@ For local76 summary source `a`, target `aa`, the output is empty: available mult
 Write the window invariant and exact entry/exit update before code. Trace abba and a/aa from memory. Local oracle tests are the executable evidence; related [references](../../REFERENCES.md) remain clearly labeled by retrieval status.
 
 [Chapter home](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Hash Table, String, Sliding Window | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#3) | Not Started |
+| [424. Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | Hash Table, String, Sliding Window | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#424) | Not Started |
+| [76. Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | Hard | Hash Table, String, Sliding Window | Must Do | 65 min | [Three prompts](../../PRACTICE_HINTS.md#76) | Not Started |
+
+[Previous lesson](../04-parsing-framing/README.md) · [Next lesson](../06-prefix-kmp/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

@@ -1,6 +1,8 @@
 # Data Structures and Algorithms Engineering Handbook (Java)
 
-A self-contained path from complexity analysis and core data structures through interview patterns and selected competitive-programming techniques. The target implementation language is Java 17. Examples are compiled with `--release 17` and executed on Temurin17 for the current validation; the script explicitly reports any fallback when a full Java17 JDK is unavailable.
+A self-contained Java 17 handbook with all **677 minimum topic entries across 27 chapters**, original implementations, manual traces, exercises with separate answers, revision guides and **400 curated practice candidates**. Full 30/60/90/120-day schedules reuse the same material.
+
+**Execution status:** further testing was skipped at the user’s request. Historical checks are preserved; new code is unexecuted. Official LeetCode metadata/access remains unverified and clearly labeled. See the [coverage matrix](TOPIC_COVERAGE_MATRIX.md) and [validation report](VALIDATION_REPORT.md).
 
 ## Navigation
 
@@ -40,6 +42,10 @@ A self-contained path from complexity analysis and core data structures through 
 | 24 | [Advanced algorithms](24-advanced-algorithms/README.md) |
 | 25 | [Coding interview preparation](25-interview-preparation/README.md) |
 | 26 | [Revision and cheat sheets](26-revision/README.md) |
+
+## Practice support
+
+[Separate hints for all 400 candidates](PRACTICE_HINTS.md) · [Interview playbooks](25-interview-preparation/README.md) · [Revision templates](26-revision/README.md). Every chapter has a complete subtopic index and previous/next navigation.
 
 ## Learning loop
 

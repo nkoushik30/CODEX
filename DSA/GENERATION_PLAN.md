@@ -4,6 +4,10 @@
 
 # DSA Handbook Generation Plan
 
+## Publication content state — 2026-12-10
+
+All 677 minimum topic entries are now linked across 27 chapters. Advanced structures/algorithms, 18 interview playbooks and 14 revision references are generated. Chapter/subtopic indexes, previous/next links, separate practice prompts, six new representative practice adapters and all schedules are integrated. Further execution/audits remain waived; historical evidence and official-metadata limitations are explicit. Commit and push the completed content using nkoushik30. Older batch/checkpoint notes below are chronological history, not the current outstanding-work list.
+
 ## Objective
 
 Build the standalone Java 17 DSA handbook requested in the supplied master brief. The existing `java-fullstack-engineering-handbook/04-data-structures-algorithms` is preserved as a separate resource and is not treated as a substitute for this directory.
@@ -503,3 +507,11 @@ Six A–O lessons and RangeStructures.java cover Fenwick/BIT, segment sum/min/ma
 ## Advanced structures content integrated
 
 All 23 advanced-structure topics now have 15 A–O lessons, four new Java sources plus canonical DSU/treap reuse, separate exercises/answers and complexity/contract caveats. Suffix-tree construction is explicitly quadratic, with Ukkonen concepts distinguished; no false linear-time claim. HLD and centroid methods are iterative, with precomputed centroid memberships. Ledger 624/677 (92.2%), 53 entries remain in advanced algorithms/interview/revision. Execution remains waived; push pending final content.
+
+## Advanced algorithms content integrated
+
+All21 advanced-algorithm entries now have14 A–O lessons. Three independent Java sources add sweep/MITM/offline queries/randomized selection/sampling/shuffle, restricted proven DP optimizations/exact Li Chao, and iterative FFT/NTT. Existing matching/graph/tree/monotonic/geometry sources are canonical, not duplicate placeholders. Separate manual exercises/answers included. Ledger645/677 (95.3%),32 interview/revision entries remain. Execution remains waived.
+
+## All minimum topic content generated
+
+All677 minimum topic rows now link to instructional material across27 chapters. Interview has18 dedicated playbooks plus complete two-sum/LRU Java cases; revision has14 dedicated references and complete lower-bound/window/traversal/backtracking/trie templates. Newly generated material remains unexecuted by user instruction. Final content/navigation/practice integration and GitHub push remain outstanding; this entry is not a claim of fresh passing tests.

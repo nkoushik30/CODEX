@@ -77,3 +77,17 @@ Local560 example[1,1,1],k2: prefixes0,1,2,3. At prefix2 find earlier0 once; at3 
 Derive P[l]=P[r]−target, then choose the map value intentionally. Trace zero prefixes before coding. [Hash source documentation](../../research/source-checks.json), retrieved2026-12-09, supports collection behavior; algebra/proofs/code here are original. [Prefix chapter](../../06-prefix-range/README.md) remains a separate broader curriculum area.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Answers](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | Array, Hash Table, Prefix Sum | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#560) | Not Started |
+| [525. Contiguous Array](https://leetcode.com/problems/contiguous-array/) | Medium | Array, Hash Table, Prefix Sum | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#525) | Not Started |
+| [974. Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | Medium | Array, Hash Table, Prefix Sum | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#974) | Not Started |
+
+[Previous lesson](../04-frequency-complements/README.md) · [Next lesson](../06-anagram-groups/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

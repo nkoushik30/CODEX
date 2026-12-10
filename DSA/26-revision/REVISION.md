@@ -1,5 +1,3 @@
-# Chapter 26: Revision and Cheat Sheets — Revision
+# Revision schedule
 
-Use spaced reviews after 1, 3, 7, 14 and 30 days. Record mistakes in [the progress tracker](../PROGRESS_TRACKER.md).
-
-Self-check: Can you state the invariant? derive complexity? reproduce code from memory? explain one edge case? compare with a brute-force oracle?
+After a first independent attempt, revisit at+1,+3,+7,+14,+30days. Begin with blank-paper retrieval, then a changed example, then compare with the canonical proof. Record hints, mistake category, actual elapsed time and next review. Keep all template statuses Not Started until the learner acts. Last-minute review focuses stable core patterns; advanced suffix/FFT/DP optimization study remains optional until prerequisites are sound.

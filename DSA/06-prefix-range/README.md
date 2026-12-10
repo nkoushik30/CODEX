@@ -38,3 +38,18 @@ The [full validator](../scripts/README.md) also runs shared matrix tests and [si
 References retrieved2026-12-09: pinned CP segment-union sweep plus related Java/matrix/hashing sources. [Exact receipts](../research/source-checks.json), [research limitations](../REFERENCES.md). All explanations/code/diagrams are original. Official LeetCode metadata/access and online acceptance remain unverified.
 
 [Previous: sliding window](../05-sliding-window/README.md) · [Handbook](../README.md) · [Next: searching](../07-searching/README.md)
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Prefix/suffix sums, XOR, frequencies and equilibrium](01-prefix-relations/README.md)
+- [Prefix products with zeros and exact arithmetic](02-prefix-products/README.md)
+- [Difference arrays, offline range updates and two-dimensional corners](03-difference-updates/README.md)
+- [Two-dimensional prefix sums and rectangle cancellation](04-two-dimensional-prefix/README.md)
+- [Prefix relations with binary search and hashing](05-search-hashing/README.md)
+- [Sweep line, grouped events, overlap and exact union length](06-sweep-line/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

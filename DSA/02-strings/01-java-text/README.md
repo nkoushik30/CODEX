@@ -80,3 +80,17 @@ Separate answers: [SOLUTIONS.md](../SOLUTIONS.md).
 State the alphabet, unit model, null/malformed policy and output offsets. Predict `length`, point count and reversal before running code. Read source snapshots for OpenJDK `String`, `AbstractStringBuilder` and `StringBuffer` in [source receipts](../../research/source-checks.json), retrieved2026-12-09; [references](../../REFERENCES.md). These support implementation observations, not a promise about every JVM's internal layout.
 
 [Chapter home](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [541. Reverse String II](https://leetcode.com/problems/reverse-string-ii/) | Easy | Two Pointers, String | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#541) | Not Started |
+| [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers, String | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#125) | Not Started |
+| [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table, String, Sorting | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#242) | Not Started |
+
+[Previous lesson](../../01-arrays/09-matrices/README.md) · [Next lesson](../02-frequency-order/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

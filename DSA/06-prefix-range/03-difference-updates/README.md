@@ -69,3 +69,17 @@ Why corners? Prefixing cancels deltas outside the target rectangle. Why atomic c
 Derive signs from a one-cell rectangle, then trace touching updates. Code/proofs are original; [shared matrix instruction](../../01-arrays/09-matrices/README.md) covers related prefix construction. [References](../../REFERENCES.md).
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [2536. Increment Submatrices by One](https://leetcode.com/problems/increment-submatrices-by-one/) | Medium | Array, Matrix, Prefix Sum | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#2536) | Not Started |
+| [1109. Corporate Flight Bookings](https://leetcode.com/problems/corporate-flight-bookings/) | Medium | Array, Prefix Sum | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#1109) | Not Started |
+| [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Array, Prefix Sum | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#238) | Not Started |
+
+[Previous lesson](../02-prefix-products/README.md) · [Next lesson](../04-two-dimensional-prefix/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

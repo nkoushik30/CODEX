@@ -65,3 +65,17 @@ Why one iteration per1? Exactly one is removed. Why table source earlier? i>>>1<
 Original explanations, complete generated Java17 and manually derived traces. Further testing/execution was waived on2026-12-10. [Validation policy](../../VALIDATION_REPORT.md) distinguishes prior results from new code. No official metadata/access or online acceptance is claimed; all learner practice statuses remain Not Started.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Separate answers](../SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [338. Counting Bits](https://leetcode.com/problems/counting-bits/) | Easy | Bit Manipulation, Dynamic Programming | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#338) | Not Started |
+| [191. Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | Bit Manipulation, Divide and Conquer | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#191) | Not Started |
+| [231. Power of Two](https://leetcode.com/problems/power-of-two/) | Easy | Bit Manipulation, Recursion, Math | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#231) | Not Started |
+
+[Previous lesson](../01-java-word-model/README.md) · [Next lesson](../03-xor-occurrences/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

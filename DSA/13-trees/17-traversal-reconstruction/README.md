@@ -68,3 +68,17 @@ Why last popped? Its first-side subtree just completed,so the next traversal tok
 Original codec/reconstruction suite passed30,025 focused assertions on Java17,including independent grammar and deep iterative cases. Code/proofs/oracles are original;shared references:[receipts](../../research/source-checks.json). No online acceptance claim.
 
 [Chapter](../README.md) · [Exercises](../CODEC_DP_EXERCISES.md) · [Separate answers](../CODEC_DP_SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [105. Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium | Tree, Array, Hash Table, Divide and Conquer, Binary Tree | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#105) | Not Started |
+| [106. Construct Binary Tree from Inorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium | Tree, Array, Hash Table, Divide and Conquer, Binary Tree | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#106) | Not Started |
+| [226. Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#226) | Not Started |
+
+[Previous lesson](../16-serialization-codec/README.md) · [Next lesson](../18-tree-dynamic-programming/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

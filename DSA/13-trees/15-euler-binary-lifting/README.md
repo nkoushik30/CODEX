@@ -70,3 +70,17 @@ Why no exit increment? Each entry already assigns one array slot; exit marks the
 Pinned CP-Algorithms LCA/binary lifting was retrieved/read2026-12-09. Its classic two-event clock and this entry-only half-open clock use different conventions. Original proofs/tests validate the actual implementation. TreeIndexChecks passed771,293 focused assertions. [Receipts](../../research/source-checks.json).
 
 [Chapter](../README.md) · [Exercises](../RELATION_EXERCISES.md) · [Separate answers](../RELATION_SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [1483. Kth Ancestor of a Tree Node](https://leetcode.com/problems/kth-ancestor-of-a-tree-node) | Hard | Bit Manipulation, Tree, Depth-First Search, Breadth-First Search, Design, Binary Search, Dynamic Programming, Binary Lifting | Advanced | 65 min | [Three prompts](../../PRACTICE_HINTS.md#1483) | Not Started |
+| [226. Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#226) | Not Started |
+| [110. Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy | Tree, Depth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#110) | Not Started |
+
+[Previous lesson](../14-ancestor-distance-index/README.md) · [Next lesson](../16-serialization-codec/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

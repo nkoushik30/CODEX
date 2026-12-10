@@ -75,3 +75,17 @@ For local146 summary cap2, the normal trace in F evicts2 after get1 refreshes1. 
 Write both invariants, trace an eviction and a moved-last update, and state empty/capacity policies. Retrieved2026-12-09: OpenJDK LinkedHashMap documents access order and eviction hooks; [receipt](../../research/source-checks.json). Implementations and model tests here are original.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Answers](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [380. Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/) | Medium | Design, Array, Hash Table, Math, Randomized | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#380) | Not Started |
+| [381. Insert Delete GetRandom O(1) - Duplicates allowed](https://leetcode.com/problems/insert-delete-getrandom-o1-duplicates-allowed/) | Hard | Design, Array, Hash Table, Math, Randomized | Advanced | 65 min | [Three prompts](../../PRACTICE_HINTS.md#381) | Not Started |
+| [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Table | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#1) | Not Started |
+
+[Previous lesson](../07-consecutive-runs/README.md) · [Next lesson](../../04-two-pointers/01-sorted-sums/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

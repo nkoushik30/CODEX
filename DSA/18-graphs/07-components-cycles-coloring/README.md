@@ -74,3 +74,17 @@ Why repeat colors from every root? Disconnected components may contain a separat
 Original implementations/proofs. Retrieved CP-Algorithms DFS/topological/Dijkstra/DSU and earlier BFS references are recorded in [receipts](../../research/source-checks.json); [reference notes](../../REFERENCES.md) describe convention differences. Official LeetCode metadata/access remains unverified; no online submissions claimed.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Separate answers](../SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [547. Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Graph | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#547) | Not Started |
+| [785. Is Graph Bipartite](https://leetcode.com/problems/is-graph-bipartite/) | Medium | Depth-First Search, Breadth-First Search, Union Find, Graph, Graph Coloring, Bipartite Graph | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#785) | Not Started |
+| [733. Flood Fill](https://leetcode.com/problems/flood-fill/) | Easy | Depth-First Search, Breadth-First Search, Array, Matrix | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#733) | Not Started |
+
+[Previous lesson](../06-bfs-dfs/README.md) · [Next lesson](../08-topological-order/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

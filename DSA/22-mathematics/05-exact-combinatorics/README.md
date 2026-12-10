@@ -67,3 +67,17 @@ Why binomial division is exact? Each step is an integer binomial identity. Does 
 Original explanations/manual derivations and generated Java17. Pinned CP primality/CRT/binary-exponentiation articles were retrieved/read on2026-12-10; [actual receipts](../../research/source-checks.json) distinguish this research from code testing. All further compilation/execution/testing was waived. [Validation policy](../../VALIDATION_REPORT.md); learner statuses Not Started and official metadata/access unverified.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Separate answers](../SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [172. Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) | Medium | Math | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#172) | Not Started |
+| [96. Unique Binary Search Trees](https://leetcode.com/problems/unique-binary-search-trees/) | Medium | Tree, Binary Search Tree, Math, Dynamic Programming, Binary Tree | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#96) | Not Started |
+| [118. Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Array, Dynamic Programming | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#118) | Not Started |
+
+[Previous lesson](../04-totient-general-crt/README.md) · [Next lesson](../06-inclusion-pigeonhole/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

@@ -71,3 +71,19 @@ Why OptionalInt? Full int domain remains available. Why is one next potentially 
 Original TreeSet model checks cover these APIs with signed/extreme keys and deep iterative paths. Shared pinned OpenJDK TreeMap documents sorted-key behavior;[receipts](../../research/source-checks.json). Code/proofs/tests are original,no online acceptance claim.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Separate answers](../SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [235. Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree, Lowest Common Ancestor, Binary Lifting | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#235) | Not Started |
+| [98. Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#98) | Not Started |
+| [230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#230) | Not Started |
+| [173. Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | Medium | Stack, Tree, Design, Binary Search Tree, Binary Tree, Iterator | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#173) | Not Started |
+| [938. Range Sum of BST](https://leetcode.com/problems/range-sum-of-bst) | Easy | Tree, Depth-First Search, Binary Search Tree, Binary Tree | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#938) | Not Started |
+
+[Previous lesson](../01-search-update/README.md) · [Next lesson](../03-recovery-balanced-build/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

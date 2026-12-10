@@ -78,3 +78,17 @@ For the local summary of242, `anagram` and `nagaram` contain a3,g1,m1,n1,r1 each
 Write down alphabet, multiplicity, ordering and normalization. Test empty strings, repeated values, supplementary symbols and malformed pairs. [OpenJDK String source receipt](../../research/source-checks.json), retrieved2026-12-09, supports the unit-indexing/order distinction. [Research status](../../REFERENCES.md).
 
 [Chapter home](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers, String | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#125) | Not Started |
+| [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table, String, Sorting | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#242) | Not Started |
+| [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Hash Table, String, Sliding Window | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#3) | Not Started |
+
+[Previous lesson](../01-java-text/README.md) · [Next lesson](../03-sequences-transformations/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

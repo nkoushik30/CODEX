@@ -1,5 +1,3 @@
-# Chapter 24: Advanced Algorithms — Revision
+# Advanced algorithms revision
 
-Use spaced reviews after 1, 3, 7, 14 and 30 days. Record mistakes in [the progress tracker](../PROGRESS_TRACKER.md).
-
-Self-check: Can you state the invariant? derive complexity? reproduce code from memory? explain one edge case? compare with a brute-force oracle?
+All Not Started. Review after1,3,7,14,30 days. Draw event gaps, half-subset pairings, dominance removals, last-occurrence marks, ancestor jumps/Euler intervals, controlled random choices and their probability proofs, string borders/failures, graph certificates, Monge/Knuth hypotheses, line envelopes, hull degeneracies and FFT/NTT butterfly/padding policies. Distinguish expected bounds, bit costs, exact residues and approximate coefficients. New execution checks remain waived.

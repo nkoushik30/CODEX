@@ -70,3 +70,17 @@ Why does Linked not become unbounded in real memory? Each live entry requires st
 Rebuild the representation invariant before coding. Java17 ArrayDeque source/docs were retrieved/read at the pinned OpenJDK snapshot; [source receipts](../../research/source-checks.json). Actual JDK growth is implementation-specific, so no exact growth multiplier is claimed. This teaching fixed array and immutable Link implementation are original.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Separate answers](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack, String, Parentheses | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#20) | Not Started |
+| [150. Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | Stack, Array, Math | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#150) | Not Started |
+| [155. Min Stack](https://leetcode.com/problems/min-stack/) | Medium | Stack, Design | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#155) | Not Started |
+
+[Previous lesson](../../10-linked-lists/07-lfu/README.md) · [Next lesson](../02-delimiters-minimum/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

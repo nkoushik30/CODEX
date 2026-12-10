@@ -37,3 +37,18 @@ The [full Java17 validator](../scripts/README.md) also runs shared Strings minim
 Reference retrieved2026-12-09: CP Algorithms minimum stack/queue and indexed candidate expiry; [pinned URL/revision/hash](../research/source-checks.json). Related Java/Strings sources are linked by the shared lessons. Proofs/implementations/traces are original. Official LeetCode metadata/access and online acceptance remain unverified; [research limitations](../REFERENCES.md).
 
 [Previous: two pointers](../04-two-pointers/README.md) · [Handbook](../README.md) · [Next: prefix/range](../06-prefix-range/README.md)
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Fixed windows, monotone variable windows and shortest nonnegative sums](01-fixed-variable/README.md)
+- [Distinct windows, at-most counting and exactly-K subtraction](02-distinct-counts/README.md)
+- [Frequency windows: permutations and minimum covering substrings](03-frequency-windows/README.md)
+- [Positive-product windows with pre-multiplication overflow guards](04-positive-products/README.md)
+- [Monotonic deque for fixed-window minimum and maximum](05-monotonic-deque/README.md)
+- [When ordinary windows fail: shortest signed sum via prefix deque](06-failure-signed/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

@@ -110,3 +110,11 @@ Memorize each operation contract, not a single complexity per class. Five checks
 References: [OpenJDK17 ArrayDeque source](https://github.com/openjdk/jdk17u/blob/fc0500fdcd9a31d4c7292a2fc98a5e68ade21e4a/src/java.base/share/classes/java/util/ArrayDeque.java) was retrieved/read on 2026-12-09; other APIs are compiler/runtime checked by Java17 tests where used, not all individually web-verified. [Research receipts](../../research/source-checks.json).
 
 [Previous: analysis](../01-analysis/README.md) · [Chapter home](../README.md) · [Main handbook](../../README.md) · [Next: fast I/O](../03-fast-io/README.md) · [Practice](../PROBLEMS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+This topic uses the original chapter exercises rather than assigning unrelated judge problems. Use [mixed collections](../../collections/MIXED.md) for transfer practice and [separate hints](../../PRACTICE_HINTS.md) after identifying the relevant pattern.
+
+[Previous lesson](../01-analysis/README.md) · [Next lesson](../03-fast-io/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

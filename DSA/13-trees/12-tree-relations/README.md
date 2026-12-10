@@ -70,3 +70,17 @@ Can identical trees have different node identities? Yes. Does a matching subtree
 Original pair engine,independent null-marked serialization oracle and111,507combined relation/path/transform checks executed on Java17. Shared container references:[receipts](../../research/source-checks.json). No copied problem statements or online acceptance claim.
 
 [Chapter](../README.md) · [Exercises](../RELATION_EXERCISES.md) · [Separate answers](../RELATION_SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [572. Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree) | Easy | Tree, Depth-First Search, Binary Tree, String Matching, Hash Function | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#572) | Not Started |
+| [101. Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#101) | Not Started |
+| [100. Same Tree](https://leetcode.com/problems/same-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#100) | Not Started |
+
+[Previous lesson](../11-tree-paths/README.md) · [Next lesson](../13-tree-transformations/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

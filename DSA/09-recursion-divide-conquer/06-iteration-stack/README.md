@@ -69,3 +69,15 @@ What does a frame remember? Resume phase, parameters and pending results. Why re
 Write continuation state before converting code. OpenJDK17 StackOverflowError reference and actual compiled bytecode are linked in [research](../../research/source-checks.json); diagrams/proofs/code original. [Limits](../../REFERENCES.md).
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [344. Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers, String | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#344) | Not Started |
+
+[Previous lesson](../05-divide-conquer/README.md) · [Next lesson](../../10-linked-lists/01-node-structures/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

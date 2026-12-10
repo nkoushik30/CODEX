@@ -51,3 +51,21 @@ The checks use exhaustive binary strings, arbitrary UTF-16-unit samples, deliber
 Primary implementation references retrieved2026-12-09: pinned CP Algorithms prefix-function, Z, hashing, Rabin–Karp and Manacher sources, plus OpenJDK17u String/AbstractStringBuilder/StringBuffer. [Exact URLs and hashes](../research/source-checks.json), [reference limitations](../REFERENCES.md). Search and radii examples were independently authored. Direct official LeetCode retrieval is blocked in this environment; candidate metadata is explicitly secondary-source-only, access unknown.
 
 [Previous: arrays](../01-arrays/README.md) · [Handbook](../README.md) · [Next: hashing](../03-hashing/README.md)
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Java text, immutability, builders and Unicode](01-java-text/README.md)
+- [Frequencies, anagrams, palindromes and lexicographic order](02-frequency-order/README.md)
+- [Substrings, subsequences, prefixes, rotations and word transformations](03-sequences-transformations/README.md)
+- [Compression, framed encoding, integer parsing and balanced brackets](04-parsing-framing/README.md)
+- [String sliding windows: uniqueness and minimum coverage](05-sliding-windows/README.md)
+- [Prefix borders, LPS and Knuth–Morris–Pratt search](06-prefix-kmp/README.md)
+- [Z algorithm and exact prefix matching](07-z-algorithm/README.md)
+- [Polynomial hashes and verified Rabin–Karp](08-hashing-rabin-karp/README.md)
+- [Center expansion and Manacher palindrome radii](09-palindrome-radii/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

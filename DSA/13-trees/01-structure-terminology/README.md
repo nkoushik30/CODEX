@@ -74,3 +74,17 @@ Can a full tree have linear height? Yes,each internal node may continue one long
 Reconstruct the definitions and counterexamples rather than memorizing names. The original Java17 shape/representation suite passed46,036checks;actual observed sample flags are allfalse,leaves3,maxdegree2. Shared pinned Java identity/deque references appear in[receipts](../../research/source-checks.json). Code/examples/proofs are original. [Exercises](../STRUCTURE_EXERCISES.md),[answers](../STRUCTURE_SOLUTIONS.md).
 
 [Chapter](../README.md) · [Construction](../02-representations-construction/README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [226. Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#226) | Not Started |
+| [110. Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy | Tree, Depth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#110) | Not Started |
+| [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#104) | Not Started |
+
+[Previous lesson](../../12-queues-deques/05-breadth-first-frontiers/README.md) · [Next lesson](../02-representations-construction/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

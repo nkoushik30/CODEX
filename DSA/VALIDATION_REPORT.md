@@ -4,16 +4,16 @@
 
 This report records executed checks only. Counts below are generated from the repository when the validation script runs; no LeetCode submissions are claimed.
 
-## Current status
+## Current publication status — 2026-12-10
 
-The curriculum is in progress. The topic inventory is complete as a list; instructional coverage is not complete. See machine-readable `coverage.json` and the dated executed checks below.
+- All 677 minimum topic entries have linked instructional content across 27 chapters, with Java sources, manual examples, exercises/answers, cheat sheets and revision guides.
+- Coverage records preserve 524 historically checked base/lesson entries and 153 entries generated after further execution was waived. Content generation is complete; this is **not** a fresh all-code validation result.
+- The final authoring pass refreshed chapter/subtopic navigation, separate practice prompts, problem views, reported difficulty classifications and the 30/60/90/120-day schedules. No compiler, runtime suite, interface check, diagram parser, structural audit or lint check was executed after the waiver.
+- Last actually executed historical run: 94 example mains, 214 isolated judge sources, 210 interface programs and 14,978,600 assertions. This result does not cover subsequently added or changed sources, including chapters 20–26 and later DP extensions.
+- 400 unique curated problem candidates use pinned secondary metadata, reported as100Easy/220Medium/80Hard. Official verification remains0; access/premium status unknown. Worked representative adapters and original tasks are distinct from guided practice without a standalone adapter.
+- New suffix-tree construction is explicitly quadratic naive insertion, not Ukkonen; doubling suffix-array construction is comparison-sort O(n log² n). FFT is approximate, NTT exact only modulo998244353. DP optimizations state restricted proven hypotheses. These educational implementations make no production-performance or online-judge acceptance claim.
 
-- 27 chapter directories and 677 required topic records exist.
-- 400 unique problem candidates are curated from pinned secondary metadata: reported 100 Easy, 220 Medium, 80 Hard. Official verification: 0; access/premium status unknown.
-- Last executed validation, completed before the user requested testing stop: 94 example mains, 214 isolated judge sources, 210 interface programs and 14,978,600 assertions passed. New code generated after that instruction is not covered by this result.
-- Dedicated lessons include all base requirements in Chapters00–18 and selected DP/trie lessons. The ledger has 153 catalogued requirements without dedicated instructional coverage; 524 linked lesson/test entries remain subject to final audit. No row is labeled fully complete.
-- Complete day-by-day 30/60/90/120-day schedules exist, reusing 100/200/300/400 unique problem candidates respectively. Official metadata/access remains unverified.
-- Actual Java17 platform compilation/runtime validation succeeded on Temurin17.0.21.1 with `--release 17`; historical JDK21 fallback reports below are superseded for the current code.
+All sections below are historical checkpoints. Their counts and “outstanding” statements describe those dates and are superseded by this publication summary for content status. Historical test results remain unchanged.
 
 ## Known environment limits
 

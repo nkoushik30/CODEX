@@ -70,3 +70,17 @@ Why only two states? Parent compatibility depends only on whether the child root
 Expanded Java17 TreeDynamicChecks passed32,218assertions across exhaustive subsets,all-pairs reroot checks,general-tree validation and a20000-node chain. Original algorithms/proofs/tests;shared Java references:[receipts](../../research/source-checks.json). No online acceptance claim.
 
 [Chapter](../README.md) · [Exercises](../CODEC_DP_EXERCISES.md) · [Separate answers](../CODEC_DP_SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [337. House Robber III](https://leetcode.com/problems/house-robber-iii/) | Medium | Tree, Depth-First Search, Dynamic Programming, Binary Tree, Tree DP | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#337) | Not Started |
+| [226. Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#226) | Not Started |
+| [110. Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy | Tree, Depth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#110) | Not Started |
+
+[Previous lesson](../17-traversal-reconstruction/README.md) · [Next lesson](../19-rerooting-distance-sums/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

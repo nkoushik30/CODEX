@@ -75,3 +75,17 @@ Local209 summary[2,3,1,2,4,3],target7 returns2, as the paired trace shows. Singl
 Write state, entry/exit updates, record point and monotonicity proof. Independent oracle tests are executable evidence; related [prefix lessons](../../06-prefix-range/README.md) and [reference receipts](../../research/source-checks.json) show the broader curriculum context.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [1456. Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium | String, Sliding Window | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#1456) | Not Started |
+| [209. Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium | Array, Binary Search, Prefix Sum, Sliding Window | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#209) | Not Started |
+| [643. Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | Array, Sliding Window | Recommended | 25 min | [Three prompts](../../PRACTICE_HINTS.md#643) | Not Started |
+
+[Previous lesson](../../04-two-pointers/05-fast-slow/README.md) · [Next lesson](../02-distinct-counts/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

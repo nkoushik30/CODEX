@@ -78,3 +78,17 @@ Why immediate-parent validation suffices? Applying it repeatedly reaches root,so
 Original Java17 TreeStructureChecks passed46,036checks across3000generatedslotarrays and N-arystars,including occupancy,parent-position traversal checks,independent shape predicates and orphan rejection. [Tests](../tests/TreeStructureChecks.java),[source](../examples/TreeStructures.java). Pinned Java container/identity references:[receipts](../../research/source-checks.json). No online acceptance claimed.
 
 [Chapter](../README.md) · [Terminology](../01-structure-terminology/README.md) · [Exercises](../STRUCTURE_EXERCISES.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [226. Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#226) | Not Started |
+| [110. Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy | Tree, Depth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#110) | Not Started |
+| [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#104) | Not Started |
+
+[Previous lesson](../01-structure-terminology/README.md) · [Next lesson](../03-preorder-traversal/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

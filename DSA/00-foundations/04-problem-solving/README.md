@@ -103,3 +103,11 @@ Use contract→baseline→bottleneck→invariant→code→tests→analysis→rev
 References: [Princeton Algorithms resources](https://algs4.cs.princeton.edu/) (reference target, current direct retrieval not verified); [research status](../../REFERENCES.md). The scenarios and explanation above are original, with no unsupported company-interview claims.
 
 [Previous: fast I/O](../03-fast-io/README.md) · [Chapter home](../README.md) · [Main handbook](../../README.md) · [Next: arrays](../../01-arrays/README.md) · [Practice](../PROBLEMS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+This topic uses the original chapter exercises rather than assigning unrelated judge problems. Use [mixed collections](../../collections/MIXED.md) for transfer practice and [separate hints](../../PRACTICE_HINTS.md) after identifying the relevant pattern.
+
+[Previous lesson](../03-fast-io/README.md) · [Next lesson](../../01-arrays/01-array-foundations/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

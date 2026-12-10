@@ -1,6 +1,6 @@
 # Chapter 19 — Dynamic Programming
 
-> **Coverage state: catalogued, instructional expansion in progress.** The checklist below records every minimum topic named in the supplied brief. It is not a claim that each item is already fully taught. Completed lessons, runnable code and verification are linked as they are authored.
+> Instruction for every minimum topic is linked below. Learner checklist boxes remain unchecked. See the coverage matrix for historical versus skipped execution evidence.
 
 ## Learning outcomes
 
@@ -145,3 +145,45 @@ For each algorithm, state assumptions and a loop/recursion invariant; explain wh
 - [Shared bitmask/Held–Karp DP](33-bitmask-tsp/README.md)
 
 [DpIntervals.java](examples/DpIntervals.java) and [DpAdvanced.java](examples/DpAdvanced.java) provide complete methods and manually derived examples. New code/lessons were not tested after the user explicitly waived further execution. All56 minimum DP topics now have instructional coverage; this is content coverage, not a new validation claim. Complete proof/normal/boundary/complexity/practice sections and separate answers accompany each family.
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [House Robber: derive the state before compressing it](01-house-robber/README.md)
+- [0/1 knapsack: capacity is part of the state](02-zero-one-knapsack/README.md)
+- [From repeated recursion to a complete DP state](03-state-models/README.md)
+- [Fibonacci: literal recursion, top-down memoization and bottom-up tables](04-memo-tabulation/README.md)
+- [Space optimization and exact climbing-stairs counts](05-rolling-stairs/README.md)
+- [Frog energy and variable-jump stone crossing](06-frog-states/README.md)
+- [Two-dimensional grid states and obstacle path counts](07-grid-path-counts/README.md)
+- [Signed grid minimum path sums with exact arithmetic](08-grid-minimum-cost/README.md)
+- [Triangle and falling-path DP with distinct dependency frontiers](09-triangle-falling/README.md)
+- [Subset feasibility and equal partition with indexed occurrences](10-subset-partition/README.md)
+- [Target Sum as exact indexed subset counting](11-target-sign-counts/README.md)
+- [Unbounded and bounded knapsack with exact profits](12-unbounded-bounded/README.md)
+- [Minimum coins, unordered combinations and ordered sequences](13-coin-variants/README.md)
+- [Rod cutting as mandatory exact-fill unbounded DP](14-rod-exact-fill/README.md)
+- [Common subsequences versus contiguous common substrings](15-lcs-substring/README.md)
+- [Edit distance and exact indexed subsequence counts](16-edit-subsequence-counts/README.md)
+- [Full-string glob and restricted regular-expression matching](17-pattern-grammars/README.md)
+- [Palindrome subsequences and minimum partition cuts](18-palindrome-dp/README.md)
+- [Quadratic LIS/LDS with parent reconstruction](19-monotone-subsequences/README.md)
+- [Minimal tails, binary search and real subsequence witnesses](20-patience-tails/README.md)
+- [Exact counts of indexed longest increasing subsequences](21-lis-counts/README.md)
+- [Three-dimensional stock states and reconstructed trade plans](22-stock-state-model/README.md)
+- [Single, unlimited and k-transaction stock profit](23-stock-transaction-limits/README.md)
+- [Transaction fees and one-day cooldown as different state machines](24-stock-fee-cooldown/README.md)
+- [Interval DP and matrix-chain multiplication](25-matrix-chain/README.md)
+- [Burst Balloons: choose the last action inside an interval](26-burst-balloons/README.md)
+- [Partition DP with mandatory blocks and signed values](27-prefix-partition/README.md)
+- [Digit DP: tight bounds, leading zeros and decimal state](28-digit-dp/README.md)
+- [Exact probability DP for dice and bounded random walks](29-probability-dp/README.md)
+- [Game-state DP: score difference and winning moves](30-game-dp/README.md)
+- [DP optimization by live frontiers, dominance and transition windows](31-dp-optimization/README.md)
+- [DP on trees, DAGs and bounded graph-state layers](32-tree-dag-reroot/README.md)
+- [Bitmask state DP and exact Traveling Salesman cycles](33-bitmask-tsp/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

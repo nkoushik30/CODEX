@@ -71,3 +71,17 @@ Why one frontier enough? Each sorted list's later nodes cannot precede its head.
 Specify sortedness/acyclicity/disjoint ownership, returned identities and tie policy. OpenJDK PriorityQueue/LinkedList references retrieved2026-12-09; [receipts](../../research/source-checks.json). Algorithms/proofs original.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Solutions](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Recursion, Linked List | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#21) | Not Started |
+| [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort | Must Do | 65 min | [Three prompts](../../PRACTICE_HINTS.md#23) | Not Started |
+| [148. Sort List](https://leetcode.com/problems/sort-list/) | Medium | Linked List, Two Pointers, Divide and Conquer, Sorting, Merge Sort | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#148) | Not Started |
+
+[Previous lesson](../02-reversal-cycles/README.md) · [Next lesson](../04-rearrangements/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

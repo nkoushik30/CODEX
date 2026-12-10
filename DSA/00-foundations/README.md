@@ -52,3 +52,16 @@ Use [Java DSA reference](../JAVA_DSA_REFERENCE.md), [complexity sheet](../COMPLE
 - [Learning and interview problem-solving method](04-problem-solving/README.md)
 
 [Runnable examples](examples/FoundationsLab.java), [fast parser](examples/FastIO.java), [separate exercises/solutions](SOLUTIONS.md) and [checks](tests/FoundationsChecks.java) accompany these lessons.
+
+<!-- generated-chapter-index -->
+
+## Complete subtopic index
+
+- [Algorithm analysis: bounds, cases and amortization](01-analysis/README.md)
+- [Java 17 collections, types and ordering for DSA](02-java-collections/README.md)
+- [Fast ASCII input and buffered output](03-fast-io/README.md)
+- [Learning and interview problem-solving method](04-problem-solving/README.md)
+
+## References and evidence
+
+Original explanations and Java implementations accompany the [attributed research references](../REFERENCES.md) and [dated source receipts](../research/source-checks.json). External metadata/access is not verified by local code or index generation. New code after the user’s testing waiver is unexecuted. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice hints](../PRACTICE_HINTS.md).

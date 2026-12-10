@@ -70,3 +70,17 @@ When can a mismatch be fixed later? Never, because a close must match the innerm
 Recall unmatched-prefix and aggregate-prefix invariants. Java ArrayDeque contracts are cross-checked with pinned source; proofs/tests are original. [References](../../REFERENCES.md), [receipts](../../research/source-checks.json). No online judge acceptance is claimed.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Separate answers](../SOLUTIONS.md) · [Handbook](../../README.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack, String, Parentheses | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#20) | Not Started |
+| [155. Min Stack](https://leetcode.com/problems/min-stack/) | Medium | Stack, Design | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#155) | Not Started |
+| [150. Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | Stack, Array, Math | Must Do | 40 min | [Three prompts](../../PRACTICE_HINTS.md#150) | Not Started |
+
+[Previous lesson](../01-stack-contracts/README.md) · [Next lesson](../03-expressions/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

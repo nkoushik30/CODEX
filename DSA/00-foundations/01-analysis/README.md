@@ -127,3 +127,11 @@ Define n/model/case; use correct upper/lower/tight bounds; distinguish average f
 References: [Princeton Algorithms analysis materials](https://algs4.cs.princeton.edu/14analysis/) (direct page not yet retrieved), [research status](../../REFERENCES.md). All prose and lab code here are original.
 
 [Previous: chapter home](../README.md) · [Chapter home](../README.md) · [Main handbook](../../README.md) · [Next: Java essentials](../02-java-collections/README.md) · [Practice](../PROBLEMS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+This topic uses the original chapter exercises rather than assigning unrelated judge problems. Use [mixed collections](../../collections/MIXED.md) for transfer practice and [separate hints](../../PRACTICE_HINTS.md) after identifying the relevant pattern.
+
+[Start](../../README.md) · [Next lesson](../02-java-collections/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)

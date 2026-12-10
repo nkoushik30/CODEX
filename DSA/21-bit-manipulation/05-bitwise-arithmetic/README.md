@@ -67,3 +67,17 @@ Why at most32carry rounds? Carry bits only move toward discarded higher position
 Original explanations, complete generated Java17 and manually derived traces. Further testing/execution was waived on2026-12-10. [Validation policy](../../VALIDATION_REPORT.md) distinguishes prior results from new code. No official metadata/access or online acceptance is claimed; all learner practice statuses remain Not Started.
 
 [Chapter](../README.md) · [Exercises](../EXERCISES.md) · [Separate answers](../SOLUTIONS.md)
+
+<!-- generated-navigation -->
+
+## Related practice and hints
+
+Exact canonical lesson mappings appear first; remaining entries are **chapter extension practice**, whose output/state requirements may need adaptations. Reported difficulty/tags are secondary metadata; official verification/access unknown.
+
+| Problem | Reported difficulty | Pattern tags | Priority | Estimate | Hints | Learner status |
+|---|---|---|---|---|---|---|
+| [371. Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/) | Medium | Bit Manipulation, Math | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#371) | Not Started |
+| [29. Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | Medium | Bit Manipulation, Math | Recommended | 40 min | [Three prompts](../../PRACTICE_HINTS.md#29) | Not Started |
+| [338. Counting Bits](https://leetcode.com/problems/counting-bits/) | Easy | Bit Manipulation, Dynamic Programming | Must Do | 25 min | [Three prompts](../../PRACTICE_HINTS.md#338) | Not Started |
+
+[Previous lesson](../04-masks-subsets-dp/README.md) · [Next lesson](../06-prefix-maximum-xor/README.md) · [Chapter](../README.md) · [Chapter problems](../PROBLEMS.md) · [Main handbook](../../README.md)
