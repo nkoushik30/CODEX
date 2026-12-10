@@ -120,3 +120,14 @@ For each algorithm, state assumptions and a loop/recursion invariant; explain wh
 - [Palindrome subsequences and minimum cuts](18-palindrome-dp/README.md)
 
 [DpText.java](examples/DpText.java) and [DpPalindromes.java](examples/DpPalindromes.java) are standalone Java17 examples. Raw UTF-16 units, exact counts, immutable text witnesses and resource-domain exceptions are explicit contracts. Value-only rolling states do not imply reconstructed edit scripts/partitions. [Exercises](EXERCISES.md) · [Answers](SOLUTIONS.md).
+
+## Monotone and state-machine DP
+
+- [Quadratic LIS/LDS and parents](19-monotone-subsequences/README.md)
+- [Minimal tails and binary search](20-patience-tails/README.md)
+- [Exact indexed LIS counts](21-lis-counts/README.md)
+- [Three-dimensional stock state and trade plans](22-stock-state-model/README.md)
+- [Single/unlimited/k transaction limits](23-stock-transaction-limits/README.md)
+- [Fee versus cooldown state machines](24-stock-fee-cooldown/README.md)
+
+[DpSequences.java](examples/DpSequences.java) and [DpStocks.java](examples/DpStocks.java) have standalone Java17 mains. Parent witnesses/count identity and full-int comparisons are explicit. Generic stock reconstruction uses(day,remainingSells,holding) with a2million scalar-state guard; optimized value methods use compressed state and no generic-table guarantee. [Exercises](EXERCISES.md) · [Answers](SOLUTIONS.md).

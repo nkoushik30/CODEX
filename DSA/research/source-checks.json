@@ -477,5 +477,23 @@
     "bytes_read": 5000,
     "sha256_of_read_bytes": "b8ce75e3d7a5db549ba0d3f8fcedade5acaff653689a7b90cbbf4aab35ab3c04",
     "scope": "first5000bytes; metadata header only; not official verification"
+  },
+  {
+    "label": "lis",
+    "url": "https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/dynamic_programming/longest_increasing_subsequence.md",
+    "checked": "2026-12-10",
+    "http_status": 200,
+    "bytes_read": 18515,
+    "sha256_of_read_bytes": "212eb90b87a47fa318a8ed76466dad00e0ac4e1fd3177d589cdb05b0a9d43bff",
+    "scope": "full pinned article"
+  },
+  {
+    "label": "714",
+    "url": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0700-0799/0714.Best%20Time%20to%20Buy%20and%20Sell%20Stock%20with%20Transaction%20Fee/README_EN.md",
+    "checked": "2026-12-10",
+    "http_status": 200,
+    "bytes_read": 5000,
+    "sha256_of_read_bytes": "2ad1cdaec6052ce821acc34527fa78b13abf218f9035f44849ba7233a015d7de",
+    "scope": "secondary metadata header, first5000bytes; not official verification"
   }
 ]

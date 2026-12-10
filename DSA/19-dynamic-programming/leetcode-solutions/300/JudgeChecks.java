@@ -1,0 +1,1 @@
+public final class JudgeChecks {public static void main(String[] args){Solution s=new Solution();if(s.lengthOfLIS(new int[]{10,9,2,5,3,7,101,18})!=4||s.lengthOfLIS(new int[]{2,2,2})!=1||s.lengthOfLIS(new int[]{})!=0)throw new AssertionError();System.out.println("Sequence/stock DP adapter 300 interface checks passed");}}

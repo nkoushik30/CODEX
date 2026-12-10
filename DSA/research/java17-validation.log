@@ -10,7 +10,7 @@ size=9, capacity=16, copied=15
 [Job[priority=-2147483648, name=a], Job[priority=2147483647, name=z]]
 Pair[left=count, right=9]
 ArrayAlgorithms checks passed
-{2=1, -1=1, -2=1, -5=1, 4=1, 3=1}
+{-2=1, -1=1, 2=1, 3=1, 4=1, -5=1}
 [3, -1, 2, -5, 4, -2]
 [1, 3, 12, 0, 0]
 2
@@ -301,6 +301,16 @@ Optional[13]
 1
 12
 9
+Subsequence[indices=[2, 3, 5, 6], values=[2, 5, 7, 101]]
+Subsequence[indices=[2, 4, 5, 7], values=[2, 3, 7, 18]]
+Subsequence[indices=[0, 1, 3, 4], values=[10, 9, 5, 3]]
+LisCount[length=4, ways=2]
+5
+7
+7
+8
+3
+Plan[profit=3, trades=[Trade[buyDay=0, sellDay=1], Trade[buyDay=3, sellDay=4]]]
 true
 true
 5
@@ -387,6 +397,8 @@ DP extension assertions: 4667; generated cases: 500
 DP grid binomial / exhaustive routes / signed-path checks passed: 133924
 Palindrome DP subsequence-mask / partition-cut-mask checks passed: 4805
 DP assertions: 4024; randomized paired cases: 500
+Monotone subsequence all-mask / parent witness / indexed count checks passed: 231592
+Stock exhaustive action-tree / multi-state plan / optimized-value checks passed: 59117
 DP subset/sign masks / coin routes / count-vector / rod checks passed: 8820
 Text DP mask / interval / edit-tree / glob and regex expansion checks passed: 11504
 Frog crossing exhaustive path-tree / witness checks passed: 17741
@@ -579,7 +591,13 @@ Text DP adapter 10 interface checks passed
 Text DP adapter 1143 interface checks passed
 Text DP adapter 115 interface checks passed
 DP foundation adapter 120 interface checks passed
+Sequence/stock DP adapter 121 interface checks passed
+Sequence/stock DP adapter 122 interface checks passed
+Sequence/stock DP adapter 123 interface checks passed
 Text DP adapter 132 interface checks passed
+Sequence/stock DP adapter 188 interface checks passed
+Sequence/stock DP adapter 300 interface checks passed
+Sequence/stock DP adapter 309 interface checks passed
 DP subset/coin adapter 322 interface checks passed
 DP subset/coin adapter 377 interface checks passed
 DP foundation adapter 403 interface checks passed
@@ -592,14 +610,17 @@ DP subset/coin adapter 518 interface checks passed
 DP foundation adapter 62 interface checks passed
 DP foundation adapter 63 interface checks passed
 DP foundation adapter 64 interface checks passed
+Sequence/stock DP adapter 673 interface checks passed
 DP foundation adapter 70 interface checks passed
+Sequence/stock DP adapter 714 interface checks passed
 Text DP adapter 72 interface checks passed
 DP foundation adapter 931 interface checks passed
-Standalone examples compiled and executed: 92; isolated judge wrappers compiled: 206
+Standalone examples compiled and executed: 94; isolated judge wrappers compiled: 214
+Adapter interface programs executed: 210; parallel workers: 2
 {
   "chapters": 27,
-  "readmes": 223,
-  "java_sources_including_tests_wrappers": 573,
+  "readmes": 229,
+  "java_sources_including_tests_wrappers": 593,
   "mermaid_blocks": 32,
   "unique_problems": 400,
   "reported_difficulty_counts": {
@@ -608,14 +629,14 @@ Standalone examples compiled and executed: 92; isolated judge wrappers compiled:
     "Hard": 80
   },
   "officially_verified_problems": 0,
-  "relative_targets_checked": 7318,
-  "heading_fragments_checked": 91,
+  "relative_targets_checked": 7410,
+  "heading_fragments_checked": 97,
   "external_markdown_urls_not_live_verified_by_this_script": 462,
   "required_topics": 677,
   "coverage_status_counts": {
-    "base-lesson-and-tests-present": 507,
+    "base-lesson-and-tests-present": 514,
     "lesson-and-tests-present": 4,
-    "catalogued": 166
+    "catalogued": 159
   },
   "errors": 0
 }

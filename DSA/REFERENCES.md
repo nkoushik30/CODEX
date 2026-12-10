@@ -80,3 +80,7 @@ Retrieved/read pinned CP-Algorithms Ford–Fulkerson/Edmonds–Karp, Dinic and K
 ## DP states and update direction
 
 Retrieved/read pinned CP-Algorithms DP introduction and knapsack on2026-12-10; [receipts](research/source-checks.json) record exact sources. They motivate repeated-state sharing and distinguish descending0/1 from ascending unlimited-capacity updates. Original Java examples use exact BigInteger counts/costs, explicit recursive teaching caps, both frog variants and separate signed grid/triangle/falling contracts. Independent tiling-combination, route-tree and exhaustive obstacle models validate behavior instead of copying the recurrence as an oracle.931 metadata was extracted from the first5000 bytes of a pinned doocs secondary page; title/difficulty/tags are secondary, official/access/premium remain unverified.
+
+## Monotone subsequences and stock-state contracts
+
+Retrieved/read pinned CP LIS on2026-12-10, including ending-state recurrence, minimal-tail dominance, reconstruction and count limitations. [Receipt](research/source-checks.json) records full article digest. Original Java uses strict full-int comparisons, parent indices and exact indexed counts; ordinary one-tail summaries are not claimed sufficient for counting. Stock(day,sells,holding) derivations and fee/cooldown machines are original, cross-checked with exhaustive action trees.714 metadata was extracted from an actually read pinned secondary header; official/access/premium unverified.

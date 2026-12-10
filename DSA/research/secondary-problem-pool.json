@@ -10681,6 +10681,24 @@
       "header_sha256": "bcaa29bdea8b8a651a79e3715ae0bc953d25907291663173cb8968bddee101b3"
     },
     {
+      "id": 714,
+      "title": "Best Time to Buy and Sell Stock with Transaction Fee",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/",
+      "topics": [
+        "Greedy",
+        "Array",
+        "Dynamic Programming"
+      ],
+      "verified": false,
+      "metadata_status": "secondary-source-only; official verification pending",
+      "premium": null,
+      "source": "https://raw.githubusercontent.com/doocs/leetcode/d48ee9565dbee85b98dd8289ef4f85d3cd8a5527/solution/0700-0799/0714.Best%20Time%20to%20Buy%20and%20Sell%20Stock%20with%20Transaction%20Fee/README_EN.md",
+      "source_commit": "d48ee9565dbee85b98dd8289ef4f85d3cd8a5527",
+      "source_checked": "2026-12-10",
+      "header_sha256": "dccbe207d1bcff05429f3e052ac30f81ef69662a8106b84c7cf98226f7c2cf2c"
+    },
+    {
       "id": 715,
       "title": "Range Module",
       "difficulty": "Hard",

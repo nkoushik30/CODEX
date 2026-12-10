@@ -1,0 +1,21 @@
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+
+/** No shorting, at most one held share; prices/fees nonnegative, one action per day. */
+public final class DpStocks {
+    private DpStocks() { }
+    private static final long IMPOSSIBLE=Long.MIN_VALUE;
+    public record Trade(int buyDay,int sellDay) { }
+    public record Plan(long profit,List<Trade> trades){public Plan {trades=List.copyOf(trades);}}
+    private static void prices(int[] prices){for(int value:prices)if(value<0)throw new IllegalArgumentException("nonnegative prices required");}
+    public static long single(int[] prices){prices(prices);long minimum=Long.MAX_VALUE,best=0;for(int price:prices){minimum=Math.min(minimum,price);best=Math.max(best,price-minimum);}return best;}
+    public static long unlimited(int[] prices){prices(prices);long profit=0;for(int i=1;i<prices.length;i++)if(prices[i]>prices[i-1])profit=Math.addExact(profit,(long)prices[i]-prices[i-1]);return profit;}
+    public static long atMost(int[] prices,int k){prices(prices);if(k<0)throw new IllegalArgumentException("nonnegative transaction count");if(k==0||prices.length<2)return 0;if(k>=prices.length/2)return unlimited(prices);long[] cash=new long[k+1],holding=new long[k+1];Arrays.fill(holding,IMPOSSIBLE);for(int price:prices)for(int t=k;t>=1;t--){long oldHolding=holding[t];holding[t]=Math.max(oldHolding,cash[t-1]-price);if(oldHolding!=IMPOSSIBLE)cash[t]=Math.max(cash[t],Math.addExact(oldHolding,price));}return cash[k];}
+    public static long withFee(int[] prices,int fee){prices(prices);if(fee<0)throw new IllegalArgumentException("nonnegative fee");long cash=0,holding=IMPOSSIBLE;for(int price:prices){long oldCash=cash,oldHolding=holding;holding=Math.max(oldHolding,oldCash-price);if(oldHolding!=IMPOSSIBLE)cash=Math.max(oldCash,Math.addExact(oldHolding,(long)price-fee));}return cash;}
+    /** Exactly one rest day after a sale; buying/selling same day forbidden. */
+    public static long withCooldown(int[] prices){prices(prices);long free=0,sold=IMPOSSIBLE,holding=IMPOSSIBLE;for(int price:prices){long oldFree=free,oldSold=sold,oldHolding=holding;holding=Math.max(oldHolding,oldFree-price);sold=oldHolding==IMPOSSIBLE?IMPOSSIBLE:Math.addExact(oldHolding,price);free=Math.max(oldFree,oldSold);}return Math.max(free,sold);}
+    /** Generic(day,remainingSells,holding) table + witness; cap2million scalar state cells. */
+    public static Plan plan(int[] prices,int k,int fee,int cooldownDays){prices(prices);if(k<0||fee<0||cooldownDays<0)throw new IllegalArgumentException("nonnegative k/fee/cooldown");int n=prices.length,limit=Math.min(k,n/2);if(2L*((long)n+1)*(limit+1)>2_000_000)throw new IllegalStateException("stock reconstruction state-domain limit exceeded");long[][] cash=new long[n+1][limit+1],holding=new long[n+1][limit+1];for(long[] row:holding)Arrays.fill(row,IMPOSSIBLE);for(int day=n-1;day>=0;day--){int next=(int)Math.min(n,(long)day+cooldownDays+1);for(int left=0;left<=limit;left++){cash[day][left]=cash[day+1][left];holding[day][left]=holding[day+1][left];if(left>0){if(holding[day+1][left]!=IMPOSSIBLE)cash[day][left]=Math.max(cash[day][left],holding[day+1][left]-prices[day]);holding[day][left]=Math.max(holding[day][left],Math.addExact((long)prices[day]-fee,cash[next][left-1]));}}}List<Trade> trades=new ArrayList<>();int day=0,left=limit,bought=-1;while(day<n&&left>0){if(bought<0){if(holding[day+1][left]!=IMPOSSIBLE&&holding[day+1][left]-prices[day]>cash[day+1][left])bought=day;day++;}else{int next=(int)Math.min(n,(long)day+cooldownDays+1);long sell=Math.addExact((long)prices[day]-fee,cash[next][left-1]);if(sell>holding[day+1][left]){trades.add(new Trade(bought,day));bought=-1;left--;day=next;}else day++;}}if(bought>=0)throw new AssertionError("optimal plan must close its holding");return new Plan(cash[0][limit],trades);}
+    public static void main(String[] args){System.out.println(single(new int[]{7,1,5,3,6,4}));System.out.println(unlimited(new int[]{7,1,5,3,6,4}));System.out.println(atMost(new int[]{3,2,6,5,0,3},2));System.out.println(withFee(new int[]{1,3,2,8,4,9},2));System.out.println(withCooldown(new int[]{1,2,3,0,2}));System.out.println(plan(new int[]{1,2,3,0,2},5,0,1));}
+}

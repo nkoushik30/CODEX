@@ -1,0 +1,1 @@
+public final class JudgeChecks {public static void main(String[] args){Solution s=new Solution();if(s.maxProfit(new int[]{1,3,2,8,4,9},2)!=8||s.maxProfit(new int[]{1,2},3)!=0)throw new AssertionError();System.out.println("Sequence/stock DP adapter 714 interface checks passed");}}

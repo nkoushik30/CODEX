@@ -1,3 +1,5 @@
+> **User instruction — 2026-12-10:** Skip further testing; generate the remaining handbook, then push to GitHub. No further compiler runs, execution suites, diagram parsing or structural audit runs are required. Historical results below describe actual past checks, not validation of subsequently generated code.
+
 # Validation Report
 
 This report records executed checks only. Counts below are generated from the repository when the validation script runs; no LeetCode submissions are claimed.
@@ -8,8 +10,8 @@ The curriculum is in progress. The topic inventory is complete as a list; instru
 
 - 27 chapter directories and 677 required topic records exist.
 - 400 unique problem candidates are curated from pinned secondary metadata: reported 100 Easy, 220 Medium, 80 Hard. Official verification: 0; access/premium status unknown.
-- 92 standalone example files execute; 206 isolated judge adapters compile, and 202 adapter interface programs execute. Explicit local suites currently total 14,687,891 assertions.
-- Dedicated lessons include all base requirements in Chapters00–18 and selected DP/trie lessons. The ledger has 159 catalogued requirements without dedicated instructional coverage; 518 linked lesson/test entries remain subject to final audit. No row is labeled fully complete.
+- Last executed validation, completed before the user requested testing stop: 94 example mains, 214 isolated judge sources, 210 interface programs and 14,978,600 assertions passed. New code generated after that instruction is not covered by this result.
+- Dedicated lessons include all base requirements in Chapters00–18 and selected DP/trie lessons. The ledger has 153 catalogued requirements without dedicated instructional coverage; 524 linked lesson/test entries remain subject to final audit. No row is labeled fully complete.
 - Complete day-by-day 30/60/90/120-day schedules exist, reusing 100/200/300/400 unique problem candidates respectively. Official metadata/access remains unverified.
 - Actual Java17 platform compilation/runtime validation succeeded on Temurin17.0.21.1 with `--release 17`; historical JDK21 fallback reports below are superseded for the current code.
 
@@ -322,3 +324,9 @@ Executed `DSA_JAVA_HOME=/tmp/dsa-jdk17 bash DSA/scripts/verify.sh`:90 example ma
 Executed `DSA_JAVA_HOME=/tmp/dsa-jdk17 bash DSA/scripts/verify.sh`:92 example mains,206 isolated judge sources and202 interface programs passed with genuine17 platform/lint checks.73 suites total14,687,891 assertions. New16,309 comprise11,504 text and4,805 palindrome checks:1,400 raw-unit random pairs compared with all source masks/common intervals/edit trees,2,500 pattern queries with consumed-length/repeat-count expansion,2,400 palindrome texts with all subsequence/cut masks, exactC(100,50), newline/NUL/unpaired-surrogate behavior, explicit emoji unit semantics and1413/1414 palindrome resource boundaries. Seven interfaces1143/72/115/44/10/516/132 passed, including checked count overflow and malformed regex-star rejection.
 
 573 Java files,223 READMEs,7,318 relative targets,91 fragments and0 errors.32 Mermaid blocks unchanged. Four A–O lessons link7 requirements; global518/677linked(76.5%),159catalogued,514base+4traversal,nonefinal-complete.400 curated100/220/80,official verified0/accessunknown,714secondarypool and61receipts unchanged. Raw-unit APIs explicitly distinguish LCS/substring, minimum edits/indexed counts, glob/regex grammars and subsequence/partition palindrome objectives. Ledger promotion follows runtime's prior snapshot and is structurally audited separately.
+
+## Sequence/stock integration completed before testing was stopped — 2026-12-10
+
+The already running Java17 validation finished successfully before the user's skip-testing instruction. Actual94 mains/214 isolated sources/210 interface programs/593 Java files/229 READMEs/75 suites/14,978,600 assertions passed. New sequence231,592 and stock59,117 checks used independent all-mask/action-tree models and validated witnesses, exact counts, long-profit limits and generic3D state. Eight new adapters passed. The bounded parallel runner independently checked sequential/parallel class isolation, common fixtures and deliberate compiler/runtime failures before this historical full run; real adapters used2 workers.7,410 relative targets/97 fragments/0 audit errors.32 Mermaid blocks unchanged.715 secondary pool/400 curated100/220/80/official0/accessunknown/63 retrieval receipts.
+
+Six lessons link6 topics, giving524/677(77.4%) base lesson/code coverage and153 catalogued topics. No row is final-complete yet. Subsequent generation will be recorded as content/code present with validation skipped at the user's request. This is an accepted scope change, not a blocker or a reason to delay the final push after generation is complete.

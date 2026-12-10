@@ -26,3 +26,12 @@ All Not Started. [Separate answers](SOLUTIONS.md).
 18. **Palindromes(55min):** Trace bbbab LPS and aab cuts, explain interval dependencies and internal−1 base versus public empty0.
 
 All items Not Started. [Separate answers](SOLUTIONS.md).
+
+19. **Quadratic LIS/LDS(40min):** Fill ending lengths/parents and validate strict/extreme/empty witnesses.
+20. **Tails(50min):** Trace lower bounds, prove dominance and explain why final[1,3] for input[2,3,1] is not a witness.
+21. **LIS counts(45min):** Derive tie versus replacement counts and2^100 duplicated-group optima.
+22. **Stock states(60min):** Derive(day,sells,holding) recurrence, terminal constraints and cooldown reconstruction.
+23. **Stock limits(55min):** Prove single/unlimited/K methods, snapshot order and the floor(n/2) shortcut.
+24. **Stock constraints(55min):** Trace fee/cooldown state tables and contrast8-profit fee case with3-profit cooldown case.
+
+All Not Started. [Separate answers](SOLUTIONS.md).

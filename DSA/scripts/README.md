@@ -36,3 +36,7 @@ DSA_JAVA_HOME=/path/to/jdk17 bash DSA/scripts/verify.sh
 ```
 
 The actual Temurin17 release used for the current validation is recorded with its checked archive SHA-256 in [runtime provenance](../research/java17-runtime.json). The runtime binary is not committed. Full `--release 17` compilation and Java17 execution succeeded; older fallback reports are retained as history.
+
+## Bounded parallel judge validation
+
+`verify_judges.py` is called by verify.sh after shared example/check execution. Each primary judge source receives independent fixture files and an independent output directory; duplicate Solution names never share a classpath. Two workers run by default. Set `DSA_JUDGE_JOBS=1` for sequential checks or an integer1..8 for a chosen bound. Compiler and runtime errors propagate as a nonzero validation exit; output is emitted in catalog order. The runner reports compiled sources and successfully executed interface programs separately. It preserves genuine17 flags selected by verify.sh. No network/package installation is needed.

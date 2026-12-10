@@ -5948,15 +5948,11 @@
       "topic_id": "19-13",
       "topic": "Multi-dimensional DP.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/22-stock-state-model/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -6193,15 +6189,11 @@
       "topic_id": "19-33",
       "topic": "Longest increasing subsequence.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/19-monotone-subsequences/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -6209,15 +6201,11 @@
       "topic_id": "19-34",
       "topic": "Patience sorting approach for LIS.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/20-patience-tails/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -6225,15 +6213,11 @@
       "topic_id": "19-35",
       "topic": "Longest decreasing subsequence.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/19-monotone-subsequences/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
       ]
     },
     {
@@ -6301,15 +6285,14 @@
       "topic_id": "19-41",
       "topic": "Stock buying and selling variations.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/23-stock-transaction-limits/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
+      ],
+      "related_lessons": [
+        "19-dynamic-programming/24-stock-fee-cooldown/README.md"
       ]
     },
     {
@@ -6477,15 +6460,14 @@
       "topic_id": "19-52",
       "topic": "State-machine DP.",
       "chapter_path": "19-dynamic-programming/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "19-dynamic-programming/22-stock-state-model/README.md",
+      "status": "base-lesson-and-tests-present",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "final per-topic instructional audit",
+        "additional reference cross-checking where applicable"
+      ],
+      "related_lessons": [
+        "19-dynamic-programming/24-stock-fee-cooldown/README.md"
       ]
     },
     {

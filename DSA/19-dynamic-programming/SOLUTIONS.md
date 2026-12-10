@@ -85,3 +85,27 @@ Glob adceb/*a*b uses empty leading star,a,star consumingdce,b. Regex aab/c*a*b u
 ## 18. Palindromes
 
 bbbab outer b pair adds2 to an interior LPS2, giving4; the selected bbbb is not contiguous. At aab, palindromeaa lets prefix2 have0 cuts, then finalb adds1. Internal cuts0=−1 makes a whole-prefix palindrome count−1+1=0; empty input returns0 before exposing that helper base. abc needs2 cuts, abba0. LPS and cuts return values only, not witnesses. Raw-unit emoji has unequal high/low units, so LPS1/cuts1; a code-point formulation would require a different representation and contract.
+
+## 19. Monotone subsequences
+
+LIS lengths for10/9/2/5/3/7/101/18 are1/1/1/2/2/3/4/4, giving first-longest parent witness indices2/3/5/6 (2/5/7/101). LDS yields10/9/5/3. Equal2 values cannot extend a strict chain, so all-equal input has length1. Empty has length0. Parents decrease indices and values satisfy the chosen strict comparison; no MIN negation is needed.
+
+## 20. Tails
+
+Tails evolve10→9→2→[2,5]→[2,3]→[2,3,7]→[2,3,7,101]→[2,3,7,18]. Smaller final value at a fixed length dominates larger tails for future extensions. For[2,3,1], tail summaries[1,3] are out of input order; saved parent of3 still points to original2 and reconstructs[2,3]. Lower-bound first≥ maintains strictness; an upper-bound variant would allow equal-value extension and solve a different problem.
+
+## 21. LIS counts
+
+For1/3/5/4/7, endpoint lengths1/2/3/3/4 and counts1/1/1/1/2 produce two LIS. Strictly longer predecessor replaces old count; equal-length candidate adds disjoint indexed paths. For100 increasing groups each duplicated twice, every optimum chooses one of each pair,2^100 ways. Ordinary tails discards that multiplicity. Core empty0/1 is a defined mathematical optimum;673 wrapper empty0 is explicitly a practice boundary convention.
+
+## 22. Stock states
+
+C(day,left) maximizes future cash change not holding; H(day,left) assumes one share already held. Skip advances1; buy subtracts price and enters next-day H with unchanged remaining sells; sell adds price−fee and jumps cooldown+1 days into C with one fewer sell. C(n)=0,H(n)=impossible ensures no unfinished holding is credited. For1/2/3/0/2 with rest1, planbuy0/sell1,rest2,buy3/sell4 earns1+2=3. Three conceptual axes remain even when holding is stored as two separate2D arrays. Strictly better action beats skip; equal ties skip.
+
+## 23. Stock limits
+
+Single7/1/5/3/6/4 keeps minimum1 and best gain5. Unlimited collects positive adjacent differences4+3=7; maximal rising runs attain that upper bound. For3/2/6/5/0/3, two transactions earn4+3=7, one earns4. Rolling k states descend so buy uses previous-day cash[t−1], and sell uses old holding[t]. Any completed trade needs distinct buy/sell days, so at most floor(n/2) trades are needed; above that the no-fee/no-cooldown unlimited shortcut is exact. Other constraints require their own states.
+
+## 24. Stock constraints
+
+Fee2 on1/3/2/8/4/9 gives cash0/0/0/5/5/8, with profitable trades1→8 and4→9 (5+3). A fee is charged once at sale. Cooldown1 on1/2/3/0/2 gives free/sold pairs(0,impossible),(0,1),(1,2),(2,−1),(2,3), final3. Buying from oldSold would illegally reuse sale proceeds during the required rest day. Positive holding1 near the end represents earlier realized profit minus a new zero-price purchase, not shorting. A final-day sale is valid even if no days remain to rest afterward.
