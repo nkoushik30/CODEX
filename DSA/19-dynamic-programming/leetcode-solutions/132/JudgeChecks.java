@@ -1,0 +1,1 @@
+public final class JudgeChecks {public static void main(String[] args){Solution s=new Solution();if(s.minCut("aab")!=1||s.minCut("abba")!=0||s.minCut("abc")!=2||s.minCut("")!=0)throw new AssertionError();System.out.println("Text DP adapter 132 interface checks passed");}}

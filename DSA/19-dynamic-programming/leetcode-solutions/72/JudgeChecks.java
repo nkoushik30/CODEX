@@ -1,0 +1,1 @@
+public final class JudgeChecks {public static void main(String[] args){Solution s=new Solution();if(s.minDistance("horse","ros")!=3||s.minDistance("","abc")!=3||s.minDistance("same","same")!=0)throw new AssertionError();System.out.println("Text DP adapter 72 interface checks passed");}}

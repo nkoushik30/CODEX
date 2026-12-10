@@ -69,3 +69,19 @@ Weights2/3,values4/5,capacity7: unlimited takes2+2+3 for13; with counts1/2, best
 ## 14. Rod cutting
 
 Prices2/5/7/8 produceR0=0,R1=2,R2=5,R3=7,R4=max7+2,5+5,2+7,0+8=10. Price−3 for length1 and rod2 requires−6; optional-empty knapsack's0 is invalid here. Null means unreachable because−1/0 are legitimate revenues. A fee f per cut can be modeled by choosing a first piece p and charging f only when a nonempty remainder exists: R(L)=max(price[p−1]+R(L−p)−(L>p?f:0)), with exact reachability/base handling preserved.
+
+## 15. Common text
+
+LCS abcde/ace has matched diagonal increments at a,c,e, producing3/ace; any valid witness must be a subsequence of both. Longest common substring xabcd/yabcz has aligned ending runs a1,b2,c3, then mismatch resets0; retain global bestabc, starts1/1. Empty/disjoint cases yield0. LCS skips mismatched endpoints via max; substring cannot skip within a run. A char-array filled backward preserves chosen raw units without relying on StringBuilder.reverse's surrogate-pair handling. Emoji strings measure two char units here.
+
+## 16. Edit counts
+
+horse→rorse (substituteh→r)→rose (delete the third-positionr)→ros (deletee) uses3 edits. Prefix DP proves no cheaper sequence by comparing all final operations. Empty→abc needs3 insertions. Rabbbit/rabbit chooses two of three indexed b occurrences,C(3,2)=3. Sourcea/targetaa must count0; descending j prevents reusing that one source index, while ascending could falsely produce1. Empty target has one empty selection.100 a choose50 a is an exact binomial count, retained in BigInteger before any judge conversion.
+
+## 17. Patterns
+
+Glob adceb/*a*b uses empty leading star,a,star consumingdce,b. Regex aab/c*a*b uses zero c,two a,one b. Glob star consumes arbitrary units and skips one token for empty; regex star repeats its preceding atom and skips two tokens for empty. Thus glob** matches empty, regex** is malformed. Regex.* matches ab; glob.* requires a literal dot and does not. Emoji/? or emoji/. fails because one token consumes only one raw unit;??/.. succeeds. Dot includes newline under this explicit restricted grammar; backslash is literal, with no escape parsing.
+
+## 18. Palindromes
+
+bbbab outer b pair adds2 to an interior LPS2, giving4; the selected bbbb is not contiguous. At aab, palindromeaa lets prefix2 have0 cuts, then finalb adds1. Internal cuts0=−1 makes a whole-prefix palindrome count−1+1=0; empty input returns0 before exposing that helper base. abc needs2 cuts, abba0. LPS and cuts return values only, not witnesses. Raw-unit emoji has unequal high/low units, so LPS1/cuts1; a code-point formulation would require a different representation and contract.

@@ -1,0 +1,1 @@
+public final class JudgeChecks {public static void main(String[] args){Solution s=new Solution();if(s.longestCommonSubsequence("abcde","ace")!=3||s.longestCommonSubsequence("abc","def")!=0||s.longestCommonSubsequence("","")!=0)throw new AssertionError();System.out.println("Text DP adapter 1143 interface checks passed");}}

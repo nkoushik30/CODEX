@@ -1,0 +1,1 @@
+public final class JudgeChecks {public static void main(String[] args){Solution s=new Solution();if(s.longestPalindromeSubseq("bbbab")!=4||s.longestPalindromeSubseq("cbbd")!=2||s.longestPalindromeSubseq("")!=0)throw new AssertionError();System.out.println("Text DP adapter 516 interface checks passed");}}

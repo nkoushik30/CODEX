@@ -111,3 +111,12 @@ For each algorithm, state assumptions and a loop/recursion invariant; explain wh
 - [Mandatory rod exact fill](14-rod-exact-fill/README.md)
 
 [DpSubsetCoins.java](examples/DpSubsetCoins.java) has an executable main. The numeric table cap is an explicit resource contract; zero/negative item and duplicate-denomination policies differ by task and are stated in the lessons. Generic unbounded/rod tasks have local specs rather than invented LeetCode IDs.
+
+## Text and palindrome DP
+
+- [Common subsequences versus substrings](15-lcs-substring/README.md)
+- [Edit distance and indexed subsequence counts](16-edit-subsequence-counts/README.md)
+- [Separate glob/regex grammars](17-pattern-grammars/README.md)
+- [Palindrome subsequences and minimum cuts](18-palindrome-dp/README.md)
+
+[DpText.java](examples/DpText.java) and [DpPalindromes.java](examples/DpPalindromes.java) are standalone Java17 examples. Raw UTF-16 units, exact counts, immutable text witnesses and resource-domain exceptions are explicit contracts. Value-only rolling states do not imply reconstructed edit scripts/partitions. [Exercises](EXERCISES.md) · [Answers](SOLUTIONS.md).

@@ -19,3 +19,10 @@ All Not Started. Existing House Robber/knapsack lesson exercises remain in their
 14. **Rod(40min):** Derive10 from length4, explain mandatory−6 and design a per-cut fee recurrence.
 
 All Not Started. [Separate answers](SOLUTIONS.md).
+
+15. **LCS/substring(50min):** Define both prefix/end-run states, trace abcde/ace and xabcd/yabcz, validate witness membership and explain raw-unit reconstruction.
+16. **Edit/counts(55min):** Trace horse→ros and rabbbit/rabbit; compare min versus sum and descending versus ascending index counts.
+17. **Pattern grammars(60min):** Derive both star transitions, trace normal/empty patterns, classify** and emoji?/dot semantics.
+18. **Palindromes(55min):** Trace bbbab LPS and aab cuts, explain interval dependencies and internal−1 base versus public empty0.
+
+All items Not Started. [Separate answers](SOLUTIONS.md).

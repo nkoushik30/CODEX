@@ -10,7 +10,7 @@ size=9, capacity=16, copied=15
 [Job[priority=-2147483648, name=a], Job[priority=2147483647, name=z]]
 Pair[left=count, right=9]
 ArrayAlgorithms checks passed
-{3=1, 2=1, -1=1, -2=1, -5=1, 4=1}
+{2=1, -1=1, -2=1, -5=1, 4=1, 3=1}
 [3, -1, 2, -5, 4, -2]
 [1, 3, 12, 0, 0]
 2
@@ -297,6 +297,8 @@ true
 Optional[7]
 Optional[11]
 Optional[13]
+4
+1
 12
 9
 true
@@ -307,6 +309,12 @@ OptionalInt[3]
 13
 10
 Optional[10]
+Lcs[length=3, sequence=ace]
+CommonSubstring[length=3, startA=1, startB=1, text=abc]
+3
+3
+true
+true
 Optional[[0, 1, 2, 3, 5, 6, 7]]
 Optional.empty
 3
@@ -377,8 +385,10 @@ A-star exact Floyd / Hamiltonian-cycle permutation checks passed: 180124
 DP tiling-combination / exhaustive frog-route checks passed: 7450
 DP extension assertions: 4667; generated cases: 500
 DP grid binomial / exhaustive routes / signed-path checks passed: 133924
+Palindrome DP subsequence-mask / partition-cut-mask checks passed: 4805
 DP assertions: 4024; randomized paired cases: 500
 DP subset/sign masks / coin routes / count-vector / rod checks passed: 8820
+Text DP mask / interval / edit-tree / glob and regex expansion checks passed: 11504
 Frog crossing exhaustive path-tree / witness checks passed: 17741
 Counting trie assertions: 16551; generated operations: 3000
 Trie extension assertions: 1007; generated query pairs: 500
@@ -565,24 +575,31 @@ Graph foundation adapter 684 interface checks passed
 Graph foundation adapter 733 interface checks passed
 Graph foundation adapter 743 interface checks passed
 Graph foundation adapter 785 interface checks passed
+Text DP adapter 10 interface checks passed
+Text DP adapter 1143 interface checks passed
+Text DP adapter 115 interface checks passed
 DP foundation adapter 120 interface checks passed
+Text DP adapter 132 interface checks passed
 DP subset/coin adapter 322 interface checks passed
 DP subset/coin adapter 377 interface checks passed
 DP foundation adapter 403 interface checks passed
 DP subset/coin adapter 416 interface checks passed
+Text DP adapter 44 interface checks passed
 DP subset/coin adapter 494 interface checks passed
 DP foundation adapter 509 interface checks passed
+Text DP adapter 516 interface checks passed
 DP subset/coin adapter 518 interface checks passed
 DP foundation adapter 62 interface checks passed
 DP foundation adapter 63 interface checks passed
 DP foundation adapter 64 interface checks passed
 DP foundation adapter 70 interface checks passed
+Text DP adapter 72 interface checks passed
 DP foundation adapter 931 interface checks passed
-Standalone examples compiled and executed: 90; isolated judge wrappers compiled: 199
+Standalone examples compiled and executed: 92; isolated judge wrappers compiled: 206
 {
   "chapters": 27,
-  "readmes": 219,
-  "java_sources_including_tests_wrappers": 555,
+  "readmes": 223,
+  "java_sources_including_tests_wrappers": 573,
   "mermaid_blocks": 32,
   "unique_problems": 400,
   "reported_difficulty_counts": {
@@ -591,14 +608,14 @@ Standalone examples compiled and executed: 90; isolated judge wrappers compiled:
     "Hard": 80
   },
   "officially_verified_problems": 0,
-  "relative_targets_checked": 7244,
-  "heading_fragments_checked": 87,
+  "relative_targets_checked": 7318,
+  "heading_fragments_checked": 91,
   "external_markdown_urls_not_live_verified_by_this_script": 462,
   "required_topics": 677,
   "coverage_status_counts": {
-    "base-lesson-and-tests-present": 500,
+    "base-lesson-and-tests-present": 507,
     "lesson-and-tests-present": 4,
-    "catalogued": 173
+    "catalogued": 166
   },
   "errors": 0
 }

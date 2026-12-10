@@ -1,0 +1,1 @@
+public final class JudgeChecks {public static void main(String[] args){Solution s=new Solution();if(!s.isMatch("adceb","*a*b")||s.isMatch("acdcb","a*c?b")||!s.isMatch("","**")||s.isMatch("","?"))throw new AssertionError();System.out.println("Text DP adapter 44 interface checks passed");}}
