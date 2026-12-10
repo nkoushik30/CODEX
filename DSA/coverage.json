@@ -6522,15 +6522,11 @@
       "topic_id": "20-04",
       "topic": "HashMap-based trie.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/02-map-dictionary-memory/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6629,15 +6625,11 @@
       "topic_id": "20-12",
       "topic": "Dictionary implementation.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/02-map-dictionary-memory/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6658,15 +6650,11 @@
       "topic_id": "20-14",
       "topic": "Word Search II.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/04-board-backtracking/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6674,15 +6662,11 @@
       "topic_id": "20-15",
       "topic": "Longest word with valid prefixes.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/03-prefix-word-dp/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6690,15 +6674,11 @@
       "topic_id": "20-16",
       "topic": "Longest common prefix.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/03-prefix-word-dp/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6706,15 +6686,11 @@
       "topic_id": "20-17",
       "topic": "Binary trie.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/05-binary-xor-ranges/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6722,15 +6698,11 @@
       "topic_id": "20-18",
       "topic": "Maximum XOR of two numbers.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/05-binary-xor-ranges/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6738,15 +6710,11 @@
       "topic_id": "20-19",
       "topic": "XOR range queries.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/05-binary-xor-ranges/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6754,15 +6722,11 @@
       "topic_id": "20-20",
       "topic": "Compressed trie.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/06-radix-compression/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6770,15 +6734,11 @@
       "topic_id": "20-21",
       "topic": "Radix tree.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/06-radix-compression/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6786,15 +6746,11 @@
       "topic_id": "20-22",
       "topic": "Patricia trie.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/07-patricia-critbits/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6802,15 +6758,11 @@
       "topic_id": "20-23",
       "topic": "Aho\u2013Corasick algorithm.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/08-aho-corasick/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6818,15 +6770,11 @@
       "topic_id": "20-24",
       "topic": "Trie combined with backtracking.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/04-board-backtracking/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6834,15 +6782,11 @@
       "topic_id": "20-25",
       "topic": "Trie combined with dynamic programming.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/03-prefix-word-dp/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6850,15 +6794,11 @@
       "topic_id": "20-26",
       "topic": "Trie versus HashMap.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/02-map-dictionary-memory/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {
@@ -6866,15 +6806,11 @@
       "topic_id": "20-27",
       "topic": "Trie memory optimization.",
       "chapter_path": "20-tries/README.md",
-      "lesson": null,
-      "status": "catalogued",
+      "lesson": "20-tries/02-map-dictionary-memory/README.md",
+      "status": "lesson-and-code-present-validation-skipped",
       "gaps": [
-        "dedicated instruction audit",
-        "implementation where applicable",
-        "two matched dry runs",
-        "exercises and solutions",
-        "practice mapping",
-        "validation evidence"
+        "execution checks waived by user on2026-12-10",
+        "final content/navigation review"
       ]
     },
     {

@@ -7,7 +7,7 @@ import subprocess
 import sys
 import tempfile
 
-PRIMARY_NAMES = {'Solution', 'NumMatrix', 'NumArray', 'LRUCache', 'LFUCache',
+PRIMARY_NAMES = {'Solution', 'Trie', 'WordDictionary', 'NumMatrix', 'NumArray', 'LRUCache', 'LFUCache',
                  'MyLinkedList', 'MinStack', 'MyQueue', 'MyStack', 'MyCircularQueue',
                  'MyCircularDeque', 'Codec', 'BSTIterator', 'MedianFinder',
                  'KthLargest', 'RandomizedSet'}

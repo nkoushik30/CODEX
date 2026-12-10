@@ -58,4 +58,17 @@ For each algorithm, state assumptions and a loop/recursion invariant; explain wh
 
 - [Counting trie: exact words, prefixes, duplicates and safe deletion](01-counting-trie/README.md)
 
-The [original Java implementation](examples/CountingTrie.java) is compared with a multiset oracle over 3,000 generated operations. Compressed/binary tries, Aho–Corasick and other advanced entries remain separate lessons to author.
+The [original Java implementation](examples/CountingTrie.java) is compared with a multiset oracle over 3,000 generated operations. New compressed/binary/Aho and map/backtracking/DP lessons are linked below; their execution checks were waived.
+
+## Complete trie instruction
+
+1. [Original counting trie](01-counting-trie/README.md)
+2. [Map dictionaries, Unicode and memory](02-map-dictionary-memory/README.md)
+3. [Valid/common prefixes and word DP](03-prefix-word-dp/README.md)
+4. [Board backtracking](04-board-backtracking/README.md)
+5. [Binary XOR and persistent ranges](05-binary-xor-ranges/README.md)
+6. [Radix compression](06-radix-compression/README.md)
+7. [Patricia crit-bits](07-patricia-critbits/README.md)
+8. [Aho–Corasick](08-aho-corasick/README.md)
+
+All27 minimum topics now have content. [MapTrie](examples/MapTrie.java), [TrieBoardSearch](examples/TrieBoardSearch.java), [BinaryTries](examples/BinaryTries.java), [RadixDictionary](examples/RadixDictionary.java), [AhoCorasick](examples/AhoCorasick.java) provide standalone mains. New implementations and manual traces were not executed at the user's request. Historical counting-trie evidence is retained without extending that claim. [Exercises](EXERCISES.md) · [Separate answers](SOLUTIONS.md) · [Practice interfaces](leetcode-solutions/README.md).

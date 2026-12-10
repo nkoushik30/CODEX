@@ -1,5 +1,3 @@
-# Chapter 20: Tries — Revision
+# Trie revision — all Not Started
 
-Use spaced reviews after 1, 3, 7, 14 and 30 days. Record mistakes in [the progress tracker](../PROGRESS_TRACKER.md).
-
-Self-check: Can you state the invariant? derive complexity? reproduce code from memory? explain one edge case? compare with a brute-force oracle?
+Revisit1/3/7/14/30days after first attempt. Draw exact insertion/deletion/count/split changes; distinguish units/scalars/bit order and set/multiset semantics. Explain prefix-valid/common/segmentation states, path-local board marks, unsigned XOR and persistent counts, radix label copying, Patricia bit order and Aho failure/output separation. Reproduce each normal/edge trace and every complexity assumption. [Separate answers](SOLUTIONS.md). New execution checks were waived by the user.
