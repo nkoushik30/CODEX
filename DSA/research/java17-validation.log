@@ -299,6 +299,14 @@ Optional[11]
 Optional[13]
 12
 9
+true
+true
+5
+OptionalInt[3]
+4 3
+13
+10
+Optional[10]
 Optional[[0, 1, 2, 3, 5, 6, 7]]
 Optional.empty
 3
@@ -370,6 +378,7 @@ DP tiling-combination / exhaustive frog-route checks passed: 7450
 DP extension assertions: 4667; generated cases: 500
 DP grid binomial / exhaustive routes / signed-path checks passed: 133924
 DP assertions: 4024; randomized paired cases: 500
+DP subset/sign masks / coin routes / count-vector / rod checks passed: 8820
 Frog crossing exhaustive path-tree / witness checks passed: 17741
 Counting trie assertions: 16551; generated operations: 3000
 Trie extension assertions: 1007; generated query pairs: 500
@@ -557,18 +566,23 @@ Graph foundation adapter 733 interface checks passed
 Graph foundation adapter 743 interface checks passed
 Graph foundation adapter 785 interface checks passed
 DP foundation adapter 120 interface checks passed
+DP subset/coin adapter 322 interface checks passed
+DP subset/coin adapter 377 interface checks passed
 DP foundation adapter 403 interface checks passed
+DP subset/coin adapter 416 interface checks passed
+DP subset/coin adapter 494 interface checks passed
 DP foundation adapter 509 interface checks passed
+DP subset/coin adapter 518 interface checks passed
 DP foundation adapter 62 interface checks passed
 DP foundation adapter 63 interface checks passed
 DP foundation adapter 64 interface checks passed
 DP foundation adapter 70 interface checks passed
 DP foundation adapter 931 interface checks passed
-Standalone examples compiled and executed: 89; isolated judge wrappers compiled: 194
+Standalone examples compiled and executed: 90; isolated judge wrappers compiled: 199
 {
   "chapters": 27,
-  "readmes": 214,
-  "java_sources_including_tests_wrappers": 543,
+  "readmes": 219,
+  "java_sources_including_tests_wrappers": 555,
   "mermaid_blocks": 32,
   "unique_problems": 400,
   "reported_difficulty_counts": {
@@ -577,14 +591,14 @@ Standalone examples compiled and executed: 89; isolated judge wrappers compiled:
     "Hard": 80
   },
   "officially_verified_problems": 0,
-  "relative_targets_checked": 7175,
-  "heading_fragments_checked": 82,
+  "relative_targets_checked": 7244,
+  "heading_fragments_checked": 87,
   "external_markdown_urls_not_live_verified_by_this_script": 462,
   "required_topics": 677,
   "coverage_status_counts": {
-    "base-lesson-and-tests-present": 480,
+    "base-lesson-and-tests-present": 500,
     "lesson-and-tests-present": 4,
-    "catalogued": 193
+    "catalogued": 173
   },
   "errors": 0
 }

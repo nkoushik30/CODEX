@@ -1,0 +1,1 @@
+public final class JudgeChecks {public static void main(String[] args){Solution s=new Solution();if(s.findTargetSumWays(new int[]{1,1,1,1,1},3)!=5||s.findTargetSumWays(new int[]{0,0,1},1)!=4||s.findTargetSumWays(new int[]{},0)!=1)throw new AssertionError();System.out.println("DP subset/coin adapter 494 interface checks passed");}}

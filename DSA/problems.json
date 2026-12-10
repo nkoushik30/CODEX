@@ -2356,11 +2356,11 @@
       "header_sha256": "19e0921ae88ad7784370c1eab9853e4d3a84f899f1f4b7f72a8992780a0bcd93",
       "curation_rank": 85,
       "chapter": 19,
-      "lesson": "19-dynamic-programming/README.md",
+      "lesson": "19-dynamic-programming/10-subset-partition/README.md",
       "pattern": "Array, Dynamic Programming, Knapsack, 0-1 Knapsack",
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
-      "solution": null,
+      "solution": "19-dynamic-programming/leetcode-solutions/416/Solution.java",
       "study_day": 94,
       "learner_status": "Not Started"
     },
@@ -2385,11 +2385,11 @@
       "header_sha256": "a67905cadfa0290306d16ecbf5629b6101dd1a5c998133c76e4301553c876460",
       "curation_rank": 86,
       "chapter": 19,
-      "lesson": "19-dynamic-programming/README.md",
+      "lesson": "19-dynamic-programming/13-coin-variants/README.md",
       "pattern": "Breadth-First Search, Array, Dynamic Programming, Knapsack, Unbounded Knapsack",
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
-      "solution": null,
+      "solution": "19-dynamic-programming/leetcode-solutions/322/Solution.java",
       "study_day": 95,
       "learner_status": "Not Started"
     },
@@ -2842,11 +2842,11 @@
       "header_sha256": "35ec00cdf022f64316fc7395043aa0c8c06513d0139eab07cd38150e38222a9b",
       "curation_rank": 103,
       "chapter": 19,
-      "lesson": "19-dynamic-programming/README.md",
+      "lesson": "19-dynamic-programming/13-coin-variants/README.md",
       "pattern": "Array, Dynamic Programming, Knapsack, Unbounded Knapsack",
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
-      "solution": null,
+      "solution": "19-dynamic-programming/leetcode-solutions/518/Solution.java",
       "study_day": 95,
       "learner_status": "Not Started"
     },
@@ -2870,13 +2870,13 @@
       "source_checked": "2026-12-09",
       "header_sha256": "0141f5aad19eded2cd2837e4267cdc5f7ae2528cbf5bd0b93003f314b14b3dbd",
       "curation_rank": 104,
-      "chapter": 16,
-      "lesson": "16-backtracking/README.md",
+      "chapter": 19,
+      "lesson": "19-dynamic-programming/11-target-sign-counts/README.md",
       "pattern": "Array, Dynamic Programming, Backtracking, Knapsack, 0-1 Knapsack",
       "priority": "Must Do",
-      "prerequisites": "Chapter 00; 16-backtracking",
-      "solution": null,
-      "study_day": 64,
+      "prerequisites": "Chapter 00; 19-dynamic-programming",
+      "solution": "19-dynamic-programming/leetcode-solutions/494/Solution.java",
+      "study_day": 84,
       "learner_status": "Not Started"
     },
     {
@@ -2902,7 +2902,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": "01-arrays/leetcode-solutions/152/Solution.java",
-      "study_day": 84,
+      "study_day": 96,
       "learner_status": "Not Started"
     },
     {
@@ -2984,7 +2984,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 96,
+      "study_day": 83,
       "learner_status": "Not Started"
     },
     {
@@ -3013,7 +3013,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 83,
+      "study_day": 97,
       "learner_status": "Not Started"
     },
     {
@@ -3809,7 +3809,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 17-greedy",
       "solution": "17-greedy/leetcode-solutions/45/Solution.java",
-      "study_day": 61,
+      "study_day": 59,
       "learner_status": "Not Started"
     },
     {
@@ -3836,7 +3836,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 17-greedy",
       "solution": "17-greedy/leetcode-solutions/55/Solution.java",
-      "study_day": 58,
+      "study_day": 61,
       "learner_status": "Not Started"
     },
     {
@@ -3862,7 +3862,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 17-greedy",
       "solution": "17-greedy/leetcode-solutions/134/Solution.java",
-      "study_day": 62,
+      "study_day": 58,
       "learner_status": "Not Started"
     },
     {
@@ -3888,7 +3888,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 17-greedy",
       "solution": "17-greedy/leetcode-solutions/135/Solution.java",
-      "study_day": 57,
+      "study_day": 62,
       "learner_status": "Not Started"
     },
     {
@@ -3944,7 +3944,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 17-greedy",
       "solution": "17-greedy/leetcode-solutions/435/Solution.java",
-      "study_day": 63,
+      "study_day": 57,
       "learner_status": "Not Started"
     },
     {
@@ -4026,7 +4026,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 16-backtracking",
       "solution": "16-backtracking/leetcode-solutions/90/Solution.java",
-      "study_day": 65,
+      "study_day": 64,
       "learner_status": "Not Started"
     },
     {
@@ -4053,7 +4053,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 16-backtracking",
       "solution": "16-backtracking/leetcode-solutions/47/Solution.java",
-      "study_day": 60,
+      "study_day": 65,
       "learner_status": "Not Started"
     },
     {
@@ -4078,7 +4078,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 16-backtracking",
       "solution": "16-backtracking/leetcode-solutions/77/Solution.java",
-      "study_day": 59,
+      "study_day": 60,
       "learner_status": "Not Started"
     },
     {
@@ -4104,7 +4104,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 16-backtracking",
       "solution": "16-backtracking/leetcode-solutions/216/Solution.java",
-      "study_day": 61,
+      "study_day": 59,
       "learner_status": "Not Started"
     },
     {
@@ -4134,7 +4134,7 @@
       "priority": "Must Do",
       "prerequisites": "Chapter 00; 16-backtracking",
       "solution": "16-backtracking/leetcode-solutions/37/Solution.java",
-      "study_day": 58,
+      "study_day": 61,
       "learner_status": "Not Started"
     },
     {
@@ -4161,7 +4161,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 16-backtracking",
       "solution": null,
-      "study_day": 62,
+      "study_day": 58,
       "learner_status": "Not Started"
     },
     {
@@ -4218,7 +4218,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 16-backtracking",
       "solution": null,
-      "study_day": 57,
+      "study_day": 62,
       "learner_status": "Not Started"
     },
     {
@@ -5566,7 +5566,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 16-backtracking",
       "solution": null,
-      "study_day": 63,
+      "study_day": 57,
       "learner_status": "Not Started"
     },
     {
@@ -5650,7 +5650,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": "19-dynamic-programming/leetcode-solutions/120/Solution.java",
-      "study_day": 97,
+      "study_day": 82,
       "learner_status": "Not Started"
     },
     {
@@ -5676,7 +5676,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 82,
+      "study_day": 98,
       "learner_status": "Not Started"
     },
     {
@@ -5703,7 +5703,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 98,
+      "study_day": 81,
       "learner_status": "Not Started"
     },
     {
@@ -5732,7 +5732,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 81,
+      "study_day": 99,
       "learner_status": "Not Started"
     },
     {
@@ -5760,7 +5760,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 99,
+      "study_day": 100,
       "learner_status": "Not Started"
     },
     {
@@ -5781,12 +5781,12 @@
       "header_sha256": "2a5a1cd513523a5e2c15979ce351e80f2139c32fb2e77f591795be62b59ca122",
       "curation_rank": 210,
       "chapter": 19,
-      "lesson": "19-dynamic-programming/README.md",
+      "lesson": "19-dynamic-programming/13-coin-variants/README.md",
       "pattern": "Array, Dynamic Programming",
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
-      "solution": null,
-      "study_day": 100,
+      "solution": "19-dynamic-programming/leetcode-solutions/377/Solution.java",
+      "study_day": 90,
       "learner_status": "Not Started"
     },
     {
@@ -5812,7 +5812,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": "19-dynamic-programming/leetcode-solutions/403/Solution.java",
-      "study_day": 90,
+      "study_day": 89,
       "learner_status": "Not Started"
     },
     {
@@ -5842,7 +5842,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 89,
+      "study_day": 91,
       "learner_status": "Not Started"
     },
     {
@@ -5873,7 +5873,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 91,
+      "study_day": 88,
       "learner_status": "Not Started"
     },
     {
@@ -5901,7 +5901,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 88,
+      "study_day": 92,
       "learner_status": "Not Started"
     },
     {
@@ -5927,7 +5927,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 17-greedy",
       "solution": null,
-      "study_day": 56,
+      "study_day": 63,
       "learner_status": "Not Started"
     },
     {
@@ -6651,7 +6651,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 16-backtracking",
       "solution": "16-backtracking/leetcode-solutions/52/Solution.java",
-      "study_day": 56,
+      "study_day": 63,
       "learner_status": "Not Started"
     },
     {
@@ -6729,7 +6729,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": "19-dynamic-programming/leetcode-solutions/63/Solution.java",
-      "study_day": 92,
+      "study_day": 87,
       "learner_status": "Not Started"
     },
     {
@@ -7072,7 +7072,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 87,
+      "study_day": 93,
       "learner_status": "Not Started"
     },
     {
@@ -7234,7 +7234,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 93,
+      "study_day": 86,
       "learner_status": "Not Started"
     },
     {
@@ -7260,7 +7260,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 86,
+      "study_day": 94,
       "learner_status": "Not Started"
     },
     {
@@ -7287,7 +7287,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 94,
+      "study_day": 85,
       "learner_status": "Not Started"
     },
     {
@@ -7316,7 +7316,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 16-backtracking",
       "solution": null,
-      "study_day": 64,
+      "study_day": 56,
       "learner_status": "Not Started"
     },
     {
@@ -7342,7 +7342,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 85,
+      "study_day": 95,
       "learner_status": "Not Started"
     },
     {
@@ -8115,7 +8115,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 95,
+      "study_day": 84,
       "learner_status": "Not Started"
     },
     {
@@ -8635,7 +8635,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 84,
+      "study_day": 96,
       "learner_status": "Not Started"
     },
     {
@@ -9105,7 +9105,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": "19-dynamic-programming/leetcode-solutions/931/Solution.java",
-      "study_day": 96,
+      "study_day": 83,
       "learner_status": "Not Started"
     },
     {
@@ -9325,7 +9325,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 83,
+      "study_day": 97,
       "learner_status": "Not Started"
     },
     {
@@ -9554,7 +9554,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": null,
-      "study_day": 97,
+      "study_day": 82,
       "learner_status": "Not Started"
     },
     {
@@ -9743,7 +9743,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 16-backtracking",
       "solution": null,
-      "study_day": 65,
+      "study_day": 64,
       "learner_status": "Not Started"
     },
     {
@@ -9883,7 +9883,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 16-backtracking",
       "solution": null,
-      "study_day": 60,
+      "study_day": 65,
       "learner_status": "Not Started"
     },
     {
@@ -10126,7 +10126,7 @@
       "priority": "Advanced",
       "prerequisites": "Chapter 00; 16-backtracking",
       "solution": null,
-      "study_day": 59,
+      "study_day": 60,
       "learner_status": "Not Started"
     },
     {
@@ -10807,7 +10807,7 @@
       "priority": "Recommended",
       "prerequisites": "Chapter 00; 19-dynamic-programming",
       "solution": "19-dynamic-programming/leetcode-solutions/509/Solution.java",
-      "study_day": 82,
+      "study_day": 98,
       "learner_status": "Not Started"
     },
     {

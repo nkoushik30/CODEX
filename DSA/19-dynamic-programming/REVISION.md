@@ -5,3 +5,5 @@ Use spaced reviews after 1, 3, 7, 14 and 30 days. Record mistakes in [the progre
 Self-check: Can you state the invariant? derive complexity? reproduce code from memory? explain one edge case? compare with a brute-force oracle?
 
 Foundation review, all Not Started: derive every recurrence without code, trace normal/empty/extreme cases, compare combinatorial/exhaustive oracles and explain bit costs. Distinguish frog variants and conceptual state dimensions from stored frontier dimensions. Review1/3/7/14/30days after first attempt.
+
+Subset-family review, all Not Started: derive each operator/base case and loop order; compare identity versus denomination dedup; prove binary bundle coverage; trace zeros and negative exact-fill values; distinguish impossible from unsupported tables. Reattempt on1/3/7/14/30-day intervals.

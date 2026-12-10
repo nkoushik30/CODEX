@@ -1,0 +1,1 @@
+public final class JudgeChecks {public static void main(String[] args){Solution s=new Solution();if(s.combinationSum4(new int[]{1,2},3)!=3||s.combinationSum4(new int[]{1,2,3},4)!=7||s.combinationSum4(new int[]{},0)!=1)throw new AssertionError();System.out.println("DP subset/coin adapter 377 interface checks passed");}}

@@ -49,3 +49,23 @@ Rows of prefix costs are[1,4,5],[2,7,6],[6,8,7]. Endpoint cost1 adds to min6/8, 
 ## 9. Triangle and falling
 
 Triangle bottom[4,1,8,3] becomes[7,6,10], then[9,10], then11. Left-to-right keeps lower-row indices c/c+1 untouched until used. Falling top[2,1,3] becomes[7,6,5], then[13,13,14], minimum13. Updating that row in place would overwrite a prior-row left neighbor needed by the next cell; use a new row. One-column twoMIN values sum exactly−18446744073709551616. Both require full paths despite negative values.
+
+## 10. Subset partition
+
+With one2 and target4, descending sums test4 before2, so only2 becomes reachable and4 stays false. Ascending would incorrectly reuse the same occurrence to reach4. Equal partition has even total S and a subset S/2 iff its complement also sums S/2; all values are included in S, including repeated indices/zeros. Empty groups at S0 are legal. A table-limit exception is an unsupported computation, not mathematical false.
+
+## 11. Target signs
+
+Let minus sum M and total S; plus sum S−M gives target S−2M, so M=(S−target)/2. Range/parity failures have0 assignments. Five1s,target3 choose one negative index,5 ways. Two zeros plus1,target1 have4 assignments because each zero has two independent signs.100 zeros have exact2^100 ways in a single numeric state. Indexed duplicates must not be deduplicated; sparse signed-sum maps are a separate possible representation, not a license to return0 when the dense resource cap fails.
+
+## 12. Knapsack variants
+
+Weights2/3,values4/5,capacity7: unlimited takes2+2+3 for13; with counts1/2, best3+3 has value10, while2+3 yields9. For count13, bundles1/2/4 span0..7; adding6 extends6..13 with overlap, so every0..13 is represented. Descending updates make each bundle0/1. Nonpositive profits may be skipped only because empty selection/unused capacity is allowed; mandatory exact fill can require negative revenue.
+
+## 13. Coins
+
+[1,2,5],amount11 minimum is3 via5+5+1. Unordered amount5 has11111,1112,122,5:4 combinations. Ordered[1,2],amount3 has111,12,21:3 sequences versus2 combinations. Duplicate denomination1 is not a new coin identity. Greedy[1,3,4],amount6 takes4+1+1 but optimum3+3 uses2. Coin-outer ascending amounts counts denomination vectors; amount-outer sums all possible final denominations and therefore sequence orders. Empty amount has one empty construction.
+
+## 14. Rod cutting
+
+Prices2/5/7/8 produceR0=0,R1=2,R2=5,R3=7,R4=max7+2,5+5,2+7,0+8=10. Price−3 for length1 and rod2 requires−6; optional-empty knapsack's0 is invalid here. Null means unreachable because−1/0 are legitimate revenues. A fee f per cut can be modeled by choosing a first piece p and charging f only when a nonempty remainder exists: R(L)=max(price[p−1]+R(L−p)−(L>p?f:0)), with exact reachability/base handling preserved.

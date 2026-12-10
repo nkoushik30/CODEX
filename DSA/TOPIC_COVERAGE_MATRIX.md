@@ -25,7 +25,7 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | [16-backtracking](16-backtracking/README.md) | 21 | 21 | 0 |
 | [17-greedy](17-greedy/README.md) | 20 | 20 | 0 |
 | [18-graphs](18-graphs/README.md) | 55 | 55 | 0 |
-| [19-dynamic-programming](19-dynamic-programming/README.md) | 56 | 22 | 0 |
+| [19-dynamic-programming](19-dynamic-programming/README.md) | 56 | 29 | 0 |
 | [20-tries](20-tries/README.md) | 27 | 11 | 0 |
 | [21-bit-manipulation](21-bit-manipulation/README.md) | 21 | 0 | 0 |
 | [22-mathematics](22-mathematics/README.md) | 26 | 0 | 0 |
@@ -531,14 +531,14 @@ Every row traces a minimum topic in [the original brief](ORIGINAL_BRIEF.md). `Ca
 | 19-20 | Unique paths. | [Lesson](19-dynamic-programming/07-grid-path-counts/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
 | 19-21 | Triangle DP. | [Lesson](19-dynamic-programming/09-triangle-falling/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
 | 19-22 | Falling path sum. | [Lesson](19-dynamic-programming/09-triangle-falling/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
-| 19-23 | Subset sum. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 19-24 | Equal partition. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 19-25 | Target sum. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 19-23 | Subset sum. | [Lesson](19-dynamic-programming/10-subset-partition/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 19-24 | Equal partition. | [Lesson](19-dynamic-programming/10-subset-partition/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 19-25 | Target sum. | [Lesson](19-dynamic-programming/11-target-sign-counts/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
 | 19-26 | 0/1 knapsack. | [Lesson](19-dynamic-programming/02-zero-one-knapsack/README.md) | base-lesson-and-tests-present; official problem metadata/access verification; related practice selection editorial review |
-| 19-27 | Unbounded knapsack. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 19-28 | Bounded knapsack. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 19-29 | Coin change. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
-| 19-30 | Rod cutting. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
+| 19-27 | Unbounded knapsack. | [Lesson](19-dynamic-programming/12-unbounded-bounded/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 19-28 | Bounded knapsack. | [Lesson](19-dynamic-programming/12-unbounded-bounded/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 19-29 | Coin change. | [Lesson](19-dynamic-programming/13-coin-variants/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
+| 19-30 | Rod cutting. | [Lesson](19-dynamic-programming/14-rod-exact-fill/README.md) | base-lesson-and-tests-present; final per-topic instructional audit; additional reference cross-checking where applicable |
 | 19-31 | Longest common subsequence. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 19-32 | Longest common substring. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |
 | 19-33 | Longest increasing subsequence. | [Chapter catalog](19-dynamic-programming/README.md) | catalogued; dedicated instruction audit; implementation where applicable; two matched dry runs; exercises and solutions; practice mapping; validation evidence |

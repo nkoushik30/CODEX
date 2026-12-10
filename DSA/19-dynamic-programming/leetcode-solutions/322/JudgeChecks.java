@@ -1,0 +1,1 @@
+public final class JudgeChecks {public static void main(String[] args){Solution s=new Solution();if(s.coinChange(new int[]{1,2,5},11)!=3||s.coinChange(new int[]{2},3)!=-1||s.coinChange(new int[]{},0)!=0||s.coinChange(new int[]{1,3,4},6)!=2)throw new AssertionError();System.out.println("DP subset/coin adapter 322 interface checks passed");}}

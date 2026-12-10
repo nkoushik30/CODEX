@@ -1,0 +1,1 @@
+public final class JudgeChecks {public static void main(String[] args){Solution s=new Solution();if(!s.canPartition(new int[]{1,5,11,5})||s.canPartition(new int[]{1,2,3,5})||!s.canPartition(new int[]{}))throw new AssertionError();System.out.println("DP subset/coin adapter 416 interface checks passed");}}

@@ -1,0 +1,31 @@
+import java.math.BigInteger;
+import java.util.Arrays;
+import java.util.Optional;
+import java.util.OptionalInt;
+
+/** Pseudopolynomial tables with an explicit numeric-state cap; inputs never mutated. */
+public final class DpSubsetCoins {
+    private DpSubsetCoins() { }
+    public static final int MAX_TARGET=1_000_000;
+    private static void target(long target){if(target<0)throw new IllegalArgumentException("nonnegative target/capacity required");if(target>MAX_TARGET)throw new IllegalStateException("numeric table limit exceeded; no partial result");}
+    private static long nonnegative(int[] values){long sum=0;for(int value:values){if(value<0)throw new IllegalArgumentException("nonnegative values required");sum=Math.addExact(sum,value);}return sum;}
+    public static boolean subsetSum(int[] values,int wanted){target(wanted);nonnegative(values);boolean[] reachable=new boolean[wanted+1];reachable[0]=true;for(int value:values)for(int sum=wanted;sum>=value;sum--)reachable[sum]|=reachable[sum-value];return reachable[wanted];}
+    public static boolean equalPartition(int[] values){long sum=nonnegative(values);if((sum&1)!=0)return false;target(sum/2);return subsetSum(values,(int)(sum/2));}
+    /** Each indexed value independently gets+or-; zeros count twice, duplicates retain identity. */
+    public static BigInteger targetSumWays(int[] values,long wanted){long sum=nonnegative(values);if(wanted< -sum||wanted>sum)return BigInteger.ZERO;long difference=Math.subtractExact(sum,wanted);if((difference&1)!=0)return BigInteger.ZERO;long selected=difference/2;target(selected);int limit=(int)selected;BigInteger[] ways=new BigInteger[limit+1];Arrays.fill(ways,BigInteger.ZERO);ways[0]=BigInteger.ONE;for(int value:values)for(int total=limit;total>=value;total--)ways[total]=ways[total].add(ways[total-value]);return ways[limit];}
+    private static int[] coins(int[] input){for(int coin:input)if(coin<=0)throw new IllegalArgumentException("positive denominations required");return Arrays.stream(input).distinct().sorted().toArray();}
+    /** Unlimited denominations, minimum coin count; absent if exact amount cannot be formed. */
+    public static OptionalInt minimumCoins(int[] input,int amount){target(amount);int[] coins=coins(input);int[] best=new int[amount+1];Arrays.fill(best,amount+1);best[0]=0;for(int total=1;total<=amount;total++)for(int coin:coins){if(coin>total)break;best[total]=Math.min(best[total],best[total-coin]+1);}return best[amount]>amount?OptionalInt.empty():OptionalInt.of(best[amount]);}
+    /** Unlimited denominations, order ignored; duplicate denomination entries are deduplicated. */
+    public static BigInteger coinCombinations(int[] input,int amount){target(amount);int[] coins=coins(input);BigInteger[] ways=new BigInteger[amount+1];Arrays.fill(ways,BigInteger.ZERO);ways[0]=BigInteger.ONE;for(int coin:coins)for(int total=coin;total<=amount;total++)ways[total]=ways[total].add(ways[total-coin]);return ways[amount];}
+    /** Unlimited denominations, order matters; e.g.[1,2],amount3 counts111,12,21. */
+    public static BigInteger orderedCoinWays(int[] input,int amount){target(amount);int[] coins=coins(input);BigInteger[] ways=new BigInteger[amount+1];Arrays.fill(ways,BigInteger.ZERO);ways[0]=BigInteger.ONE;for(int total=1;total<=amount;total++)for(int coin:coins){if(coin>total)break;ways[total]=ways[total].add(ways[total-coin]);}return ways[amount];}
+    private static void items(int[] weights,long[] values,int capacity){target(capacity);if(weights.length!=values.length)throw new IllegalArgumentException("equal item lengths required");for(int weight:weights)if(weight<=0)throw new IllegalArgumentException("positive weights required");}
+    /** Maximize value, used weight<=capacity, unlimited copies; empty selection allowed. */
+    public static BigInteger unbounded(int[] weights,long[] values,int capacity){items(weights,values,capacity);BigInteger[] best=new BigInteger[capacity+1];Arrays.fill(best,BigInteger.ZERO);for(int i=0;i<weights.length;i++)if(values[i]>0){BigInteger value=BigInteger.valueOf(values[i]);for(int c=weights[i];c<=capacity;c++)best[c]=best[c].max(best[c-weights[i]].add(value));}return best[capacity];}
+    /** Limited counts, empty selection allowed, binary-group reduction to descending0/1 updates. */
+    public static BigInteger bounded(int[] weights,long[] values,int[] counts,int capacity){items(weights,values,capacity);if(counts.length!=weights.length)throw new IllegalArgumentException("equal count lengths required");for(int count:counts)if(count<0)throw new IllegalArgumentException("nonnegative counts required");BigInteger[] best=new BigInteger[capacity+1];Arrays.fill(best,BigInteger.ZERO);for(int i=0;i<weights.length;i++)if(values[i]>0){long remaining=counts[i],group=1;while(remaining>0){long take=Math.min(group,remaining);remaining-=take;group*=2;long weight=take*weights[i];if(weight>capacity)continue;BigInteger value=BigInteger.valueOf(values[i]).multiply(BigInteger.valueOf(take));for(int c=capacity;c>=weight;c--)best[c]=best[c].max(best[c-(int)weight].add(value));}}return best[capacity];}
+    /** Every rod unit must be sold; price[i] is piece length i+1, signed prices allowed. */
+    public static Optional<BigInteger> rodRevenue(long[] price,int length){target(length);BigInteger[] best=new BigInteger[length+1];best[0]=BigInteger.ZERO;for(int total=1;total<=length;total++)for(int piece=1;piece<=price.length&&piece<=total;piece++)if(best[total-piece]!=null){BigInteger candidate=best[total-piece].add(BigInteger.valueOf(price[piece-1]));if(best[total]==null||candidate.compareTo(best[total])>0)best[total]=candidate;}return Optional.ofNullable(best[length]);}
+    public static void main(String[] args){System.out.println(subsetSum(new int[]{2,3,7},5));System.out.println(equalPartition(new int[]{1,5,11,5}));System.out.println(targetSumWays(new int[]{1,1,1,1,1},3));System.out.println(minimumCoins(new int[]{1,2,5},11));System.out.println(coinCombinations(new int[]{1,2,5},5)+" "+orderedCoinWays(new int[]{1,2},3));System.out.println(unbounded(new int[]{2,3},new long[]{4,5},7));System.out.println(bounded(new int[]{2,3},new long[]{4,5},new int[]{1,2},7));System.out.println(rodRevenue(new long[]{2,5,7,8},4));}
+}

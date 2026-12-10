@@ -101,3 +101,13 @@ For each algorithm, state assumptions and a loop/recursion invariant; explain wh
 - [Triangle and falling-path DP with distinct dependency frontiers](09-triangle-falling/README.md)
 
 [DpBasics.java](examples/DpBasics.java), [FrogCrossing.java](examples/FrogCrossing.java) and [DpGrids.java](examples/DpGrids.java) have standalone mains. Compile with Java17. Counts/signed grid costs use exact BigInteger; frog energy widens absolute differences and returns an immutable path. Both common frog variants are distinguished. [Exercises](EXERCISES.md) and separate [answers](SOLUTIONS.md) cover the derivations; remaining DP inventory still needs expansion.
+
+## Subsets, multiplicities and exact fill
+
+- [Subset sum and equal partition](10-subset-partition/README.md)
+- [Exact Target Sum sign counts](11-target-sign-counts/README.md)
+- [Unbounded and bounded knapsack](12-unbounded-bounded/README.md)
+- [Three distinct coin-change objectives](13-coin-variants/README.md)
+- [Mandatory rod exact fill](14-rod-exact-fill/README.md)
+
+[DpSubsetCoins.java](examples/DpSubsetCoins.java) has an executable main. The numeric table cap is an explicit resource contract; zero/negative item and duplicate-denomination policies differ by task and are stated in the lessons. Generic unbounded/rod tasks have local specs rather than invented LeetCode IDs.

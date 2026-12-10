@@ -11,3 +11,11 @@ All Not Started. Existing House Robber/knapsack lesson exercises remain in their
 9. **Triangle/falling(45min):** Reproduce both frontiers, prove update direction and contrast starts/endpoints.
 
 [Separate worked answers](SOLUTIONS.md) · [Chapter](README.md)
+
+10. **Subset/partition(40min):** Compare descending/ascending on one value2,target4, prove complement equivalence and distinguish table-limit failure.
+11. **Target signs(45min):** Derive minus-subset equation, trace zeros/parity and100-zero exact counts.
+12. **Knapsack variants(50min):** Compare unlimited13 versus bounded10 at capacity7 and prove1/2/4/6 bundle coverage for count13.
+13. **Coins(50min):** Trace minimum/unordered/ordered loops, dedup1/1/2 and the1/3/4 greedy failure.
+14. **Rod(40min):** Derive10 from length4, explain mandatory−6 and design a per-cut fee recurrence.
+
+All Not Started. [Separate answers](SOLUTIONS.md).
