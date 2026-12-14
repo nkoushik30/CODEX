@@ -1,0 +1,27 @@
+{
+  "project": "Linux for Cloud Operations Engineering",
+  "as_of": "2026-12-14",
+  "status": "incomplete",
+  "completed_phase_pdfs": [
+    {"phase": 1, "file": "01-Linux-Fundamentals.pdf", "pages": 10, "status": "draft; external reference verification pending"}
+  ],
+  "generated_pdf_count": 1,
+  "completed_verified_phases": 0,
+  "draft_phase_count": 1,
+  "documented_major_topics": 6,
+  "practical_exercises": 12,
+  "troubleshooting_scenarios": 5,
+  "mini_projects": 1,
+  "interview_questions": 10,
+  "graphical_illustrations": 1,
+  "researched_case_studies": 0,
+  "blocking_limit": "Official reference sites returned HTTP proxy 403 from this environment. Phase 01 contains linked reading targets but is not externally verified.",
+  "remaining_work": [
+    "Deepen and externally verify Phase 01 against official references; add precise table of contents, PDF bookmarks and more technical illustrations.",
+    "Research, write, generate and visually inspect Phases 02 through 10 as individual PDFs, with all required exercises, scenarios, projects, questions and references.",
+    "Research and document public infrastructure incidents with source citations; do not invent case details.",
+    "Combine all ten completed phase PDFs into a continuously numbered handbook with internal navigation.",
+    "Create and verify the 60-day schedule and five supplementary reference PDFs.",
+    "Audit the full course against all quantitative completion criteria and report actual totals."
+  ]
+}
