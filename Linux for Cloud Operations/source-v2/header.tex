@@ -1,0 +1,30 @@
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{tcolorbox}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{enumitem}
+\definecolor{ink}{HTML}{163247}
+\definecolor{marine}{HTML}{0C6475}
+\definecolor{pale}{HTML}{ECF4F5}
+\definecolor{warn}{HTML}{A45128}
+\AtBeginDocument{\hypersetup{colorlinks=true,linkcolor=marine,urlcolor=marine,citecolor=marine}}
+\titleformat{\chapter}[display]{\normalfont\sffamily\bfseries\color{ink}}{\Large\color{marine}\chaptertitlename\ \thechapter}{8pt}{\Huge}
+\titleformat{\section}{\normalfont\sffamily\bfseries\Large\color{ink}}{\thesection}{9pt}{}
+\titleformat{\subsection}{\normalfont\sffamily\bfseries\large\color{marine}}{\thesubsection}{8pt}{}
+\titlespacing*{\chapter}{0pt}{0pt}{25pt}
+\titlespacing*{\section}{0pt}{17pt}{8pt}
+\titlespacing*{\subsection}{0pt}{12pt}{6pt}
+\setlength{\parskip}{6pt}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=*,itemsep=3pt,topsep=3pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small Linux for Cloud Operations Engineering}
+\fancyhead[R]{}
+\fancyfoot[C]{\sffamily\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\tcbset{colback=pale,colframe=marine,boxrule=0.6pt,arc=1mm,left=8pt,right=8pt,top=6pt,bottom=6pt}

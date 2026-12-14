@@ -1,24 +1,27 @@
 {
+  "edition": "Field Edition 2026",
   "pdf_count": 17,
-  "handbook_pages": 103,
   "phase_pages": {
-    "1": 10,
-    "2": 11,
-    "3": 9,
-    "4": 9,
-    "5": 10,
-    "6": 10,
-    "7": 9,
-    "8": 10,
-    "9": 11,
-    "10": 14
+    "1": 13,
+    "2": 12,
+    "3": 20,
+    "4": 17,
+    "5": 17,
+    "6": 30,
+    "7": 20,
+    "8": 18,
+    "9": 22,
+    "10": 19
   },
-  "documented_major_topics": 58,
-  "exercises": 116,
-  "scenarios": 50,
-  "interview_questions": 166,
-  "mini_projects": 10,
-  "capstones": 5,
-  "illustrations": 10,
-  "researched_case_studies": 0
+  "handbook_pages": 172,
+  "supplement_pages": {
+    "60-Day-Study-Schedule.pdf": 15,
+    "Linux-Commands-Cheat-Sheet.pdf": 20,
+    "Production-Troubleshooting-Runbook.pdf": 16,
+    "Linux-Configuration-Files-Reference.pdf": 6,
+    "Linux-Interview-Preparation.pdf": 25,
+    "Linux-Cloud-Operations-Glossary.pdf": 9
+  },
+  "research_limit": "Direct official documentation sites returned proxy 403; selected official GitHub source documents were checked.",
+  "total_pages_including_repeated_handbook_content": 451
 }
