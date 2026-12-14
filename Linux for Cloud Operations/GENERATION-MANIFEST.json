@@ -1,27 +1,27 @@
 {
   "project": "Linux for Cloud Operations Engineering",
   "as_of": "2026-12-14",
-  "status": "incomplete",
-  "completed_phase_pdfs": [
-    {"phase": 1, "file": "01-Linux-Fundamentals.pdf", "pages": 10, "status": "draft; external reference verification pending"}
-  ],
-  "generated_pdf_count": 1,
-  "completed_verified_phases": 0,
-  "draft_phase_count": 1,
-  "documented_major_topics": 6,
-  "practical_exercises": 12,
-  "troubleshooting_scenarios": 5,
-  "mini_projects": 1,
-  "interview_questions": 10,
-  "graphical_illustrations": 1,
-  "researched_case_studies": 0,
-  "blocking_limit": "Official reference sites returned HTTP proxy 403 from this environment. Phase 01 contains linked reading targets but is not externally verified.",
+  "status": "draft set generated; full completion criteria not met",
+  "pdf_count": 17,
+  "total_pdf_pages_including_duplicate_phase_content_in_handbook": 268,
+  "consolidated_handbook_pages": 103,
+  "phase_volumes": 10,
+  "verified_complete_phases": 0,
+  "documented_major_topics": 58,
+  "practical_exercises": 116,
+  "fictional_troubleshooting_scenarios": 50,
+  "mini_projects": 10,
+  "capstone_project_guides": 5,
+  "interview_questions_in_phase_volumes": 166,
+  "graphical_illustrations": 10,
+  "researched_public_incident_case_studies": 0,
+  "verification": "A4 PDFs generated and sample pages rendered. Selected official source files on GitHub checked 2026-12-14; direct documentation websites returned proxy 403. See RESEARCH-VERIFICATION.json. Educational code and infrastructure were not executed.",
   "remaining_work": [
-    "Deepen and externally verify Phase 01 against official references; add precise table of contents, PDF bookmarks and more technical illustrations.",
-    "Research, write, generate and visually inspect Phases 02 through 10 as individual PDFs, with all required exercises, scenarios, projects, questions and references.",
-    "Research and document public infrastructure incidents with source citations; do not invent case details.",
-    "Combine all ten completed phase PDFs into a continuously numbered handbook with internal navigation.",
-    "Create and verify the 60-day schedule and five supplementary reference PDFs.",
-    "Audit the full course against all quantitative completion criteria and report actual totals."
+    "Expand every phase into the requested full-depth primary textbook; the present 103-page handbook is a concise draft and does not cover every listed subtopic in depth.",
+    "Verify all command syntax and distribution/version differences against current official documentation.",
+    "Research and cite public infrastructure incidents from original reports; none are claimed in this draft.",
+    "Add detailed diagrams, numbered code listings, clickable detailed table of contents and internal subsection references.",
+    "Review every page visually and correct any layout defects not found by sample rendering.",
+    "Audit all supplementary books for full requested coverage and revise the schedule against final page numbers."
   ]
 }

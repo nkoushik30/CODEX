@@ -1,0 +1,24 @@
+{
+  "pdf_count": 17,
+  "handbook_pages": 103,
+  "phase_pages": {
+    "1": 10,
+    "2": 11,
+    "3": 9,
+    "4": 9,
+    "5": 10,
+    "6": 10,
+    "7": 9,
+    "8": 10,
+    "9": 11,
+    "10": 14
+  },
+  "documented_major_topics": 58,
+  "exercises": 116,
+  "scenarios": 50,
+  "interview_questions": 166,
+  "mini_projects": 10,
+  "capstones": 5,
+  "illustrations": 10,
+  "researched_case_studies": 0
+}
