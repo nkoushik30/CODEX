@@ -1,0 +1,12 @@
+{
+  "date_utc": "2026-12-14",
+  "method": "Read official documentation source files from publisher-owned GitHub repositories. Direct documentation websites returned proxy HTTP 403. This is a narrow verification, not a full review of every course command.",
+  "verified_sources": [
+    {"publisher": "Linux kernel", "url": "https://github.com/torvalds/linux/blob/master/Documentation/admin-guide/README.rst", "checked_claim": "Kernel administration documentation is published in the kernel source tree."},
+    {"publisher": "systemd", "url": "https://github.com/systemd/systemd/blob/main/man/systemctl.xml", "checked_claim": "systemctl start and enable have different current-service and enablement behavior."},
+    {"publisher": "Git", "url": "https://github.com/git/git/blob/master/Documentation/git-status.adoc", "checked_claim": "git status reports worktree and index state."},
+    {"publisher": "Kubernetes", "url": "https://github.com/kubernetes/website/blob/main/content/en/docs/concepts/workloads/pods/_index.md", "checked_claim": "Containers in one Pod are co-scheduled and share network and storage context."},
+    {"publisher": "AWS", "url": "https://github.com/awsdocs/amazon-ec2-user-guide/blob/master/doc_source/TroubleshootingInstancesConnecting.md", "checked_claim": "EC2 SSH troubleshooting includes security group source rules and key pair checks."}
+  ],
+  "unverified": "Other documentation links and all public incident case studies still require live source review. No documented incident details were included without verification."
+}
